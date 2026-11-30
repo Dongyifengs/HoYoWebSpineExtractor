@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-web-90746bde723b",
+  "title": "【已开奖】「模拟市场」网页活动开启",
+  "subtitle": "崩坏：星穹铁道 · 国服",
+  "game": "崩坏：星穹铁道",
+  "kind": "网页活动",
+  "eventDate": "2023-10-25",
+  "indexedAt": "2026-11-30",
+  "sizeMeasuredOn": "2026-11-30",
+  "sourceUrl": "https://act.mihoyo.com/sr/event/e20231025topaz/index.html",
+  "cover": {
+    "url": "https://act.mihoyo.com/act/sr/event/e20231025topaz/images/imported.3d2a2015..png",
+    "alt": "【已开奖】「模拟市场」网页活动开启",
+    "sourceUrl": "https://www.miyoushe.com/sr/article/44832786",
+    "kind": "preview"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 3,
+  "textureCount": 3,
+  "tags": [
+    "崩坏：星穹铁道",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/sr/article/44832786",
+    "title": "【已开奖】「模拟市场」网页活动开启",
+    "publishedAt": "2023-10-25",
+    "source": "https://www.miyoushe.com/sr/article/44832786"
+  },
+  "activityPeriod": "公告发布于 2023-10-25",
+  "activitySummary": "【已开奖】「模拟市场」网页活动开启",
+  "importAudit": {
+    "files": 15,
+    "skeletons": 3,
+    "atlases": 3
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-web-542312f70220",
+  "title": "「群星邀约」预抽卡网页活动现已开启",
+  "subtitle": "崩坏：星穹铁道 · 国服",
+  "game": "崩坏：星穹铁道",
+  "kind": "网页活动",
+  "eventDate": "2023-03-24",
+  "indexedAt": "2026-11-30",
+  "sizeMeasuredOn": "2026-11-30",
+  "sourceUrl": "https://webstatic.mihoyo.com/sr/event/e20230115draw-wtn7k1/index.html",
+  "cover": {
+    "url": "https://webstatic.mihoyo.com/sr/event/e20230115draw-wtn7k1/images/danheng.8b1a462c..png",
+    "alt": "「群星邀约」预抽卡网页活动现已开启",
+    "sourceUrl": "https://www.miyoushe.com/sr/article/37178912",
+    "kind": "preview"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 8,
+  "textureCount": 8,
+  "tags": [
+    "崩坏：星穹铁道",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/sr/article/37178912",
+    "title": "「群星邀约」预抽卡网页活动现已开启",
+    "publishedAt": "2023-03-24",
+    "source": "https://www.miyoushe.com/sr/article/37178912"
+  },
+  "activityPeriod": "公告发布于 2023-03-24",
+  "activitySummary": "「群星邀约」预抽卡网页活动现已开启",
+  "importAudit": {
+    "files": 14,
+    "skeletons": 8,
+    "atlases": 8
+  }
+}

@@ -161,7 +161,9 @@ def publish(through):
         if available:
             known[inv.identity(url)] = available[-1]
     source_groups = {}
-    permanent_urls = {inv.identity(p["url"]) for p in read_json(ROOT / "watch-pages.json", [])}
+    permanent_urls = {
+        inv.identity(p["url"]) for p in read_json(ROOT / "watch-pages.json", [])
+    }
     events = []
     game_ids = {v: k for k, v in inv.PAGES.items()}
     for ident, m in manifests.items():
@@ -175,7 +177,16 @@ def publish(through):
         identity = inv.identity(url)
         status = row.get("noticeOnly") or data.get("status", "pending")
         ident = known.get(identity)
-        if status == "detected" and (not ident or ("-web-" in ident and identity not in permanent_urls)):
+        retired = (
+            row["url"].startswith("https://mhyurl.cn/")
+            and url != row["url"]
+            and (identity in permanent_urls or identity == "https://ys.mihoyo.com")
+        )
+        if retired:
+            status, ident = "unresolved", None
+        if status == "detected" and (
+            not ident or ("-web-" in ident and identity not in permanent_urls)
+        ):
             slug = inv.GAMES[row["gid"]][0] if row["gid"] in inv.GAMES else "nodusfall"
             new_id = slug + "-web-" + hashlib.sha256(identity.encode()).hexdigest()[:12]
             path = scan.result_path(cache, row)
@@ -226,15 +237,11 @@ def publish(through):
             event["partial"] = True
         if data.get("message"):
             event["note"] = data["message"][:270]
-        if (
-            row.get("previousFailure")
-            and row["url"].startswith("https://mhyurl.cn/")
-            and inv.identity(url) == "https://ys.mihoyo.com"
-        ):
+        if retired:
             event.update(
                 status="unresolved",
                 url=row["url"],
-                note="原短链现跳转至原神首页，活动入口已失效。",
+                note="原短链现跳转至常设页面，未能从该短链核实原活动。",
             )
             event.pop("projectId", None)
         if data.get("skeletons"):
@@ -261,6 +268,34 @@ def publish(through):
         if p["date"][:4] == through[:4]
     }
     counts = Counter(e["status"] for e in events)
+    channel_coverage = read_json(
+        cache / "hoyonews/coverage.json", {"byGame": {}, "unread": []}
+    )
+    channels = read_json(cache / "hoyonews/channels.json", {})
+    publisher_stats = []
+    for gid, game in inv.PAGES.items():
+        primary = {
+            (f["region"], p["postId"])
+            for f in feeds
+            if f["game"] == gid
+            for p in f["rows"]
+            if p["date"][:4] == through[:4]
+        }
+        stats = channel_coverage["byGame"].get(str(gid), {})
+        publisher_stats.append(
+            {
+                "game": game,
+                "community": len(primary),
+                "listed": stats.get("listed", 0),
+                "unread": stats.get("unread", 0),
+                "channels": sum(v["gameId"] == gid for v in channels.values()),
+                "projects": sum(
+                    m["game"] == game and m["eventDate"][:4] == through[:4]
+                    for m in manifests.values()
+                ),
+            }
+        )
+    write_json(ROOT / "public/annual-source-gaps.json", channel_coverage["unread"])
     report = {
         "year": int(through[:4]),
         "through": through,
@@ -271,6 +306,16 @@ def publish(through):
             "links" in read_json(p) for p in (cache / "posters").glob("*.json")
         ),
         "region": "cn",
+        "hoyoNews": {
+            "channels": len(channels),
+            "channelDates": dict(sorted(channels.items())),
+            "coverage": publisher_stats,
+            "unread": len(channel_coverage["unread"]),
+            "search": channel_coverage.get("search", {}),
+            "gakuenNotices": read_json(cache / "gakuen/coverage.json", {}).get(
+                "read", 0
+            ),
+        },
         "feeds": [
             {
                 "game": inv.PAGES[f["game"]],

@@ -1,0 +1,1214 @@
+{
+  "schemaVersion": 1,
+  "projectId": "tot-web-621eef37d6fa",
+  "items": [
+    {
+      "id": "inner_2cn_a_kv_bg",
+      "name": "inner_2cn_a_kv_bg",
+      "version": "4.0-from-4.1.21",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-json",
+        "sizeBytes": 3432,
+        "key": "@byte:1168827",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 126,
+        "key": "@byte:1168656",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "textures": [
+        {
+          "page": "inner_2cn_a_kv_bg.png",
+          "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/assets/images/inner_2cn_a_kv_bg.99060a23.png",
+          "sizeBytes": 106308
+        }
+      ]
+    },
+    {
+      "id": "inner_2cn_a_kv_lizi",
+      "name": "inner_2cn_a_kv_lizi",
+      "version": "4.0-from-4.1.20",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-json",
+        "sizeBytes": 4011,
+        "key": "@byte:1172431",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 98,
+        "key": "@byte:1172290",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "textures": [
+        {
+          "page": "inner_2cn_a_kv_lizi.png",
+          "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+          "format": "embedded-image",
+          "sizeBytes": 2470,
+          "key": "@byte:4195576",
+          "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+        }
+      ]
+    },
+    {
+      "id": "inner_2cn_a_sha",
+      "name": "inner_2cn_a_sha",
+      "version": "4.0-from-4.1.20",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-json",
+        "sizeBytes": 6435,
+        "key": "@byte:1176585",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 72,
+        "key": "@byte:1176471",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "textures": [
+        {
+          "page": "inner_2cn_a_sha.png",
+          "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+          "format": "embedded-image",
+          "sizeBytes": 7999,
+          "key": "@byte:4198926",
+          "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+        }
+      ]
+    },
+    {
+      "id": "inner_2cn_b_cat",
+      "name": "inner_2cn_b_cat",
+      "version": "4.0-from-4.1.21",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-json",
+        "sizeBytes": 3694,
+        "key": "@byte:1183225",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 131,
+        "key": "@byte:1183049",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "textures": [
+        {
+          "page": "inner_2cn_b_cat.png",
+          "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/assets/images/inner_2cn_b_cat.dafe6c25.png",
+          "sizeBytes": 18927
+        }
+      ]
+    },
+    {
+      "id": "inner_2cn_b_kv_textfg",
+      "name": "inner_2cn_b_kv_textfg",
+      "version": "4.0-from-4.1.21",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-json",
+        "sizeBytes": 8876,
+        "key": "@byte:1187091",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 100,
+        "key": "@byte:1186948",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "textures": [
+        {
+          "page": "inner_2cn_b_kv_textfg.png",
+          "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+          "format": "embedded-image",
+          "sizeBytes": 2825,
+          "key": "@byte:4209730",
+          "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+        }
+      ]
+    },
+    {
+      "id": "inner_2cn_guajie",
+      "name": "inner_2cn_guajie",
+      "version": "4.0-from-4.1.21",
+      "animations": [
+        "cn",
+        "en"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-json",
+        "sizeBytes": 24440,
+        "key": "@byte:1196420",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 360,
+        "key": "@byte:1195996",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "textures": [
+        {
+          "page": "inner_2cn_guajie.png",
+          "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/assets/images/inner_2cn_guajie.ee40c07e.png",
+          "sizeBytes": 123979
+        }
+      ]
+    },
+    {
+      "id": "inner_2cn_icon_a",
+      "name": "inner_2cn_icon_a",
+      "version": "4.0-from-4.1.21",
+      "animations": [
+        "in",
+        "loop"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-json",
+        "sizeBytes": 1243,
+        "key": "@byte:1221106",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 146,
+        "key": "@byte:1220913",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "textures": [
+        {
+          "page": "inner_2cn_icon_a.png",
+          "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/assets/images/inner_2cn_icon_a.088a2cfc.png",
+          "sizeBytes": 24585
+        }
+      ]
+    },
+    {
+      "id": "inner_2cn_icon_b",
+      "name": "inner_2cn_icon_b",
+      "version": "4.0-from-4.1.21",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-json",
+        "sizeBytes": 16160,
+        "key": "@byte:1223968",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1443,
+        "key": "@byte:1222378",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "textures": [
+        {
+          "page": "inner_2cn_icon_b.png",
+          "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/assets/images/inner_2cn_icon_b.16aec0a5.png",
+          "sizeBytes": 59886
+        }
+      ]
+    },
+    {
+      "id": "inner_2cn_icon_c",
+      "name": "inner_2cn_icon_c",
+      "version": "4.0-from-4.1.21",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-json",
+        "sizeBytes": 11134,
+        "key": "@byte:1241464",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1179,
+        "key": "@byte:1240157",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "textures": [
+        {
+          "page": "inner_2cn_icon_c.png",
+          "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/assets/images/inner_2cn_icon_c.b35c7a96.png",
+          "sizeBytes": 58429
+        }
+      ]
+    },
+    {
+      "id": "inner_2cn_icon_d",
+      "name": "inner_2cn_icon_d",
+      "version": "4.0-from-4.1.21",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-json",
+        "sizeBytes": 11426,
+        "key": "@byte:1253907",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1156,
+        "key": "@byte:1252627",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "textures": [
+        {
+          "page": "inner_2cn_icon_d.png",
+          "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/assets/images/inner_2cn_icon_d.f5167d3f.png",
+          "sizeBytes": 63876
+        }
+      ]
+    },
+    {
+      "id": "inner_hua",
+      "name": "inner_hua",
+      "version": "4.0-from-4.1.20",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-json",
+        "sizeBytes": 10684,
+        "key": "@byte:1265537",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 128,
+        "key": "@byte:1265362",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "textures": [
+        {
+          "page": "inner_hua.png",
+          "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/assets/images/inner_hua.2d363f01.png",
+          "sizeBytes": 234966
+        }
+      ]
+    },
+    {
+      "id": "inner_hua_up",
+      "name": "inner_hua_up",
+      "version": "4.0-from-4.1.20",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-json",
+        "sizeBytes": 944,
+        "key": "@byte:1276398",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 103,
+        "key": "@byte:1276252",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "textures": [
+        {
+          "page": "inner_hua_up.png",
+          "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/assets/images/inner_hua_up.38e55781.png",
+          "sizeBytes": 28615
+        }
+      ]
+    },
+    {
+      "id": "inner1_a_daibi",
+      "name": "inner1_a_daibi",
+      "version": "4.0-from-4.1.20",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-json",
+        "sizeBytes": 2151,
+        "key": "@byte:1277758",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 331,
+        "key": "@byte:1277371",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "textures": [
+        {
+          "page": "inner1_a_daibi.png",
+          "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/assets/images/inner1_a_daibi.2b3aadff.png",
+          "sizeBytes": 579823
+        }
+      ]
+    },
+    {
+      "id": "inner1_a_icon_b",
+      "name": "inner1_a_icon_b",
+      "version": "4.0-from-4.1.20",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-json",
+        "sizeBytes": 882,
+        "key": "@byte:1280090",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 109,
+        "key": "@byte:1279938",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "textures": [
+        {
+          "page": "inner1_a_icon_b.png",
+          "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/assets/images/inner1_a_icon_b.d8ce8caa.png",
+          "sizeBytes": 15882
+        }
+      ]
+    },
+    {
+      "id": "inner1_a_icon_c",
+      "name": "inner1_a_icon_c",
+      "version": "4.0-from-4.1.20",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-json",
+        "sizeBytes": 936,
+        "key": "@byte:1281147",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 103,
+        "key": "@byte:1281001",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "textures": [
+        {
+          "page": "inner1_a_icon_c.png",
+          "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+          "format": "embedded-image",
+          "sizeBytes": 6793,
+          "key": "@byte:4184843",
+          "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+        }
+      ]
+    },
+    {
+      "id": "inner1_a_map",
+      "name": "inner1_a_map",
+      "version": "4.0-from-4.1.20",
+      "animations": [
+        "a",
+        "in",
+        "loop"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-json",
+        "sizeBytes": 14937,
+        "key": "@byte:1283424",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1182,
+        "key": "@byte:1282112",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "textures": [
+        {
+          "page": "inner1_a_map.png",
+          "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/assets/images/inner1_a_map.28b0f9ae.png",
+          "sizeBytes": 105688
+        }
+      ]
+    },
+    {
+      "id": "inner1_b_icon_d",
+      "name": "inner1_b_icon_d",
+      "version": "4.0-from-4.1.20",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-json",
+        "sizeBytes": 864,
+        "key": "@byte:1298536",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 103,
+        "key": "@byte:1298390",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "textures": [
+        {
+          "page": "inner1_b_icon_d.png",
+          "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/assets/images/inner1_b_icon_d.3663c89c.png",
+          "sizeBytes": 9106
+        }
+      ]
+    },
+    {
+      "id": "inner1_b_photo",
+      "name": "inner1_b_photo",
+      "version": "4.0-from-4.1.20",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-json",
+        "sizeBytes": 4655,
+        "key": "@byte:1301998",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2408,
+        "key": "@byte:1299429",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "textures": [
+        {
+          "page": "inner1_b_photo.png",
+          "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/assets/images/inner1_b_photo.fb1d6b0d.png",
+          "sizeBytes": 582410
+        }
+      ]
+    },
+    {
+      "id": "inner3_kv_icon_a",
+      "name": "inner3_kv_icon_a",
+      "version": "4.0-from-4.1.20",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-json",
+        "sizeBytes": 742,
+        "key": "@byte:1306833",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 108,
+        "key": "@byte:1306682",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "textures": [
+        {
+          "page": "inner3_kv_icon_a.png",
+          "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/assets/images/inner3_kv_icon_a.4a2299cc.png",
+          "sizeBytes": 19625
+        }
+      ]
+    },
+    {
+      "id": "inner3_kv_icon_b",
+      "name": "inner3_kv_icon_b",
+      "version": "4.0-from-4.1.20",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-json",
+        "sizeBytes": 4176,
+        "key": "@byte:1307735",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 89,
+        "key": "@byte:1307604",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "textures": [
+        {
+          "page": "inner3_kv_icon_b.png",
+          "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/assets/images/inner3_kv_icon_b.2176bd3b.png",
+          "sizeBytes": 20274
+        }
+      ]
+    },
+    {
+      "id": "inner3_kv_kv_hongshen",
+      "name": "inner3_kv_kv_hongshen",
+      "version": "4.0-from-4.1.20",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-json",
+        "sizeBytes": 5315,
+        "key": "@byte:1312101",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 116,
+        "key": "@byte:1311942",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "textures": [
+        {
+          "page": "inner3_kv_kv_hongshen.png",
+          "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/assets/images/inner3_kv_kv_hongshen.0c0ee2bd.png",
+          "sizeBytes": 10545
+        }
+      ]
+    },
+    {
+      "id": "inner3_kvbg_yun",
+      "name": "inner3_kvbg_yun",
+      "version": "4.0-from-4.1.20",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-json",
+        "sizeBytes": 4777,
+        "key": "@byte:1317574",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 87,
+        "key": "@byte:1317445",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "textures": [
+        {
+          "page": "inner3_kvbg_yun.png",
+          "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/assets/images/inner3_kvbg_yun.741a43ce.png",
+          "sizeBytes": 19092
+        }
+      ]
+    },
+    {
+      "id": "inner4_a_icon",
+      "name": "inner4_a_icon",
+      "version": "4.0-from-4.1.20",
+      "animations": [
+        "a",
+        "b"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-json",
+        "sizeBytes": 5495,
+        "key": "@byte:1322603",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 173,
+        "key": "@byte:1322382",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "textures": [
+        {
+          "page": "inner4_a_icon.png",
+          "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/assets/images/inner4_a_icon.cc78cfab.png",
+          "sizeBytes": 32206
+        }
+      ]
+    },
+    {
+      "id": "inner4_b_icon_a",
+      "name": "inner4_b_icon_a",
+      "version": "4.0-from-4.1.20",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-json",
+        "sizeBytes": 882,
+        "key": "@byte:1328276",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 106,
+        "key": "@byte:1328127",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "textures": [
+        {
+          "page": "inner4_b_icon_a.png",
+          "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/assets/images/inner4_b_icon_a.e7ceaead.png",
+          "sizeBytes": 14237
+        }
+      ]
+    },
+    {
+      "id": "inner4_b_kv_lizi",
+      "name": "inner4_b_kv_lizi",
+      "version": "4.0-from-4.1.20",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-json",
+        "sizeBytes": 5479,
+        "key": "@byte:1329372",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 138,
+        "key": "@byte:1329187",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "textures": [
+        {
+          "page": "inner4_b_kv_lizi.png",
+          "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/assets/images/inner4_b_kv_lizi.7b5ac494.png",
+          "sizeBytes": 8431
+        }
+      ]
+    },
+    {
+      "id": "inner4_b_kvbg",
+      "name": "inner4_b_kvbg",
+      "version": "4.0-from-4.1.20",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-json",
+        "sizeBytes": 10320,
+        "key": "@byte:1335370",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 425,
+        "key": "@byte:1334880",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "textures": [
+        {
+          "page": "inner4_b_kvbg.png",
+          "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/assets/images/inner4_b_kvbg.68867b94.png",
+          "sizeBytes": 366557
+        }
+      ]
+    },
+    {
+      "id": "inner5_a_bg",
+      "name": "inner5_a_bg",
+      "version": "4.0-from-4.1.21",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-json",
+        "sizeBytes": 7192,
+        "key": "@byte:1346728",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 895,
+        "key": "@byte:1345733",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "textures": [
+        {
+          "page": "inner5_a_bg.png",
+          "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/assets/images/inner5_a_bg.f8ed2c34.png",
+          "sizeBytes": 394814
+        }
+      ]
+    },
+    {
+      "id": "inner5_a_icon_a",
+      "name": "inner5_a_icon_a",
+      "version": "4.0-from-4.1.20",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-json",
+        "sizeBytes": 799,
+        "key": "@byte:1354101",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 109,
+        "key": "@byte:1353949",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "textures": [
+        {
+          "page": "inner5_a_icon_a.png",
+          "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/assets/images/inner5_a_icon_a.f5d02b5a.png",
+          "sizeBytes": 47122
+        }
+      ]
+    },
+    {
+      "id": "inner5_a_yumao",
+      "name": "inner5_a_yumao",
+      "version": "4.0-from-4.1.20",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-json",
+        "sizeBytes": 939,
+        "key": "@byte:1355079",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 107,
+        "key": "@byte:1354929",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "textures": [
+        {
+          "page": "inner5_a_yumao.png",
+          "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/assets/images/inner5_a_yumao.51c6169b.png",
+          "sizeBytes": 24218
+        }
+      ]
+    },
+    {
+      "id": "inner5_b",
+      "name": "inner5_b",
+      "version": "4.0-from-4.1.20",
+      "animations": [
+        "deng",
+        "zhiwu"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-json",
+        "sizeBytes": 4068,
+        "key": "@byte:1356228",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 136,
+        "key": "@byte:1356047",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "textures": [
+        {
+          "page": "inner5_b.png",
+          "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/assets/images/inner5_b.946374df.png",
+          "sizeBytes": 49146
+        }
+      ]
+    },
+    {
+      "id": "inner5_b_kv_lizi",
+      "name": "inner5_b_kv_lizi",
+      "version": "4.0-from-4.1.20",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-json",
+        "sizeBytes": 2034,
+        "key": "@byte:1361539",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1116,
+        "key": "@byte:1360325",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "textures": [
+        {
+          "page": "inner5_b_kv_lizi.png",
+          "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/assets/images/inner5_b_kv_lizi.2c329b45.png",
+          "sizeBytes": 135387
+        }
+      ]
+    },
+    {
+      "id": "inner5_b_tv",
+      "name": "inner5_b_tv",
+      "version": "4.0-from-4.1.20",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-json",
+        "sizeBytes": 3021,
+        "key": "@byte:1364517",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 828,
+        "key": "@byte:1363602",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "textures": [
+        {
+          "page": "inner5_b_tv.png",
+          "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/assets/images/inner5_b_tv.e86c7b86.png",
+          "sizeBytes": 649106
+        }
+      ]
+    },
+    {
+      "id": "inner6_icon_a",
+      "name": "inner6_icon_a",
+      "version": "4.0-from-4.1.20",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-json",
+        "sizeBytes": 913,
+        "key": "@byte:1367692",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 83,
+        "key": "@byte:1367567",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "textures": [
+        {
+          "page": "inner6_icon_a.png",
+          "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/assets/images/inner6_icon_a.4ddb45fc.png",
+          "sizeBytes": 17852
+        }
+      ]
+    },
+    {
+      "id": "inner6_mail",
+      "name": "inner6_mail",
+      "version": "4.0-from-4.1.20",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-json",
+        "sizeBytes": 7374,
+        "key": "@byte:1368909",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 223,
+        "key": "@byte:1368634",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "textures": [
+        {
+          "page": "inner6_mail.png",
+          "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/assets/images/inner6_mail.18d61205.png",
+          "sizeBytes": 464962
+        }
+      ]
+    },
+    {
+      "id": "top_guang",
+      "name": "top_guang",
+      "version": "4.0-from-4.1.20",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-json",
+        "sizeBytes": 2290,
+        "key": "@byte:1376430",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/main.f92dcea8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 74,
+        "key": "@byte:1376314",
+        "sourceSha256": "9f706b31cceee5f29c9b4193275306f01734da7799bdd1af94b729fb060825ce"
+      },
+      "textures": [
+        {
+          "page": "top_guang.png",
+          "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/assets/images/top_guang.3f46f3dd.png",
+          "sizeBytes": 190563
+        }
+      ]
+    }
+  ]
+}

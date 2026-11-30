@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "tot-web-621eef37d6fa",
+  "title": "「往岁情衷」三周年网页活动",
+  "subtitle": "未定事件簿 · 国服",
+  "game": "未定事件簿",
+  "kind": "网页活动",
+  "eventDate": "2023-07-18",
+  "indexedAt": "2026-11-30",
+  "sizeMeasuredOn": "2026-11-30",
+  "sourceUrl": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/index.html",
+  "cover": {
+    "url": "https://webstatic.mihoyo.com/nxx/event/puzzle/pz_f4qgKc1IVo/assets/images/inner_2cn_a_kv_bg.99060a23.png",
+    "alt": "「往岁情衷」三周年网页活动",
+    "sourceUrl": "https://www.taptap.cn/moment/430325616202482278",
+    "kind": "preview"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 35,
+  "textureCount": 35,
+  "tags": [
+    "未定事件簿",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.taptap.cn/moment/430325616202482278",
+    "title": "「往岁情衷」三周年网页活动",
+    "publishedAt": "2023-07-18",
+    "source": "https://www.taptap.cn/moment/430325616202482278"
+  },
+  "activityPeriod": "公告发布于 2023-07-18",
+  "activitySummary": "「往岁情衷」三周年网页活动",
+  "importAudit": {
+    "files": 9,
+    "skeletons": 35,
+    "atlases": 35
+  }
+}

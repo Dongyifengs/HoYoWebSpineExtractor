@@ -10,7 +10,7 @@
       "eventDate": "2026-10-01",
       "gameVersion": "7.1",
       "versionBasis": "按同期版本公告归类",
-      "versionSource": "https://www.miyoushe.com/ys/article/78335167"
+      "versionSource": "https://www.bilibili.com/opus/1251036364630130726"
     },
     {
       "id": "genshin-166508",
@@ -20,7 +20,7 @@
       "eventDate": "2026-09-28",
       "gameVersion": "7.1",
       "versionBasis": "按同期版本公告归类",
-      "versionSource": "https://www.miyoushe.com/ys/article/78335167"
+      "versionSource": "https://www.bilibili.com/opus/1251036364630130726"
     },
     {
       "id": "snezhnaya-travel-guide",
@@ -30,7 +30,7 @@
       "eventDate": "2026-08-12",
       "gameVersion": "7.0",
       "versionBasis": "按同期版本公告归类",
-      "versionSource": "https://www.miyoushe.com/ys/article/77363392"
+      "versionSource": "https://www.bilibili.com/opus/1235450778673479705"
     },
     {
       "id": "snezhnaya-is-coming",
@@ -40,7 +40,7 @@
       "eventDate": "2026-07-31",
       "gameVersion": "月之八",
       "versionBasis": "按同期版本公告归类",
-      "versionSource": "https://www.miyoushe.com/ys/article/76345546"
+      "versionSource": "https://www.bilibili.com/opus/1219865205666742291"
     },
     {
       "id": "nicoles-tea-party",
@@ -50,7 +50,7 @@
       "eventDate": "2026-05-20",
       "gameVersion": "月之七",
       "versionBasis": "按同期版本公告归类",
-      "versionSource": "https://www.miyoushe.com/ys/article/75440954"
+      "versionSource": "https://www.bilibili.com/opus/1204279628353503233"
     },
     {
       "id": "genshin-163482",
@@ -60,7 +60,17 @@
       "eventDate": "2026-04-08",
       "gameVersion": "月之六",
       "versionBasis": "按同期版本公告归类",
-      "versionSource": "https://www.miyoushe.com/ys/article/74446206"
+      "versionSource": "https://www.bilibili.com/opus/1188694055313211412"
+    },
+    {
+      "id": "genshin-web-3bb359d07cdb",
+      "manifest": "projects/genshin-web-3bb359d07cdb/manifest.json",
+      "title": "米游币抽抽乐-原神专场现已开启！",
+      "game": "原神",
+      "eventDate": "2026-01-16",
+      "gameVersion": "月之四",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.bilibili.com/opus/1157522900665761817"
     },
     {
       "id": "genshin-web-6822acdf57a1",
@@ -70,7 +80,7 @@
       "eventDate": "2026-01-14",
       "gameVersion": "月之四",
       "versionBasis": "按同期版本公告归类",
-      "versionSource": "https://www.miyoushe.com/ys/article/72299859"
+      "versionSource": "https://www.bilibili.com/opus/1157522900665761817"
     },
     {
       "id": "genshin-161806",
@@ -792,7 +802,7 @@
       "eventDate": "2026-09-28",
       "gameVersion": "9.1",
       "versionBasis": "按同期版本公告归类",
-      "versionSource": "https://www.miyoushe.com/bh3/article/78368753"
+      "versionSource": "https://bh3.mihoyo.com/news/693/166469"
     },
     {
       "id": "bh3-web-357e72e390f7",
@@ -802,7 +812,7 @@
       "eventDate": "2026-09-14",
       "gameVersion": "9.0",
       "versionBasis": "按同期版本公告归类",
-      "versionSource": "https://www.miyoushe.com/bh3/article/76891952"
+      "versionSource": "https://bh3.mihoyo.com/news/693/165337"
     },
     {
       "id": "snapshot-48345bbb79-1-9caf94afd883",
@@ -821,7 +831,7 @@
       "eventDate": "2026-11-11",
       "gameVersion": "4.7",
       "versionBasis": "按同期版本公告归类",
-      "versionSource": "https://www.miyoushe.com/sr/article/79482328"
+      "versionSource": "https://sr.mihoyo.com/news/167300"
     },
     {
       "id": "hsr-167106",
@@ -881,7 +891,7 @@
       "eventDate": "2026-04-26",
       "gameVersion": "4.2",
       "versionBasis": "按同期版本公告归类",
-      "versionSource": "https://www.miyoushe.com/sr/article/74595310"
+      "versionSource": "https://sr.mihoyo.com/news/163533"
     },
     {
       "id": "hsr-web-277ebe17a3d4",
@@ -891,7 +901,7 @@
       "eventDate": "2026-04-23",
       "gameVersion": "4.2",
       "versionBasis": "按同期版本公告归类",
-      "versionSource": "https://www.miyoushe.com/sr/article/74595310"
+      "versionSource": "https://sr.mihoyo.com/news/163533"
     },
     {
       "id": "hsr-web-c7c38f6f2881",
@@ -901,7 +911,7 @@
       "eventDate": "2026-04-22",
       "gameVersion": "4.2",
       "versionBasis": "按同期版本公告归类",
-      "versionSource": "https://www.miyoushe.com/sr/article/74595310"
+      "versionSource": "https://sr.mihoyo.com/news/163533"
     },
     {
       "id": "hsr-web-02acf38a7eab",
@@ -911,7 +921,7 @@
       "eventDate": "2026-04-22",
       "gameVersion": "4.2",
       "versionBasis": "按同期版本公告归类",
-      "versionSource": "https://www.miyoushe.com/sr/article/74595310"
+      "versionSource": "https://sr.mihoyo.com/news/163533"
     },
     {
       "id": "hsr-web-ace010c6d716",
@@ -931,7 +941,7 @@
       "eventDate": "2026-04-11",
       "gameVersion": "4.1",
       "versionBasis": "按同期版本公告归类",
-      "versionSource": "https://www.miyoushe.com/sr/article/74151793"
+      "versionSource": "https://sr.mihoyo.com/news/163276"
     },
     {
       "id": "hsr-web-3158b7726249",
@@ -951,7 +961,7 @@
       "eventDate": "2026-02-13",
       "gameVersion": "4.0",
       "versionBasis": "按同期版本公告归类",
-      "versionSource": "https://www.miyoushe.com/sr/article/73102333"
+      "versionSource": "https://sr.mihoyo.com/news/162636"
     },
     {
       "id": "hsr-web-c0e0421599b5",
@@ -991,6 +1001,60 @@
       "versionBasis": "未标明"
     },
     {
+      "id": "hsr-web-c68721224ab5",
+      "manifest": "projects/hsr-web-c68721224ab5/manifest.json",
+      "title": "「群星的寓言」网页活动上线，集启示代码，抽锦鲤奖池！",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2023-12-30",
+      "gameVersion": "",
+      "versionBasis": "未标明"
+    },
+    {
+      "id": "hsr-web-90746bde723b",
+      "manifest": "projects/hsr-web-90746bde723b/manifest.json",
+      "title": "【已开奖】「模拟市场」网页活动开启",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2023-10-25",
+      "gameVersion": "",
+      "versionBasis": "未标明"
+    },
+    {
+      "id": "hsr-web-5b21a8da3000",
+      "manifest": "projects/hsr-web-5b21a8da3000/manifest.json",
+      "title": "【已开奖】「代号：ACTION」网页活动开启",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2023-08-05",
+      "gameVersion": "",
+      "versionBasis": "未标明"
+    },
+    {
+      "id": "hsr-web-812a68c8fad9",
+      "manifest": "projects/hsr-web-812a68c8fad9/manifest.json",
+      "title": "「开『饭』之道」限时网页活动开启",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2023-06-27",
+      "gameVersion": "",
+      "versionBasis": "未标明"
+    },
+    {
+      "id": "hsr-web-542312f70220",
+      "manifest": "projects/hsr-web-542312f70220/manifest.json",
+      "title": "「群星邀约」预抽卡网页活动现已开启",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2023-03-24",
+      "gameVersion": "",
+      "versionBasis": "未标明"
+    },
+    {
+      "id": "hsr-web-8551b6301f96",
+      "manifest": "projects/hsr-web-8551b6301f96/manifest.json",
+      "title": "【已开奖】「仙舟六司入门试验」开启，参与赢取测试资格！",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2023-02-16",
+      "gameVersion": "",
+      "versionBasis": "未标明"
+    },
+    {
       "id": "snapshot-4802014095-1-0a7ec3227593",
       "manifest": "projects/snapshot-4802014095-1-0a7ec3227593/manifest.json",
       "game": "星布谷地",
@@ -1005,6 +1069,15 @@
       "title": "定制星海旅行计划，三人组队抽测试资格！",
       "game": "星布谷地",
       "eventDate": "2026-08-26",
+      "gameVersion": "",
+      "versionBasis": "未标明"
+    },
+    {
+      "id": "tot-web-621eef37d6fa",
+      "manifest": "projects/tot-web-621eef37d6fa/manifest.json",
+      "title": "「往岁情衷」三周年网页活动",
+      "game": "未定事件簿",
+      "eventDate": "2023-07-18",
       "gameVersion": "",
       "versionBasis": "未标明"
     },
@@ -1026,7 +1099,17 @@
       "eventDate": "2026-07-29",
       "gameVersion": "3.1",
       "versionBasis": "按同期版本公告归类",
-      "versionSource": "https://www.miyoushe.com/zzz/article/77014075"
+      "versionSource": "https://www.miyoushe.com/zzz/article/77014071"
+    },
+    {
+      "id": "zzz-web-65b57ddfbcb2",
+      "manifest": "projects/zzz-web-65b57ddfbcb2/manifest.json",
+      "title": "初代虚狩，回归",
+      "game": "绝区零",
+      "eventDate": "2026-07-17",
+      "gameVersion": "3.0",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/zzz/article/76052772"
     },
     {
       "id": "zzz-web-67d7bbec0ecc",
@@ -1036,7 +1119,7 @@
       "eventDate": "2026-06-06",
       "gameVersion": "2.8",
       "versionBasis": "按同期版本公告归类",
-      "versionSource": "https://www.miyoushe.com/zzz/article/75164959"
+      "versionSource": "https://www.miyoushe.com/zzz/article/75164958"
     },
     {
       "id": "zzz-web-959f06210149",
@@ -1046,7 +1129,7 @@
       "eventDate": "2026-01-30",
       "gameVersion": "2.5",
       "versionBasis": "按同期版本公告归类",
-      "versionSource": "https://www.miyoushe.com/zzz/article/71887057"
+      "versionSource": "https://www.miyoushe.com/zzz/article/71887051"
     },
     {
       "id": "snapshot-9a4c5b3e01-1-2f91affa299c",
@@ -1054,6 +1137,15 @@
       "game": "绝区零",
       "title": "绝区零官网 · 2026-11-30 快照",
       "eventDate": "2026-11-30",
+      "gameVersion": "",
+      "versionBasis": "未标明"
+    },
+    {
+      "id": "zzz-web-2be980ca0446",
+      "manifest": "projects/zzz-web-2be980ca0446/manifest.json",
+      "title": "网页活动 |「 三明治香气的梦想」开启，赢取测试资格！",
+      "game": "绝区零",
+      "eventDate": "2023-11-04",
       "gameVersion": "",
       "versionBasis": "未标明"
     }

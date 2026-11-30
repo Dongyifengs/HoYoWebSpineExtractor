@@ -11,6 +11,7 @@ from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
 import httpx
 from importer.campaigns import article_text, campaign_type, posters
+from importer.hoyonews import gakuen_notices, supplement
 from importer.urls import http_url, partner_host
 from importer.year_sources import (
     GAMES,
@@ -114,7 +115,12 @@ def page_url(raw):
     if (
         p.hostname.endswith((".hoyoverse.com", ".hoyolab.com"))
         or p.hostname == "hoyo.link"
-        or "global" in dict(parse_qsl(p.query)).get("game_biz", "")
+        or re.search(
+            r"(?:^|_)(?:os|global)(?:_|$)",
+            dict(parse_qsl(p.query)).get("game_biz", ""),
+            re.I,
+        )
+        or p.hostname.startswith("webstatic-sea.")
     ):
         return None
     asset_entry = bool(re.search(r"\.(?:json|js|mjs|atlas|skel|bytes)$", p.path, re.I))
@@ -257,7 +263,9 @@ def build_list(cache, rows, through):
     year = through[:4]
     urls = {}
     versions = {}
-    for row in sorted(rows.values(), key=lambda r: r["date"]):
+    for row in sorted(
+        rows.values(), key=lambda r: (r["date"], r["article"], str(r["postId"]))
+    ):
         g = row["gid"]
         version = VERSION.search(row["title"])
         if version and RELEASE.search(row["title"]) and row["region"] == "cn":
@@ -266,12 +274,16 @@ def build_list(cache, rows, through):
                 number, {"date": row["date"], "article": row["article"]}
             )
         end = (row.get("meta") or {}).get("end_at_sec")
-        if row["date"][:4] != year and not (
-            str(end).isdigit() and local_day(end) >= year + "-01-01"
+        if (
+            row["date"][:4] != year
+            and not row.get("historicalWebActivity")
+            and not (str(end).isdigit() and local_day(end) >= year + "-01-01")
         ):
             continue
         category = campaign_type(row)
-        links = linked(row)
+        if not category and row.get("excerptOnly"):
+            category = "来源摘要线索"
+        links = set() if row.get("excerptOnly") else linked(row)
         for value in row.get("qrLinks", []):
             if resolved := page_url(value):
                 links.add(resolved)
@@ -293,7 +305,13 @@ def build_list(cache, rows, through):
             urls[key].update(
                 key=key,
                 url=row["article"],
-                noticeOnly="appOnly" if app else "announcement",
+                noticeOnly="title"
+                if row.get("titleOnly")
+                else "excerpt"
+                if row.get("excerptOnly")
+                else "appOnly"
+                if app
+                else "announcement",
                 activityType=category,
                 postersRead=row.get("postersRead", 0),
             )
@@ -366,6 +384,29 @@ def build_list(cache, rows, through):
                 key=key,
             ),
         )
+    for child in read_json(cache / "gakuen/collaborations.json", []):
+        if url := page_url(child["url"]):
+            key = "3|" + identity(url)
+            urls.setdefault(
+                key,
+                {
+                    **child,
+                    "key": key,
+                    "url": url,
+                    "gid": 3,
+                    "region": "cn",
+                    "cover": "",
+                    "date": "",
+                    "activityType": "联动 / 联名",
+                },
+            )
+    for entry in read_json(ROOT / "scripts/importer/confirmed-entries.json", []):
+        url = (
+            page_url(entry["url"]) if not entry.get("noticeOnly") else entry["article"]
+        )
+        if url and entry["date"] <= through:
+            key = f"{entry['gid']}|" + identity(url)
+            urls[key] = {**entry, "url": url, "key": key, "region": "cn", "cover": ""}
     by_game = {name: g for g, name in PAGES.items()}
     for ref in read_json(ROOT / "catalog.json")["projects"]:
         m = read_json(ROOT / ref["manifest"])
@@ -433,6 +474,8 @@ async def main(args):
                 row.update(detail)
     else:
         await details(cache, rows)
+    await supplement(cache, rows, args.through.isoformat(), reuse_errors=args.list_only)
+    await gakuen_notices(cache, rows, args.through.isoformat())
     await posters(cache, rows, str(args.through.year))
     entries = build_list(cache, rows, args.through.isoformat())
     print(

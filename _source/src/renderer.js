@@ -163,7 +163,10 @@ class Surface {
     if (this.disposed) return;
     this.disposed = true; this.extra?.dispose();
     this.abort.abort();
-    this.atlas?.dispose();
+    // Spine 4.0 assumes every page has a texture, even if loading was cancelled.
+    if (this.pool.version === '4.0' && this.atlas) {
+      for (const page of this.atlas.pages) page.texture?.dispose();
+    } else this.atlas?.dispose();
   }
 }
 

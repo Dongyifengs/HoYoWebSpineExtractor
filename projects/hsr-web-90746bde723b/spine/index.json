@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "projectId": "hsr-web-90746bde723b",
+  "items": [
+    {
+      "id": "imported",
+      "name": "imported",
+      "version": "4.0-from-4.1.23",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/sr/event/e20231025topaz/vendors_17f05a8f92546846b998.js",
+        "format": "embedded-json",
+        "sizeBytes": 14293,
+        "key": "@byte:1082543",
+        "sourceSha256": "37a2e5b464b004d39b4361330412f53aaf3bc78b7ae5a6c5d04ab257cc711809"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/sr/event/e20231025topaz/vendors_17f05a8f92546846b998.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 328,
+        "key": "@byte:1070902",
+        "sourceSha256": "37a2e5b464b004d39b4361330412f53aaf3bc78b7ae5a6c5d04ab257cc711809"
+      },
+      "textures": [
+        {
+          "page": "imported.png",
+          "url": "https://act.mihoyo.com/act/sr/event/e20231025topaz/images/imported.3d2a2015..png",
+          "sizeBytes": 155293
+        }
+      ]
+    },
+    {
+      "id": "tuopa11",
+      "name": "tuopa11",
+      "version": "4.0-from-4.1.23",
+      "animations": [
+        "fight",
+        "fun",
+        "happy",
+        "loop"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/sr/event/e20231025topaz/vendors_17f05a8f92546846b998.js",
+        "format": "embedded-json",
+        "sizeBytes": 342326,
+        "key": "@byte:1096876",
+        "sourceSha256": "37a2e5b464b004d39b4361330412f53aaf3bc78b7ae5a6c5d04ab257cc711809"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/sr/event/e20231025topaz/vendors_17f05a8f92546846b998.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1612,
+        "key": "@byte:1071280",
+        "sourceSha256": "37a2e5b464b004d39b4361330412f53aaf3bc78b7ae5a6c5d04ab257cc711809"
+      },
+      "textures": [
+        {
+          "page": "tuopa11.png",
+          "url": "https://act.mihoyo.com/act/sr/event/e20231025topaz/images/tuopa11.643ac104..png",
+          "sizeBytes": 131083
+        }
+      ]
+    },
+    {
+      "id": "yd",
+      "name": "yd",
+      "version": "4.0-from-4.1.23",
+      "animations": [
+        "asd",
+        "asdloop",
+        "asdtalk",
+        "nvzhu",
+        "nvzhuloop",
+        "nvzhutalk",
+        "tp",
+        "tploop",
+        "tptalk"
+      ],
+      "skins": [
+        "default",
+        "nanzhu",
+        "nvzhu"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/sr/event/e20231025topaz/vendors_17f05a8f92546846b998.js",
+        "format": "embedded-json",
+        "sizeBytes": 23235,
+        "key": "@byte:1439686",
+        "sourceSha256": "37a2e5b464b004d39b4361330412f53aaf3bc78b7ae5a6c5d04ab257cc711809"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/sr/event/e20231025topaz/vendors_17f05a8f92546846b998.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 679,
+        "key": "@byte:1073023",
+        "sourceSha256": "37a2e5b464b004d39b4361330412f53aaf3bc78b7ae5a6c5d04ab257cc711809"
+      },
+      "textures": [
+        {
+          "page": "yd.png",
+          "url": "https://act.mihoyo.com/act/sr/event/e20231025topaz/images/yd.7b69191e..png",
+          "sizeBytes": 257076
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "zzz-web-2be980ca0446",
+  "title": "网页活动 |「 三明治香气的梦想」开启，赢取测试资格！",
+  "subtitle": "绝区零 · 国服",
+  "game": "绝区零",
+  "kind": "网页活动",
+  "eventDate": "2023-11-04",
+  "indexedAt": "2026-11-30",
+  "sizeMeasuredOn": "2026-11-30",
+  "sourceUrl": "https://act.mihoyo.com/zzz/event/e202306cook-v8elj7/index.html?game_biz=nap_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true&utm_source=official",
+  "cover": {
+    "url": "https://fastcdn.mihoyo.com/content-v2/nap/113529/926c1b950f7c59fd763cf05eb1601105_1198905537114946010.jpg",
+    "alt": "网页活动 |「 三明治香气的梦想」开启，赢取测试资格！",
+    "sourceUrl": "https://zzz.mihoyo.com/news/113529",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 21,
+  "textureCount": 21,
+  "tags": [
+    "绝区零",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://zzz.mihoyo.com/news/113529",
+    "title": "网页活动 |「 三明治香气的梦想」开启，赢取测试资格！",
+    "publishedAt": "2023-11-04",
+    "source": "https://zzz.mihoyo.com/news/113529"
+  },
+  "activityPeriod": "公告发布于 2023-11-04",
+  "activitySummary": "网页活动 |「 三明治香气的梦想」开启，赢取测试资格！",
+  "importAudit": {
+    "files": 12,
+    "skeletons": 21,
+    "atlases": 21
+  }
+}

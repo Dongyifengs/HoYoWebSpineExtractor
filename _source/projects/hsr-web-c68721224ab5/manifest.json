@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-web-c68721224ab5",
+  "title": "「群星的寓言」网页活动上线，集启示代码，抽锦鲤奖池！",
+  "subtitle": "崩坏：星穹铁道 · 国服",
+  "game": "崩坏：星穹铁道",
+  "kind": "网页活动",
+  "eventDate": "2023-12-30",
+  "indexedAt": "2026-11-30",
+  "sizeMeasuredOn": "2026-11-30",
+  "sourceUrl": "https://act.mihoyo.com/sr/event/e20231230card-d0a2c0/index.html",
+  "cover": {
+    "url": "https://act.mihoyo.com/act/sr/event/e20231230card-d0a2c0/images/buluoniya.29db5e90..png",
+    "alt": "「群星的寓言」网页活动上线，集启示代码，抽锦鲤奖池！",
+    "sourceUrl": "https://www.miyoushe.com/sr/article/47186041",
+    "kind": "preview"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 32,
+  "textureCount": 33,
+  "tags": [
+    "崩坏：星穹铁道",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/sr/article/47186041",
+    "title": "「群星的寓言」网页活动上线，集启示代码，抽锦鲤奖池！",
+    "publishedAt": "2023-12-30",
+    "source": "https://www.miyoushe.com/sr/article/47186041"
+  },
+  "activityPeriod": "公告发布于 2023-12-30",
+  "activitySummary": "「群星的寓言」网页活动上线，集启示代码，抽锦鲤奖池！",
+  "importAudit": {
+    "files": 13,
+    "skeletons": 32,
+    "atlases": 32
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "projectId": "hsr-web-8551b6301f96",
+  "items": [
+    {
+      "id": "loading_npc",
+      "name": "loading_npc",
+      "version": "4.0-from-4.1.17",
+      "animations": [
+        "1_stand",
+        "2_walk",
+        "3_emoji_jingkong",
+        "3_emoji_kaixin",
+        "3_pose_dazhaohu"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/sr/event/e20221102exam/index_95f013f8187dfc1ece33.js",
+        "format": "embedded-json",
+        "sizeBytes": 50832,
+        "key": "@byte:6266145",
+        "sourceSha256": "e5c1a5cfbfe1beaa712700c7e67151c24cafa7dee750364c55e00f90e7438981"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/sr/event/e20221102exam/vendors_571a866efbb1a93965ab.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1264,
+        "key": "@byte:1779292",
+        "sourceSha256": "34c669561d48ba0a89e9ac94099f173ef6dd7b86f6aa0b201e11db5a80bab94e"
+      },
+      "textures": [
+        {
+          "page": "loading_npc.png",
+          "url": "https://webstatic.mihoyo.com/sr/event/e20221102exam/index_95f013f8187dfc1ece33.js",
+          "format": "embedded-image",
+          "sizeBytes": 206727,
+          "key": "@byte:3730151",
+          "sourceSha256": "e5c1a5cfbfe1beaa712700c7e67151c24cafa7dee750364c55e00f90e7438981"
+        }
+      ]
+    },
+    {
+      "id": "zhixiang",
+      "name": "zhixiang",
+      "version": "4.0.33",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/sr/event/e20221102exam/index_95f013f8187dfc1ece33.js",
+        "format": "embedded-json",
+        "sizeBytes": 1944,
+        "key": "@byte:6458155",
+        "sourceSha256": "e5c1a5cfbfe1beaa712700c7e67151c24cafa7dee750364c55e00f90e7438981"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/sr/event/e20221102exam/vendors_571a866efbb1a93965ab.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 95,
+        "key": "@byte:1975521",
+        "sourceSha256": "34c669561d48ba0a89e9ac94099f173ef6dd7b86f6aa0b201e11db5a80bab94e"
+      },
+      "textures": [
+        {
+          "page": "zhixiang.png",
+          "url": "https://webstatic.mihoyo.com/sr/event/e20221102exam/index_95f013f8187dfc1ece33.js",
+          "format": "embedded-image",
+          "sizeBytes": 21941,
+          "key": "@byte:4005917",
+          "sourceSha256": "e5c1a5cfbfe1beaa712700c7e67151c24cafa7dee750364c55e00f90e7438981"
+        }
+      ]
+    }
+  ]
+}

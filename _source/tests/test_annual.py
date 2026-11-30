@@ -10,6 +10,17 @@ publisher = importlib.import_module("publish-year")
 
 
 class AnnualTests(unittest.IsolatedAsyncioTestCase):
+    def test_overseas_business_on_shared_domains_is_excluded(self):
+        base = "https://act.mihoyo.com/sr/event/demo/index.html"
+        self.assertIsNone(inventory.page_url(base + "?game_biz=hkrpg_os"))
+        self.assertIsNone(inventory.page_url(base + "?game_biz=nap_global"))
+        self.assertIsNone(
+            inventory.page_url(
+                "https://webstatic-sea.mihoyo.com/sr/event/demo/index.html"
+            )
+        )
+        self.assertIsNotNone(inventory.page_url(base + "?game_biz=hkrpg_cn"))
+
     def test_untagged_article_can_link_a_direct_asset(self):
         url = "https://fastcdn.mihoyo.com/static/hero.skel"
         self.assertEqual(inventory.linked({"title": "角色展示", "snippet": url}), {url})

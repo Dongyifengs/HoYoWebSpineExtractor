@@ -439,6 +439,11 @@ summary { cursor: pointer; font-size: 12px; font-weight: 500; padding: 3px 0; }
 
 .archive-heading { grid-column: 1 / -1; margin: 1rem 0 0; font-size: 1.1rem; }
 .audit-list { display: grid; gap: .5rem; margin-block: 1rem; }
+.audit-coverage { max-width: 100%; overflow-x: auto; margin-block: 1rem; }
+.audit-coverage summary { cursor: pointer; font-weight: 600; }
+.audit-coverage table { border-collapse: collapse; margin-block: .75rem; font-size: .9rem; }
+.audit-coverage th, .audit-coverage td { padding: .4rem .65rem; border-bottom: 1px solid var(--border); text-align: right; }
+.audit-coverage th:first-child, .audit-coverage td:first-child { text-align: left; }
 #annual-report select { margin-right: .5rem; }
 
 .recent-list summary { cursor: pointer; padding: 6px 8px; border-radius: 5px; }

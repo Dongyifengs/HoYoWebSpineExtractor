@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-web-812a68c8fad9",
+  "title": "「开『饭』之道」限时网页活动开启",
+  "subtitle": "崩坏：星穹铁道 · 国服",
+  "game": "崩坏：星穹铁道",
+  "kind": "网页活动",
+  "eventDate": "2023-06-27",
+  "indexedAt": "2026-11-30",
+  "sizeMeasuredOn": "2026-11-30",
+  "sourceUrl": "https://act.mihoyo.com/sr/event/e20230625luocha-fki8ca/index.html",
+  "cover": {
+    "url": "https://act.mihoyo.com/act/sr/event/e20230625luocha-fki8ca/images/37.4d77a058..png",
+    "alt": "「开『饭』之道」限时网页活动开启",
+    "sourceUrl": "https://www.miyoushe.com/sr/article/40719490",
+    "kind": "preview"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 17,
+  "textureCount": 17,
+  "tags": [
+    "崩坏：星穹铁道",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/sr/article/40719490",
+    "title": "「开『饭』之道」限时网页活动开启",
+    "publishedAt": "2023-06-27",
+    "source": "https://www.miyoushe.com/sr/article/40719490"
+  },
+  "activityPeriod": "公告发布于 2023-06-27",
+  "activitySummary": "「开『饭』之道」限时网页活动开启",
+  "importAudit": {
+    "files": 12,
+    "skeletons": 17,
+    "atlases": 17
+  }
+}
