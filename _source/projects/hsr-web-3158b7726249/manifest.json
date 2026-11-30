@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-web-3158b7726249",
+  "title": "4.1版本「献给破晓的失控」专题展示页",
+  "subtitle": "崩坏：星穹铁道 · 国服",
+  "game": "崩坏：星穹铁道",
+  "kind": "官方网页",
+  "eventDate": "2026-03-13",
+  "indexedAt": "2026-11-30",
+  "sizeMeasuredOn": "2026-11-30",
+  "sourceUrl": "https://act.mihoyo.com/puzzle/hkrpg/e20260313version_1365/index.html?game_biz=hkrpg_cn&mhy_presentation_style=fullscreen&mhy_landscape=true&mhy_hide_status_bar=true&mode=fullscreen&win_mode=fullscreen&utm_source=bbs&utm_medium=mys&utm_campaign=post",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2026/03/12/288909600/6c89c9ffed867f2efcd8eb6dd925d9e5_6422896549153550759.png",
+    "alt": "4.1版本「献给破晓的失控」专题展示页",
+    "sourceUrl": "https://www.miyoushe.com/sr/article/73908875",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 3,
+  "textureCount": 6,
+  "tags": [
+    "崩坏：星穹铁道",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/sr/article/73908875",
+    "title": "4.1版本「献给破晓的失控」专题展示页",
+    "publishedAt": "2026-03-13",
+    "source": "https://www.miyoushe.com/sr/article/73908875"
+  },
+  "activityPeriod": "公告发布于 2026-03-13",
+  "activitySummary": "4.1版本「献给破晓的失控」专题展示页",
+  "importAudit": {
+    "files": 26,
+    "skeletons": 3,
+    "atlases": 3
+  }
+}

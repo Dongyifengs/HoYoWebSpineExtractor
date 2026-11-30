@@ -1,5 +1,6 @@
 """Import public event links, without executing scripts or storing Spine payloads."""
 import argparse
+import base64
 import copy
 import asyncio
 import hashlib
@@ -9,7 +10,7 @@ import json
 import os
 import re
 import time
-from datetime import datetime, timezone, timedelta
+from datetime import date, datetime, time as day_time, timezone, timedelta
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit, urlunsplit
 
@@ -22,13 +23,14 @@ from importer.models import Options
 from importer.network import Fetcher
 from importer.urls import normalized_name, event_link
 from importer.jobs import AssetValidationError, EmptyActivity, CATEGORIES, LABELS, failure_record, failed_jobs, select_jobs, summarize
-from importer.news import SourceUnavailable, article_url, activity_links, fetch_article, content_fingerprint_data
+from importer.news import SourceUnavailable, article_url, activity_links, fetch_article, content_fingerprint_data, miyoushe_events
 
 ROOT = Path(__file__).resolve().parent.parent
 API = 'https://news-api.amarea.cn/news/genshin.web_cn'
 VERSION = 1
 ADAPTER_VERSION = 2
 VERBOSE = False
+BEIJING = timezone(timedelta(hours=8))
 
 
 def digest(value):
@@ -116,7 +118,7 @@ async def crawl(scanner, fetcher):
                 await asyncio.to_thread(scanner.scan, resource)
 
 
-async def extract(url):
+async def extract(url, *, allow_partial=False, snapshot=False):
     options = Options(mode='static', cover=False, timeout=18, retries=1, concurrency=5, max_files=2000)
     async with Fetcher(options, lambda *_: None) as fetcher:
         scanner = Scanner(url)
@@ -128,6 +130,7 @@ async def extract(url):
         await crawl(scanner, fetcher)
         matches = pair_assets(scanner.skeletons, scanner.atlases)
         items, issues = [], []
+        integrity_by_url = {}
         for match in matches:
             skeleton, atlas = match.skeleton, match.atlas
             registered_sources = set().union(*(scanner.pairs.get(source, set()) for source in skeleton.sources))
@@ -172,7 +175,8 @@ async def extract(url):
                 if page.name.startswith('/') or '\\' in page.name or '..' in page.name.split('/'):
                     raise ValueError('图集页面路径需要适配')
                 expected = numbers(page.props, 'size')
-                candidates = sorted(u for u in scanner.images if normalized_name(u) == normalized_name(page.name))
+                exact = set().union(*(scanner.page_textures.get((source, normalized_name(page.name)), set()) for source in atlas.sources))
+                candidates = sorted(exact or {u for u in scanner.images if normalized_name(u) == normalized_name(page.name)})
                 if not candidates:
                     candidates = [urljoin(atlas.source.split('#')[0], page.name)]
                     candidates += [urljoin(prefix, page.name) for prefix in scanner.public_paths]
@@ -194,6 +198,8 @@ async def extract(url):
                     issues.append(page.name + '：贴图地址尚未唯一确认')
                     break
                 textures.append(possible[0][1])
+                if snapshot:
+                    textures[-1]['contentSha256'] = possible[0][0]
             if len(textures) != len(pages):
                 continue
             value = skeleton.value or {}
@@ -201,10 +207,10 @@ async def extract(url):
             if not re.match(r'^[34]\.\d+(?:\.\d+|(?:-from-[34]\.\d+)+)', version):
                 issues.append(f'{skeleton.name}：骨骼版本尚未识别（{version}）')
                 continue
-            if re.match(r'^\d+\.\d+', version)[0] not in {'3.8', '4.0', '4.1', '4.2'}:
+            if re.match(r'^\d+\.\d+', version)[0] not in {'3.8', '4.0', '4.1', '4.2', '4.3'}:
                 issues.append(f'{skeleton.name}：运行时版本尚未支持（{version}）')
                 continue
-            name = normalized_name(skeleton.name or atlas.name or pages[0].name)
+            name = scanner.spine_names.get(skeleton.source) or normalized_name(skeleton.name or atlas.name or pages[0].name)
             ident = re.sub('[^a-zA-Z0-9_-]', '-', name).strip('-') or 'spine'
             if any(i['id'] == ident for i in items):
                 ident += '-' + digest(skeleton.data)[:8]
@@ -215,8 +221,20 @@ async def extract(url):
                           'hasExtra': 'extra' in value,
                           'premultipliedAlpha': any(p.props.get('pma') == 'true' for p in pages),
                           'skeleton': source_ref(skeleton, fetcher), 'atlas': source_ref(atlas, fetcher), 'textures': textures})
+            if snapshot:
+                item = items[-1]
+                item['skeleton']['contentSha256'] = digest(skeleton.value if skeleton.value else skeleton.data)
+                item['atlas']['contentSha256'] = digest(atlas.data)
+                for ref in [item['skeleton'], item['atlas'], *item['textures']]:
+                    address = ref['url']
+                    if address not in integrity_by_url:
+                        body = fetcher.resources[address].body
+                        integrity_by_url[address] = 'sha256-' + base64.b64encode(hashlib.sha256(body).digest()).decode('ascii')
+                    ref['integrity'] = integrity_by_url[address]
             if VERBOSE:
                 print(f'  已验证 {len(items)}/{len(matches)}: {name}', flush=True)
+        if issues and items and allow_partial:
+            return items, {'files': len(scanner.scanned), 'skeletons': len(scanner.skeletons), 'atlases': len(scanner.atlases), 'issues': issues}
         if issues:
             raise AssetValidationError(issues, {'eventUrl': url, 'scannedFiles': len(scanner.scanned), 'skeletonCount': len(scanner.skeletons),
                                                'atlasCount': len(scanner.atlases), 'failedRequests': fetcher.failures})
@@ -234,6 +252,11 @@ async def run(args):
     saved_report = read(report_path, {})
     failures = failed_jobs(state, saved_report)
     retry_failed = getattr(args, 'retry_failed', False)
+    since = getattr(args, 'since', None)
+    start_day = since or (datetime.now(BEIJING).date() - timedelta(days=32))
+    cutoff = datetime.combine(start_day, day_time.min, BEIJING)
+    changed = False
+    fresh_posts = set()
     report = {'startedAt': datetime.now(timezone.utc).isoformat(), 'running': True, 'total': 0, 'done': 0, 'items': []}
     def progress():
         write(report_path, report)
@@ -241,6 +264,12 @@ async def run(args):
     async with Fetcher(Options(timeout=25, concurrency=3)) as api:
         rows = state.get('queue', []) if retry_failed else []
         if not rows:
+            saved_rows = state.get('queue') or read(ROOT / '.cache/news-list.json', [])
+            if not saved_rows:
+                saved_rows = [{'key': r['key'], 'remoteId': r['key'].rsplit('-', 1)[1], 'title': r['title'], 'tags': ['网页活动'], '_savedReport': True}
+                              for r in saved_report.get('items', []) if re.fullmatch(r'genshin\.(?:web_cn|mys)-\d+', r.get('key', ''))]
+            known = {r['key']: r for r in saved_rows}
+            notices = []
             resource = await api.get(API)
             try:
                 payload = json.loads(resource.body) if resource else {}
@@ -248,20 +277,37 @@ async def run(args):
                 payload = {}
             if isinstance(payload, dict) and payload.get('code') == 200 and isinstance(payload.get('data'), dict) and isinstance(payload['data'].get('list'), list):
                 rows = [r for r in payload['data']['list'] if isinstance(r, dict) and '网页活动' in r.get('tags', [])]
-                rows = list({r['key']: r for r in rows if re.fullmatch(r'genshin\.web_cn-\d+', r.get('key', ''))}.values())
-                state['discoveredTotal'] = len(rows)
+                known.update((r['key'], r) for r in rows if re.fullmatch(r'genshin\.web_cn-\d+', r.get('key', '')))
+                state['discoveredTotal'] = len(known)
             else:
-                rows = state.get('queue') or read(ROOT / '.cache/news-list.json', [])
-                if not rows:
-                    rows = [{'key': r['key'], 'remoteId': r['key'].rsplit('-', 1)[1], 'title': r['title'], 'tags': ['网页活动'], '_savedReport': True}
-                            for r in saved_report.get('items', []) if re.fullmatch(r'genshin\.web_cn-\d+', r.get('key', ''))]
-                if not rows:
-                    raise SourceUnavailable('新闻列表读取失败，且没有已保存的文章清单')
-                state.setdefault('discoveredTotal', saved_report.get('discoveredTotal', saved_report.get('total', len(rows))))
-                report['notice'] = f'新闻列表暂不可用，继续处理已保存的 {len(rows)} 篇文章；新文章待接口恢复后检查。'
+                notices.append(f'官网新闻列表暂不可用，保留已保存的 {len(known)} 篇文章。')
+                state.setdefault('discoveredTotal', saved_report.get('discoveredTotal', saved_report.get('total', len(known))))
+            posts, notice = await miyoushe_events(api, cutoff)
+            if notice:
+                notices.append(notice)
+            for post in posts:
+                fresh_posts.add(post['key'])
+                if known.get(post['key']) != post:
+                    changed = True
+                known[post['key']] = post
+            if not known and len(notices) == 2:
+                raise SourceUnavailable('新闻列表读取失败，且没有已保存的文章清单')
+            if notices:
+                report['notice'] = ' '.join(notices)
+            rows = sorted(known.values(), key=lambda r: r.get('startTime') or '', reverse=True)
+            state['discoveredTotal'] = max(state.get('discoveredTotal', 0), len(rows))
             state['queue'] = rows
             write(state_path, state)
             write(ROOT / '.cache/news-list.json', rows)
+        if since:
+            def in_window(row):
+                if not row.get('startTime'):
+                    return False
+                stamp = datetime.fromisoformat(row['startTime'].replace('Z', '+00:00'))
+                return (stamp if stamp.tzinfo else stamp.replace(tzinfo=BEIJING)) >= cutoff
+            rows = [row for row in rows if in_window(row)]
+            report['since'] = since.isoformat()
+            report['notice'] = (report.get('notice', '') + f' 本次检查北京时间 {since} 起发布的网页活动。').strip()
         rows = select_jobs(rows, failures, retry_failed, getattr(args, 'category', None), args.limit)
         report['total'] = len(rows)
         report['discoveredTotal'] = state.get('discoveredTotal', len(rows))
@@ -269,7 +315,6 @@ async def run(args):
         progress()
         catalog = read(ROOT / 'catalog.json', {})
         manifests = {r['id']: read(ROOT / r['manifest'], {}) for r in catalog['projects']}
-        changed = False
         event_cache = {}
         unavailable = 0
         for row, result in zip(rows, report['items']):
@@ -286,7 +331,10 @@ async def run(args):
                     detail = cached
                 else:
                     result['stage'] = '读取新闻，失败时回退官方文章'
-                    detail = await fetch_article(api, row)
+                    if key.startswith('genshin.mys-') and key not in fresh_posts:
+                        detail = await fetch_article(api, row, refresh_post=True)
+                    else:
+                        detail = await fetch_article(api, row)
                 if detail.get('key') != key or not isinstance(detail.get('content'), str):
                     raise SourceUnavailable('文章接口未返回有效正文')
                 unavailable = 0
@@ -322,7 +370,15 @@ async def run(args):
                             raise ValueError('官方短链接尚未解析到活动入口：' + link)
                         link = resolved.url
                     existing = next((m for m in manifests.values() if canonical(m['sourceUrl']) == canonical(link)), None)
-                    ident = existing['id'] if existing else 'genshin-' + row['remoteId'] + ('-' + digest(canonical(link))[:6] if len(links) > 1 else '')
+                    if existing and existing.get('snapshot'):
+                        ids.append(existing['id'])
+                        continue
+                    if (not args.force and key.startswith('genshin.mys-') and existing
+                            and existing.get('officialArticle', {}).get('url') != article):
+                        ids.append(existing['id'])
+                        continue
+                    prefix = 'genshin-mys-' if key.startswith('genshin.mys-') else 'genshin-'
+                    ident = existing['id'] if existing else prefix + row['remoteId'] + ('-' + digest(canonical(link))[:6] if len(links) > 1 else '')
                     event_key = canonical(link)
                     stage = 'scan'
                     if event_key not in event_cache:
@@ -348,11 +404,16 @@ async def run(args):
                         raise ValueError('文章未提供活动封面')
                     title = re.sub(r'^【网页活动上线】', '', row['title']).split('——')[0].strip()
                     paragraphs = body.get_text('\n', strip=True).splitlines()
-                    period = next((p for p in paragraphs if re.search(r'20\d{2}年\d+月\d+日.*(?:至|-|—).*\d+月\d+日', p)), '')
+                    period = next((p for p in paragraphs if re.search(r'20\d{2}(?:年\d+月\d+日|/\d+/\d+).*(?:至|-|—).*(?:\d+月\d+日|/\d+/\d+)', p)), '')
+                    event_day = row['startTime'][:10]
+                    if key.startswith('genshin.mys-') and period:
+                        start = re.search(r'(20\d{2})[年/](\d{1,2})[月/](\d{1,2})', period)
+                        if start:
+                            event_day = date(*(int(part) for part in start.groups())).isoformat()
                     eligibility = next((p for p in paragraphs if '冒险等阶' in p), '')
                     manifest = {**(existing or {}), 'schemaVersion': 1, 'id': ident, 'title': (existing or {}).get('title') or title,
                                 'subtitle': (existing or {}).get('subtitle') or row['title'], 'game': '原神', 'kind': '网页活动',
-                                'eventDate': row['startTime'][:10], 'indexedAt': (existing or {}).get('indexedAt') or today,
+                                'eventDate': event_day, 'indexedAt': (existing or {}).get('indexedAt') or today,
                                 'sourceUrl': link.split('?')[0], 'cover': {'url': cover, 'alt': title, 'sourceUrl': detail.get('contentSource', detail_url), 'kind': 'official-news-cover'},
                                 'spineIndex': 'spine/index.json', 'spineCount': len(items), 'textureCount': sum(len(i['textures']) for i in items),
                                 'tags': ['原神', '网页活动'], 'sizeMeasuredOn': today,
@@ -404,6 +465,8 @@ async def run(args):
                 result.update(status='needs-adapter', message=str(error), failure=failure)
                 state['articles'][key] = {**previous, 'fingerprint': fingerprint, 'status': 'needs-adapter', 'message': str(error), 'lastFailure': failure}
             finally:
+                if key.startswith('genshin.mys-') and previous != state['articles'].get(key):
+                    changed = True
                 report['done'] += 1
                 print(f"[{report['done']}/{report['total']}] {row['title']}: {result['status']} {result.get('message', '')}", flush=True)
                 write(state_path, state)
@@ -418,6 +481,7 @@ async def run(args):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument('--limit', type=int, default=0)
+    parser.add_argument('--since', type=date.fromisoformat, metavar='YYYY-MM-DD', help='只检查自指定北京时间日期起发布的网页活动，保留历史任务')
     parser.add_argument('--force', action='store_true')
     parser.add_argument('--retry-failed', action='store_true', help='使用已保存队列，只重试失败项，优先复用文章缓存')
     parser.add_argument('--category', choices=CATEGORIES, help='只处理指定问题类别，须配合 --retry-failed')

@@ -1,0 +1,507 @@
+{
+  "schemaVersion": 1,
+  "projectId": "snapshot-b7bbf9be57-1-de9e359cac12",
+  "items": [
+    {
+      "id": "xingshenaha",
+      "name": "xingshenaha",
+      "version": "4.0-from-4.1-from-4.2.43",
+      "animations": [
+        "idle"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act-webstatic.mihoyo.com/puzzle/hkrpg/pz_b0MGFJ97Vb/resource/puzzle/2026/10/28/0cd5f3fb056d11c3de09267e84310334_3150799311625796679.json",
+        "format": "json",
+        "sizeBytes": 1462052,
+        "contentSha256": "87b581c0ae6595a18f47de9eb949174f71b844e5151da4765b35720774eaa2d2",
+        "integrity": "sha256-uNWwHVPZ8YpvpsgiZHGE4K09r9LG7TDVXJVYNz6onlw="
+      },
+      "atlas": {
+        "url": "https://act-webstatic.mihoyo.com/puzzle/hkrpg/pz_b0MGFJ97Vb/resource/puzzle/2026/10/28/07fb6fd94210705b6d892c51e06c3df0_1338170499636555620.atlas",
+        "format": "atlas",
+        "sizeBytes": 12505,
+        "contentSha256": "235661ff3c027491edc4e27a42401c88f6d6950e0f982c30863c6ee0b9312850",
+        "integrity": "sha256-I1Zh/zwCdJHtxOJ6QkAciPbWlQ4PmCwwhjxu4LkxKFA="
+      },
+      "textures": [
+        {
+          "page": "xingshenaha.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/hkrpg/pz_b0MGFJ97Vb/resource/puzzle/2026/10/28/ec6efc452ad2a8ed5ee9a6c53f3d491b_6379317691980984171.png",
+          "sizeBytes": 3190912,
+          "contentSha256": "c9ece51fd28a549838631a6b3c76202d8b1ad8d9c7be516cf97580ea3e98ff6e",
+          "integrity": "sha256-NHjV81pjOBYK2tHy1/YfVyGQk6wUv8+LtbY1XZM02jE="
+        },
+        {
+          "page": "xingshenaha_2.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/hkrpg/pz_b0MGFJ97Vb/resource/puzzle/2026/10/28/8c66ba78eb60b9f05ef5fdde031ab721_2904483511469431685.png",
+          "sizeBytes": 2678035,
+          "contentSha256": "bec8443e0fd17614fe3393e8c2cfc1d42405df8694ece37e1cbbbde8ca908ea1",
+          "integrity": "sha256-WgBaV3QWnAqDnzqboVsk/AxkCU8clJNyJEIDEdzrENo="
+        },
+        {
+          "page": "xingshenaha_3.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/hkrpg/pz_b0MGFJ97Vb/resource/puzzle/2026/10/28/4d70085da6cbbe00baa8ef3c40ca5358_4162657377275307806.png",
+          "sizeBytes": 1964266,
+          "contentSha256": "0fe62b05a71b18c9a0cd41559e7815a48e9f40daa243f4d2a1b3427f857eb9c3",
+          "integrity": "sha256-GpFcJD6DPkMgRq1sJYfKsk2QsXBC1gyNPDXZeB2fATM="
+        },
+        {
+          "page": "xingshenaha_4.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/hkrpg/pz_b0MGFJ97Vb/resource/puzzle/2026/10/28/7d0c5e282d2941546a0bab5177aa01e5_2728145069719630798.png",
+          "sizeBytes": 3062955,
+          "contentSha256": "06d949b676c17e358b2d7289973db70ea01053225a74c9553e41ed0f1bd4d58a",
+          "integrity": "sha256-MnL8LYQ5aM7ITI6yrhYk3nttWV+USKGOamoFoj27SNo="
+        },
+        {
+          "page": "xingshenaha_5.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/hkrpg/pz_b0MGFJ97Vb/resource/puzzle/2026/10/28/02feae56b3173e46b11ef15fcb7963b9_4136948920818595530.png",
+          "sizeBytes": 1319130,
+          "contentSha256": "378e53b116e02203b5d969c40edbb8ccf34df563fa8e708e7ee9cb63efdecd9f",
+          "integrity": "sha256-wGi/Wj6puTUtZpPR+2dRJwnKXGyNfjzGKeAj2HlQwyE="
+        },
+        {
+          "page": "xingshenaha_6.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/hkrpg/pz_b0MGFJ97Vb/resource/puzzle/2026/10/28/6586281de39ca2202162ad6321f54244_3416101628985099434.png",
+          "sizeBytes": 1719888,
+          "contentSha256": "4d40e600aa8c067470dcfca5801e5f02dd92d35f08de153eb2b9bd70addb8fd0",
+          "integrity": "sha256-LMiurDUKppUzSO1wgLGZVNXIgmspG+V28+djAvc38Jk="
+        },
+        {
+          "page": "xingshenaha_7.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/hkrpg/pz_b0MGFJ97Vb/resource/puzzle/2026/10/28/34c162742caf1b952b627c13075462eb_2469017243390860700.png",
+          "sizeBytes": 2304281,
+          "contentSha256": "d20b8b2dafd64ae03ab42fb84d7db0a0a193b6f97e57ad049b3107097cf3aa5f",
+          "integrity": "sha256-HMy+LnJMEXCcBZsLMfR2rUixo22jG/OYevQJPUrkO/M="
+        },
+        {
+          "page": "xingshenaha_8.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/hkrpg/pz_b0MGFJ97Vb/resource/puzzle/2026/10/28/5c5cfba1c52c8bee93cf61afdb0a9625_1915219230692387555.png",
+          "sizeBytes": 1746003,
+          "contentSha256": "c816c9e27b9a673daf6c86d8ac77b864eb7e95a5ddbdb03e338f008817d3f330",
+          "integrity": "sha256-xw/nWqsvLGZxK/onx4fKJs15OlQGeWaqYjACvoCBoK0="
+        }
+      ]
+    },
+    {
+      "id": "mob01_beijing",
+      "name": "mob01_beijing",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act-webstatic.mihoyo.com/puzzle/hkrpg/pz_b0MGFJ97Vb/resource/puzzle/2026/10/28/45a0ad285443ec0935a5a75d915bc90c_6170694396728681098.json",
+        "format": "json",
+        "sizeBytes": 134000,
+        "contentSha256": "067b41e949555e62fcb5f3b1ef1a840e8f39df7f92d6420df754ba9c3161d901",
+        "integrity": "sha256-2kv/D/2mRatTmDxIfTbXxxFygqrNE2BMcJAqWlfhJOU="
+      },
+      "atlas": {
+        "url": "https://act-webstatic.mihoyo.com/puzzle/hkrpg/pz_b0MGFJ97Vb/resource/puzzle/2026/10/28/30c10d7a799eb883b920ad6e5cc9411f_8802728109087313896.atlas",
+        "format": "atlas",
+        "sizeBytes": 1473,
+        "contentSha256": "1390e63c69bb59843e2889bf39ffc82c35914d116e88a4a5e727c65a8b99cb09",
+        "integrity": "sha256-E5DmPGm7WYQ+KIm/Of/ILDWRTRFuiKSl5yfGWouZywk="
+      },
+      "textures": [
+        {
+          "page": "mob01_beijing.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/hkrpg/pz_b0MGFJ97Vb/resource/puzzle/2026/10/28/68605087dd06ef7c2c83d7204f6fa4ac_7330398471827437523.png",
+          "sizeBytes": 1555552,
+          "contentSha256": "68f939fa10a861157c7e1cecb1f5cecec607d416025e37053de99064e106ffeb",
+          "integrity": "sha256-odoSrma8l7pw3sxBdNYTgiN6tnjg4BcAjNCqA6cmPKI="
+        }
+      ]
+    },
+    {
+      "id": "mob03_qianjing",
+      "name": "mob03_qianjing",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act-webstatic.mihoyo.com/puzzle/hkrpg/pz_b0MGFJ97Vb/resource/puzzle/2026/10/28/4ee86a5a409c54a64885cc6e2a538bb2_3226268546856720486.json",
+        "format": "json",
+        "sizeBytes": 217728,
+        "contentSha256": "14abc7515cc11ae97fd01cf5948f2f088c2580c322e0f81e7b60fe777ce6f7cd",
+        "integrity": "sha256-+L8YmYbV8ULZUJu2Thpe8T/g7HP/YA14bfaycqniN3M="
+      },
+      "atlas": {
+        "url": "https://act-webstatic.mihoyo.com/puzzle/hkrpg/pz_b0MGFJ97Vb/resource/puzzle/2026/10/28/4fc3046937fc84a26a711b89ce42d662_7247980060854894242.atlas",
+        "format": "atlas",
+        "sizeBytes": 1839,
+        "contentSha256": "366f7cb4930cb80bdc6ffd42af194813714c9792814d6f8b5fa15c930b47f1c7",
+        "integrity": "sha256-Nm98tJMMuAvcb/1CrxlIE3FMl5KBTW+LX6FckwtH8cc="
+      },
+      "textures": [
+        {
+          "page": "mob03_qianjing.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/hkrpg/pz_b0MGFJ97Vb/resource/puzzle/2026/10/28/4554ae9f25656a6980558a983680c47c_7160788752889730853.png",
+          "sizeBytes": 1148343,
+          "contentSha256": "3f1cf81ba09dcb94f750e0c27ebd8c66aef91d701ca7c54d10e1cb77583ece5d",
+          "integrity": "sha256-6pEr0ytf57QXSx4c8meSGyIBouJiCjvBZOA+6SfCLPk="
+        }
+      ]
+    },
+    {
+      "id": "mob04_kv_top_mask",
+      "name": "mob04_kv_top_mask",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act-webstatic.mihoyo.com/puzzle/hkrpg/pz_b0MGFJ97Vb/resource/puzzle/2026/10/28/53c385bde5b54a0722da7849eb9102e6_7319279120085485252.json",
+        "format": "json",
+        "sizeBytes": 439,
+        "contentSha256": "3f3bb5584c7e5be91a1f8b908f240e8ca4a38aa88cdd70d30b5cce2cd9626812",
+        "integrity": "sha256-sUBm+bzOmPmBjn7qe9SoVAQH6AxmGUQROC8vepzWllE="
+      },
+      "atlas": {
+        "url": "https://act-webstatic.mihoyo.com/puzzle/hkrpg/pz_b0MGFJ97Vb/resource/puzzle/2026/10/28/4a7cfcdf1eb5bb98a02d2cfe1482be4e_7026423058906186305.atlas",
+        "format": "atlas",
+        "sizeBytes": 128,
+        "contentSha256": "c82f7693880f84d956d652ad0018134ecfc4b99050452032a92915fa33463d0c",
+        "integrity": "sha256-yC92k4gPhNlW1lKtABgTTs/EuZBQRSAyqSkV+jNGPQw="
+      },
+      "textures": [
+        {
+          "page": "mob04_kv_top_mask.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/hkrpg/pz_b0MGFJ97Vb/resource/puzzle/2026/10/28/fb1ee19a7f716508630b0a846f401e6e_2050960140214645726.png",
+          "sizeBytes": 67632,
+          "contentSha256": "1677c7e6629b6204b93a9851267c6e9551050364fec8eb597c8ca7bddae63275",
+          "integrity": "sha256-ImV0UsCZsauDS94cvObNvO0UOQ0ZsJVF7Y7vdrjBr+Y="
+        }
+      ]
+    },
+    {
+      "id": "xingshenaha-3e762aa8",
+      "name": "xingshenaha",
+      "version": "4.0-from-4.1-from-4.2.43",
+      "animations": [
+        "idle"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act-webstatic.mihoyo.com/puzzle/hkrpg/pz_b0MGFJ97Vb/resource/puzzle/2026/10/28/5a7140d5cedd13fc23325f8b1c65856a_5472585928166378094.json",
+        "format": "json",
+        "sizeBytes": 1462053,
+        "contentSha256": "5670078e2d7bca907191d84e93029fbce824dec94904b9dec6e3b49780a7fb29",
+        "integrity": "sha256-PnYqqDbC8YuzJ7YMhAZG9UL2M9affirKbX7cC/RJuxg="
+      },
+      "atlas": {
+        "url": "https://act-webstatic.mihoyo.com/puzzle/hkrpg/pz_b0MGFJ97Vb/resource/puzzle/2026/10/28/07fb6fd94210705b6d892c51e06c3df0_1338170499636555620.atlas",
+        "format": "atlas",
+        "sizeBytes": 12505,
+        "contentSha256": "235661ff3c027491edc4e27a42401c88f6d6950e0f982c30863c6ee0b9312850",
+        "integrity": "sha256-I1Zh/zwCdJHtxOJ6QkAciPbWlQ4PmCwwhjxu4LkxKFA="
+      },
+      "textures": [
+        {
+          "page": "xingshenaha.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/hkrpg/pz_b0MGFJ97Vb/resource/puzzle/2026/10/28/ec6efc452ad2a8ed5ee9a6c53f3d491b_6379317691980984171.png",
+          "sizeBytes": 3190912,
+          "contentSha256": "c9ece51fd28a549838631a6b3c76202d8b1ad8d9c7be516cf97580ea3e98ff6e",
+          "integrity": "sha256-NHjV81pjOBYK2tHy1/YfVyGQk6wUv8+LtbY1XZM02jE="
+        },
+        {
+          "page": "xingshenaha_2.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/hkrpg/pz_b0MGFJ97Vb/resource/puzzle/2026/10/28/8c66ba78eb60b9f05ef5fdde031ab721_2904483511469431685.png",
+          "sizeBytes": 2678035,
+          "contentSha256": "bec8443e0fd17614fe3393e8c2cfc1d42405df8694ece37e1cbbbde8ca908ea1",
+          "integrity": "sha256-WgBaV3QWnAqDnzqboVsk/AxkCU8clJNyJEIDEdzrENo="
+        },
+        {
+          "page": "xingshenaha_3.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/hkrpg/pz_b0MGFJ97Vb/resource/puzzle/2026/10/28/4d70085da6cbbe00baa8ef3c40ca5358_4162657377275307806.png",
+          "sizeBytes": 1964266,
+          "contentSha256": "0fe62b05a71b18c9a0cd41559e7815a48e9f40daa243f4d2a1b3427f857eb9c3",
+          "integrity": "sha256-GpFcJD6DPkMgRq1sJYfKsk2QsXBC1gyNPDXZeB2fATM="
+        },
+        {
+          "page": "xingshenaha_4.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/hkrpg/pz_b0MGFJ97Vb/resource/puzzle/2026/10/28/7d0c5e282d2941546a0bab5177aa01e5_2728145069719630798.png",
+          "sizeBytes": 3062955,
+          "contentSha256": "06d949b676c17e358b2d7289973db70ea01053225a74c9553e41ed0f1bd4d58a",
+          "integrity": "sha256-MnL8LYQ5aM7ITI6yrhYk3nttWV+USKGOamoFoj27SNo="
+        },
+        {
+          "page": "xingshenaha_5.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/hkrpg/pz_b0MGFJ97Vb/resource/puzzle/2026/10/28/02feae56b3173e46b11ef15fcb7963b9_4136948920818595530.png",
+          "sizeBytes": 1319130,
+          "contentSha256": "378e53b116e02203b5d969c40edbb8ccf34df563fa8e708e7ee9cb63efdecd9f",
+          "integrity": "sha256-wGi/Wj6puTUtZpPR+2dRJwnKXGyNfjzGKeAj2HlQwyE="
+        },
+        {
+          "page": "xingshenaha_6.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/hkrpg/pz_b0MGFJ97Vb/resource/puzzle/2026/10/28/6586281de39ca2202162ad6321f54244_3416101628985099434.png",
+          "sizeBytes": 1719888,
+          "contentSha256": "4d40e600aa8c067470dcfca5801e5f02dd92d35f08de153eb2b9bd70addb8fd0",
+          "integrity": "sha256-LMiurDUKppUzSO1wgLGZVNXIgmspG+V28+djAvc38Jk="
+        },
+        {
+          "page": "xingshenaha_7.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/hkrpg/pz_b0MGFJ97Vb/resource/puzzle/2026/10/28/34c162742caf1b952b627c13075462eb_2469017243390860700.png",
+          "sizeBytes": 2304281,
+          "contentSha256": "d20b8b2dafd64ae03ab42fb84d7db0a0a193b6f97e57ad049b3107097cf3aa5f",
+          "integrity": "sha256-HMy+LnJMEXCcBZsLMfR2rUixo22jG/OYevQJPUrkO/M="
+        },
+        {
+          "page": "xingshenaha_8.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/hkrpg/pz_b0MGFJ97Vb/resource/puzzle/2026/10/28/5c5cfba1c52c8bee93cf61afdb0a9625_1915219230692387555.png",
+          "sizeBytes": 1746003,
+          "contentSha256": "c816c9e27b9a673daf6c86d8ac77b864eb7e95a5ddbdb03e338f008817d3f330",
+          "integrity": "sha256-xw/nWqsvLGZxK/onx4fKJs15OlQGeWaqYjACvoCBoK0="
+        }
+      ]
+    },
+    {
+      "id": "pc04_qianjing",
+      "name": "pc04_qianjing",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act-webstatic.mihoyo.com/puzzle/hkrpg/pz_b0MGFJ97Vb/resource/puzzle/2026/10/28/8a19dee737a322afda8e6cec534938d8_6228047263094704765.json",
+        "format": "json",
+        "sizeBytes": 458616,
+        "contentSha256": "0e292930c9ff893e8568adabf630202ec90504e648746ae9bc8cf080d86214e5",
+        "integrity": "sha256-oFtDvPh22PmmuYkcwPE5wkVmCl5VJ6kBdkwPTED/YXY="
+      },
+      "atlas": {
+        "url": "https://act-webstatic.mihoyo.com/puzzle/hkrpg/pz_b0MGFJ97Vb/resource/puzzle/2026/10/28/31363c59cd2265aff6c4f959362e4ca3_6614304435826607983.atlas",
+        "format": "atlas",
+        "sizeBytes": 2548,
+        "contentSha256": "23b45692ae018beabf823c6f576d6cf191b0954a49365b59db39ec0676503497",
+        "integrity": "sha256-I7RWkq4Bi+q/gjxvV21s8ZGwlUpJNltZ2znsBnZQNJc="
+      },
+      "textures": [
+        {
+          "page": "pc04_qianjing.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/hkrpg/pz_b0MGFJ97Vb/resource/puzzle/2026/10/28/f15a1e7bf2fc8f5ed375e3e5db4aa14d_7358284697786826886.png",
+          "sizeBytes": 1357610,
+          "contentSha256": "16f9084a82cf3e6bf4b13dbaff771caae3f7a6e632e0408d2963f314f2728347",
+          "integrity": "sha256-GibWDAmd/SucM6FKzUQxq27lqOa4WajHIC5NUZUt7Qc="
+        }
+      ]
+    },
+    {
+      "id": "pc02_juese",
+      "name": "pc02_juese",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act-webstatic.mihoyo.com/puzzle/hkrpg/pz_b0MGFJ97Vb/resource/puzzle/2026/10/28/a289049706b1a8250f7b7de5ea80283b_8463556949857156044.json",
+        "format": "json",
+        "sizeBytes": 675344,
+        "contentSha256": "a1af4b87da3894823f57b736a6697e831fb6306602d5eb8c5ad8ca0535a92061",
+        "integrity": "sha256-9TE26ghSUQowXmvkjGmKHLiuqd6cdhRDLD1XWz8vu6g="
+      },
+      "atlas": {
+        "url": "https://act-webstatic.mihoyo.com/puzzle/hkrpg/pz_b0MGFJ97Vb/resource/puzzle/2026/10/28/c2306cb2c8d7c1d96eb9a5dddf0168a4_2490007622681928564.atlas",
+        "format": "atlas",
+        "sizeBytes": 12083,
+        "contentSha256": "3f5847a9eb2a292eb6908153e1fd4cf5ea488eee606a593574364f8abd80dc03",
+        "integrity": "sha256-P1hHqesqKS62kIFT4f1M9epIju5galk1dDZPir2A3AM="
+      },
+      "textures": [
+        {
+          "page": "pc02_juese.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/hkrpg/pz_b0MGFJ97Vb/resource/puzzle/2026/10/28/dc88a0fe4c74ed22ea6aac218619a32f_2965674578285286562.png",
+          "sizeBytes": 1695672,
+          "contentSha256": "129d5413a98b42ee82c106380582805f646ff3da153c6bf93094b39b9f66c5da",
+          "integrity": "sha256-vb0r40WamXr85nqnvXNK4T1cY6Qt3CcDRoJrCRd/cIM="
+        }
+      ]
+    },
+    {
+      "id": "pc03_zhongjing",
+      "name": "pc03_zhongjing",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act-webstatic.mihoyo.com/puzzle/hkrpg/pz_b0MGFJ97Vb/resource/puzzle/2026/10/28/b07a37b1f5f6677a510fe80f42219676_4467816675002656724.json",
+        "format": "json",
+        "sizeBytes": 4141,
+        "contentSha256": "c967f288da9cb36525208af4e3c27f8c204f9028d462f0dc89075c87bc81d881",
+        "integrity": "sha256-+wkcnyRbrZNdbjzSDtWNgYuL+QIvsq5xd2igVnggM+E="
+      },
+      "atlas": {
+        "url": "https://act-webstatic.mihoyo.com/puzzle/hkrpg/pz_b0MGFJ97Vb/resource/puzzle/2026/10/28/f34ba88cb7e62f17d38e98c853636c6e_6439612797205680740.atlas",
+        "format": "atlas",
+        "sizeBytes": 244,
+        "contentSha256": "56a1dfa6ecf6c7a3cc50eb9fe1d673d2ffb7fa365c155ad3052fd5e2b0857bd9",
+        "integrity": "sha256-VqHfpuz2x6PMUOuf4dZz0v+3+jZcFVrTBS/V4rCFe9k="
+      },
+      "textures": [
+        {
+          "page": "pc03_zhongjing.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/hkrpg/pz_b0MGFJ97Vb/resource/puzzle/2026/10/28/86e3c0dbfa1c8dd01e7bf854eccffb1d_2845195697114431381.png",
+          "sizeBytes": 336725,
+          "contentSha256": "66df58da35e5c67c7e067e60bbd22cfd8ee943852e1da8a2ea8dd063e6aa4438",
+          "integrity": "sha256-j3J0CMYk2GVyGImXXDKH2sEiYp2+9UG1ktk1uGiMsAs="
+        }
+      ]
+    },
+    {
+      "id": "pc01_beijing",
+      "name": "pc01_beijing",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act-webstatic.mihoyo.com/puzzle/hkrpg/pz_b0MGFJ97Vb/resource/puzzle/2026/10/28/e0e1c853722395124ce3205632bb50c2_8079776057587505343.json",
+        "format": "json",
+        "sizeBytes": 177028,
+        "contentSha256": "293fbd6f52078ad12c846875141b5dc43918b08ce51d3c949be84e1094022f63",
+        "integrity": "sha256-51CkBmXhW/l3LNQtlmGQyX/oJFKKolK2c77gCx39Q18="
+      },
+      "atlas": {
+        "url": "https://act-webstatic.mihoyo.com/puzzle/hkrpg/pz_b0MGFJ97Vb/resource/puzzle/2026/10/28/2351683ce66302721952f86de6a41d8a_5631998631265149580.atlas",
+        "format": "atlas",
+        "sizeBytes": 1914,
+        "contentSha256": "ffd8d48e46a5f30833c7372a5b19bf60186eb61aad581317ef9a127f169a7b82",
+        "integrity": "sha256-/9jUjkal8wgzxzcqWxm/YBhuthqtWBMX75oSfxaae4I="
+      },
+      "textures": [
+        {
+          "page": "pc01_beijing.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/hkrpg/pz_b0MGFJ97Vb/resource/puzzle/2026/10/28/df32529e5151c48df4dd00bef44655b1_7890326648419937929.png",
+          "sizeBytes": 2306879,
+          "contentSha256": "69b803da9e27f83d97f2fe6f2ddad925239b4f0f62ba89de49df6787cb35c307",
+          "integrity": "sha256-cya41T2BPzj4CYMUqya1Z8ICKOk9s/Wnzuqrkb9Cq3c="
+        },
+        {
+          "page": "pc01_beijing_2.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/hkrpg/pz_b0MGFJ97Vb/resource/puzzle/2026/10/28/43762449692d0ae90036308f97686008_7859116395118845372.png",
+          "sizeBytes": 537780,
+          "contentSha256": "3aa15cda24600b024f341572e9abb57ba7f8bfc0ad61fc3f98b1f78a2ebc92d1",
+          "integrity": "sha256-XSjZnFvmEaIOVUsAqixRh4cn9O3jgwZ8S7TlZ89KW90="
+        }
+      ]
+    },
+    {
+      "id": "pc05_top_mask",
+      "name": "pc05_top_mask",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act-webstatic.mihoyo.com/puzzle/hkrpg/pz_b0MGFJ97Vb/resource/puzzle/2026/10/28/e37a14a96f0ea3ddb161022c812aca18_6819404114784012411.json",
+        "format": "json",
+        "sizeBytes": 440,
+        "contentSha256": "a3f9e479e1473531e3addf47ffe8732b1a018a9a17b6653851c2ffeccd6ae572",
+        "integrity": "sha256-fEa5S4RHzoeRjIjKvKNuZdzWxnp5J/eOfwIKnlm4BC4="
+      },
+      "atlas": {
+        "url": "https://act-webstatic.mihoyo.com/puzzle/hkrpg/pz_b0MGFJ97Vb/resource/puzzle/2026/10/28/70ad77d2c57a8642a7e312df9daf8561_3271862551739174582.atlas",
+        "format": "atlas",
+        "sizeBytes": 127,
+        "contentSha256": "7c5759a36e33a88e7e5cc1256ad1f3a8f4dcde5acec78b29a7642a14c304d9dc",
+        "integrity": "sha256-fFdZo24zqI5+XMElatHzqPTc3lrOx4spp2QqFMME2dw="
+      },
+      "textures": [
+        {
+          "page": "pc05_top_mask.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/hkrpg/pz_b0MGFJ97Vb/resource/puzzle/2026/10/28/965a7211fd3e595797c59b2a6bdd8c8e_3954983313623946281.png",
+          "sizeBytes": 134353,
+          "contentSha256": "8fd3ebc665af0a5f3adce8706ac5d8a9b6e09e895ac75607e1b196c2f50450cc",
+          "integrity": "sha256-VswDEHypaOLcUi75fg6V6JrZ33w/YNGvG4aak/u6erM="
+        }
+      ]
+    },
+    {
+      "id": "mob02_juese",
+      "name": "mob02_juese",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act-webstatic.mihoyo.com/puzzle/hkrpg/pz_b0MGFJ97Vb/resource/puzzle/2026/10/28/f90aa5b378889d9a8f3948f0d86c2ea2_8206542499011836042.json",
+        "format": "json",
+        "sizeBytes": 576152,
+        "contentSha256": "25c0f3fc09880e1c68d04f481107f6b36803cd45e4d8761e12e7b374d9040f5d",
+        "integrity": "sha256-6mubEsS1E8AbuZzeHGH0E6edA4UmDpdetko2HbIjs1I="
+      },
+      "atlas": {
+        "url": "https://act-webstatic.mihoyo.com/puzzle/hkrpg/pz_b0MGFJ97Vb/resource/puzzle/2026/10/28/2f4e4fdbd8a8f859dcbd52cac403d8e5_6830070805283765344.atlas",
+        "format": "atlas",
+        "sizeBytes": 12241,
+        "contentSha256": "48ccc6cef16c0c93a96b435fd2a660ffb8d0d2fe84f18c057a248ac9269ee886",
+        "integrity": "sha256-SMzGzvFsDJOpa0Nf0qZg/7jQ0v6E8YwFeiSKySae6IY="
+      },
+      "textures": [
+        {
+          "page": "mob02_juese.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/hkrpg/pz_b0MGFJ97Vb/resource/puzzle/2026/10/28/79b68e0b9bb2d196ed2d2cb08f4e14c4_2735002445645906308.png",
+          "sizeBytes": 1356272,
+          "contentSha256": "f517aafa39204ef2fbb5edcc17d4a5f8d8a8d1af2fd71d914eea1dceca129606",
+          "integrity": "sha256-Ybdwn+8N3jaEQAbolyg8VC2YvbzZMEwElqPCFhWe80A="
+        }
+      ]
+    }
+  ]
+}

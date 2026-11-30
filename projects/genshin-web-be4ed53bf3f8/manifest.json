@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-be4ed53bf3f8",
+  "title": "《原神》网页活动｜「丘丘梦工坊」限时开张，制作摆设得奖励！",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "官方网页",
+  "eventDate": "2021-04-21",
+  "indexedAt": "2026-11-30",
+  "sizeMeasuredOn": "2026-11-30",
+  "sourceUrl": "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/index.html?bbs_auth_required=true&bbs_presentation_style=fullscreen&bbs_landscape=true&utm_source=mkt&utm_medium=web&utm_campaign=arti",
+  "cover": {
+    "url": "https://uploadstatic.mihoyo.com/contentweb/20210421/2021042111460851138.jpg",
+    "alt": "《原神》网页活动｜「丘丘梦工坊」限时开张，制作摆设得奖励！",
+    "sourceUrl": "https://ys.mihoyo.com/main/news/detail/116606",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 15,
+  "textureCount": 15,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://ys.mihoyo.com/main/news/detail/116606",
+    "title": "《原神》网页活动｜「丘丘梦工坊」限时开张，制作摆设得奖励！",
+    "publishedAt": "2021-04-21",
+    "source": "https://ys.mihoyo.com/main/news/detail/116606"
+  },
+  "activityPeriod": "公告发布于 2021-04-21",
+  "activitySummary": "《原神》网页活动｜「丘丘梦工坊」限时开张，制作摆设得奖励！",
+  "importAudit": {
+    "files": 11,
+    "skeletons": 17,
+    "atlases": 17,
+    "issues": [
+      "intro.png：贴图地址尚未唯一确认",
+      "intro_btn.png：贴图地址尚未唯一确认"
+    ]
+  }
+}

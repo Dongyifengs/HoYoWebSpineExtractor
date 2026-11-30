@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "snapshot-4802014095-1-0a7ec3227593",
+  "title": "星布谷地官网 · 2026-11-30 快照",
+  "subtitle": "星布谷地 · 国服",
+  "game": "星布谷地",
+  "kind": "常设网页",
+  "eventDate": "2026-11-30",
+  "indexedAt": "2026-11-30",
+  "sizeMeasuredOn": "2026-11-30",
+  "sourceUrl": "https://planet.mihoyo.com/",
+  "cover": {
+    "url": "https://act.mihoyo.com/planet/event/e20261030land-y02hfo/images/luckdraw.f0e7e3ac..png",
+    "alt": "星布谷地官网",
+    "sourceUrl": "https://planet.mihoyo.com/",
+    "kind": "preview"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 1,
+  "textureCount": 1,
+  "tags": [
+    "星布谷地",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://planet.mihoyo.com/",
+    "title": "星布谷地官网",
+    "publishedAt": "",
+    "source": "https://planet.mihoyo.com/"
+  },
+  "activityPeriod": "常设页面，核验于 2026-11-30",
+  "activitySummary": "星布谷地官网",
+  "importAudit": {
+    "files": 16,
+    "skeletons": 1,
+    "atlases": 1
+  },
+  "snapshot": {
+    "sequence": 1,
+    "signature": "0a7ec322759312355f88bd2e6e457067b91b7febd647f163286f3656416baf91"
+  }
+}

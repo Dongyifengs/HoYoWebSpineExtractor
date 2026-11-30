@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "snapshot-b7bbf9be57-1-de9e359cac12",
+  "title": "崩坏：星穹铁道官网 · 2026-11-30 快照",
+  "subtitle": "崩坏：星穹铁道 · 国服",
+  "game": "崩坏：星穹铁道",
+  "kind": "常设网页",
+  "eventDate": "2026-11-30",
+  "indexedAt": "2026-11-30",
+  "sizeMeasuredOn": "2026-11-30",
+  "sourceUrl": "https://sr.mihoyo.com/",
+  "cover": {
+    "url": "https://act-webstatic.mihoyo.com/puzzle/hkrpg/pz_b0MGFJ97Vb/resource/puzzle/2026/10/28/ec6efc452ad2a8ed5ee9a6c53f3d491b_6379317691980984171.png",
+    "alt": "崩坏：星穹铁道官网",
+    "sourceUrl": "https://sr.mihoyo.com/",
+    "kind": "preview"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 11,
+  "textureCount": 26,
+  "tags": [
+    "崩坏：星穹铁道",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://sr.mihoyo.com/",
+    "title": "崩坏：星穹铁道官网",
+    "publishedAt": "",
+    "source": "https://sr.mihoyo.com/"
+  },
+  "activityPeriod": "常设页面，核验于 2026-11-30",
+  "activitySummary": "崩坏：星穹铁道官网",
+  "importAudit": {
+    "files": 44,
+    "skeletons": 11,
+    "atlases": 10
+  },
+  "snapshot": {
+    "sequence": 1,
+    "signature": "de9e359cac12ebf090ebadf201d0bd57ada3fa807fc08acaf52f2cb14b721a7b"
+  }
+}

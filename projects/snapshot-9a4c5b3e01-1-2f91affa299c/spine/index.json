@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "projectId": "snapshot-9a4c5b3e01-1-2f91affa299c",
+  "items": [
+    {
+      "id": "skeleton",
+      "name": "skeleton",
+      "version": "4.2.40",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_ZYBGoSIMEV/resource/puzzle/2025/03/12/4cd73ac25ce47587af0fa28c88a52b98_4243657790380016147.json",
+        "format": "json",
+        "sizeBytes": 453,
+        "contentSha256": "66e6542148c7b59c0197be2cb2e056e03e35b56bd964266c9e680d1815911be4",
+        "integrity": "sha256-hM3+qKMaE0iuGms6J+Rf41FKX1N/7+5m1iGFjEqm/Q8="
+      },
+      "atlas": {
+        "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_ZYBGoSIMEV/resource/puzzle/2025/03/12/dd855d39c03fb0f6d956370b5e254fd1_2984616274720188486.atlas",
+        "format": "atlas",
+        "sizeBytes": 74,
+        "contentSha256": "4c794d8aa2b8f6ca7daaca5d1f0a657c566c67dcdf3d56570e0baec714cdff9d",
+        "integrity": "sha256-THlNiqK49sp9qspdHwplfFZsZ9zfPVZXDguuxxTN/50="
+      },
+      "textures": [
+        {
+          "page": "skeleton.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_ZYBGoSIMEV/resource/puzzle/2025/03/12/722b209b60d90db52d7255eee1eb42f6_7429123773295642796.png",
+          "sizeBytes": 117,
+          "contentSha256": "d6446b3e17d038dc5f701a313af1d4fed5158ecdf1ab40f09ab328ab58e4d412",
+          "integrity": "sha256-t8Zrzl7mTdoGWh7J2wi/9ZLhuBpnZhS7BMo1siNLBSM="
+        }
+      ]
+    },
+    {
+      "id": "UISpine_Severian",
+      "name": "UISpine_Severian",
+      "version": "4.1-from-4.2-from-4.3.26",
+      "animations": [
+        "idle2"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_ZYBGoSIMEV/resource/puzzle/2026/10/15/2e3c89e2c95fabb964430182e0264c95_1877786146101744632.json",
+        "format": "json",
+        "sizeBytes": 1507767,
+        "contentSha256": "24fd86f07e8239e04b036202470ff1a20143f71d50810cb3f2f8a309be6afe3b",
+        "integrity": "sha256-HlkAkZKO59xgn11A5SpfnVSA4mNZI+jv9NcPxra/3yk="
+      },
+      "atlas": {
+        "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_ZYBGoSIMEV/resource/puzzle/2026/10/15/53e7c175cf4c2347deb47674954238e4_2821917082834745551.atlas",
+        "format": "atlas",
+        "sizeBytes": 8388,
+        "contentSha256": "0699e956e38846ec92d69ae948394e1d6e4b299583ed16b2ffaa7effe0cdf385",
+        "integrity": "sha256-BpnpVuOIRuyS1prpSDlOHW5LKZWD7Ray/6p+/+DN84U="
+      },
+      "textures": [
+        {
+          "page": "UISpine_Severian.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_ZYBGoSIMEV/resource/puzzle/2026/10/15/95e9e948eea848455b5bb9a7060d6e93_2013497350565613800.png",
+          "sizeBytes": 346251,
+          "contentSha256": "ca72e11654a6df7e7058360f6728281316ebfcb18075ae6d90cb921cd885aec9",
+          "integrity": "sha256-XiBcIMqlWoRpsDOM0dWQdv1ze6r91Cdy+gpOkokWkwQ="
+        },
+        {
+          "page": "UISpine_Severian_2.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_ZYBGoSIMEV/resource/puzzle/2026/10/15/c27413f176e4bb4430005d612202a85c_8559468321938671137.png",
+          "sizeBytes": 1764443,
+          "contentSha256": "b650ce7f32d374736f73690ba93b33183e298efe983abb27be10307526869855",
+          "integrity": "sha256-EjSkSLk86Yv6ySgdWFrWoskBH5GmLRbHTlnd3ZVnMxg="
+        },
+        {
+          "page": "UISpine_Severian_3.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_ZYBGoSIMEV/resource/puzzle/2026/10/15/7cf63d2615df4c8b07a1e62345c9292d_2037725432992460648.png",
+          "sizeBytes": 57396,
+          "contentSha256": "d206ce9a80a300719ad96d9a43c379794abca7a040aab7188808b960be54e58c",
+          "integrity": "sha256-M8TocX3Ik/rtRGXP0uyz14DLo+J6BJOWiH69K2GGunw="
+        }
+      ]
+    },
+    {
+      "id": "spine",
+      "name": "菲欧妮",
+      "version": "4.1-from-4.2-from-4.3.26",
+      "animations": [
+        "idle"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_ZYBGoSIMEV/resource/puzzle/2026/10/15/a60e5ca49b178b48a9f47f7bbb7ea712_8243100883464375384.json",
+        "format": "json",
+        "sizeBytes": 798713,
+        "contentSha256": "a2827a2d0c82f7a9fe200c73912b3b13363413729d7016cf5a442cdc64b81ecb",
+        "integrity": "sha256-wIOhZCI+3CwFsgKZ8IVOMnI2vdeEDQSmxrIO058xcXQ="
+      },
+      "atlas": {
+        "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_ZYBGoSIMEV/resource/puzzle/2026/10/15/518264eee1aaaa1eb93f4ad11e407662_3351709121077229280.atlas",
+        "format": "atlas",
+        "sizeBytes": 8831,
+        "contentSha256": "4ada796e16ded22b99440ac61c1dd2d2452675035aca8b07ab2a34489cd8ef81",
+        "integrity": "sha256-Stp5bhbe0iuZRArGHB3S0kUmdQNayosHqyo0SJzY74E="
+      },
+      "textures": [
+        {
+          "page": "菲欧妮.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_ZYBGoSIMEV/resource/puzzle/2026/10/15/4bdd2cbfe73b5459a213227657e7f351_3162780127391004132.png",
+          "sizeBytes": 2113356,
+          "contentSha256": "4857e66df218e491149fcc829568a2ce6443026b77708004cdb0a65060dd92a4",
+          "integrity": "sha256-66m1DKpgZE3w55CLQJGYksK3XxTnJLBSqI74d1UAnDU="
+        },
+        {
+          "page": "菲欧妮_2.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_ZYBGoSIMEV/resource/puzzle/2026/10/15/6a808c55dce11414714346ac0da29100_616273843803732501.png",
+          "sizeBytes": 1903477,
+          "contentSha256": "2d7a408e8fa63bbe5c280ce6c34b98395591f30760e79870fb48e601538fa98e",
+          "integrity": "sha256-x2iJzIqLAGz3ldWQlleC6XV3LeMJNAMP7nMKqqqVwow="
+        },
+        {
+          "page": "菲欧妮_3.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_ZYBGoSIMEV/resource/puzzle/2026/10/15/0e405e694c4006d37a31e9a0bd1263d2_5704982291756183177.png",
+          "sizeBytes": 20904,
+          "contentSha256": "1e789eb6675063497d511f7eafe37de5c9ea3ba329271a363ea9ae6d6224b701",
+          "integrity": "sha256-COMS3yxEObO+co87zFmXl5giaWCko0gpQyJxaJTCJwA="
+        }
+      ]
+    }
+  ]
+}

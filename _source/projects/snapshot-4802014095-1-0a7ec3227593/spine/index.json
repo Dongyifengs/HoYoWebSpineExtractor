@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "projectId": "snapshot-4802014095-1-0a7ec3227593",
+  "items": [
+    {
+      "id": "luckdraw",
+      "name": "luckdraw",
+      "version": "4.2.43",
+      "animations": [
+        "a",
+        "a2b",
+        "loop"
+      ],
+      "skins": [
+        "default",
+        "CN",
+        "Global"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/planet/event/e20261030land-y02hfo/commons_0a4e7a12c5423471a05b.js",
+        "format": "embedded-json",
+        "sizeBytes": 30041,
+        "key": "@byte:233107",
+        "sourceSha256": "a600cd30d0a16f8ebf5b197ede372c3a58c7f3637b6135c86969411c1796e0f4",
+        "contentSha256": "eccb4f4eb150dd55aba36eefb6323a265e14445f44e330495ae595c2c85c8232",
+        "integrity": "sha256-pgDNMNChb46/Wxl+3jcsOljH82N7YTXIaWlBHBeW4PQ="
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/planet/event/e20261030land-y02hfo/commons_0a4e7a12c5423471a05b.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1630,
+        "key": "@byte:228576",
+        "sourceSha256": "a600cd30d0a16f8ebf5b197ede372c3a58c7f3637b6135c86969411c1796e0f4",
+        "contentSha256": "c8e231cf7fe35a8e1446ae113c27f383c757a04493f18567b0ba211ca5cca96c",
+        "integrity": "sha256-pgDNMNChb46/Wxl+3jcsOljH82N7YTXIaWlBHBeW4PQ="
+      },
+      "textures": [
+        {
+          "page": "luckdraw.png",
+          "url": "https://act.mihoyo.com/planet/event/e20261030land-y02hfo/images/luckdraw.f0e7e3ac..png",
+          "sizeBytes": 1014117,
+          "contentSha256": "273227b117f5e32d28de1cf713cb3a979813970c72366a2471ec8e5d6c533e3c",
+          "integrity": "sha256-5vFUafqacmlZG4ZhScLMLKnjwv9Z8TIC+c/RFKahx1g="
+        }
+      ]
+    }
+  ]
+}

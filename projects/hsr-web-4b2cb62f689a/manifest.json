@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-web-4b2cb62f689a",
+  "title": "4.4版本「鸣笛于归寂之时」专题展示页",
+  "subtitle": "崩坏：星穹铁道 · 国服",
+  "game": "崩坏：星穹铁道",
+  "kind": "官方网页",
+  "eventDate": "2026-07-03",
+  "indexedAt": "2026-11-30",
+  "sizeMeasuredOn": "2026-11-30",
+  "sourceUrl": "https://act.mihoyo.com/puzzle/hkrpg/e2070703decyhdTakKink_c5fa06d9da/index.html?game_biz=hkrpg_cn&mhy_presentation_style=fullscreen&mhy_landscape=true&mhy_hide_status_bar=true&mode=fullscreen&win_mode=fullscreen&utm_source=bbs&utm_medium=mys&utm_campaign=post",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2026/07/02/288909600/00dfb4aad2971f0c4791b1bfd15b52a0_7007249228002508117.png",
+    "alt": "4.4版本「鸣笛于归寂之时」专题展示页",
+    "sourceUrl": "https://www.miyoushe.com/sr/article/76423556",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 14,
+  "textureCount": 17,
+  "tags": [
+    "崩坏：星穹铁道",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/sr/article/76423556",
+    "title": "4.4版本「鸣笛于归寂之时」专题展示页",
+    "publishedAt": "2026-07-03",
+    "source": "https://www.miyoushe.com/sr/article/76423556"
+  },
+  "activityPeriod": "公告发布于 2026-07-03",
+  "activitySummary": "4.4版本「鸣笛于归寂之时」专题展示页",
+  "importAudit": {
+    "files": 37,
+    "skeletons": 14,
+    "atlases": 14
+  }
+}

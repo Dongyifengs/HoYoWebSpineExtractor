@@ -42,7 +42,12 @@ export function decodeBundle(source, keys) {
       position += code > 0xffff ? 2 : 1;
     }
     if (bytePosition !== offset || position >= source.length) throw new Error('资源定位超出脚本范围');
-    let value = literal(parseExpressionAt(source, position, { ecmaVersion: 'latest' }));
+    const expression = parseExpressionAt(source, position, { ecmaVersion: 'latest' });
+    // Bundlers also store atlas strings in comma-separated argument or declaration lists.
+    // The byte offset identifies the individual string token, including its opening quote.
+    const first = expression.type === 'SequenceExpression' ? expression.expressions[0] : expression;
+    const isStringAtOffset = first.type === 'Literal' && typeof first.value === 'string' && first.start === position;
+    let value = literal(isStringAtOffset ? first : expression);
     if (typeof value === 'string' && value.trimStart().startsWith('{')) {
       try { value = JSON.parse(value); } catch { /* Atlas and image strings stay strings. */ }
     }

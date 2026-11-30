@@ -1,0 +1,475 @@
+{
+  "schemaVersion": 1,
+  "projectId": "hsr-web-4b2cb62f689a",
+  "items": [
+    {
+      "id": "057cf85eeb29ceb30c48",
+      "name": "057cf85eeb29ceb30c48",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/e2070703decyhdTakKink_c5fa06d9da/057cf85eeb29ceb30c48.json",
+        "format": "json",
+        "sizeBytes": 1262867
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/e2070703decyhdTakKink_c5fa06d9da/258.f0ba1057.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 13374,
+        "key": "@byte:1664630",
+        "sourceSha256": "3706a42bfc798a3ded8211cb2a81d848662e5ec1e5605c52111943d3ae5eef31"
+      },
+      "textures": [
+        {
+          "page": "TohsakaRin.png",
+          "url": "https://act.mihoyo.com/puzzle/hkrpg/e2070703decyhdTakKink_c5fa06d9da/assets/images/TohsakaRin.f6b36408.30f932ab.png",
+          "sizeBytes": 580479
+        }
+      ]
+    },
+    {
+      "id": "1679033ddb15d9819db7",
+      "name": "1679033ddb15d9819db7",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/e2070703decyhdTakKink_c5fa06d9da/1679033ddb15d9819db7.json",
+        "format": "json",
+        "sizeBytes": 705817
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/e2070703decyhdTakKink_c5fa06d9da/258.f0ba1057.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 8693,
+        "key": "@byte:1641550",
+        "sourceSha256": "3706a42bfc798a3ded8211cb2a81d848662e5ec1e5605c52111943d3ae5eef31"
+      },
+      "textures": [
+        {
+          "page": "Gilgamesh.png",
+          "url": "https://act.mihoyo.com/puzzle/hkrpg/e2070703decyhdTakKink_c5fa06d9da/assets/images/Gilgamesh.158e0849.0817b8b3.png",
+          "sizeBytes": 434220
+        },
+        {
+          "page": "Gilgamesh_2.png",
+          "url": "https://act.mihoyo.com/puzzle/hkrpg/e2070703decyhdTakKink_c5fa06d9da/assets/images/Gilgamesh_2.53f4c32d.148cd335.png",
+          "sizeBytes": 337768
+        }
+      ]
+    },
+    {
+      "id": "27a49d157c7625504861",
+      "name": "27a49d157c7625504861",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/e2070703decyhdTakKink_c5fa06d9da/27a49d157c7625504861.json",
+        "format": "json",
+        "sizeBytes": 230476
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/e2070703decyhdTakKink_c5fa06d9da/258.f0ba1057.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3790,
+        "key": "@byte:1704921",
+        "sourceSha256": "3706a42bfc798a3ded8211cb2a81d848662e5ec1e5605c52111943d3ae5eef31"
+      },
+      "textures": [
+        {
+          "page": "08_waerte_2500.png",
+          "url": "https://act.mihoyo.com/puzzle/hkrpg/e2070703decyhdTakKink_c5fa06d9da/assets/images/08_waerte_2500.5c267b74.d2eb6838.png",
+          "sizeBytes": 304935
+        }
+      ]
+    },
+    {
+      "id": "312a8c2bba41df90b77a",
+      "name": "312a8c2bba41df90b77a",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/e2070703decyhdTakKink_c5fa06d9da/312a8c2bba41df90b77a.json",
+        "format": "json",
+        "sizeBytes": 586
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/e2070703decyhdTakKink_c5fa06d9da/258.f0ba1057.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 115,
+        "key": "@byte:1713986",
+        "sourceSha256": "3706a42bfc798a3ded8211cb2a81d848662e5ec1e5605c52111943d3ae5eef31"
+      },
+      "textures": [
+        {
+          "page": "10_qianjign_2500.png",
+          "url": "https://act.mihoyo.com/puzzle/hkrpg/e2070703decyhdTakKink_c5fa06d9da/assets/images/10_qianjign_2500.8c96fa34.20846ec6.png",
+          "sizeBytes": 9626
+        }
+      ]
+    },
+    {
+      "id": "3ba93c79b8e8176ba837",
+      "name": "3ba93c79b8e8176ba837",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/e2070703decyhdTakKink_c5fa06d9da/3ba93c79b8e8176ba837.json",
+        "format": "json",
+        "sizeBytes": 308952
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/e2070703decyhdTakKink_c5fa06d9da/258.f0ba1057.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 4262,
+        "key": "@byte:1700350",
+        "sourceSha256": "3706a42bfc798a3ded8211cb2a81d848662e5ec1e5605c52111943d3ae5eef31"
+      },
+      "textures": [
+        {
+          "page": "07_nanzhu_2500.png",
+          "url": "https://act.mihoyo.com/puzzle/hkrpg/e2070703decyhdTakKink_c5fa06d9da/assets/images/07_nanzhu_2500.79c9e2ae.f466577d.png",
+          "sizeBytes": 135452
+        }
+      ]
+    },
+    {
+      "id": "4e6a0077c6e3faf4fb92",
+      "name": "4e6a0077c6e3faf4fb92",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/e2070703decyhdTakKink_c5fa06d9da/4e6a0077c6e3faf4fb92.json",
+        "format": "json",
+        "sizeBytes": 219273
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/e2070703decyhdTakKink_c5fa06d9da/258.f0ba1057.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3389,
+        "key": "@byte:1691578",
+        "sourceSha256": "3706a42bfc798a3ded8211cb2a81d848662e5ec1e5605c52111943d3ae5eef31"
+      },
+      "textures": [
+        {
+          "page": "05_xingqiri_2500.png",
+          "url": "https://act.mihoyo.com/puzzle/hkrpg/e2070703decyhdTakKink_c5fa06d9da/assets/images/05_xingqiri_2500.dae96cd9.83714233.png",
+          "sizeBytes": 183539
+        }
+      ]
+    },
+    {
+      "id": "544369b7af95b1678d7a",
+      "name": "544369b7af95b1678d7a",
+      "version": "4.0.58",
+      "animations": [
+        "animation",
+        "charctor",
+        "frezze",
+        "robot",
+        "sence",
+        "stone&star"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/e2070703decyhdTakKink_c5fa06d9da/544369b7af95b1678d7a.json",
+        "format": "json",
+        "sizeBytes": 1464197
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/e2070703decyhdTakKink_c5fa06d9da/258.f0ba1057.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 12967,
+        "key": "@byte:1650799",
+        "sourceSha256": "3706a42bfc798a3ded8211cb2a81d848662e5ec1e5605c52111943d3ae5eef31"
+      },
+      "textures": [
+        {
+          "page": "jizi_PC-Web.png",
+          "url": "https://act.mihoyo.com/puzzle/hkrpg/e2070703decyhdTakKink_c5fa06d9da/assets/images/jizi_PC-Web.e7560044.3e36678c.png",
+          "sizeBytes": 440832
+        },
+        {
+          "page": "jizi_PC-Web_2.png",
+          "url": "https://act.mihoyo.com/puzzle/hkrpg/e2070703decyhdTakKink_c5fa06d9da/assets/images/jizi_PC-Web_2.65613513.6595b19d.png",
+          "sizeBytes": 279899
+        },
+        {
+          "page": "jizi_PC-Web_3.png",
+          "url": "https://act.mihoyo.com/puzzle/hkrpg/e2070703decyhdTakKink_c5fa06d9da/assets/images/jizi_PC-Web_3.fb7cdc84.7c904383.png",
+          "sizeBytes": 237695
+        }
+      ]
+    },
+    {
+      "id": "65cb2f9c7bdb966362cb",
+      "name": "65cb2f9c7bdb966362cb",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/e2070703decyhdTakKink_c5fa06d9da/65cb2f9c7bdb966362cb.json",
+        "format": "json",
+        "sizeBytes": 365588
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/e2070703decyhdTakKink_c5fa06d9da/258.f0ba1057.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 5817,
+        "key": "@byte:1681433",
+        "sourceSha256": "3706a42bfc798a3ded8211cb2a81d848662e5ec1e5605c52111943d3ae5eef31"
+      },
+      "textures": [
+        {
+          "page": "03_jizi_2500.png",
+          "url": "https://act.mihoyo.com/puzzle/hkrpg/e2070703decyhdTakKink_c5fa06d9da/assets/images/03_jizi_2500.a96b9967.bfdc5ef9.png",
+          "sizeBytes": 436834
+        }
+      ]
+    },
+    {
+      "id": "9223f11f1c621c8b214a",
+      "name": "9223f11f1c621c8b214a",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/e2070703decyhdTakKink_c5fa06d9da/9223f11f1c621c8b214a.json",
+        "format": "json",
+        "sizeBytes": 364196
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/e2070703decyhdTakKink_c5fa06d9da/258.f0ba1057.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 4681,
+        "key": "@byte:1708979",
+        "sourceSha256": "3706a42bfc798a3ded8211cb2a81d848662e5ec1e5605c52111943d3ae5eef31"
+      },
+      "textures": [
+        {
+          "page": "09_nvzhu_2500.png",
+          "url": "https://act.mihoyo.com/puzzle/hkrpg/e2070703decyhdTakKink_c5fa06d9da/assets/images/09_nvzhu_2500.5ccc7561.b759b9bf.png",
+          "sizeBytes": 211247
+        }
+      ]
+    },
+    {
+      "id": "a23becf535c7f2f8f0d3",
+      "name": "a23becf535c7f2f8f0d3",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/e2070703decyhdTakKink_c5fa06d9da/a23becf535c7f2f8f0d3.json",
+        "format": "json",
+        "sizeBytes": 233244
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/e2070703decyhdTakKink_c5fa06d9da/258.f0ba1057.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 4799,
+        "key": "@byte:1695212",
+        "sourceSha256": "3706a42bfc798a3ded8211cb2a81d848662e5ec1e5605c52111943d3ae5eef31"
+      },
+      "textures": [
+        {
+          "page": "06_sanyueqi_2500.png",
+          "url": "https://act.mihoyo.com/puzzle/hkrpg/e2070703decyhdTakKink_c5fa06d9da/assets/images/06_sanyueqi_2500.9b7e36df.a25ed8d9.png",
+          "sizeBytes": 167111
+        }
+      ]
+    },
+    {
+      "id": "ab2bcf6bb3012b361692",
+      "name": "ab2bcf6bb3012b361692",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/e2070703decyhdTakKink_c5fa06d9da/ab2bcf6bb3012b361692.json",
+        "format": "json",
+        "sizeBytes": 12199
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/e2070703decyhdTakKink_c5fa06d9da/258.f0ba1057.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 927,
+        "key": "@byte:1679323",
+        "sourceSha256": "3706a42bfc798a3ded8211cb2a81d848662e5ec1e5605c52111943d3ae5eef31"
+      },
+      "textures": [
+        {
+          "page": "01_bg_2500.png",
+          "url": "https://act.mihoyo.com/puzzle/hkrpg/e2070703decyhdTakKink_c5fa06d9da/assets/images/01_bg_2500.2c11b0c3.c48adda9.png",
+          "sizeBytes": 207405
+        }
+      ]
+    },
+    {
+      "id": "c0ca5b6ca90c10f5eecd",
+      "name": "c0ca5b6ca90c10f5eecd",
+      "version": "4.2.42",
+      "animations": [
+        "animation",
+        "拆分/背景"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/e2070703decyhdTakKink_c5fa06d9da/c0ca5b6ca90c10f5eecd.json",
+        "format": "json",
+        "sizeBytes": 96398
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/e2070703decyhdTakKink_c5fa06d9da/258.f0ba1057.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 598,
+        "key": "@byte:1640621",
+        "sourceSha256": "3706a42bfc798a3ded8211cb2a81d848662e5ec1e5605c52111943d3ae5eef31"
+      },
+      "textures": [
+        {
+          "page": "loading.png",
+          "url": "https://act.mihoyo.com/puzzle/hkrpg/e2070703decyhdTakKink_c5fa06d9da/assets/images/loading.eeff3bdb.4e782845.png",
+          "sizeBytes": 145829
+        }
+      ]
+    },
+    {
+      "id": "dd9d79699b1fa939d564",
+      "name": "dd9d79699b1fa939d564",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/e2070703decyhdTakKink_c5fa06d9da/dd9d79699b1fa939d564.json",
+        "format": "json",
+        "sizeBytes": 66289
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/e2070703decyhdTakKink_c5fa06d9da/258.f0ba1057.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 998,
+        "key": "@byte:1680340",
+        "sourceSha256": "3706a42bfc798a3ded8211cb2a81d848662e5ec1e5605c52111943d3ae5eef31"
+      },
+      "textures": [
+        {
+          "page": "02_guiji_2500.png",
+          "url": "https://act.mihoyo.com/puzzle/hkrpg/e2070703decyhdTakKink_c5fa06d9da/assets/images/02_guiji_2500.9b8858b3.610bf8eb.png",
+          "sizeBytes": 377469
+        }
+      ]
+    },
+    {
+      "id": "e0cd99688ba46906fbd8",
+      "name": "e0cd99688ba46906fbd8",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/e2070703decyhdTakKink_c5fa06d9da/e0cd99688ba46906fbd8.json",
+        "format": "json",
+        "sizeBytes": 182575
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/e2070703decyhdTakKink_c5fa06d9da/258.f0ba1057.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3686,
+        "key": "@byte:1687635",
+        "sourceSha256": "3706a42bfc798a3ded8211cb2a81d848662e5ec1e5605c52111943d3ae5eef31"
+      },
+      "textures": [
+        {
+          "page": "04_daheng_2500.png",
+          "url": "https://act.mihoyo.com/puzzle/hkrpg/e2070703decyhdTakKink_c5fa06d9da/assets/images/04_daheng_2500.edaa595d.5704c25d.png",
+          "sizeBytes": 159723
+        }
+      ]
+    }
+  ]
+}

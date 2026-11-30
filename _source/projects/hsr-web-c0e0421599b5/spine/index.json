@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "projectId": "hsr-web-c0e0421599b5",
+  "items": [
+    {
+      "id": "huanaimi",
+      "name": "huanaimi",
+      "version": "4.2.42",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20260206version-nwlbwa/node_modules/@effect/rpg-20250206-warmup40/dist/effect/spine/huanaimi.a3b989ab.json",
+        "format": "json",
+        "sizeBytes": 862404
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20260206version-nwlbwa/vendors_e2879082fcd8f063e43c.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 9235,
+        "key": "@byte:2618961",
+        "sourceSha256": "e5740b9584b8f7d525bdb2d9d86aabb355ec18267e355729d961b67abfde9007"
+      },
+      "textures": [
+        {
+          "page": "huanaimi.png",
+          "url": "https://act.mihoyo.com/sr/event/e20260206version-nwlbwa/images/huanaimi.8a3bfdcb..png",
+          "sizeBytes": 4676035
+        },
+        {
+          "page": "huanaimi_2.png",
+          "url": "https://act.mihoyo.com/sr/event/e20260206version-nwlbwa/images/huanaimi_2.b4c06f9a..png",
+          "sizeBytes": 1814760
+        }
+      ]
+    },
+    {
+      "id": "kv40",
+      "name": "kv40",
+      "version": "4.2.42",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20260206version-nwlbwa/node_modules/@effect/rpg-20250206-warmup40/dist/effect/spine/kv40.519d9791.json",
+        "format": "json",
+        "sizeBytes": 1892907
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20260206version-nwlbwa/vendors_e2879082fcd8f063e43c.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 13986,
+        "key": "@byte:2628815",
+        "sourceSha256": "e5740b9584b8f7d525bdb2d9d86aabb355ec18267e355729d961b67abfde9007"
+      },
+      "textures": [
+        {
+          "page": "kv40.png",
+          "url": "https://act.mihoyo.com/sr/event/e20260206version-nwlbwa/images/kv40.11f263f4..png",
+          "sizeBytes": 2836750
+        },
+        {
+          "page": "kv40_2.png",
+          "url": "https://act.mihoyo.com/sr/event/e20260206version-nwlbwa/images/kv40_2.43c76838..png",
+          "sizeBytes": 2858445
+        },
+        {
+          "page": "kv40_3.png",
+          "url": "https://act.mihoyo.com/sr/event/e20260206version-nwlbwa/images/kv40_3.6cf5d7bd..png",
+          "sizeBytes": 378374
+        }
+      ]
+    },
+    {
+      "id": "loading",
+      "name": "loading",
+      "version": "4.2.42",
+      "animations": [
+        "animation",
+        "拆分/背景"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20260206version-nwlbwa/node_modules/@effect/rpg-20250206-warmup40/dist/effect/spine/loading.c0ca5b6c.json",
+        "format": "json",
+        "sizeBytes": 96398
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20260206version-nwlbwa/vendors_e2879082fcd8f063e43c.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 598,
+        "key": "@byte:2643634",
+        "sourceSha256": "e5740b9584b8f7d525bdb2d9d86aabb355ec18267e355729d961b67abfde9007"
+      },
+      "textures": [
+        {
+          "page": "loading.png",
+          "url": "https://act.mihoyo.com/sr/event/e20260206version-nwlbwa/images/loading.4e782845..png",
+          "sizeBytes": 145829
+        }
+      ]
+    },
+    {
+      "id": "yaoguang",
+      "name": "yaoguang",
+      "version": "4.2.42",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20260206version-nwlbwa/node_modules/@effect/rpg-20250206-warmup40/dist/effect/spine/yaoguang.76cb93ca.json",
+        "format": "json",
+        "sizeBytes": 1913008
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20260206version-nwlbwa/vendors_e2879082fcd8f063e43c.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 8381,
+        "key": "@byte:2644296",
+        "sourceSha256": "e5740b9584b8f7d525bdb2d9d86aabb355ec18267e355729d961b67abfde9007"
+      },
+      "textures": [
+        {
+          "page": "yaoguang.png",
+          "url": "https://act.mihoyo.com/sr/event/e20260206version-nwlbwa/images/yaoguang.144de83d..png",
+          "sizeBytes": 5334472
+        },
+        {
+          "page": "yaoguang_2.png",
+          "url": "https://act.mihoyo.com/sr/event/e20260206version-nwlbwa/images/yaoguang_2.7a2fd118..png",
+          "sizeBytes": 77119
+        }
+      ]
+    }
+  ]
+}

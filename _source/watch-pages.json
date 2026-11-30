@@ -1,0 +1,72 @@
+[
+  {
+    "gameId": 1,
+    "title": "崩坏3官网",
+    "url": "https://www.bh3.com/"
+  },
+  {
+    "gameId": 2,
+    "title": "原神官网",
+    "url": "https://ys.mihoyo.com/main/"
+  },
+  {
+    "gameId": 3,
+    "title": "崩坏学园2官网",
+    "url": "https://www.benghuai.com/"
+  },
+  {
+    "gameId": 4,
+    "title": "未定事件簿官网",
+    "url": "https://wd.mihoyo.com/"
+  },
+  {
+    "gameId": 6,
+    "title": "崩坏：星穹铁道官网",
+    "url": "https://sr.mihoyo.com/"
+  },
+  {
+    "gameId": 8,
+    "title": "绝区零官网",
+    "url": "https://zzz.mihoyo.com/"
+  },
+  {
+    "gameId": 9,
+    "title": "崩坏：因缘精灵官网",
+    "url": "https://yyjl.mihoyo.com/"
+  },
+  {
+    "gameId": 10,
+    "title": "星布谷地官网",
+    "url": "https://planet.mihoyo.com/"
+  },
+  {
+    "gameId": 11,
+    "title": "源初之结官网",
+    "url": "https://nodusfall.mihoyo.com/"
+  },
+  {
+    "gameId": 1,
+    "title": "女武神展示",
+    "url": "https://www.bh3.com/valkyries"
+  },
+  {
+    "gameId": 2,
+    "title": "原神角色展示",
+    "url": "https://ys.mihoyo.com/main/character/mondstadt"
+  },
+  {
+    "gameId": 6,
+    "title": "星穹铁道角色展示",
+    "url": "https://sr.mihoyo.com/character"
+  },
+  {
+    "gameId": 8,
+    "title": "绝区零代理人展示",
+    "url": "https://zzz.mihoyo.com/character"
+  },
+  {
+    "gameId": 6,
+    "title": "差分宇宙",
+    "url": "https://act.miyoushe.com/sr/event/gt-aio/divergent-universe/index.html"
+  }
+]

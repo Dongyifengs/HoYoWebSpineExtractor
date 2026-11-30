@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-318752291472",
+  "title": "特邀「名侦探」——《原神》新角色：芙宁娜分享H5正式上线",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "官方网页",
+  "eventDate": "2023-11-06",
+  "indexedAt": "2026-11-30",
+  "sizeMeasuredOn": "2026-11-30",
+  "sourceUrl": "https://act.mihoyo.com/ys/event/e20231103furina/index.html?game_biz=hk4e_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true",
+  "cover": {
+    "url": "https://act-webstatic.mihoyo.com/upload/contentweb/hk4e/623b0cd9df639926a68662b7fb741e61_7365919527538781102.jpg",
+    "alt": "特邀「名侦探」——《原神》新角色：芙宁娜分享H5正式上线",
+    "sourceUrl": "https://ys.mihoyo.com/main/news/detail/118592",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 70,
+  "textureCount": 71,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://ys.mihoyo.com/main/news/detail/118592",
+    "title": "特邀「名侦探」——《原神》新角色：芙宁娜分享H5正式上线",
+    "publishedAt": "2023-11-06",
+    "source": "https://ys.mihoyo.com/main/news/detail/118592"
+  },
+  "activityPeriod": "公告发布于 2023-11-06",
+  "activitySummary": "特邀「名侦探」——《原神》新角色：芙宁娜分享H5正式上线",
+  "importAudit": {
+    "files": 84,
+    "skeletons": 72,
+    "atlases": 72,
+    "issues": [
+      "fupang_b_photo1.png：贴图地址尚未唯一确认",
+      "fupang_b_photo3.png：贴图地址尚未唯一确认"
+    ]
+  }
+}

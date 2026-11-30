@@ -3617,10 +3617,67 @@
       "contentHash": "2f73764a6398a19d7efbc26b2c9e6e9d88346d7ed9cdd00a6da5be73792284f0",
       "status": "no-link",
       "message": "正文没有可识别的活动链接，可打开原文查看。"
+    },
+    "genshin.mys-79798779": {
+      "fingerprint": "913b13a2cc34a2cfd4c01dd4c322f4f77057f2e5375a28eb7d8e408471039f1d",
+      "contentHash": "4bc6048188138fcb08b898d3f0e853735afbf61236681d7b369e02253ef724bf",
+      "status": "empty",
+      "message": "已扫描 13 个文件，未发现可收录的 Spine 素材"
+    },
+    "genshin.mys-79059925": {
+      "fingerprint": "15a66832c7bc290304396acaf3f995e899e8144e7ad6058cefc8d3305089d630",
+      "contentHash": "7ebeaaf17744f5adcfbd1c57f9790b900c70b9b5a851cc567bc9a3e34d67a1cc",
+      "status": "complete",
+      "projectIds": [
+        "genshin-mys-78607067"
+      ],
+      "adapterVersion": 2
+    },
+    "genshin.mys-78607067": {
+      "fingerprint": "f9baec0d31d965825c0ed23d1278c0cb08bed474ca5dd63565f0822493d965f7",
+      "contentHash": "5aa6257f820cfa83a05ec866361260ba33d0d80076338d4367e8c103f6a74fbf",
+      "status": "complete",
+      "projectIds": [
+        "genshin-mys-78607067"
+      ],
+      "adapterVersion": 2
     }
   },
-  "discoveredTotal": 115,
+  "discoveredTotal": 118,
   "queue": [
+    {
+      "key": "genshin.mys-79798779",
+      "remoteId": "79798779",
+      "title": "「奇域拾光季」——《原神》网页活动上线！",
+      "tags": [
+        "网页活动"
+      ],
+      "startTime": "2026-11-27T04:00:13+00:00",
+      "coverUrl": "https://upload-bbs.miyoushe.com/upload/2026/11/26/75276539/07b7bbfeb1b8b67e2ab1fb17cf2dbfad_3946454917311240821.png",
+      "content": "<img src=\"https://upload-bbs.miyoushe.com/upload/2026/11/26/75276539/07b7bbfeb1b8b67e2ab1fb17cf2dbfad_3946454917311240821.png\">亲爱的旅行者，「奇域拾光季」网页活动限时开启，参与必得奇偶动作、重现晶簇等游戏内奖励！<br><a href=\"https://act.mihoyo.com/ys/event/e20261127ugc-hf6f6k/index.html?game_biz=hk4e_cn&amp;mhy_presentation_style=fullscreen&amp;mhy_auth_required=true&amp;mhy_landscape=true&amp;mhy_hide_status_bar=true&amp;utm_source=bbs&amp;utm_medium=mys&amp;utm_campaign=arti\">&gt;&gt;点击参与活动&lt;&lt;</a><br><br>〓活动时间〓<br>2026/11/27 12:00 至 2026/12/08 03:59（服务器时间）<br>*活动结束后不可领取奖励，请旅行者及时领取*<br><br>〓参与条件〓<br>冒险等阶≥1级的旅行者即可参与活动<br><br>〓活动介绍〓<br>活动期间，旅行者完成网页任务，即可领取重现晶簇、「千星奇域」道具等奖励，任务详情请见活动页面。<br>※数据统计可能存在1-2小时延迟，若任务进度未更新，请旅行者刷新页面或耐心等待。<br><br>〓活动注意事项〓<br>1、请各位旅行者登录米哈游通行证并绑定《原神》中的游戏角色参与活动，以保证活动奖励的正常发放与领取。<br>2、活动结束后将无法参与活动与领取奖励，请旅行者及时参与。<br>3、游戏内奖励将通过游戏内邮件发放，邮件有效期为30天，请及时领取。<br>4、该网页活动仅供娱乐，不代表游戏内实际剧情与设定，与游戏内实际情况无关。<br>"
+    },
+    {
+      "key": "genshin.mys-79059925",
+      "remoteId": "79059925",
+      "title": "前往「绮星盛会」网页活动，解锁奇域回顾报告！",
+      "tags": [
+        "网页活动"
+      ],
+      "startTime": "2026-10-22T04:00:11+00:00",
+      "coverUrl": "https://upload-bbs.miyoushe.com/upload/2026/10/21/75276539/a8c1491eeebf0ceba9b6194b6947ca32_7880225217185987643.png",
+      "content": "<img src=\"https://upload-bbs.miyoushe.com/upload/2026/10/21/75276539/a8c1491eeebf0ceba9b6194b6947ca32_7880225217185987643.png\">亲爱的旅行者，「绮星盛会」网页活动更多内容现已上线，参与可得重现晶簇、「千星奇域」道具等奖励！<br><a href=\"https://act.mihoyo.com/ys/event/e20261001ugc-ali0ea/index.html?game_biz=hk4e_cn&amp;mhy_presentation_style=fullscreen&amp;mhy_auth_required=true&amp;mhy_landscape=true&amp;mhy_hide_status_bar=true&amp;utm_source=bbs&amp;utm_medium=mys&amp;utm_campaign=arti\">&gt;&gt;点击参与活动&lt;&lt;</a><br><br>共度绮星盛会，收获专属记忆！<br><br>〓参与条件〓 <br>冒险等阶≥1级的旅行者即可参与活动。<br>*「绮星盛会」奇域回顾报告内数据统计范围为月之二版本更新至2026年10月18日0:00:00（可能存在30分钟左右误差）。<br><br>〓活动介绍〓 <br>活动期间，旅行者可以点击查看自己的奇域回顾报告，收获在千星奇域的专属记忆~<br>观看完所有奇域回顾报告后，将生成奇域报告总结页，旅行者可自由进行分享！<br><br>〓活动奖励〓 <br>完整观看奇域回顾报告并分享，可领取重现晶簇*100、面妆「玲珑之心」；<br>完成更多活动任务，还有重现晶簇、奇偶动作「胜利手势」、摩拉*20000可以领取。<br><br>*游戏内奖励将通过游戏内邮件发放，邮件有效期为30天，请及时领取。 <br>*该网页活动仅供娱乐，与游戏内实际情况无关。<br>"
+    },
+    {
+      "key": "genshin.mys-78607067",
+      "remoteId": "78607067",
+      "title": "「绮星盛会」——《原神》千星奇域网页活动上线！",
+      "tags": [
+        "网页活动"
+      ],
+      "startTime": "2026-10-02T02:00:12+00:00",
+      "coverUrl": "https://upload-bbs.miyoushe.com/upload/2026/09/29/75276539/0de818830c7a21ebbd98f9d07ff721a4_5961998726203192616.png",
+      "content": "<img src=\"https://upload-bbs.miyoushe.com/upload/2026/09/29/75276539/0de818830c7a21ebbd98f9d07ff721a4_5961998726203192616.png\">亲爱的旅行者，《原神》千星奇域「绮星盛会」网页活动限时开启！参与得原石、重现晶簇等游戏内奖励！<br><a href=\"https://act.mihoyo.com/ys/event/e20261001ugc-ali0ea/index.html?game_biz=hk4e_cn&amp;mhy_presentation_style=fullscreen&amp;mhy_auth_required=true&amp;mhy_landscape=true&amp;mhy_hide_status_bar=true&amp;utm_source=bbs&amp;utm_medium=mys&amp;utm_campaign=arti\">&gt;&gt;点击前往参与&lt;&lt;</a><br><br>〓活动时间〓<br>2026/10/1 12:00 至 2026/11/3 04:00:00（服务器时间）<br>*活动结束后不可领取奖励，请旅行者及时领取*<br><br>〓参与条件〓<br>冒险等阶≥1级的旅行者即可参与活动<br><br>〓活动介绍〓<br>活动期间，旅行者完成网页任务，即可领取原石、重现晶簇、「千星奇域」道具等奖励，任务详情请见活动页面。<br>※数据统计可能存在1-2小时延迟，若任务进度未更新，请旅行者刷新页面或耐心等待。<br><br>〓活动注意事项〓<br>1、请各位旅行者登录米哈游通行证并绑定《原神》中的游戏角色参与活动，以保证活动奖励的正常发放与领取。<br>2、活动结束后将无法参与活动与领取奖励，请旅行者及时参与。<br>3、游戏内奖励将通过游戏内邮件发放，邮件有效期为30天，请及时领取。<br>4、该网页活动仅供娱乐，不代表游戏内实际剧情与设定，与游戏内实际情况无关。<br>"
+    },
     {
       "key": "genshin.web_cn-166508",
       "remoteId": "166508",

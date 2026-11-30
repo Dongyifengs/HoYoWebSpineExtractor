@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "projectId": "hsr-web-c7c38f6f2881",
+  "items": [
+    {
+      "id": "kv40s2_nv",
+      "name": "kv40s2_nv",
+      "version": "4.2.43",
+      "animations": [
+        "animation",
+        "拆分/背景"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20260422album-en1jh8/index_339160e1e424869e2954.js",
+        "format": "embedded-json",
+        "sizeBytes": 471239,
+        "key": "@byte:912939",
+        "sourceSha256": "74de17ae15800301794b57b8ef121ab6f8911f0731f9d856189d3df950a4b3f1"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20260422album-en1jh8/index_339160e1e424869e2954.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 4407,
+        "key": "@byte:117052",
+        "sourceSha256": "74de17ae15800301794b57b8ef121ab6f8911f0731f9d856189d3df950a4b3f1"
+      },
+      "textures": [
+        {
+          "page": "kv40s2_nv.png",
+          "url": "https://act.mihoyo.com/sr/event/e20260422album-en1jh8/images/kv40s2_nv.98621d72..png",
+          "sizeBytes": 699486
+        }
+      ]
+    },
+    {
+      "id": "kv40s2_up",
+      "name": "kv40s2_up",
+      "version": "4.2.43",
+      "animations": [
+        "animation",
+        "拆分/背景"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20260422album-en1jh8/index_339160e1e424869e2954.js",
+        "format": "embedded-json",
+        "sizeBytes": 415021,
+        "key": "@byte:1384509",
+        "sourceSha256": "74de17ae15800301794b57b8ef121ab6f8911f0731f9d856189d3df950a4b3f1"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20260422album-en1jh8/index_339160e1e424869e2954.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 4436,
+        "key": "@byte:121752",
+        "sourceSha256": "74de17ae15800301794b57b8ef121ab6f8911f0731f9d856189d3df950a4b3f1"
+      },
+      "textures": [
+        {
+          "page": "kv40s2_up.png",
+          "url": "https://act.mihoyo.com/sr/event/e20260422album-en1jh8/images/kv40s2_up.7619032d..png",
+          "sizeBytes": 1389988
+        }
+      ]
+    }
+  ]
+}

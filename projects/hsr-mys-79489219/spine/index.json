@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "projectId": "hsr-mys-79489219",
+  "items": [
+    {
+      "id": "guanggaoye_47_renwu",
+      "name": "guanggaoye_47_renwu",
+      "version": "4.3.26",
+      "animations": [
+        "loop"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20261111return-6b6fv1/index_d9c48625ef27e1bd7ad5.js",
+        "format": "embedded-json",
+        "sizeBytes": 160876,
+        "key": "@byte:1066357",
+        "sourceSha256": "8d2cae249e915c484354894d38c2a65f74e210630f41378f7d2e5338a42e6293"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20261111return-6b6fv1/index_d9c48625ef27e1bd7ad5.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2706,
+        "key": "@byte:50083",
+        "sourceSha256": "8d2cae249e915c484354894d38c2a65f74e210630f41378f7d2e5338a42e6293"
+      },
+      "textures": [
+        {
+          "page": "guanggaoye_47_renwu.png",
+          "url": "https://act.mihoyo.com/sr/event/e20261111return-6b6fv1/images/guanggaoye_47_renwu.c2a0ce43..png",
+          "sizeBytes": 232844
+        },
+        {
+          "page": "guanggaoye_47_renwu_2.png",
+          "url": "https://act.mihoyo.com/sr/event/e20261111return-6b6fv1/images/guanggaoye_47_renwu_2.0aa89bd7..png",
+          "sizeBytes": 22900
+        }
+      ]
+    }
+  ]
+}

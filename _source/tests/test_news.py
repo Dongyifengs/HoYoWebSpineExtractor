@@ -1,12 +1,13 @@
 import json
 import sys
 import unittest
+from datetime import datetime, timezone
 from pathlib import Path
 from unittest.mock import AsyncMock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / 'scripts'))
 from importer.models import Resource
-from importer.news import fetch_article, article_url, activity_links, valid_body, SourceUnavailable
+from importer.news import fetch_article, article_url, activity_links, miyoushe_events, valid_body, SourceUnavailable
 from importer.jobs import failed_jobs
 
 ROW = {'key': 'genshin.web_cn-117708', 'title': '线上音乐会', 'remoteId': '117708'}
@@ -19,6 +20,43 @@ def response(data):
 
 
 class NewsTests(unittest.IsolatedAsyncioTestCase):
+    async def test_official_account_paginates_past_pinned_post_and_reads_structured_links(self):
+        since = datetime(2026, 11, 1, tzinfo=timezone.utc)
+        recent = int(since.timestamp()) + 1
+        def entry(pid, timestamp, uid='75276539', title='网页活动上线'):
+            ops = [{'insert': '<b>旅行者</b>\n'}, {'insert': '参加活动', 'attributes': {'link': EVENT}},
+                   {'insert': '外部', 'attributes': {'link': 'https://other.example/event/fake'}}]
+            return {'post': {'uid': uid, 'post_id': pid, 'created_at': timestamp, 'subject': title,
+                             'structured_content': json.dumps(ops), 'cover': 'https://upload-bbs.miyoushe.com/cover.png'}}
+        def page(entries, offset):
+            return response({'retcode': 0, 'data': {'list': entries, 'is_last': False, 'next_offset': offset}})
+        fetcher = AsyncMock()
+        fetcher.get.side_effect = [page([entry('1', 100), entry('4', recent, title='生日快乐')], '4'),
+                                   page([entry('3', recent), entry('2', recent, uid='555')], '2'),
+                                   page([entry('1', 100)], '1')]
+        rows, notice = await miyoushe_events(fetcher, since)
+        self.assertEqual(notice, '')
+        self.assertEqual([r['key'] for r in rows], ['genshin.mys-3'])
+        self.assertIn('offset=4', fetcher.get.call_args_list[1].args[0])
+        article = await fetch_article(fetcher, rows[0])
+        self.assertEqual(article['articleUrl'], 'https://www.miyoushe.com/ys/article/3')
+        self.assertIn('&lt;b&gt;', article['content'])
+        self.assertEqual(activity_links(article['content'], article['articleUrl']), [EVENT])
+        self.assertEqual(fetcher.get.await_count, 3)
+
+    async def test_saved_post_can_refresh_full_official_body_and_verifies_author(self):
+        row = {'key': 'genshin.mys-3', 'title': '旧标题', 'content': '<p>旧正文</p>'}
+        post = {'post_id': '3', 'uid': '75276539', 'subject': '新标题', 'created_at': 1234,
+                'structured_content': json.dumps([{'insert': '更新的正文'}])}
+        fetcher = AsyncMock()
+        fetcher.get.return_value = response({'retcode': 0, 'data': {'post': {'post': post}}})
+        result = await fetch_article(fetcher, row, refresh_post=True)
+        self.assertEqual(result['content'], '更新的正文')
+        post['uid'] = '99'
+        fetcher.get.return_value = response({'retcode': 0, 'data': {'post': {'post': post}}})
+        with self.assertRaises(SourceUnavailable):
+            await fetch_article(fetcher, row, refresh_post=True)
+
     async def test_failed_news_uses_official_article_and_prefers_event_anchor(self):
         markup = f'<div class="article__content"><a href="https://hoyo.link/test">短链接</a><a href="https://act.mihoyo.com/ys/event/a/">活动一</a><a href="{EVENT}">活动二</a></div>'
         fetcher = AsyncMock()

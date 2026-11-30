@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-web-ace010c6d716",
+  "title": "4.2版本「如是，众生欢笑不已」专题展示页",
+  "subtitle": "崩坏：星穹铁道 · 国服",
+  "game": "崩坏：星穹铁道",
+  "kind": "官方网页",
+  "eventDate": "2026-04-10",
+  "indexedAt": "2026-11-30",
+  "sizeMeasuredOn": "2026-11-30",
+  "sourceUrl": "https://act.mihoyo.com/puzzle/hkrpg/e20260410version_1370/index.html?game_biz=hkrpg_cn&mhy_presentation_style=fullscreen&mhy_landscape=true&mhy_hide_status_bar=true&mode=fullscreen&win_mode=fullscreen&utm_source=bbs&utm_medium=mys&utm_campaign=post",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2026/04/09/288909600/0cdae0b65ed746c38e8f1f703cd69ec6_1165331024840779803.jpg",
+    "alt": "4.2版本「如是，众生欢笑不已」专题展示页",
+    "sourceUrl": "https://www.miyoushe.com/sr/article/74508052",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 7,
+  "textureCount": 11,
+  "tags": [
+    "崩坏：星穹铁道",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/sr/article/74508052",
+    "title": "4.2版本「如是，众生欢笑不已」专题展示页",
+    "publishedAt": "2026-04-10",
+    "source": "https://www.miyoushe.com/sr/article/74508052"
+  },
+  "activityPeriod": "公告发布于 2026-04-10",
+  "activitySummary": "4.2版本「如是，众生欢笑不已」专题展示页",
+  "importAudit": {
+    "files": 30,
+    "skeletons": 7,
+    "atlases": 7
+  }
+}

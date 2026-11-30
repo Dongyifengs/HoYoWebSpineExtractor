@@ -1,0 +1,1532 @@
+{
+  "schemaVersion": 1,
+  "projectId": "zzz-web-67d7bbec0ecc",
+  "items": [
+    {
+      "id": "boomscones",
+      "name": "boomscones",
+      "version": "4.2.43",
+      "animations": [
+        "0",
+        "act_1",
+        "act_2",
+        "act_3",
+        "act_4",
+        "act_5",
+        "in",
+        "in0",
+        "out",
+        "动作1_boom",
+        "动作1_boom_l",
+        "动作1_倒",
+        "动作1_倒_l",
+        "动作1_困晃动",
+        "动作1_小跳两下",
+        "动作1_摆动",
+        "动作1_撞墙",
+        "动作1_撞墙_l",
+        "动作1_起身",
+        "动作1_起身_l",
+        "动作_boom",
+        "动作_乱跑",
+        "动作_大跳",
+        "动作_小抖",
+        "动作_小跳",
+        "动作_来回走",
+        "动作_走",
+        "动作_跑",
+        "动作_躺",
+        "动作_躺_l",
+        "动作_躺_抽两下",
+        "动作_躺_抽两下_l"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-json",
+        "sizeBytes": 152509,
+        "key": "@byte:861115",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2683,
+        "key": "@byte:276192",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "textures": [
+        {
+          "page": "BoomScones.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/images/BoomScones.0a1516a0..png",
+          "sizeBytes": 1004214
+        }
+      ]
+    },
+    {
+      "id": "chicbootique",
+      "name": "chicbootique",
+      "version": "4.2.43",
+      "animations": [
+        "0",
+        "act_1",
+        "act_2",
+        "act_3",
+        "act_4",
+        "act_5",
+        "in",
+        "in0",
+        "out",
+        "动作1_boom",
+        "动作1_boom_l",
+        "动作1_倒",
+        "动作1_倒_l",
+        "动作1_困晃动",
+        "动作1_小跳两下",
+        "动作1_摆动",
+        "动作1_撞墙",
+        "动作1_撞墙_l",
+        "动作1_起身",
+        "动作1_起身_l",
+        "动作_乱跑",
+        "动作_大跳",
+        "动作_小抖",
+        "动作_小跳",
+        "动作_来回走",
+        "动作_走",
+        "动作_跑",
+        "动作_躺",
+        "动作_躺_l",
+        "动作_躺_抽两下",
+        "动作_躺_抽两下_l"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-json",
+        "sizeBytes": 210940,
+        "key": "@byte:1013767",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3185,
+        "key": "@byte:279078",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "textures": [
+        {
+          "page": "ChicBootique.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/images/ChicBootique.4cdd088d..png",
+          "sizeBytes": 1108224
+        }
+      ]
+    },
+    {
+      "id": "fuzzywrench",
+      "name": "fuzzywrench",
+      "version": "4.2.43",
+      "animations": [
+        "0",
+        "act_1",
+        "act_2",
+        "act_3",
+        "act_4",
+        "act_5",
+        "in",
+        "in0",
+        "out",
+        "动作1_boom",
+        "动作1_boom_l",
+        "动作1_倒",
+        "动作1_倒_l",
+        "动作1_十八手",
+        "动作1_十八手_0",
+        "动作1_十八手_in",
+        "动作1_十八手_out",
+        "动作1_困晃动",
+        "动作1_小跳两下",
+        "动作1_摆动",
+        "动作1_撞墙",
+        "动作1_撞墙_l",
+        "动作1_撞飞",
+        "动作1_起身",
+        "动作1_起身_l",
+        "动作_乱跑",
+        "动作_大跳",
+        "动作_小抖",
+        "动作_小跳",
+        "动作_推",
+        "动作_来回走",
+        "动作_走",
+        "动作_跑",
+        "动作_躺",
+        "动作_躺_l",
+        "动作_躺_抽两下",
+        "动作_躺_抽两下_l"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-json",
+        "sizeBytes": 179478,
+        "key": "@byte:1224892",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2872,
+        "key": "@byte:282495",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "textures": [
+        {
+          "page": "FuzzyWrench.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/images/FuzzyWrench.f219a642..png",
+          "sizeBytes": 747644
+        }
+      ]
+    },
+    {
+      "id": "human",
+      "name": "human",
+      "version": "4.2.43",
+      "animations": [
+        "0",
+        "act_0",
+        "act_1",
+        "act_2",
+        "act_3",
+        "in",
+        "in0",
+        "out",
+        "动作1_boom",
+        "动作1_boom_l",
+        "动作1_倒",
+        "动作1_倒_l",
+        "动作1_困晃动",
+        "动作1_小跳两下",
+        "动作1_摆动",
+        "动作1_撞墙",
+        "动作1_撞墙_l",
+        "动作1_起身",
+        "动作1_起身_l",
+        "动作_乱跑",
+        "动作_大跳",
+        "动作_小抖",
+        "动作_小跳",
+        "动作_摇晃",
+        "动作_来回走",
+        "动作_走",
+        "动作_跑",
+        "动作_躺",
+        "动作_躺_l",
+        "动作_躺_抽两下",
+        "动作_躺_抽两下_l"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-json",
+        "sizeBytes": 57027,
+        "key": "@byte:1404608",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 909,
+        "key": "@byte:285579",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "textures": [
+        {
+          "page": "Human.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/images/Human.dbd6b231..png",
+          "sizeBytes": 191025
+        }
+      ]
+    },
+    {
+      "id": "maincenter",
+      "name": "maincenter",
+      "version": "4.2.43",
+      "animations": [
+        "0",
+        "act_1",
+        "act_2",
+        "act_3",
+        "act_4",
+        "act_5",
+        "in",
+        "in0",
+        "out",
+        "动作1_boom",
+        "动作1_boom_l",
+        "动作1_倒",
+        "动作1_倒_l",
+        "动作1_困晃动",
+        "动作1_小跳两下",
+        "动作1_摆动",
+        "动作1_撞墙",
+        "动作1_撞墙_l",
+        "动作1_起身",
+        "动作1_起身_l",
+        "动作_乱跑",
+        "动作_大跳",
+        "动作_小抖",
+        "动作_小跳",
+        "动作_来回走",
+        "动作_走",
+        "动作_跑",
+        "动作_躺",
+        "动作_躺_l",
+        "动作_躺_抽两下",
+        "动作_躺_抽两下_l"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-json",
+        "sizeBytes": 140894,
+        "key": "@byte:1461726",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2165,
+        "key": "@byte:286579",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "textures": [
+        {
+          "page": "MainCenter.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/images/MainCenter.58394ffe..png",
+          "sizeBytes": 907883
+        },
+        {
+          "page": "MainCenter_2.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/images/MainCenter_2.6fdc7aea..png",
+          "sizeBytes": 75539
+        }
+      ]
+    },
+    {
+      "id": "npc_l",
+      "name": "npc_l",
+      "version": "4.2.43",
+      "animations": [
+        "0",
+        "act_8",
+        "in",
+        "in0",
+        "out",
+        "动作1_boom",
+        "动作1_boom_l",
+        "动作1_倒",
+        "动作1_倒_l",
+        "动作1_困晃动",
+        "动作1_小跳两下",
+        "动作1_摆动",
+        "动作1_撞墙",
+        "动作1_撞墙_l",
+        "动作1_起身",
+        "动作1_起身_l",
+        "动作_乱跑",
+        "动作_大跳",
+        "动作_小抖",
+        "动作_小跳",
+        "动作_来回走",
+        "动作_走",
+        "动作_跑",
+        "动作_躺",
+        "动作_躺_l",
+        "动作_躺_抽两下",
+        "动作_躺_抽两下_l"
+      ],
+      "skins": [
+        "default",
+        "Captain",
+        "Common"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-json",
+        "sizeBytes": 50418,
+        "key": "@byte:1602785",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 460,
+        "key": "@byte:288913",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "textures": [
+        {
+          "page": "NPC_L.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/images/NPC_L.731f43d4..png",
+          "sizeBytes": 206064
+        }
+      ]
+    },
+    {
+      "id": "npc_m",
+      "name": "npc_m",
+      "version": "4.2.43",
+      "animations": [
+        "0",
+        "act_5",
+        "act_6",
+        "act_7",
+        "in",
+        "in0",
+        "out",
+        "动作1_boom",
+        "动作1_boom_l",
+        "动作1_倒",
+        "动作1_倒_l",
+        "动作1_困晃动",
+        "动作1_小跳两下",
+        "动作1_摆动",
+        "动作1_撞墙",
+        "动作1_撞墙_l",
+        "动作1_起身",
+        "动作1_起身_l",
+        "动作_乱跑",
+        "动作_大跳",
+        "动作_小抖",
+        "动作_小跳",
+        "动作_来回走",
+        "动作_走",
+        "动作_跑",
+        "动作_躺",
+        "动作_躺_l",
+        "动作_躺_抽两下",
+        "动作_躺_抽两下_l"
+      ],
+      "skins": [
+        "default",
+        "Captain",
+        "Common"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-json",
+        "sizeBytes": 105799,
+        "key": "@byte:1653283",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1447,
+        "key": "@byte:289435",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "textures": [
+        {
+          "page": "NPC_M.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/images/NPC_M.3e420000..png",
+          "sizeBytes": 471889
+        }
+      ]
+    },
+    {
+      "id": "npc_s",
+      "name": "npc_s",
+      "version": "4.2.43",
+      "animations": [
+        "0",
+        "act_1",
+        "act_2",
+        "act_3",
+        "act_3_按摩",
+        "act_3_推",
+        "act_4",
+        "in",
+        "in0",
+        "out",
+        "动作1_boom",
+        "动作1_boom_l",
+        "动作1_从天而降",
+        "动作1_从天而降0",
+        "动作1_倒",
+        "动作1_倒_l",
+        "动作1_困晃动",
+        "动作1_小跳两下",
+        "动作1_摆动",
+        "动作1_撞入",
+        "动作1_撞入0",
+        "动作1_撞墙",
+        "动作1_撞墙_l",
+        "动作1_起身",
+        "动作1_起身_l",
+        "动作_boom",
+        "动作_乱跑",
+        "动作_大跳",
+        "动作_小抖",
+        "动作_小跳",
+        "动作_推",
+        "动作_摇晃",
+        "动作_来回走",
+        "动作_爬",
+        "动作_走",
+        "动作_跑",
+        "动作_躺",
+        "动作_躺_l",
+        "动作_躺_抽两下",
+        "动作_躺_抽两下_l"
+      ],
+      "skins": [
+        "default",
+        "Captain",
+        "Common"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-json",
+        "sizeBytes": 166003,
+        "key": "@byte:1759213",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2385,
+        "key": "@byte:291001",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "textures": [
+        {
+          "page": "NPC_S.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/images/NPC_S.7555ca43..png",
+          "sizeBytes": 450733
+        }
+      ]
+    },
+    {
+      "id": "therter",
+      "name": "therter",
+      "version": "4.2.43",
+      "animations": [
+        "0",
+        "act_1",
+        "act_2",
+        "act_3",
+        "act_4",
+        "act_5",
+        "in",
+        "in0",
+        "out",
+        "动作1_boom",
+        "动作1_boom_l",
+        "动作1_倒",
+        "动作1_倒_l",
+        "动作1_困晃动",
+        "动作1_小跳两下",
+        "动作1_摆动",
+        "动作1_撞墙",
+        "动作1_撞墙_l",
+        "动作1_起身",
+        "动作1_起身_l",
+        "动作_乱跑",
+        "动作_大跳",
+        "动作_小抖",
+        "动作_小跳",
+        "动作_来回走",
+        "动作_走",
+        "动作_跑",
+        "动作_躺",
+        "动作_躺_l",
+        "动作_躺_抽两下",
+        "动作_躺_抽两下_l"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-json",
+        "sizeBytes": 164728,
+        "key": "@byte:1925361",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3519,
+        "key": "@byte:293561",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "textures": [
+        {
+          "page": "Therter.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/images/Therter.266b37ee..png",
+          "sizeBytes": 628436
+        }
+      ]
+    },
+    {
+      "id": "bangbu_c",
+      "name": "bangbu_c",
+      "version": "4.2.43",
+      "animations": [
+        "0",
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-json",
+        "sizeBytes": 67041,
+        "key": "@byte:2090212",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 858,
+        "key": "@byte:297336",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "textures": [
+        {
+          "page": "bangbu_c.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/images/bangbu_c.5ba0b914..png",
+          "sizeBytes": 135390
+        }
+      ]
+    },
+    {
+      "id": "bangbu_e",
+      "name": "bangbu_e",
+      "version": "4.2.43",
+      "animations": [
+        "0",
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-json",
+        "sizeBytes": 71805,
+        "key": "@byte:2157368",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1003,
+        "key": "@byte:298281",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "textures": [
+        {
+          "page": "bangbu_e.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/images/bangbu_e.2cd24494..png",
+          "sizeBytes": 100587
+        }
+      ]
+    },
+    {
+      "id": "boom",
+      "name": "boom",
+      "version": "4.2.43",
+      "animations": [
+        "0",
+        "boom",
+        "boom2"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-json",
+        "sizeBytes": 6766,
+        "key": "@byte:2229284",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 98,
+        "key": "@byte:299382",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "textures": [
+        {
+          "page": "boom.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/images/boom.f04ba147..png",
+          "sizeBytes": 34132
+        }
+      ]
+    },
+    {
+      "id": "click_a",
+      "name": "click_a",
+      "version": "4.2.43",
+      "animations": [
+        "0",
+        "0-100",
+        "click",
+        "in",
+        "in0",
+        "loop",
+        "out"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-json",
+        "sizeBytes": 13114,
+        "key": "@byte:2236107",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 602,
+        "key": "@byte:299519",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "textures": [
+        {
+          "page": "click_a.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/images/click_a.876b6ab7..png",
+          "sizeBytes": 74055
+        }
+      ]
+    },
+    {
+      "id": "click_b",
+      "name": "click_b",
+      "version": "4.2.43",
+      "animations": [
+        "0",
+        "click",
+        "in",
+        "in0",
+        "loop"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-json",
+        "sizeBytes": 3382,
+        "key": "@byte:2249278",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 147,
+        "key": "@byte:300191",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "textures": [
+        {
+          "page": "click_b.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/images/click_b.42e00c07..png",
+          "sizeBytes": 40286
+        }
+      ]
+    },
+    {
+      "id": "click_c",
+      "name": "click_c",
+      "version": "4.2.43",
+      "animations": [
+        "0",
+        "0-100",
+        "click",
+        "in",
+        "in0",
+        "loop",
+        "out"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-json",
+        "sizeBytes": 9370,
+        "key": "@byte:2252717",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 391,
+        "key": "@byte:300379",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "textures": [
+        {
+          "page": "click_c.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/images/click_c.7149387e..png",
+          "sizeBytes": 64665
+        }
+      ]
+    },
+    {
+      "id": "event_bg_eff",
+      "name": "event_bg_eff",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-json",
+        "sizeBytes": 26299,
+        "key": "@byte:2262144",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 112,
+        "key": "@byte:300826",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "textures": [
+        {
+          "page": "event_bg_eff.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+          "format": "embedded-image",
+          "sizeBytes": 8191,
+          "key": "@byte:468252",
+          "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+        }
+      ]
+    },
+    {
+      "id": "gal_bangbu_c",
+      "name": "gal_bangbu_c",
+      "version": "4.2.43",
+      "animations": [
+        "0",
+        "animation",
+        "in",
+        "in0",
+        "out",
+        "动作_待机"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-json",
+        "sizeBytes": 4477,
+        "key": "@byte:2288500",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 79,
+        "key": "@byte:300977",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "textures": [
+        {
+          "page": "gal_bangbu_c.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/images/gal_bangbu_c.7056d943..png",
+          "sizeBytes": 168372
+        }
+      ]
+    },
+    {
+      "id": "gal_bangbu_e",
+      "name": "gal_bangbu_e",
+      "version": "4.2.43",
+      "animations": [
+        "0",
+        "animation",
+        "in",
+        "in0",
+        "out",
+        "动作_待机"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-json",
+        "sizeBytes": 4829,
+        "key": "@byte:2293036",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 79,
+        "key": "@byte:301093",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "textures": [
+        {
+          "page": "gal_bangbu_e.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/images/gal_bangbu_e.cedcab7d..png",
+          "sizeBytes": 114232
+        }
+      ]
+    },
+    {
+      "id": "gal_bb_jiuchang",
+      "name": "gal_bb_jiuchang",
+      "version": "4.2.43",
+      "animations": [
+        "动作_撞墙",
+        "动作_跑",
+        "表情_不自信",
+        "表情_常态",
+        "表情_开心",
+        "表情_思考",
+        "表情_迷惑"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-json",
+        "sizeBytes": 2055,
+        "key": "@byte:2297924",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 350,
+        "key": "@byte:301209",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "textures": [
+        {
+          "page": "gal_bb_jiuchang.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/images/gal_bb_jiuchang.a91b43c5..png",
+          "sizeBytes": 511417
+        }
+      ]
+    },
+    {
+      "id": "gal_bb_minbao",
+      "name": "gal_bb_minbao",
+      "version": "4.2.43",
+      "animations": [
+        "boom",
+        "表情_常态",
+        "表情_爆炸",
+        "表情_自信",
+        "表情_邪恶",
+        "表情_难吃"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-json",
+        "sizeBytes": 10851,
+        "key": "@byte:2300036",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 267,
+        "key": "@byte:301610",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "textures": [
+        {
+          "page": "gal_bb_minbao.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/images/gal_bb_minbao.6b5134c7..png",
+          "sizeBytes": 938082
+        }
+      ]
+    },
+    {
+      "id": "gal_bb_yanghu",
+      "name": "gal_bb_yanghu",
+      "version": "4.2.43",
+      "animations": [
+        "0",
+        "动作_冲",
+        "打"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-json",
+        "sizeBytes": 13355,
+        "key": "@byte:2310952",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 467,
+        "key": "@byte:301924",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "textures": [
+        {
+          "page": "gal_bb_yanghu.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/images/gal_bb_yanghu.604c3f38..png",
+          "sizeBytes": 709773
+        }
+      ]
+    },
+    {
+      "id": "gal_xbb",
+      "name": "gal_xbb",
+      "version": "4.2.43",
+      "animations": [
+        "boom",
+        "表情_失落",
+        "表情_常态",
+        "表情_开心",
+        "表情_惊吓",
+        "被打"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-json",
+        "sizeBytes": 8897,
+        "key": "@byte:2324373",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 242,
+        "key": "@byte:302448",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "textures": [
+        {
+          "page": "gal_xbb.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/images/gal_xbb.c7a53aca..png",
+          "sizeBytes": 388290
+        }
+      ]
+    },
+    {
+      "id": "loading_bar",
+      "name": "loading_bar",
+      "version": "4.2.43",
+      "animations": [
+        "0",
+        "a",
+        "animation",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-json",
+        "sizeBytes": 5566,
+        "key": "@byte:2333329",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 320,
+        "key": "@byte:302737",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "textures": [
+        {
+          "page": "loading_bar.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/images/loading_bar.5c1d78f5..png",
+          "sizeBytes": 50772
+        }
+      ]
+    },
+    {
+      "id": "main_bangbu_a",
+      "name": "main_bangbu_a",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-json",
+        "sizeBytes": 35468,
+        "key": "@byte:2338952",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 873,
+        "key": "@byte:303110",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "textures": [
+        {
+          "page": "main_bangbu_a.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/images/main_bangbu_a.9dc340d9..png",
+          "sizeBytes": 1458030
+        }
+      ]
+    },
+    {
+      "id": "main_bangbu_b",
+      "name": "main_bangbu_b",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-json",
+        "sizeBytes": 24524,
+        "key": "@byte:2374511",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 352,
+        "key": "@byte:304068",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "textures": [
+        {
+          "page": "main_bangbu_b.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/images/main_bangbu_b.9fe80b01..png",
+          "sizeBytes": 1048847
+        }
+      ]
+    },
+    {
+      "id": "main_bangbu_c",
+      "name": "main_bangbu_c",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-json",
+        "sizeBytes": 54731,
+        "key": "@byte:2399106",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 449,
+        "key": "@byte:304475",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "textures": [
+        {
+          "page": "main_bangbu_c.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/images/main_bangbu_c.6a336f5c..png",
+          "sizeBytes": 327649
+        }
+      ]
+    },
+    {
+      "id": "map_bangbu_d",
+      "name": "map_bangbu_d",
+      "version": "4.2.43",
+      "animations": [
+        "0",
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-json",
+        "sizeBytes": 26932,
+        "key": "@byte:2453960",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 422,
+        "key": "@byte:304986",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "textures": [
+        {
+          "page": "map_bangbu_d.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/images/map_bangbu_d.f497cbdd..png",
+          "sizeBytes": 140185
+        }
+      ]
+    },
+    {
+      "id": "map_bangdu_a",
+      "name": "map_bangdu_a",
+      "version": "4.2.43",
+      "animations": [
+        "0",
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": true,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-json",
+        "sizeBytes": 26073,
+        "key": "@byte:2480979",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 527,
+        "key": "@byte:305469",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "textures": [
+        {
+          "page": "map_bangdu_a.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/images/map_bangdu_a.952dc3a4..png",
+          "sizeBytes": 110269
+        }
+      ]
+    },
+    {
+      "id": "map_bangdu_b",
+      "name": "map_bangdu_b",
+      "version": "4.2.43",
+      "animations": [
+        "0",
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-json",
+        "sizeBytes": 33360,
+        "key": "@byte:2507131",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 590,
+        "key": "@byte:306065",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "textures": [
+        {
+          "page": "map_bangdu_b.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/images/map_bangdu_b.b4ea2dce..png",
+          "sizeBytes": 112880
+        }
+      ]
+    },
+    {
+      "id": "map_bangdu_light",
+      "name": "map_bangdu_light",
+      "version": "4.2.43",
+      "animations": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-json",
+        "sizeBytes": 44040,
+        "key": "@byte:2540584",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 599,
+        "key": "@byte:306726",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "textures": [
+        {
+          "page": "map_bangdu_light.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/images/map_bangdu_light.33e6183f..png",
+          "sizeBytes": 284195
+        }
+      ]
+    },
+    {
+      "id": "map_top",
+      "name": "map_top",
+      "version": "4.2.43",
+      "animations": [
+        "0",
+        "a",
+        "b",
+        "hover",
+        "in0",
+        "s",
+        "unlock",
+        "un_s"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-json",
+        "sizeBytes": 4002,
+        "key": "@byte:2584681",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 630,
+        "key": "@byte:307395",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "textures": [
+        {
+          "page": "map_top.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/images/map_top.27b551a5..png",
+          "sizeBytes": 73106
+        }
+      ]
+    },
+    {
+      "id": "page_mask",
+      "name": "page_mask",
+      "version": "4.2.43",
+      "animations": [
+        "0",
+        "c",
+        "event",
+        "menu_a",
+        "menu_b"
+      ],
+      "skins": [
+        "a",
+        "mask"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-json",
+        "sizeBytes": 544762,
+        "key": "@byte:2588740",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 417,
+        "key": "@byte:308098",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "textures": [
+        {
+          "page": "page_mask.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/images/page_mask.f37b9d35..png",
+          "sizeBytes": 77426
+        }
+      ]
+    },
+    {
+      "id": "sm_bg_spine",
+      "name": "sm_bg_spine",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-json",
+        "sizeBytes": 5369,
+        "key": "@byte:3133559",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 548,
+        "key": "@byte:308575",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "textures": [
+        {
+          "page": "sm_bg_spine.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/images/sm_bg_spine.234a2c94..png",
+          "sizeBytes": 123381
+        }
+      ]
+    },
+    {
+      "id": "sm_map_dingzhi",
+      "name": "sm_map_dingzhi",
+      "version": "4.2.43",
+      "animations": [
+        "0",
+        "a",
+        "haver"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-json",
+        "sizeBytes": 863,
+        "key": "@byte:3138984",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index_a6f28eaf78b62746e553.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 220,
+        "key": "@byte:309193",
+        "sourceSha256": "3d2bb450079b2dd6685b75c417a102e87c6dcdd41d92516ff6193f50a798c21f"
+      },
+      "textures": [
+        {
+          "page": "sm_map_dingzhi.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/images/sm_map_dingzhi.3564fbef..png",
+          "sizeBytes": 19086
+        }
+      ]
+    }
+  ]
+}

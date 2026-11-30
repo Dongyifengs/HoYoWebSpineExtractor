@@ -7,25 +7,37 @@ from urllib.parse import unquote, urljoin, urlsplit, urlunsplit
 IMAGE_EXTS = {".png", ".jpg", ".jpeg", ".webp", ".avif"}
 TEXT_EXTS = {".js", ".mjs", ".json", ".atlas", ".txt", ".css"}
 ASSET_EXTS = IMAGE_EXTS | TEXT_EXTS | {".skel", ".bin", ".bytes"}
+PARTNERS = ('meituan.com', 'dianping.com', 'alipay.com', 'taobao.com', 'tmall.com', 'tb.cn', 'bilibili.com', 'b23.tv')
+
+
+def partner_host(host):
+    return bool(host and any(host == d or host.endswith('.' + d) for d in PARTNERS))
 
 
 def http_url(value: str, base: str = "") -> str | None:
     value = html.unescape(value.strip()).replace("\\/", "/")
     if not value or any(c in value for c in "\r\n\x00"):
         return None
-    result = urlsplit(urljoin(base, value))
+    try:
+        result = urlsplit(urljoin(base, value))
+        port = result.port
+    except ValueError:
+        return None
     if result.scheme not in {"http", "https"} or not result.hostname or result.username or result.password:
         return None
-    allowed = ('mihoyo.com', 'hoyoverse.com', 'hoyolab.com', 'miyoushe.com')
-    if result.hostname not in {'news-api.amarea.cn', 'mhyurl.cn', 'hoyo.link'} and not any(result.hostname == d or result.hostname.endswith('.' + d) for d in allowed):
+    allowed = ('mihoyo.com', 'hoyoverse.com', 'hoyolab.com', 'miyoushe.com', 'benghuai.com', 'bh3.com')
+    if result.hostname not in {'news-api.amarea.cn', 'mhyurl.cn', 'hoyo.link'} and not partner_host(result.hostname) and not any(result.hostname == d or result.hostname.endswith('.' + d) for d in allowed):
         return None
-    if result.port not in (None, 80, 443):
+    if port not in (None, 80, 443):
         return None
     return urlunsplit(('https', result.hostname, result.path or "/", result.query, ""))
 
 
 def suffix(url: str) -> str:
-    return Path(urlsplit(url).path).suffix.lower()
+    try:
+        return Path(urlsplit(url).path).suffix.lower()
+    except ValueError:
+        return ''
 
 
 def basename(url: str) -> str:

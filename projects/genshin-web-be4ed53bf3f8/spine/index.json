@@ -1,0 +1,589 @@
+{
+  "schemaVersion": 1,
+  "projectId": "genshin-web-be4ed53bf3f8",
+  "items": [
+    {
+      "id": "loading_spine",
+      "name": "loading_spine",
+      "version": "3.8.99",
+      "animations": [
+        "loop",
+        "out"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/vendors.e263151034.js",
+        "format": "embedded-json",
+        "sizeBytes": 77462,
+        "key": "@byte:1852432",
+        "sourceSha256": "17c5e069a7f66c4ffbbd23864a0b48da256bede3df9f2b996c192517668fa079"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/vendors.e263151034.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1538,
+        "key": "@byte:1850746",
+        "sourceSha256": "17c5e069a7f66c4ffbbd23864a0b48da256bede3df9f2b996c192517668fa079"
+      },
+      "textures": [
+        {
+          "page": "loading.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/images/loading.1b8938b2.png",
+          "sizeBytes": 131078
+        }
+      ]
+    },
+    {
+      "id": "intro_yun_spine",
+      "name": "intro_yun_spine",
+      "version": "3.8.99",
+      "animations": [
+        "out"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/vendors.e263151034.js",
+        "format": "embedded-json",
+        "sizeBytes": 8200,
+        "key": "@byte:2004932",
+        "sourceSha256": "17c5e069a7f66c4ffbbd23864a0b48da256bede3df9f2b996c192517668fa079"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/vendors.e263151034.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 177,
+        "key": "@byte:2004705",
+        "sourceSha256": "17c5e069a7f66c4ffbbd23864a0b48da256bede3df9f2b996c192517668fa079"
+      },
+      "textures": [
+        {
+          "page": "intro_yun.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/images/intro_yun.67421321.png",
+          "sizeBytes": 157543
+        }
+      ]
+    },
+    {
+      "id": "qq_stand_rl_spine",
+      "name": "qq_stand_rl_spine",
+      "version": "3.8.99",
+      "animations": [
+        "AA初始绑定_右",
+        "AA初始绑定_左",
+        "loading",
+        "吼_右",
+        "吼_左",
+        "堆木头_右",
+        "堆木头_左",
+        "待机_右",
+        "待机_左",
+        "砍木桩_右",
+        "砍木桩_左",
+        "跳舞_右",
+        "跳舞_左"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/vendors.e263151034.js",
+        "format": "embedded-json",
+        "sizeBytes": 384118,
+        "key": "@byte:2015565",
+        "sourceSha256": "17c5e069a7f66c4ffbbd23864a0b48da256bede3df9f2b996c192517668fa079"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/vendors.e263151034.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2207,
+        "key": "@byte:2013161",
+        "sourceSha256": "17c5e069a7f66c4ffbbd23864a0b48da256bede3df9f2b996c192517668fa079"
+      },
+      "textures": [
+        {
+          "page": "stand_rl.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/images/stand_rl.589d769d.png",
+          "sizeBytes": 185059
+        }
+      ]
+    },
+    {
+      "id": "qq_sit_rl_spine",
+      "name": "qq_sit_rl_spine",
+      "version": "3.8.99",
+      "animations": [
+        "AA初始_右",
+        "AA初始_左",
+        "刨木头_右",
+        "刨木头_左",
+        "待机_右",
+        "待机_左",
+        "待机挠胳膊_右",
+        "待机挠胳膊_左",
+        "惊醒挠挠头_右",
+        "惊醒挠挠头_左",
+        "扔石头_右",
+        "扔石头_左",
+        "挠挠头_右",
+        "挠挠头_左",
+        "擦锤子_右",
+        "擦锤子_左",
+        "睡觉_右",
+        "睡觉_左",
+        "被石头击中_右",
+        "被石头击中_左",
+        "钉钉子_右",
+        "钉钉子_左"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/vendors.e263151034.js",
+        "format": "embedded-json",
+        "sizeBytes": 386860,
+        "key": "@byte:2403822",
+        "sourceSha256": "17c5e069a7f66c4ffbbd23864a0b48da256bede3df9f2b996c192517668fa079"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/vendors.e263151034.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3766,
+        "key": "@byte:2399754",
+        "sourceSha256": "17c5e069a7f66c4ffbbd23864a0b48da256bede3df9f2b996c192517668fa079"
+      },
+      "textures": [
+        {
+          "page": "sit_rl.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/images/sit_rl.c80ae0a3.png",
+          "sizeBytes": 218129
+        }
+      ]
+    },
+    {
+      "id": "qq_sit_c_spine",
+      "name": "qq_sit_c_spine",
+      "version": "3.8.99",
+      "animations": [
+        "凿木板",
+        "刨木头",
+        "待机",
+        "惊醒挠头",
+        "扯烤肉",
+        "挠头待机",
+        "挠胳膊",
+        "火史莱姆",
+        "睡觉"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/vendors.e263151034.js",
+        "format": "embedded-json",
+        "sizeBytes": 327630,
+        "key": "@byte:2794135",
+        "sourceSha256": "17c5e069a7f66c4ffbbd23864a0b48da256bede3df9f2b996c192517668fa079"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/vendors.e263151034.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3137,
+        "key": "@byte:2790731",
+        "sourceSha256": "17c5e069a7f66c4ffbbd23864a0b48da256bede3df9f2b996c192517668fa079"
+      },
+      "textures": [
+        {
+          "page": "sit_c.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/images/sit_c.7407e1f0.png",
+          "sizeBytes": 167019
+        }
+      ]
+    },
+    {
+      "id": "qq_stand_c_spine",
+      "name": "qq_stand_c_spine",
+      "version": "3.8.99",
+      "animations": [
+        "劈木块",
+        "待机",
+        "砍木桩",
+        "跳舞"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/vendors.e263151034.js",
+        "format": "embedded-json",
+        "sizeBytes": 305522,
+        "key": "@byte:3124283",
+        "sourceSha256": "17c5e069a7f66c4ffbbd23864a0b48da256bede3df9f2b996c192517668fa079"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/vendors.e263151034.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2259,
+        "key": "@byte:3121820",
+        "sourceSha256": "17c5e069a7f66c4ffbbd23864a0b48da256bede3df9f2b996c192517668fa079"
+      },
+      "textures": [
+        {
+          "page": "stand_c.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/images/stand_c.78d2f49a.png",
+          "sizeBytes": 143863
+        }
+      ]
+    },
+    {
+      "id": "mutou_spine",
+      "name": "mutou_spine",
+      "version": "3.8.99",
+      "animations": [
+        "堆木头"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/vendors.e263151034.js",
+        "format": "embedded-json",
+        "sizeBytes": 28521,
+        "key": "@byte:3430517",
+        "sourceSha256": "17c5e069a7f66c4ffbbd23864a0b48da256bede3df9f2b996c192517668fa079"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/vendors.e263151034.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 559,
+        "key": "@byte:3429880",
+        "sourceSha256": "17c5e069a7f66c4ffbbd23864a0b48da256bede3df9f2b996c192517668fa079"
+      },
+      "textures": [
+        {
+          "page": "mutoudui.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/images/mutoudui.f6494ce7.png",
+          "sizeBytes": 21846
+        }
+      ]
+    },
+    {
+      "id": "decor_spine_xiaodeng",
+      "name": "decor_spine_xiaodeng",
+      "version": "3.8.99",
+      "animations": [
+        "off",
+        "on",
+        "to_off",
+        "to_on"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/vendors.e263151034.js",
+        "format": "embedded-json",
+        "sizeBytes": 29534,
+        "key": "@byte:3459709",
+        "sourceSha256": "17c5e069a7f66c4ffbbd23864a0b48da256bede3df9f2b996c192517668fa079"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/vendors.e263151034.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 564,
+        "key": "@byte:3459067",
+        "sourceSha256": "17c5e069a7f66c4ffbbd23864a0b48da256bede3df9f2b996c192517668fa079"
+      },
+      "textures": [
+        {
+          "page": "xiaodc.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/images/xiaodc.7f3a931c.png",
+          "sizeBytes": 53950
+        }
+      ]
+    },
+    {
+      "id": "decor_spine_guahua",
+      "name": "decor_spine_guahua",
+      "version": "3.8.99",
+      "animations": [
+        "off",
+        "on",
+        "to_off",
+        "to_on"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/vendors.e263151034.js",
+        "format": "embedded-json",
+        "sizeBytes": 7262,
+        "key": "@byte:3493310",
+        "sourceSha256": "17c5e069a7f66c4ffbbd23864a0b48da256bede3df9f2b996c192517668fa079"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/vendors.e263151034.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3769,
+        "key": "@byte:3489274",
+        "sourceSha256": "17c5e069a7f66c4ffbbd23864a0b48da256bede3df9f2b996c192517668fa079"
+      },
+      "textures": [
+        {
+          "page": "guah.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/images/guah.ae3d61d2.png",
+          "sizeBytes": 861825
+        }
+      ]
+    },
+    {
+      "id": "decor_spine_guadeng",
+      "name": "decor_spine_guadeng",
+      "version": "3.8.99",
+      "animations": [
+        "off",
+        "on",
+        "to_off",
+        "to_on"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/vendors.e263151034.js",
+        "format": "embedded-json",
+        "sizeBytes": 10582,
+        "key": "@byte:3502063",
+        "sourceSha256": "17c5e069a7f66c4ffbbd23864a0b48da256bede3df9f2b996c192517668fa079"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/vendors.e263151034.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1328,
+        "key": "@byte:3500601",
+        "sourceSha256": "17c5e069a7f66c4ffbbd23864a0b48da256bede3df9f2b996c192517668fa079"
+      },
+      "textures": [
+        {
+          "page": "guad.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/images/guad.a5eef249.png",
+          "sizeBytes": 236033
+        }
+      ]
+    },
+    {
+      "id": "decor_spine_zhiwu",
+      "name": "decor_spine_zhiwu",
+      "version": "3.8.99",
+      "animations": [
+        "on",
+        "off"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/vendors.e263151034.js",
+        "format": "embedded-json",
+        "sizeBytes": 35582,
+        "key": "@byte:3514764",
+        "sourceSha256": "17c5e069a7f66c4ffbbd23864a0b48da256bede3df9f2b996c192517668fa079"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/vendors.e263151034.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1914,
+        "key": "@byte:3512674",
+        "sourceSha256": "17c5e069a7f66c4ffbbd23864a0b48da256bede3df9f2b996c192517668fa079"
+      },
+      "textures": [
+        {
+          "page": "zhiw.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/images/zhiw.33cdabd9.png",
+          "sizeBytes": 91979
+        }
+      ]
+    },
+    {
+      "id": "decor_spine_bilu",
+      "name": "decor_spine_bilu",
+      "version": "3.8.99",
+      "animations": [
+        "烤肉"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/vendors.e263151034.js",
+        "format": "embedded-json",
+        "sizeBytes": 107334,
+        "key": "@byte:3560072",
+        "sourceSha256": "17c5e069a7f66c4ffbbd23864a0b48da256bede3df9f2b996c192517668fa079"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/vendors.e263151034.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 9099,
+        "key": "@byte:3550391",
+        "sourceSha256": "17c5e069a7f66c4ffbbd23864a0b48da256bede3df9f2b996c192517668fa079"
+      },
+      "textures": [
+        {
+          "page": "kaor.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/images/kaor.db16f1b4.png",
+          "sizeBytes": 1678772
+        }
+      ]
+    },
+    {
+      "id": "decor_spine_chuwu",
+      "name": "decor_spine_chuwu",
+      "version": "3.8.99",
+      "animations": [
+        "全关闭待机",
+        "抽屉1关闭",
+        "抽屉1打开",
+        "抽屉1打开待机",
+        "抽屉2关闭",
+        "抽屉2打开",
+        "抽屉2打开待机",
+        "抽屉3关闭",
+        "抽屉3打开",
+        "抽屉3打开待机",
+        "抽屉4关闭",
+        "抽屉4打开",
+        "抽屉4打开待机",
+        "抽屉5关闭",
+        "抽屉5打开",
+        "抽屉5打开待机",
+        "抽屉6关闭",
+        "抽屉6打开",
+        "抽屉6打开待机"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/vendors.e263151034.js",
+        "format": "embedded-json",
+        "sizeBytes": 55414,
+        "key": "@byte:3671203",
+        "sourceSha256": "17c5e069a7f66c4ffbbd23864a0b48da256bede3df9f2b996c192517668fa079"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/vendors.e263151034.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3473,
+        "key": "@byte:3667435",
+        "sourceSha256": "17c5e069a7f66c4ffbbd23864a0b48da256bede3df9f2b996c192517668fa079"
+      },
+      "textures": [
+        {
+          "page": "guiz.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/images/guiz.c92b157c.png",
+          "sizeBytes": 465877
+        }
+      ]
+    },
+    {
+      "id": "decor_spine_yupeng",
+      "name": "decor_spine_yupeng",
+      "version": "3.8.99",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/vendors.e263151034.js",
+        "format": "embedded-json",
+        "sizeBytes": 13461,
+        "key": "@byte:3728160",
+        "sourceSha256": "17c5e069a7f66c4ffbbd23864a0b48da256bede3df9f2b996c192517668fa079"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/vendors.e263151034.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1376,
+        "key": "@byte:3726650",
+        "sourceSha256": "17c5e069a7f66c4ffbbd23864a0b48da256bede3df9f2b996c192517668fa079"
+      },
+      "textures": [
+        {
+          "page": "yup.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/images/yup.17b8bb4e.png",
+          "sizeBytes": 543826
+        }
+      ]
+    },
+    {
+      "id": "hua_spine",
+      "name": "hua_spine",
+      "version": "3.8.99",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/vendors.e263151034.js",
+        "format": "embedded-json",
+        "sizeBytes": 84841,
+        "key": "@byte:3745434",
+        "sourceSha256": "17c5e069a7f66c4ffbbd23864a0b48da256bede3df9f2b996c192517668fa079"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/vendors.e263151034.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3482,
+        "key": "@byte:3741650",
+        "sourceSha256": "17c5e069a7f66c4ffbbd23864a0b48da256bede3df9f2b996c192517668fa079"
+      },
+      "textures": [
+        {
+          "page": "huac.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/images/huac.b7eeafed.png",
+          "sizeBytes": 220704
+        }
+      ]
+    }
+  ]
+}

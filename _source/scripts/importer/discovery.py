@@ -8,7 +8,7 @@ from bs4 import BeautifulSoup
 from .atlas import parse_atlas
 from .javascript import scan_javascript
 from .models import Asset, Resource
-from .urls import ASSET_EXTS, IMAGE_EXTS, basename, digest, http_url, suffix
+from .urls import ASSET_EXTS, IMAGE_EXTS, basename, digest, http_url, normalized_name, suffix
 
 
 def is_skeleton(value) -> bool:
@@ -61,6 +61,8 @@ class Scanner:
         self.public_paths: set[str] = set()
         self.warnings: list[str] = []
         self.pairs: dict[str, set[str]] = {}
+        self.page_textures: dict[tuple[str, str], set[str]] = {}
+        self.spine_names: dict[str, str] = {}
 
     def add(self, kind: str, data: bytes, source: str, name: str = "", value=None):
         # Bundled literals and standalone JSON often differ only in whitespace/key order.
@@ -160,9 +162,27 @@ class Scanner:
                 self.refs.add(url)
         for image in soup.find_all("img", src=True):
             self.reference(image["src"], base)
+        for link in soup.select('a[download][href], [data-src]'):
+            address = link.get('data-src') or link.get('href')
+            if address:
+                self.reference(address, base)
 
     def scan_js(self, text: str, source: str):
         parsed = scan_javascript(text)
+        for manifest in parsed.manifests:
+            skeleton = http_url(manifest['json'], source)
+            atlas = http_url(manifest['atlas'], source)
+            if not skeleton or not atlas:
+                continue
+            self.refs.update((skeleton, atlas))
+            self.pairs.setdefault(skeleton, set()).add(atlas)
+            if isinstance(manifest.get('name'), str):
+                self.spine_names[skeleton] = manifest['name']
+            for texture in manifest['img']:
+                if isinstance(texture, dict) and isinstance(texture.get('id'), str) and isinstance(texture.get('src'), str):
+                    image = http_url(texture['src'], source)
+                    if image:
+                        self.page_textures.setdefault((atlas, normalized_name(texture['id'])), set()).add(image)
         for skeleton, atlas in parsed.pairs:
             self.pairs.setdefault(f'{source}#js-{skeleton}', set()).add(f'{source}#js-{atlas}')
         for path in parsed.public_paths:

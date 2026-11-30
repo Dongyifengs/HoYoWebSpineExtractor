@@ -6,9 +6,11 @@ import {createLoadQueue} from './load-queue.js';
 export const runtimeVersion = group => (group.version || '').match(/^\d+\.\d+/)?.[0];
 export const preferredAnimation = names => names?.find(name => /loop/i.test(name)) || names?.[0] || '';
 export async function loadRuntime(version) {
-  if (runtimeVersion({version}) === '4.2') return import('@esotericsoftware/spine-webgl');
+  const minor = runtimeVersion({version});
+  if (minor === '4.2') return import('@esotericsoftware/spine-webgl');
+  if (minor === '4.3') return import('spine-webgl-4-3');
   const versions = { '3.8': '3.8', '4.0': '4.0.31', '4.1': '4.1.56' };
-  const exact = versions[String(version).match(/^\d+\.\d+/)?.[0]];
+  const exact = versions[minor];
   if (!exact) throw new Error(`暂不支持 Spine ${version} 的预览，可复制官方资源链接`);
   const root = new URL(document.documentElement.dataset.root, location.href);
   return (await import(/* @vite-ignore */ new URL(`runtimes/spine-${exact}.js`, root).href)).default;
@@ -46,7 +48,8 @@ class Surface {
       const url = config.textures.get(page.name);
       if (!url) throw new Error(`图集缺少在线贴图映射：${page.name}`);
       const image = await loadImage(url, this.abort.signal);
-      if (!this.disposed) page.setTexture(new w.GLTexture(context, image));
+      if (!this.disposed) page.setTexture(this.pool.version === '4.3'
+        ? new w.GLTexture(context, image, page.pma) : new w.GLTexture(context, image));
     }));
     if (this.disposed) return;
     const failed = results.find(result => result.status === 'rejected');
@@ -68,7 +71,9 @@ class Surface {
     this.state.skin ||= this.group.initial_skin || this.group.skins.find(s => s !== 'default') || this.group.skins[0] || '';
     // The reference captures the setup pose before applying any animation.
     this.updateWorld();
-    if (!binary && Object.hasOwn(source, 'extra')) {
+    if (!binary && Object.hasOwn(source, 'extra') && this.pool.version === '4.3') {
+      this.callbacks.warning?.('此 Spine 4.3 素材可播放标准动作，暂未适配 extra 飘动。');
+    } else if (!binary && Object.hasOwn(source, 'extra')) {
       this.group.has_extra = true;
       this.extra = new ExtraMotion(source, this.skeleton, this.animationState, this.group.name, () => { this.dirty = true; });
       this.extra.provider.setAnimation = (_mesh, name, loop = true) => {
@@ -100,15 +105,22 @@ class Surface {
     this.extra?.restore();
     const {state, skeleton, animationState} = this;
     if (state.skin && skeleton.skin?.name !== state.skin) {
-      skeleton.setSkinByName(state.skin); skeleton.setSlotsToSetupPose();
+      if (this.pool.version === '4.3') {
+        skeleton.setSkin(state.skin);
+        skeleton.setupPoseSlots();
+      } else {
+        skeleton.setSkinByName(state.skin);
+        skeleton.setSlotsToSetupPose();
+      }
     }
-    const entry = animationState.getCurrent(0);
+    const entry = animationState.tracks[0];
     if (state.animation && (restart || entry?.animation.name !== state.animation)) {
-      skeleton.setToSetupPose();
+      if (this.pool.version === '4.3') skeleton.setupPose();
+      else skeleton.setToSetupPose();
       animationState.setAnimation(0, state.animation, state.loop);
       this.elapsed = 0; this.extra?.reset();
     }
-    const current = animationState.getCurrent(0);
+    const current = animationState.tracks[0];
     if (current) current.loop = state.loop;
     animationState.apply(skeleton);
     this.dirty = true;
@@ -157,8 +169,9 @@ class Surface {
 
 /** One WebGL context per runtime; every loaded skeleton is rendered, including offscreen cards. */
 class Pool {
-  constructor(runtime, detail) {
+  constructor(runtime, detail, version) {
     this.runtime = runtime; this.webgl = runtime.webgl || runtime; this.detail = detail;
+    this.version = version;
     this.canvas = document.createElement('canvas'); this.canvas.className = 'render-buffer';
     this.context = new this.webgl.ManagedWebGLRenderingContext(this.canvas, {alpha: true, premultipliedAlpha: false, preserveDrawingBuffer: true, antialias: true});
     this.gl = this.context.gl;
@@ -192,7 +205,8 @@ class Pool {
           renderer.camera.position.y = bounds.y + bounds.height / 2 + view.y;
           renderer.camera.zoom = 1;
           renderer.begin();
-          renderer.drawSkeleton(surface.skeleton, surface.group.premultiplied_alpha === true);
+          if (this.version === '4.3') renderer.drawSkeleton(surface.skeleton);
+          else renderer.drawSkeleton(surface.skeleton, surface.group.premultiplied_alpha === true);
           const debug = renderer.skeletonDebugRenderer;
           for (const [key] of debugOptions) debug[key] = !!surface.debug[key];
           if (surface.extra?.provider._highlightedMesh) {
@@ -259,7 +273,7 @@ export class RenderHub {
       if (!this.pools.has(version)) {
         const pending = loadRuntime(group.version).then(runtime => {
           if (this.disposed) return null;
-          const pool = new Pool(runtime, this.detail); pending.pool = pool; return pool;
+          const pool = new Pool(runtime, this.detail, version); pending.pool = pool; return pool;
         });
         this.pools.set(version, pending);
       }

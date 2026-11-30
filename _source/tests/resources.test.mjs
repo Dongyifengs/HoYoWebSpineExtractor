@@ -25,6 +25,15 @@ test('rejects executable expressions, missing and ambiguous keys', () => {
   assert.throws(() => decodeBundle('const data={"x":{get y(){return 1}}}', ['x']), /动态属性/);
 });
 
+test('byte locators read individual atlas strings in argument lists', () => {
+  const prefix = 'register(';
+  const key = '@byte:' + Buffer.byteLength(prefix);
+  assert.equal(decodeBundle(prefix + '"hero.png", next())', [key]).get(key), 'hero.png');
+  for (const expression of ['("hero.png", next())', '"hero.png" + next(), other']) {
+    assert.throws(() => decodeBundle(prefix + expression + ')', [key]), /动态表达式/);
+  }
+});
+
 test('byte locators decode UTF-8 data without executing surrounding activity scripts', () => {
   const prefix = 'throw new Error("禁止执行"); const x=';
   const source = prefix + '{skeleton:{spine:"4.2.43"},bones:[{name:"root"}]}';

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-mys-79489219",
+  "title": "重返群星之旅",
+  "subtitle": "「重返群星之旅」回归网页活动上线，最高可得480星琼等好礼！",
+  "game": "崩坏：星穹铁道",
+  "kind": "网页活动",
+  "eventDate": "2026-11-11",
+  "indexedAt": "2026-11-30",
+  "sourceUrl": "https://act.mihoyo.com/sr/event/e20261111return-6b6fv1/index.html",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2026/11/10/288909600/c5f983fba2f527e2b9999122a7e8c64d_5820361864332327691.jpg",
+    "alt": "重返群星之旅",
+    "sourceUrl": "https://www.miyoushe.com/sr/article/79489219",
+    "kind": "official-news-cover",
+    "sizeBytes": 222517
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 1,
+  "textureCount": 2,
+  "tags": [
+    "崩坏：星穹铁道",
+    "网页活动"
+  ],
+  "sizeMeasuredOn": "2026-11-30",
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/sr/article/79489219",
+    "title": "「重返群星之旅」回归网页活动上线，最高可得480星琼等好礼！",
+    "publishedAt": "2026-11-11T12:30:12+08:00",
+    "source": "https://www.miyoushe.com/sr/article/79489219"
+  },
+  "activitySummary": "开拓者可邀请回归好友，一同参与 4.7 版本回归活动。",
+  "activityPeriod": "4.7 版本期间",
+  "eligibility": "回归奖励资格以游戏内「循星归程」条件为准",
+  "importAudit": {
+    "files": 14,
+    "skeletons": 1,
+    "atlases": 1
+  }
+}

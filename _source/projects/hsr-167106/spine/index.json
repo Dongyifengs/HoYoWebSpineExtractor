@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "projectId": "hsr-167106",
+  "items": [
+    {
+      "id": "2afe207e11ed033e2eb3",
+      "name": "xingshenaha",
+      "version": "4.2-from-4.3.26",
+      "animations": [
+        "idle"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/e20261024version_2142940ddd/2afe207e11ed033e2eb3.json",
+        "format": "json",
+        "sizeBytes": 1552948
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/e20261024version_2142940ddd/527.3f29738a.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 11946,
+        "key": "@byte:2008842",
+        "sourceSha256": "9b18551f37332d01a0727593dd2d5df9315c020d6b120f120c8e0b52d7730d0c"
+      },
+      "textures": [
+        {
+          "page": "xingshenaha.png",
+          "url": "https://act.mihoyo.com/puzzle/hkrpg/e20261024version_2142940ddd/assets/images/xingshenaha.360a7582.506f931b.png",
+          "sizeBytes": 2999625
+        },
+        {
+          "page": "xingshenaha_2.png",
+          "url": "https://act.mihoyo.com/puzzle/hkrpg/e20261024version_2142940ddd/assets/images/xingshenaha_2.ee7e532d.85518ffc.png",
+          "sizeBytes": 2559850
+        },
+        {
+          "page": "xingshenaha_3.png",
+          "url": "https://act.mihoyo.com/puzzle/hkrpg/e20261024version_2142940ddd/assets/images/xingshenaha_3.aa7566f8.84230942.png",
+          "sizeBytes": 2390732
+        }
+      ]
+    },
+    {
+      "id": "719ee1abb684592f8a65",
+      "name": "01_beijing",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/e20261024version_2142940ddd/719ee1abb684592f8a65.json",
+        "format": "json",
+        "sizeBytes": 183008
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/e20261024version_2142940ddd/527.3f29738a.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1890,
+        "key": "@byte:2021921",
+        "sourceSha256": "9b18551f37332d01a0727593dd2d5df9315c020d6b120f120c8e0b52d7730d0c"
+      },
+      "textures": [
+        {
+          "page": "01_beijing.png",
+          "url": "https://act.mihoyo.com/puzzle/hkrpg/e20261024version_2142940ddd/assets/images/01_beijing.09308985.21887e04.png",
+          "sizeBytes": 1861411
+        },
+        {
+          "page": "01_beijing_2.png",
+          "url": "https://act.mihoyo.com/puzzle/hkrpg/e20261024version_2142940ddd/assets/images/01_beijing_2.645ccba3.2faf391b.png",
+          "sizeBytes": 2313754
+        }
+      ]
+    },
+    {
+      "id": "7e211c876cb3810a2b08",
+      "name": "03_zhongjing",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/e20261024version_2142940ddd/7e211c876cb3810a2b08.json",
+        "format": "json",
+        "sizeBytes": 4143
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/e20261024version_2142940ddd/527.3f29738a.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 215,
+        "key": "@byte:2037447",
+        "sourceSha256": "9b18551f37332d01a0727593dd2d5df9315c020d6b120f120c8e0b52d7730d0c"
+      },
+      "textures": [
+        {
+          "page": "03_zhongjing.png",
+          "url": "https://act.mihoyo.com/puzzle/hkrpg/e20261024version_2142940ddd/assets/images/03_zhongjing.bb141153.a2bf5fec.png",
+          "sizeBytes": 503138
+        }
+      ]
+    },
+    {
+      "id": "d56e7a7faf3ddef63e05",
+      "name": "02_juese",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/e20261024version_2142940ddd/d56e7a7faf3ddef63e05.json",
+        "format": "json",
+        "sizeBytes": 696995
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/e20261024version_2142940ddd/527.3f29738a.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 12663,
+        "key": "@byte:2023953",
+        "sourceSha256": "9b18551f37332d01a0727593dd2d5df9315c020d6b120f120c8e0b52d7730d0c"
+      },
+      "textures": [
+        {
+          "page": "02_juese.png",
+          "url": "https://act.mihoyo.com/puzzle/hkrpg/e20261024version_2142940ddd/assets/images/02_juese.f1a98ae6.0805ce70.png",
+          "sizeBytes": 1654628
+        },
+        {
+          "page": "02_juese_2.png",
+          "url": "https://act.mihoyo.com/puzzle/hkrpg/e20261024version_2142940ddd/assets/images/02_juese_2.8bbde64c.c1aebef4.png",
+          "sizeBytes": 849375
+        }
+      ]
+    },
+    {
+      "id": "f16adb9ed9b32476eee7",
+      "name": "04_qianjing",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/e20261024version_2142940ddd/f16adb9ed9b32476eee7.json",
+        "format": "json",
+        "sizeBytes": 461272
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/e20261024version_2142940ddd/527.3f29738a.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2606,
+        "key": "@byte:2037708",
+        "sourceSha256": "9b18551f37332d01a0727593dd2d5df9315c020d6b120f120c8e0b52d7730d0c"
+      },
+      "textures": [
+        {
+          "page": "04_qianjing.png",
+          "url": "https://act.mihoyo.com/puzzle/hkrpg/e20261024version_2142940ddd/assets/images/04_qianjing.18201ff1.6576a379.png",
+          "sizeBytes": 1777806
+        }
+      ]
+    }
+  ]
+}

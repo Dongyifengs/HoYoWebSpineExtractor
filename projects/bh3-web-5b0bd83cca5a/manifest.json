@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "bh3-web-5b0bd83cca5a",
+  "title": "【公告】忆旅的流彩叙映丨完成数据回顾获取水晶等奖励",
+  "subtitle": "崩坏3 · 国服",
+  "game": "崩坏3",
+  "kind": "官方网页",
+  "eventDate": "2026-09-28",
+  "indexedAt": "2026-11-30",
+  "sizeMeasuredOn": "2026-11-30",
+  "sourceUrl": "https://act.mihoyo.com/bh3/event/e20260928anniversary-khr27n/index.html?game_biz=bh3_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2026/09/24/73565430/bffc8cfc6b43c1e778b51b281066b543_7645004091585171225.png",
+    "alt": "【公告】忆旅的流彩叙映丨完成数据回顾获取水晶等奖励",
+    "sourceUrl": "https://www.miyoushe.com/bh3/article/78465974",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 99,
+  "textureCount": 100,
+  "tags": [
+    "崩坏3",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/bh3/article/78465974",
+    "title": "【公告】忆旅的流彩叙映丨完成数据回顾获取水晶等奖励",
+    "publishedAt": "2026-09-28",
+    "source": "https://www.miyoushe.com/bh3/article/78465974"
+  },
+  "activityPeriod": "公告发布于 2026-09-28",
+  "activitySummary": "【公告】忆旅的流彩叙映丨完成数据回顾获取水晶等奖励",
+  "importAudit": {
+    "files": 116,
+    "skeletons": 99,
+    "atlases": 99
+  }
+}

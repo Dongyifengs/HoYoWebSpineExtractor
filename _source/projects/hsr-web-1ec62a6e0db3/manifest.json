@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-web-1ec62a6e0db3",
+  "title": "「星穹贺礼」：240万份纪念册免费领！",
+  "subtitle": "崩坏：星穹铁道 · 国服",
+  "game": "崩坏：星穹铁道",
+  "kind": "官方网页",
+  "eventDate": "2026-04-11",
+  "indexedAt": "2026-11-30",
+  "sizeMeasuredOn": "2026-11-30",
+  "sourceUrl": "https://act.mihoyo.com/puzzle/hkrpg/pz_2WvCbKsHL2/index.html?mhy_hide_status_bar=true&mhy_auth_required=true&utm_source=bbs&utm_medium=mys&utm_campaign=post",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2026/04/10/288909600/df97f1df7189f620c76a9dd75904a881_7033376027253814213.png",
+    "alt": "「星穹贺礼」：240万份纪念册免费领！",
+    "sourceUrl": "https://www.miyoushe.com/sr/article/74524421",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 2,
+  "textureCount": 2,
+  "tags": [
+    "崩坏：星穹铁道",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/sr/article/74524421",
+    "title": "「星穹贺礼」：240万份纪念册免费领！",
+    "publishedAt": "2026-04-11",
+    "source": "https://www.miyoushe.com/sr/article/74524421"
+  },
+  "activityPeriod": "公告发布于 2026-04-11",
+  "activitySummary": "「星穹贺礼」：240万份纪念册免费领！",
+  "importAudit": {
+    "files": 13,
+    "skeletons": 2,
+    "atlases": 2
+  }
+}

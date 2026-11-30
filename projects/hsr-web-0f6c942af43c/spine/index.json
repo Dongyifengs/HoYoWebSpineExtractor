@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "projectId": "hsr-web-0f6c942af43c",
+  "items": [
+    {
+      "id": "yaoguang_3",
+      "name": "yaoguang_3",
+      "version": "4.2.43",
+      "animations": [
+        "idle"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20260213return-91d06o/index_a04a5b268c9e9885cfad.js",
+        "format": "embedded-json",
+        "sizeBytes": 58517,
+        "key": "@byte:96482",
+        "sourceSha256": "bfafb85f6060a7bd96dbba7b30bd6c0fd37f9e4755cd192044255883c666c16b"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20260213return-91d06o/index_a04a5b268c9e9885cfad.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 938,
+        "key": "@byte:193571",
+        "sourceSha256": "bfafb85f6060a7bd96dbba7b30bd6c0fd37f9e4755cd192044255883c666c16b"
+      },
+      "textures": [
+        {
+          "page": "yaoguang_3.png",
+          "url": "https://act.mihoyo.com/sr/event/e20260213return-91d06o/images/yaoguang_3.c9f7b5ca..png",
+          "sizeBytes": 293936
+        }
+      ]
+    },
+    {
+      "id": "yaoguang_2",
+      "name": "yaoguang_2",
+      "version": "4.2.43",
+      "animations": [
+        "idle"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20260213return-91d06o/index_a04a5b268c9e9885cfad.js",
+        "format": "embedded-json",
+        "sizeBytes": 51485,
+        "key": "@byte:243951",
+        "sourceSha256": "bfafb85f6060a7bd96dbba7b30bd6c0fd37f9e4755cd192044255883c666c16b"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20260213return-91d06o/index_a04a5b268c9e9885cfad.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 819,
+        "key": "@byte:164267",
+        "sourceSha256": "bfafb85f6060a7bd96dbba7b30bd6c0fd37f9e4755cd192044255883c666c16b"
+      },
+      "textures": [
+        {
+          "page": "yaoguang_2.png",
+          "url": "https://act.mihoyo.com/sr/event/e20260213return-91d06o/images/yaoguang_2.6c88958a..png",
+          "sizeBytes": 269687
+        }
+      ]
+    }
+  ]
+}

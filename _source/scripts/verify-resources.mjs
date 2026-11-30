@@ -3,21 +3,23 @@ import { readSource } from '../src/resources.js';
 
 // Live data/parser check. GPU rendering and browser CORS are verified separately.
 const json = async path => JSON.parse(await readFile(path, 'utf8'));
-const catalog = await json('catalog.json');
+const indexFile = process.argv[2] === '--index' ? process.argv[3] : null;
+const catalog = indexFile ? { projects: [{ id: 'scan' }] } : await json('catalog.json');
 const selected = new Set(process.argv.slice(2));
 const runtimes = new Map();
 const failures = [];
 let count = 0;
-for (const project of catalog.projects.filter(p => !selected.size || selected.has(p.id))) {
-  const {items} = await json(`projects/${project.id}/spine/index.json`);
+for (const project of catalog.projects.filter(p => indexFile || !selected.size || selected.has(p.id))) {
+  const {items} = await json(indexFile || `projects/${project.id}/spine/index.json`);
   let passed = 0;
   for (const item of items) {
     try {
       const version = item.version.match(/^\d+\.\d+/)?.[0];
       if (!runtimes.has(version)) {
         const files = {'3.8': '3.8', '4.0': '4.0.31', '4.1': '4.1.56'};
-        runtimes.set(version, version === '4.2' ? await import('@esotericsoftware/spine-webgl')
-          : (await import(`../public/runtimes/spine-${files[version]}.js`)).default);
+        if (version === '4.3') runtimes.set(version, await import('spine-webgl-4-3'));
+        else if (version === '4.2') runtimes.set(version, await import('@esotericsoftware/spine-webgl'));
+        else runtimes.set(version, (await import(`../public/runtimes/spine-${files[version]}.js`)).default);
       }
       const r = runtimes.get(version);
       const [source, text] = await Promise.all([readSource(item.skeleton, items), readSource(item.atlas, items)]);
@@ -29,7 +31,9 @@ for (const project of catalog.projects.filter(p => !selected.size || selected.ha
       const skeleton = new r.Skeleton(data);
       const state = new r.AnimationState(new r.AnimationStateData(data));
       for (const skin of data.skins) {
-        skeleton.setSkin(skin); skeleton.setToSetupPose();
+        skeleton.setSkin(skin);
+        if (version === '4.3') skeleton.setupPose();
+        else skeleton.setToSetupPose();
         for (const animation of data.animations) {
           state.setAnimation(0, animation.name, true);
           state.update(Math.min(animation.duration / 2, 1)); state.apply(skeleton);

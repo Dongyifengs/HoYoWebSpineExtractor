@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-332ea3e72d87",
+  "title": "「将启的远行」——《原神》新角色：枫原万叶H5活动正式上线",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "官方网页",
+  "eventDate": "2021-06-24",
+  "indexedAt": "2026-11-30",
+  "sizeMeasuredOn": "2026-11-30",
+  "sourceUrl": "https://webstatic.mihoyo.com/ys/event/e20210624-boat/index.html?bbs_auth_required=true&bbs_presentation_style=fullscreen&bbs_landscape=true",
+  "cover": {
+    "url": "https://uploadstatic.mihoyo.com/contentweb/20210624/2021062411345558265.png",
+    "alt": "「将启的远行」——《原神》新角色：枫原万叶H5活动正式上线",
+    "sourceUrl": "https://ys.mihoyo.com/main/news/detail/116739",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 31,
+  "textureCount": 31,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://ys.mihoyo.com/main/news/detail/116739",
+    "title": "「将启的远行」——《原神》新角色：枫原万叶H5活动正式上线",
+    "publishedAt": "2021-06-24",
+    "source": "https://ys.mihoyo.com/main/news/detail/116739"
+  },
+  "activityPeriod": "公告发布于 2021-06-24",
+  "activitySummary": "「将启的远行」——《原神》新角色：枫原万叶H5活动正式上线",
+  "importAudit": {
+    "files": 11,
+    "skeletons": 32,
+    "atlases": 32,
+    "issues": [
+      "index_qiudizi.png：贴图地址尚未唯一确认"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "snapshot-9a4c5b3e01-1-2f91affa299c",
+  "title": "绝区零官网 · 2026-11-30 快照",
+  "subtitle": "绝区零 · 国服",
+  "game": "绝区零",
+  "kind": "常设网页",
+  "eventDate": "2026-11-30",
+  "indexedAt": "2026-11-30",
+  "sizeMeasuredOn": "2026-11-30",
+  "sourceUrl": "https://zzz.mihoyo.com/",
+  "cover": {
+    "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_ZYBGoSIMEV/resource/puzzle/2025/03/12/722b209b60d90db52d7255eee1eb42f6_7429123773295642796.png",
+    "alt": "绝区零官网",
+    "sourceUrl": "https://zzz.mihoyo.com/",
+    "kind": "preview"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 3,
+  "textureCount": 7,
+  "tags": [
+    "绝区零",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://zzz.mihoyo.com/",
+    "title": "绝区零官网",
+    "publishedAt": "",
+    "source": "https://zzz.mihoyo.com/"
+  },
+  "activityPeriod": "常设页面，核验于 2026-11-30",
+  "activitySummary": "绝区零官网",
+  "importAudit": {
+    "files": 32,
+    "skeletons": 3,
+    "atlases": 3
+  },
+  "snapshot": {
+    "sequence": 1,
+    "signature": "2f91affa299c7da3e053a0eaf4ab09b8f11a4b511e670b9060045bc905606400"
+  }
+}

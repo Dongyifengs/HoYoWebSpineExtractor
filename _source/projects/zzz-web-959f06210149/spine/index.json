@@ -1,0 +1,2021 @@
+{
+  "schemaVersion": 1,
+  "projectId": "zzz-web-959f06210149",
+  "items": [
+    {
+      "id": "select_tips",
+      "name": "select_tips",
+      "version": "4.2.42",
+      "animations": [
+        "a",
+        "a2b",
+        "b"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-json",
+        "sizeBytes": 3537,
+        "key": "@byte:61579",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 178,
+        "key": "@byte:3725103",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "textures": [
+        {
+          "page": "select_tips.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+          "format": "embedded-image",
+          "sizeBytes": 11224,
+          "key": "@byte:594587",
+          "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+        }
+      ]
+    },
+    {
+      "id": "qianxia_tui",
+      "name": "qianxia_tui",
+      "version": "4.2.42",
+      "animations": [
+        "动作_待机",
+        "表情_使劲",
+        "表情_常态"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-json",
+        "sizeBytes": 149798,
+        "key": "@byte:95981",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1309,
+        "key": "@byte:6672110",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "textures": [
+        {
+          "page": "qianxia_tui.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/images/qianxia_tui.7ff57e76..png",
+          "sizeBytes": 278153
+        }
+      ]
+    },
+    {
+      "id": "kv_ngy_qx",
+      "name": "kv_ngy_qx",
+      "version": "4.2.42",
+      "animations": [
+        "animation",
+        "mt_eye",
+        "qt_eye"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-json",
+        "sizeBytes": 144281,
+        "key": "@byte:267371",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3215,
+        "key": "@byte:3225259",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "textures": [
+        {
+          "page": "kv_NGY_QX.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/images/kv_NGY_QX.a76fdd0c..png",
+          "sizeBytes": 294175
+        }
+      ]
+    },
+    {
+      "id": "game_skill_y",
+      "name": "game_skill_y",
+      "version": "4.2.42",
+      "animations": [
+        "a",
+        "click",
+        "hover"
+      ],
+      "skins": [
+        "default",
+        "pc",
+        "ps"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-json",
+        "sizeBytes": 742,
+        "key": "@byte:416914",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 219,
+        "key": "@byte:3202623",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "textures": [
+        {
+          "page": "game_skill_y.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/images/game_skill_y.b5cac71d..png",
+          "sizeBytes": 37509
+        }
+      ]
+    },
+    {
+      "id": "game_npc",
+      "name": "game_npc",
+      "version": "4.2.42",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default",
+        "ailisi",
+        "anbi",
+        "bili",
+        "bonisi",
+        "bug",
+        "fairy",
+        "fairy2",
+        "jufufu",
+        "ling",
+        "null",
+        "paipai",
+        "saixiliya",
+        "yaojiayin",
+        "zhe"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-json",
+        "sizeBytes": 52418,
+        "key": "@byte:417882",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1110,
+        "key": "@byte:5953017",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "textures": [
+        {
+          "page": "game_npc.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/images/game_npc.eaf3a909..png",
+          "sizeBytes": 541314
+        }
+      ]
+    },
+    {
+      "id": "qianxia",
+      "name": "qianxia",
+      "version": "4.2.42",
+      "animations": [
+        "0",
+        "动作_哈气",
+        "动作_害羞",
+        "动作_待机",
+        "动作_心累",
+        "动作_思考",
+        "动作_生气",
+        "动作_自信",
+        "动作_走路",
+        "表情_0",
+        "表情_哈气",
+        "表情_哈气_in",
+        "表情_害羞",
+        "表情_害羞_in",
+        "表情_常态",
+        "表情_常态_in",
+        "表情_常态闭眼",
+        "表情_常态闭眼_in",
+        "表情_心累",
+        "表情_心累_in",
+        "表情_思考",
+        "表情_思考_in",
+        "表情_正视",
+        "表情_生气",
+        "表情_生气_in",
+        "表情_皱眉",
+        "表情_皱眉_in",
+        "表情_自信",
+        "表情_自信_in"
+      ],
+      "skins": [
+        "default",
+        "朝右",
+        "朝左"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-json",
+        "sizeBytes": 587450,
+        "key": "@byte:609632",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 4890,
+        "key": "@byte:7036075",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "textures": [
+        {
+          "page": "qianxia.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/images/qianxia.e637d5ec..png",
+          "sizeBytes": 816111
+        },
+        {
+          "page": "qianxia_2.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/images/qianxia_2.c3202460..png",
+          "sizeBytes": 719665
+        }
+      ]
+    },
+    {
+      "id": "game_autoplay_end",
+      "name": "game_autoplay_end",
+      "version": "4.2.42",
+      "animations": [
+        "0",
+        "1",
+        "autoplay0",
+        "autoplay1"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-json",
+        "sizeBytes": 89606,
+        "key": "@byte:1202897",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 689,
+        "key": "@byte:3183299",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "textures": [
+        {
+          "page": "game_autoplay_end.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/images/game_autoplay_end.101d08d8..png",
+          "sizeBytes": 17832
+        }
+      ]
+    },
+    {
+      "id": "game_skill_speed",
+      "name": "game_skill_speed",
+      "version": "4.2.42",
+      "animations": [
+        "a",
+        "click",
+        "hover"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-json",
+        "sizeBytes": 681,
+        "key": "@byte:1293544",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 191,
+        "key": "@byte:7562260",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "textures": [
+        {
+          "page": "game_skill_speed.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/images/game_skill_speed.d91a9d00..png",
+          "sizeBytes": 17640
+        }
+      ]
+    },
+    {
+      "id": "game_area_bg",
+      "name": "game_area_bg",
+      "version": "4.2.42",
+      "animations": [
+        "animation",
+        "warning"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-json",
+        "sizeBytes": 683,
+        "key": "@byte:1294282",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 103,
+        "key": "@byte:6673633",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "textures": [
+        {
+          "page": "game_area_bg.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+          "format": "embedded-image",
+          "sizeBytes": 3282,
+          "key": "@byte:5799898",
+          "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+        }
+      ]
+    },
+    {
+      "id": "room_btn_training",
+      "name": "room_btn_training",
+      "version": "4.2.42",
+      "animations": [
+        "0",
+        "animation",
+        "click",
+        "hover"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-json",
+        "sizeBytes": 8028,
+        "key": "@byte:1323770",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 486,
+        "key": "@byte:1418422",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "textures": [
+        {
+          "page": "room_btn_training.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/images/room_btn_training.d835aff8..png",
+          "sizeBytes": 193578
+        }
+      ]
+    },
+    {
+      "id": "kv_xx_l",
+      "name": "kv_xx_l",
+      "version": "4.2.42",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-json",
+        "sizeBytes": 1541,
+        "key": "@byte:1331855",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 131,
+        "key": "@byte:3136157",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "textures": [
+        {
+          "page": "kv_xx_l.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+          "format": "embedded-image",
+          "sizeBytes": 4602,
+          "key": "@byte:3073536",
+          "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+        }
+      ]
+    },
+    {
+      "id": "skill_icon_eff",
+      "name": "skill_icon_eff",
+      "version": "4.2.42",
+      "animations": [
+        "0",
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-json",
+        "sizeBytes": 1400,
+        "key": "@byte:1396816",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 150,
+        "key": "@byte:2929203",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "textures": [
+        {
+          "page": "skill_icon_eff.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/images/skill_icon_eff.68c20104..png",
+          "sizeBytes": 58750
+        }
+      ]
+    },
+    {
+      "id": "game_bigskill",
+      "name": "game_bigskill",
+      "version": "4.2.42",
+      "animations": [
+        "0",
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-json",
+        "sizeBytes": 22566,
+        "key": "@byte:1438904",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 410,
+        "key": "@byte:5729463",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "textures": [
+        {
+          "page": "game_bigskill.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/images/game_bigskill.dad3af8f..png",
+          "sizeBytes": 173720
+        }
+      ]
+    },
+    {
+      "id": "loading_tou",
+      "name": "loading_tou",
+      "version": "4.2.42",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-json",
+        "sizeBytes": 745,
+        "key": "@byte:1703834",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 91,
+        "key": "@byte:1729965",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "textures": [
+        {
+          "page": "loading_tou.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/images/loading_tou.ae461275..png",
+          "sizeBytes": 85287
+        }
+      ]
+    },
+    {
+      "id": "qet_1_mousetips",
+      "name": "qet_1_mousetips",
+      "version": "4.2.42",
+      "animations": [
+        "0",
+        "in",
+        "loop",
+        "out"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-json",
+        "sizeBytes": 4258,
+        "key": "@byte:1929727",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 284,
+        "key": "@byte:1398249",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "textures": [
+        {
+          "page": "QET_1_mousetips.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+          "format": "embedded-image",
+          "sizeBytes": 4150,
+          "key": "@byte:6927116",
+          "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+        }
+      ]
+    },
+    {
+      "id": "nangong",
+      "name": "nangong",
+      "version": "4.2.42",
+      "animations": [
+        "0",
+        "动作_哭",
+        "动作_害羞",
+        "动作_待机",
+        "动作_思考",
+        "动作_生气",
+        "动作_自信",
+        "动作_认真",
+        "动作_走路",
+        "表情_0",
+        "表情_假哭",
+        "表情_害羞",
+        "表情_常态",
+        "表情_常态闭眼",
+        "表情_思考",
+        "表情_正视",
+        "表情_生气",
+        "表情_真哭",
+        "表情_自信",
+        "表情_认真",
+        "表情_走路"
+      ],
+      "skins": [
+        "default",
+        "朝右",
+        "朝左"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-json",
+        "sizeBytes": 482790,
+        "key": "@byte:1934042",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 5739,
+        "key": "@byte:7676219",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "textures": [
+        {
+          "page": "nangong.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/images/nangong.2b56999e..png",
+          "sizeBytes": 901263
+        },
+        {
+          "page": "nangong_2.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/images/nangong_2.e021df55..png",
+          "sizeBytes": 558311
+        }
+      ]
+    },
+    {
+      "id": "room_btn_boss",
+      "name": "room_btn_boss",
+      "version": "4.2.42",
+      "animations": [
+        "0",
+        "animation",
+        "click",
+        "hover"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-json",
+        "sizeBytes": 7940,
+        "key": "@byte:2454884",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 482,
+        "key": "@byte:3140941",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "textures": [
+        {
+          "page": "room_btn_boss.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/images/room_btn_boss.99232098..png",
+          "sizeBytes": 218922
+        }
+      ]
+    },
+    {
+      "id": "gane_skill_rt",
+      "name": "gane_skill_rt",
+      "version": "4.2.42",
+      "animations": [
+        "a",
+        "click",
+        "hover"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-json",
+        "sizeBytes": 521,
+        "key": "@byte:2488994",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 140,
+        "key": "@byte:1418241",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "textures": [
+        {
+          "page": "gane_skill_RT.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+          "format": "embedded-image",
+          "sizeBytes": 13822,
+          "key": "@byte:1894911",
+          "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+        }
+      ]
+    },
+    {
+      "id": "room_btn_boss_eff",
+      "name": "room_btn_boss_eff",
+      "version": "4.2.42",
+      "animations": [
+        "a",
+        "b"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-json",
+        "sizeBytes": 1773,
+        "key": "@byte:2502448",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 208,
+        "key": "@byte:2479873",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "textures": [
+        {
+          "page": "room_btn_boss_eff.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+          "format": "embedded-image",
+          "sizeBytes": 689,
+          "key": "@byte:1760637",
+          "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+        }
+      ]
+    },
+    {
+      "id": "game_bg_boss",
+      "name": "game_bg_boss",
+      "version": "4.2.42",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-json",
+        "sizeBytes": 11562,
+        "key": "@byte:2514603",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1246,
+        "key": "@byte:3034518",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "textures": [
+        {
+          "page": "game_bg_boss.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+          "format": "embedded-image",
+          "sizeBytes": 2887,
+          "key": "@byte:3030612",
+          "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+        }
+      ]
+    },
+    {
+      "id": "game_autoplay",
+      "name": "game_autoplay",
+      "version": "4.2.42",
+      "animations": [
+        "0",
+        "1",
+        "autoplay0",
+        "autoplay1",
+        "autoplay2",
+        "autoplay3",
+        "autoplay4",
+        "autoplay5"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-json",
+        "sizeBytes": 341971,
+        "key": "@byte:2531487",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 954,
+        "key": "@byte:6521083",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "textures": [
+        {
+          "page": "game_autoplay.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/images/game_autoplay.0d632861..png",
+          "sizeBytes": 22392
+        }
+      ]
+    },
+    {
+      "id": "game_eff_speed",
+      "name": "game_eff_speed",
+      "version": "4.2.42",
+      "animations": [
+        "0",
+        "speed"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-json",
+        "sizeBytes": 19902,
+        "key": "@byte:2975927",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 286,
+        "key": "@byte:246082",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "textures": [
+        {
+          "page": "game_eff_speed.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+          "format": "embedded-image",
+          "sizeBytes": 1868,
+          "key": "@byte:5996415",
+          "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+        }
+      ]
+    },
+    {
+      "id": "game_skill_change",
+      "name": "game_skill_change",
+      "version": "4.2.42",
+      "animations": [
+        "a",
+        "click",
+        "hover"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-json",
+        "sizeBytes": 589,
+        "key": "@byte:2995886",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 191,
+        "key": "@byte:1628998",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "textures": [
+        {
+          "page": "game_skill_change.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/images/game_skill_change.50b7cd06..png",
+          "sizeBytes": 16464
+        }
+      ]
+    },
+    {
+      "id": "loading_tex",
+      "name": "loading_tex",
+      "version": "4.2.42",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-json",
+        "sizeBytes": 3792,
+        "key": "@byte:3054305",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 96,
+        "key": "@byte:6055823",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "textures": [
+        {
+          "page": "loading_tex.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/images/loading_tex.c0bd1c7b..png",
+          "sizeBytes": 60950
+        }
+      ]
+    },
+    {
+      "id": "kv_ar_flash",
+      "name": "kv_ar_flash",
+      "version": "4.2.42",
+      "animations": [
+        "动作_待机"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-json",
+        "sizeBytes": 7566,
+        "key": "@byte:3079750",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 89,
+        "key": "@byte:1758418",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "textures": [
+        {
+          "page": "kv_AR_flash.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/images/kv_AR_flash.f29e3d09..png",
+          "sizeBytes": 41734
+        }
+      ]
+    },
+    {
+      "id": "kv_fairy",
+      "name": "kv_fairy",
+      "version": "4.2.42",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-json",
+        "sizeBytes": 2240,
+        "key": "@byte:3087375",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 253,
+        "key": "@byte:5212463",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "textures": [
+        {
+          "page": "kv_Fairy.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/images/kv_Fairy.23e143ce..png",
+          "sizeBytes": 18902
+        }
+      ]
+    },
+    {
+      "id": "game_play",
+      "name": "game_play",
+      "version": "4.2.42",
+      "animations": [
+        "0",
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-json",
+        "sizeBytes": 2265,
+        "key": "@byte:3133750",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 343,
+        "key": "@byte:3507290",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "textures": [
+        {
+          "page": "game_play.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+          "format": "embedded-image",
+          "sizeBytes": 3486,
+          "key": "@byte:5805284",
+          "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+        }
+      ]
+    },
+    {
+      "id": "start_bg_tetris",
+      "name": "start_bg_tetris",
+      "version": "4.2.42",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-json",
+        "sizeBytes": 8754,
+        "key": "@byte:3188628",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 306,
+        "key": "@byte:7041250",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "textures": [
+        {
+          "page": "start_bg_tetris.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/images/start_bg_tetris.419351b2..png",
+          "sizeBytes": 64561
+        }
+      ]
+    },
+    {
+      "id": "game_d-pad",
+      "name": "game_d-pad",
+      "version": "4.2.42",
+      "animations": [
+        "a",
+        "d_click",
+        "d_hover",
+        "l_click",
+        "l_hover",
+        "r_click",
+        "r_hover",
+        "t_click",
+        "t_hover"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-json",
+        "sizeBytes": 1939,
+        "key": "@byte:3470395",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 345,
+        "key": "@byte:7558894",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "textures": [
+        {
+          "page": "game_D-pad.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/images/game_D-pad.e62fd9f4..png",
+          "sizeBytes": 25083
+        }
+      ]
+    },
+    {
+      "id": "game_eff_remove_scene",
+      "name": "game_eff_remove_scene",
+      "version": "4.2.42",
+      "animations": [
+        "0",
+        "remove",
+        "remove2"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-json",
+        "sizeBytes": 1334062,
+        "key": "@byte:3780178",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 349,
+        "key": "@byte:3202040",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "textures": [
+        {
+          "page": "game_eff_remove_scene.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+          "format": "embedded-image",
+          "sizeBytes": 3348,
+          "key": "@byte:3197522",
+          "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+        }
+      ]
+    },
+    {
+      "id": "room_btn_boss_9999",
+      "name": "room_btn_boss_9999",
+      "version": "4.2.42",
+      "animations": [
+        "a",
+        "a2b",
+        "b"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-json",
+        "sizeBytes": 19362,
+        "key": "@byte:5159632",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 136,
+        "key": "@byte:5260166",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "textures": [
+        {
+          "page": "room_btn_boss_9999.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+          "format": "embedded-image",
+          "sizeBytes": 542,
+          "key": "@byte:3107361",
+          "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+        }
+      ]
+    },
+    {
+      "id": "kv_ar",
+      "name": "kv_ar",
+      "version": "4.2.42",
+      "animations": [
+        "0",
+        "in",
+        "动作_待机",
+        "表情_常态"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-json",
+        "sizeBytes": 173963,
+        "key": "@byte:5410439",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2324,
+        "key": "@byte:7609735",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "textures": [
+        {
+          "page": "kv_AR.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/images/kv_AR.27f18c2e..png",
+          "sizeBytes": 437795
+        }
+      ]
+    },
+    {
+      "id": "kv_mmgg",
+      "name": "kv_mmgg",
+      "version": "4.2.42",
+      "animations": [
+        "animation",
+        "g_eye",
+        "m_eye"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-json",
+        "sizeBytes": 70811,
+        "key": "@byte:5626144",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1978,
+        "key": "@byte:1886247",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "textures": [
+        {
+          "page": "kv_MMGG.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/images/kv_MMGG.7f7c1535..png",
+          "sizeBytes": 92610
+        }
+      ]
+    },
+    {
+      "id": "start_bg_icon",
+      "name": "start_bg_icon",
+      "version": "4.2.42",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-json",
+        "sizeBytes": 5991,
+        "key": "@byte:5810010",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 785,
+        "key": "@byte:2955024",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "textures": [
+        {
+          "page": "start_bg_icon.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/images/start_bg_icon.2539c3bf..png",
+          "sizeBytes": 30840
+        }
+      ]
+    },
+    {
+      "id": "kv_xx_a",
+      "name": "kv_xx_a",
+      "version": "4.2.42",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-json",
+        "sizeBytes": 3493,
+        "key": "@byte:5904761",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 239,
+        "key": "@byte:3265562",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "textures": [
+        {
+          "page": "kv_xx_a.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+          "format": "embedded-image",
+          "sizeBytes": 13048,
+          "key": "@byte:5142154",
+          "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+        }
+      ]
+    },
+    {
+      "id": "qte_2_skillend",
+      "name": "qte_2_skillend",
+      "version": "4.2.42",
+      "animations": [
+        "0",
+        "a",
+        "click",
+        "in",
+        "loop"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-json",
+        "sizeBytes": 3916,
+        "key": "@byte:5999070",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 144,
+        "key": "@byte:3133370",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "textures": [
+        {
+          "page": "QTE_2_skillend.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/images/QTE_2_skillend.6d4f2c81..png",
+          "sizeBytes": 18782
+        }
+      ]
+    },
+    {
+      "id": "airui",
+      "name": "airui",
+      "version": "4.2.42",
+      "animations": [
+        "0",
+        "动作_兴奋",
+        "动作_害羞",
+        "动作_待机",
+        "动作_无奈",
+        "动作_生气",
+        "动作_自信",
+        "动作_走路",
+        "表情_0",
+        "表情_兴奋",
+        "表情_兴奋_in",
+        "表情_害羞",
+        "表情_害羞_in",
+        "表情_常态",
+        "表情_常态_in",
+        "表情_常态闭眼",
+        "表情_常态闭眼_in",
+        "表情_无奈",
+        "表情_无奈_in",
+        "表情_正视",
+        "表情_正视_in",
+        "表情_生气",
+        "表情_生气_in",
+        "表情_自信",
+        "表情_自信_in"
+      ],
+      "skins": [
+        "default",
+        "朝右",
+        "朝左"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-json",
+        "sizeBytes": 410218,
+        "key": "@byte:6105497",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 6073,
+        "key": "@byte:7643553",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "textures": [
+        {
+          "page": "airui.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/images/airui.3e643712..png",
+          "sizeBytes": 1136809
+        },
+        {
+          "page": "airui_2.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/images/airui_2.55f8acc0..png",
+          "sizeBytes": 313872
+        }
+      ]
+    },
+    {
+      "id": "day_bg_icon",
+      "name": "day_bg_icon",
+      "version": "4.2.42",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-json",
+        "sizeBytes": 4592,
+        "key": "@byte:6547086",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 550,
+        "key": "@byte:1673388",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "textures": [
+        {
+          "page": "day_bg_icon.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/images/day_bg_icon.98692084..png",
+          "sizeBytes": 27871
+        }
+      ]
+    },
+    {
+      "id": "qet_1_xingxing",
+      "name": "qet_1_xingxing",
+      "version": "4.2.42",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-json",
+        "sizeBytes": 11380,
+        "key": "@byte:6551735",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 136,
+        "key": "@byte:28836",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "textures": [
+        {
+          "page": "QET_1_xingxing.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+          "format": "embedded-image",
+          "sizeBytes": 9556,
+          "key": "@byte:3725414",
+          "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+        }
+      ]
+    },
+    {
+      "id": "game_waike_r",
+      "name": "game_waike_r",
+      "version": "4.2.42",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-json",
+        "sizeBytes": 2841,
+        "key": "@byte:6609600",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 160,
+        "key": "@byte:5208527",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "textures": [
+        {
+          "page": "game_waike_r.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/images/game_waike_r.ea2fcf23..png",
+          "sizeBytes": 18399
+        }
+      ]
+    },
+    {
+      "id": "game_bg_icon_boss",
+      "name": "game_bg_icon_boss",
+      "version": "4.2.42",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-json",
+        "sizeBytes": 3845,
+        "key": "@byte:6673799",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 145,
+        "key": "@byte:1745489",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "textures": [
+        {
+          "page": "game_bg_icon_boss.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+          "format": "embedded-image",
+          "sizeBytes": 7123,
+          "key": "@byte:5243102",
+          "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+        }
+      ]
+    },
+    {
+      "id": "nangong_tui",
+      "name": "nangong_tui",
+      "version": "4.2.42",
+      "animations": [
+        "动作_待机",
+        "表情_使劲",
+        "表情_常态"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-json",
+        "sizeBytes": 141345,
+        "key": "@byte:6714144",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1384,
+        "key": "@byte:7202440",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "textures": [
+        {
+          "page": "nangong_tui.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/images/nangong_tui.affc6d59..png",
+          "sizeBytes": 307080
+        }
+      ]
+    },
+    {
+      "id": "skill_icon_animation",
+      "name": "skill_icon_animation",
+      "version": "4.2.42",
+      "animations": [
+        "0",
+        "animation"
+      ],
+      "skins": [
+        "a",
+        "x",
+        "y"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-json",
+        "sizeBytes": 1153,
+        "key": "@byte:6925827",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 210,
+        "key": "@byte:5133808",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "textures": [
+        {
+          "page": "skill_icon_animation.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/images/skill_icon_animation.75d50705..png",
+          "sizeBytes": 38998
+        }
+      ]
+    },
+    {
+      "id": "game_eff_remove",
+      "name": "game_eff_remove",
+      "version": "4.2.42",
+      "animations": [
+        "0",
+        "remove"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-json",
+        "sizeBytes": 36242,
+        "key": "@byte:7041634",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 343,
+        "key": "@byte:7192587",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "textures": [
+        {
+          "page": "game_eff_remove.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+          "format": "embedded-image",
+          "sizeBytes": 3348,
+          "key": "@byte:3197522",
+          "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+        }
+      ]
+    },
+    {
+      "id": "loading_bar",
+      "name": "loading_bar",
+      "version": "4.2.42",
+      "animations": [
+        "0",
+        "a",
+        "animation",
+        "b",
+        "c",
+        "d",
+        "e"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-json",
+        "sizeBytes": 4743,
+        "key": "@byte:7094406",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 303,
+        "key": "@byte:7689064",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "textures": [
+        {
+          "page": "loading_bar.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+          "format": "embedded-image",
+          "sizeBytes": 6584,
+          "key": "@byte:562957",
+          "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+        }
+      ]
+    },
+    {
+      "id": "game_over",
+      "name": "game_over",
+      "version": "4.2.42",
+      "animations": [
+        "0",
+        "animation",
+        "end"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-json",
+        "sizeBytes": 4533,
+        "key": "@byte:7124861",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 127,
+        "key": "@byte:5935513",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "textures": [
+        {
+          "page": "game_over.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/images/game_over.560c7056..png",
+          "sizeBytes": 44075
+        }
+      ]
+    },
+    {
+      "id": "game_waike_c",
+      "name": "game_waike_c",
+      "version": "4.2.42",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-json",
+        "sizeBytes": 3686,
+        "key": "@byte:7206295",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 461,
+        "key": "@byte:1385016",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "textures": [
+        {
+          "page": "game_waike_c.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/images/game_waike_c.e3cdb0d6..png",
+          "sizeBytes": 54005
+        }
+      ]
+    },
+    {
+      "id": "game_eff_barrier",
+      "name": "game_eff_barrier",
+      "version": "4.2.42",
+      "animations": [
+        "0",
+        "1",
+        "autoplay0",
+        "autoplay1",
+        "方块/光in"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-json",
+        "sizeBytes": 114333,
+        "key": "@byte:7234127",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 911,
+        "key": "@byte:6021920",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "textures": [
+        {
+          "page": "game_eff_barrier.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/images/game_eff_barrier.0a4ff826..png",
+          "sizeBytes": 22365
+        }
+      ]
+    },
+    {
+      "id": "qet_1_fairy",
+      "name": "qet_1_fairy",
+      "version": "4.2.42",
+      "animations": [
+        "0",
+        "in",
+        "loop",
+        "out"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-json",
+        "sizeBytes": 14864,
+        "key": "@byte:7349712",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 813,
+        "key": "@byte:7642655",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "textures": [
+        {
+          "page": "QET_1_fairy.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/images/QET_1_fairy.ea3db5e0..png",
+          "sizeBytes": 47393
+        }
+      ]
+    },
+    {
+      "id": "game_countdown",
+      "name": "game_countdown",
+      "version": "4.2.42",
+      "animations": [
+        "0",
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-json",
+        "sizeBytes": 2279,
+        "key": "@byte:7364633",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 219,
+        "key": "@byte:5362012",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "textures": [
+        {
+          "page": "game_countdown.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+          "format": "embedded-image",
+          "sizeBytes": 14524,
+          "key": "@byte:3472464",
+          "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+        }
+      ]
+    },
+    {
+      "id": "airui_tui",
+      "name": "airui_tui",
+      "version": "4.2.42",
+      "animations": [
+        "动作_待机",
+        "表情_使劲",
+        "表情_常态"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-json",
+        "sizeBytes": 153177,
+        "key": "@byte:7403684",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1428,
+        "key": "@byte:6856331",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "textures": [
+        {
+          "page": "airui_tui.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/images/airui_tui.94da2fab..png",
+          "sizeBytes": 265333
+        }
+      ]
+    },
+    {
+      "id": "game_bg_icons",
+      "name": "game_bg_icons",
+      "version": "4.2.42",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-json",
+        "sizeBytes": 9816,
+        "key": "@byte:7621939",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 615,
+        "key": "@byte:7689417",
+        "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+      },
+      "textures": [
+        {
+          "page": "game_bg_icons.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20260130-idol-ggxnqr/index_1e697acba7c6769c195b.js",
+          "format": "embedded-image",
+          "sizeBytes": 14163,
+          "key": "@byte:1512310",
+          "sourceSha256": "28b905699966c72e551c7f1361e0611b2efd2433938b4848af8256d50c8c65f9"
+        }
+      ]
+    }
+  ]
+}

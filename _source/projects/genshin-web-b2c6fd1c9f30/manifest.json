@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-b2c6fd1c9f30",
+  "title": "【网页活动上线】狮舞鸢飞——参与可得原石等游戏内奖励。",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "官方网页",
+  "eventDate": "2024-02-08",
+  "indexedAt": "2026-11-30",
+  "sizeMeasuredOn": "2026-11-30",
+  "sourceUrl": "https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/index.html?game_biz=hk4e_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true&utm_source=mkt&utm_medium=web&utm_campaign=arti",
+  "cover": {
+    "url": "https://fastcdn.mihoyo.com/content-v2/hk4e/122471/6946bde1062fcfc4dc608e8776cd3a33_6049780965045235845.jpg",
+    "alt": "【网页活动上线】狮舞鸢飞——参与可得原石等游戏内奖励。",
+    "sourceUrl": "https://ys.mihoyo.com/main/news/detail/122471",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 132,
+  "textureCount": 137,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://ys.mihoyo.com/main/news/detail/122471",
+    "title": "【网页活动上线】狮舞鸢飞——参与可得原石等游戏内奖励。",
+    "publishedAt": "2024-02-08",
+    "source": "https://ys.mihoyo.com/main/news/detail/122471"
+  },
+  "activityPeriod": "公告发布于 2024-02-08",
+  "activitySummary": "【网页活动上线】狮舞鸢飞——参与可得原石等游戏内奖励。",
+  "importAudit": {
+    "files": 13,
+    "skeletons": 141,
+    "atlases": 143,
+    "issues": [
+      "g_kv_Dyun_b.png：贴图地址尚未唯一确认",
+      "g_kv_machine.png：贴图地址尚未唯一确认",
+      "loading_A_cloud_b.png：贴图地址尚未唯一确认",
+      "loading_A_cloud_c.png：贴图地址尚未唯一确认",
+      "loading_B_cloud_d.png：贴图地址尚未唯一确认",
+      "loading_B_cloud_e.png：贴图地址尚未唯一确认",
+      "loading_DL_b.png：贴图地址尚未唯一确认",
+      "loading_DL_f.png：贴图地址尚未唯一确认",
+      "loading_light_a.png：贴图地址尚未唯一确认"
+    ]
+  }
+}

@@ -5,6 +5,7 @@ import importlib.util
 import json
 import tempfile
 import os
+from datetime import date
 from types import SimpleNamespace
 from unittest.mock import patch, AsyncMock
 
@@ -20,6 +21,20 @@ from importer.jobs import failed_jobs, select_jobs, failure_record, summarize
 
 
 class ImporterTests(unittest.TestCase):
+    def test_manifest_with_hashed_files_preserves_texture_identity(self):
+        source = 'https://act.mihoyo.com/puzzle/config.js'
+        scanner = Scanner(source)
+        scanner.scan(Resource(source, b'const obj={manifest:{atlas:"01.atlas",json:"02.json",img:[{id:"hero",src:"03.png"}],name:"Hero"}}', 'text/javascript'))
+        atlas = 'https://act.mihoyo.com/puzzle/01.atlas'
+        bones = 'https://act.mihoyo.com/puzzle/02.json'
+        self.assertEqual(scanner.pairs[bones], {atlas})
+        self.assertEqual(scanner.spine_names[bones], 'Hero')
+        self.assertEqual(scanner.page_textures[(atlas, 'hero')], {'https://act.mihoyo.com/puzzle/03.png'})
+
+    def test_malformed_link_does_not_stop_recognition(self):
+        for url in ['https://[bad', 'https://act.mihoyo.com:bad/f', 'https://act.mihoyo.com:99999/']:
+            self.assertIsNone(http_url(url))
+
     def test_square_pot_texture_preserves_normalized_uv_size(self):
         self.assertTrue(module.square_pot_variant((2000, 855), (2048, 2048)))
         self.assertFalse(module.square_pot_variant((2000, 855), (1024, 1024)))
@@ -37,6 +52,16 @@ class ImporterTests(unittest.TestCase):
         script = '(self.chunk=self.chunk||[]).push([[1],{1:function(e,t,r){t.spine={hero:{atlas:r(2),json:r(3)}}},2:function(e){e.exports="hero.png\\nsize:2,2\\na\\nbounds:0,0,2,2"},3:function(e){e.exports={skeleton:{spine:"4.1-from-4.2.33"},bones:[{name:"root"}],slots:[]}}}]);'
         scanner = Scanner('https://act.mihoyo.com/ys/event/a/')
         scanner.scan(Resource('https://act.mihoyo.com/a.js', script.encode(), 'text/javascript'))
+        self.assertEqual(scanner.pairs[scanner.skeletons[0].source], {scanner.atlases[0].source})
+
+    def test_lazy_commonjs_skeleton_registers_with_the_named_atlas(self):
+        skeleton = json.dumps({'skeleton': {'spine': '4.2.43'}, 'bones': [{'name': 'root'}], 'slots': []})
+        script = ('({1:function(e,t,r){var hero=r.cw(function(e,t){var value=JSON.parse('
+                  + json.dumps(skeleton) + ');e.exports=value}),reg={star:{atlas:r(9),json:hero()}}},'
+                  + '9:function(e){e.exports="star.png\\nsize:2,2\\na\\nbounds:0,0,2,2"}})')
+        scanner = Scanner('https://act.mihoyo.com/ys/event/a/')
+        scanner.scan(Resource('https://act.mihoyo.com/index.js', script.encode(), 'text/javascript'))
+        self.assertEqual(scanner.skeletons[0].name, 'star.json')
         self.assertEqual(scanner.pairs[scanner.skeletons[0].source], {scanner.atlases[0].source})
     def test_webpack_image_registration_resolves_equal_size_embedded_images(self):
         script = '(self.webpackChunk=self.webpackChunk||[]).push([[1],{1:function(e,t,r){const images=[{src:r(2),id:"star_a",type:"image"},{src:r(3),id:"star_b",type:"image"}]},2:function(e){e.exports="data:image/png;base64,AAAA"},3:function(e){e.exports="data:image/png;base64,BBBB"}}]);'
@@ -64,6 +89,33 @@ class ImporterTests(unittest.TestCase):
 
 
 class QueueTests(unittest.IsolatedAsyncioTestCase):
+    async def test_monthly_sync_keeps_saved_queue_and_failure_when_news_list_unavailable(self):
+        historical = {'key': 'genshin.web_cn-1', 'title': '历史文章', 'startTime': '2026-09-30T01:00:00Z'}
+        current = {'key': 'genshin.mys-2', 'remoteId': '2', 'title': '网页活动', 'startTime': '2026-10-31T16:01:00+00:00',
+                   'content': '<a href="https://act.mihoyo.com/ys/event/fresh/">参加</a>'}
+        failure = failure_record(ValueError('贴图尺寸不符'), 'texture', historical)
+        class FakeFetcher:
+            def __init__(self, *_): pass
+            async def __aenter__(self): return self
+            async def __aexit__(self, *_): pass
+            async def get(self, url): return None
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            old_state = {'status': 'needs-adapter', 'lastFailure': failure}
+            module.write(root / 'catalog.json', {'projects': []})
+            module.write(root / 'sync-state.json', {'version': module.VERSION, 'queue': [historical], 'articles': {historical['key']: old_state}})
+            with patch.object(module, 'ROOT', root), patch.object(module, 'Fetcher', FakeFetcher), patch.object(module, 'miyoushe_events', AsyncMock(return_value=([current], ''))), patch.object(module, 'extract', AsyncMock(side_effect=ValueError('图集匹配待适配'))), patch.dict(os.environ, {'GITHUB_OUTPUT': str(root / 'out')}):
+                await module.run(SimpleNamespace(force=False, limit=0, since=date(2026, 11, 1)))
+            result = module.read(root / 'sync-state.json', {})
+            report = module.read(root / 'public/sync-status.json', {})
+            self.assertEqual({r['key'] for r in result['queue']}, {current['key'], historical['key']})
+            self.assertEqual(result['articles'][historical['key']], old_state)
+            self.assertEqual(report['items'][0]['status'], 'needs-adapter')
+            self.assertEqual((report['discoveredTotal'], report['total'], report['done'], len(report['items'])), (2, 1, 1, 1))
+            self.assertIn('官网新闻列表暂不可用', report['notice'])
+            self.assertEqual(module.read(root / 'sync-failures.json', {})['total'], 2)
+            self.assertEqual((root / 'out').read_text(), 'changed=true\n')
+
     async def test_normal_terminal_states_skip_scan_until_forced(self):
         for expected in ('no-link', 'empty'):
             row = {'key': 'genshin.web_cn-1', 'remoteId': '1', 'title': '普通结果', 'tags': ['网页活动']}
@@ -221,7 +273,7 @@ class QueueTests(unittest.IsolatedAsyncioTestCase):
             saved = module.read(root / 'sync-state.json', {})
             for key, previous in original['articles'].items():
                 self.assertEqual({name: saved['articles'][key][name] for name in previous}, previous)
-            self.assertEqual(len(FakeFetcher.calls), 10)
+            self.assertEqual(len(FakeFetcher.calls), 11)
 
 
 if __name__ == '__main__':

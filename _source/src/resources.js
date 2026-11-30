@@ -6,23 +6,30 @@ export function remoteUrl(value) {
   return url.href;
 }
 
-export async function fetchResource(url, kind = 'text', timeout = 25000) {
-  const response = await fetch(remoteUrl(url), { signal: AbortSignal.timeout(timeout), credentials: 'omit' });
+export async function fetchResource(url, kind = 'text', timeout = 25000, integrity = '') {
+  let response;
+  try {
+    response = await fetch(remoteUrl(url), { signal: AbortSignal.timeout(timeout), credentials: 'omit', integrity });
+  } catch (error) {
+    if (integrity) throw new Error('未能读取与快照一致的官方文件，请检查网络或查看更新的快照', { cause: error });
+    throw error;
+  }
   if (!response.ok) throw new Error(`官方资源读取失败（HTTP ${response.status}）`);
-  return kind === 'binary' ? response.arrayBuffer() : response.text();
+  return kind === 'binary' ? response.arrayBuffer() : kind === 'blob' ? response.blob() : response.text();
 }
 
 export async function readSource(source, items) {
   if (!source.format?.startsWith('embedded-')) {
-    const data = await fetchResource(source.url, source.format === 'skel' ? 'binary' : 'text');
+    const data = await fetchResource(source.url, source.format === 'skel' ? 'binary' : 'text', 25000, source.integrity);
     return source.format === 'json' ? JSON.parse(data) : data;
   }
-  if (!bundles.has(source.url)) {
+  const cacheKey = source.integrity ? `${source.url}|${source.integrity}` : source.url;
+  if (!bundles.has(cacheKey)) {
     const keys = [...new Set(items.flatMap((item) => [item.skeleton, item.atlas, ...(item.textures || [])])
       .filter((ref) => ref?.url === source.url && ref.key).map((ref) => ref.key))];
     // Official bundles can exceed 16 MB. Allow a cold CDN fetch to finish;
     // every skeleton in this bundle still shares the same request and decoder.
-    const promise = Promise.all([fetchResource(source.url, 'text', 90000), import('./source-decoder.js')])
+    const promise = Promise.all([fetchResource(source.url, 'text', 90000, source.integrity), import('./source-decoder.js')])
       .then(async ([text, { decodeBundle }]) => {
         const hashes = new Set(items.flatMap((item) => [item.skeleton, item.atlas, ...(item.textures || [])])
           .filter((ref) => ref?.url === source.url && ref.sourceSha256).map((ref) => ref.sourceSha256));
@@ -32,10 +39,10 @@ export async function readSource(source, items) {
         }
         return decodeBundle(text, keys);
       });
-    bundles.set(source.url, promise);
-    promise.catch(() => bundles.delete(source.url));
+    bundles.set(cacheKey, promise);
+    promise.catch(() => bundles.delete(cacheKey));
   }
-  const values = await bundles.get(source.url);
+  const values = await bundles.get(cacheKey);
   if (!values.has(source.key)) throw new Error('资源定位键与索引不匹配');
   return values.get(source.key);
 }
@@ -46,7 +53,7 @@ export async function prepareAssets(item, items) {
     readSource(item.skeleton, items),
     readSource(item.atlas, items),
     Promise.all(item.textures.map(async (texture) => [texture.page, texture.format === 'embedded-image'
-      ? await readSource(texture, items) : remoteUrl(texture.url)])),
+      ? await readSource(texture, items) : texture.integrity ? await fetchResource(texture.url, 'blob', 25000, texture.integrity) : remoteUrl(texture.url)])),
   ]);
   return { atlas, textures: new Map(textures), source: skeleton };
 }
@@ -54,11 +61,13 @@ export async function prepareAssets(item, items) {
 export function loadImage(url, signal) {
   return new Promise((resolve, reject) => {
     const image = new Image();
+    const objectUrl = url instanceof Blob ? URL.createObjectURL(url) : null;
     image.crossOrigin = 'anonymous';
     const finish = (error) => {
       clearTimeout(timer);
       signal.removeEventListener('abort', cancel);
       image.onload = image.onerror = null;
+      if (objectUrl) URL.revokeObjectURL(objectUrl);
       if (error) { image.removeAttribute('src'); reject(error); } else resolve(image);
     };
     const cancel = () => finish(new DOMException('预览已关闭', 'AbortError'));
@@ -66,6 +75,6 @@ export function loadImage(url, signal) {
     image.onload = () => finish();
     image.onerror = () => finish(new Error('官方贴图加载失败，请检查在线链接与跨域访问'));
     signal.addEventListener('abort', cancel, { once: true });
-    if (signal.aborted) cancel(); else image.src = url;
+    if (signal.aborted) cancel(); else image.src = objectUrl || url;
   });
 }

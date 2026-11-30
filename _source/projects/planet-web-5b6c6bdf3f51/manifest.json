@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "planet-web-5b6c6bdf3f51",
+  "title": "定制星海旅行计划，三人组队抽测试资格！",
+  "subtitle": "星布谷地 · 国服",
+  "game": "星布谷地",
+  "kind": "官方网页",
+  "eventDate": "2026-08-26",
+  "indexedAt": "2026-11-30",
+  "sizeMeasuredOn": "2026-11-30",
+  "sourceUrl": "https://act.mihoyo.com/planet/event/e20260825draw-c7hw04/index.html?game_biz=hyg_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_hide_status_bar=true",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2026/08/25/378227989/41f7586b5991881d10aa722220b39584_5706380057485888682.jpg",
+    "alt": "定制星海旅行计划，三人组队抽测试资格！",
+    "sourceUrl": "https://www.miyoushe.com/planet/article/77759122",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 7,
+  "textureCount": 7,
+  "tags": [
+    "星布谷地",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/planet/article/77759122",
+    "title": "定制星海旅行计划，三人组队抽测试资格！",
+    "publishedAt": "2026-08-26",
+    "source": "https://www.miyoushe.com/planet/article/77759122"
+  },
+  "activityPeriod": "公告发布于 2026-08-26",
+  "activitySummary": "定制星海旅行计划，三人组队抽测试资格！",
+  "importAudit": {
+    "files": 14,
+    "skeletons": 7,
+    "atlases": 7
+  }
+}

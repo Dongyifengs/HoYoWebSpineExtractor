@@ -4,7 +4,7 @@ Original application code is MIT licensed. Official activity assets remain the p
 
 ## Spine Runtimes
 
-`@esotericsoftware/spine-webgl` and its `spine-core` dependency are pinned to 4.2.120 and come from [Esoteric Software's Spine Runtimes](https://github.com/EsotericSoftware/spine-runtimes). They use the Spine Runtimes License Agreement, not this project's MIT license. The complete notice is retained in `public/SPINE-RUNTIMES-LICENSE.txt` and included in the built website. See that agreement for integration and redistribution terms.
+The gallery uses Esoteric Software's `@esotericsoftware/spine-webgl` and matching `spine-core` packages. Exports with Spine 4.2 use version 4.2.120. Spine 4.3 exports load version 4.3.13 through the `spine-webgl-4-3` npm alias. Both releases use the Spine Runtimes License Agreement, included in the built website as `SPINE-RUNTIMES-LICENSE.txt`. See the agreement for integration and redistribution terms. [Spine Runtimes source](https://github.com/EsotericSoftware/spine-runtimes)
 
 ## Dayu extra
 

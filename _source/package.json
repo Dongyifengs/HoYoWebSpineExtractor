@@ -11,7 +11,8 @@
   },
   "dependencies": {
     "@esotericsoftware/spine-webgl": "4.2.120",
-    "acorn": "8.15.0"
+    "acorn": "8.15.0",
+    "spine-webgl-4-3": "npm:@esotericsoftware/spine-webgl@4.3.13"
   },
   "devDependencies": {
     "vite": "6.4.5"

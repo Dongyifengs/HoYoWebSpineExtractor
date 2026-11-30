@@ -5,5 +5,10 @@ export function syncStatus(item) {
 }
 export const isSyncError = item => ['needs-adapter', 'unavailable'].includes(syncStatus(item));
 export const syncCommand = force => `python scripts/sync-news.py${force ? ' --force' : ''}`;
-export const officialArticleUrl = item => /^genshin\.web_cn-\d+$/.test(item.key)
-  ? `https://ys.mihoyo.com/main/news/detail/${item.key.split('-').at(-1)}` : null;
+export function officialArticleUrl(item) {
+  const match = /^genshin\.(web_cn|mys)-(\d+)$/.exec(item.key);
+  if (!match) return null;
+  return match[1] === 'mys'
+    ? `https://www.miyoushe.com/ys/article/${match[2]}`
+    : `https://ys.mihoyo.com/main/news/detail/${match[2]}`;
+}

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "zzz-web-67d7bbec0ecc",
+  "title": "「早安，罗斯凯利法」活动说明",
+  "subtitle": "绝区零 · 国服",
+  "game": "绝区零",
+  "kind": "官方网页",
+  "eventDate": "2026-06-06",
+  "indexedAt": "2026-11-30",
+  "sizeMeasuredOn": "2026-11-30",
+  "sourceUrl": "https://act.mihoyo.com/zzz/event/e20260606-warmup-rpxqfd/index.html?game_biz=nap_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true&utm_source=media&utm_medium=mys&utm_campaign=article",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2026/06/05/152039148/10d031e4cbdde90b631fc579d7732e79_1151760233995804680.png",
+    "alt": "「早安，罗斯凯利法」活动说明",
+    "sourceUrl": "https://www.miyoushe.com/zzz/article/75833232",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 34,
+  "textureCount": 35,
+  "tags": [
+    "绝区零",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/zzz/article/75833232",
+    "title": "「早安，罗斯凯利法」活动说明",
+    "publishedAt": "2026-06-06",
+    "source": "https://www.miyoushe.com/zzz/article/75833232"
+  },
+  "activityPeriod": "公告发布于 2026-06-06",
+  "activitySummary": "「早安，罗斯凯利法」活动说明",
+  "importAudit": {
+    "files": 13,
+    "skeletons": 34,
+    "atlases": 34
+  }
+}

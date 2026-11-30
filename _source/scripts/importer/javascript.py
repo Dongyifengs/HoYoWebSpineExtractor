@@ -117,6 +117,7 @@ def hint_for(node, source: bytes) -> str:
 
 @dataclass
 class JSData:
+    manifests: list[dict] = field(default_factory=list)
     strings: list[tuple[str, str, int]] = field(default_factory=list)
     skeletons: list[tuple[dict, str, int]] = field(default_factory=list)
     public_paths: list[str] = field(default_factory=list)
@@ -133,6 +134,13 @@ def scan_javascript(text: str) -> JSData:
         node = stack.pop()
         if node.type == "object":
             keys = {key_name(p.child_by_field_name("key"), source) for p in node.named_children if p.type == "pair"}
+            if {"atlas", "json", "img"} <= keys:
+                try:
+                    manifest = literal(node, source)
+                    if isinstance(manifest.get("atlas"), str) and isinstance(manifest.get("json"), str) and isinstance(manifest.get("img"), list):
+                        result.manifests.append(manifest)
+                except (ValueError, TypeError, KeyError, IndexError, OverflowError):
+                    pass
             if "bones" in keys and ("skeleton" in keys or "slots" in keys):
                 try:
                     value = literal(node, source)
@@ -184,9 +192,28 @@ def scan_javascript(text: str) -> JSData:
     return result
 
 
+def webpack_local_factories(fn, require_name, source):
+    """Look up webpack's lazy CommonJS wrappers declared directly in the registering module."""
+    factories = {}
+    body = fn.child_by_field_name('body')
+    for statement in body.named_children:
+        if statement.type not in {'variable_declaration', 'lexical_declaration'}:
+            continue
+        for declaration in statement.named_children:
+            name = declaration.child_by_field_name('name')
+            value = declaration.child_by_field_name('value')
+            if not name or not value or value.type != 'call_expression':
+                continue
+            callee = value.child_by_field_name('function')
+            args = value.child_by_field_name('arguments').named_children
+            if raw(callee, source) == require_name + '.cw' and len(args) == 1 and args[0].type == 'function_expression':
+                factories[raw(name, source)] = args[0]
+    return factories
+
+
 def webpack_asset_hints(root, source):
     """Follow explicit {atlas: require(id), json: require(id)} registrations, without executing JS."""
-    hints, registries, registrations = {}, {}, []
+    hints, registries, local_factories, registrations = {}, {}, {}, []
     stack = [root]
     while stack:
         node = stack.pop()
@@ -201,12 +228,13 @@ def webpack_asset_hints(root, source):
             if spine or image:
                 name = key_name(parent.child_by_field_name('key'), source) if spine else unquote_js(raw(pairs['id'], source))
                 kinds = ['atlas', 'json'] if spine else ['png']
-                calls = [re.fullmatch(r'([\w$]+)\((\d+(?:e\d+)?)\)', raw(pairs[k], source)) for k in (['atlas','json'] if spine else ['src'])]
+                calls = [re.fullmatch(r'([\w$]+)\((\d+(?:e\d+)?)?\)', raw(pairs[k], source)) for k in (['atlas','json'] if spine else ['src'])]
                 fn = parent
                 while fn and fn.type not in {'function_expression','arrow_function'}:
                     fn = fn.parent
                 params = fn.child_by_field_name('parameters') if fn else None
-                if all(calls) and params and len(params.named_children) >= 3 and all(m[1] == raw(params.named_children[2], source) for m in calls):
+                if all(calls) and params and len(params.named_children) >= 3:
+                    require_name = raw(params.named_children[2], source)
                     table = fn.parent
                     if table and table.type == 'pair':
                         table = table.parent
@@ -226,12 +254,20 @@ def webpack_asset_hints(root, source):
                                     if pair.type == 'pair':
                                         modules[key_name(pair.child_by_field_name('key'),source)] = pair.child_by_field_name('value')
                             registries[key] = modules
+                        resolved = []
                         for kind, match in zip(kinds, calls):
-                            module = registries[key].get(str(int(float(match[2]))))
+                            module = None
+                            if match[2] and match[1] == require_name:
+                                module = registries[key].get(str(int(float(match[2]))))
+                            elif not match[2]:
+                                if fn.start_byte not in local_factories:
+                                    local_factories[fn.start_byte] = webpack_local_factories(fn, require_name, source)
+                                module = local_factories[fn.start_byte].get(match[1])
+                            resolved.append(module)
                             if module:
                                 hints.setdefault(module.start_byte, (module.end_byte, set()))[1].add(name+'.'+kind)
                         if spine:
-                            atlas, skeleton = (registries[key].get(str(int(float(match[2])))) for match in calls)
+                            atlas, skeleton = resolved
                             if atlas and skeleton:
                                 registrations.append((skeleton, atlas))
         stack.extend(node.named_children)

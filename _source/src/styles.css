@@ -436,3 +436,18 @@ summary { cursor: pointer; font-size: 12px; font-weight: 500; padding: 3px 0; }
 .sync-option input { width:18px; height:18px; flex:none; }
 .sync-command { display:block; white-space:pre-wrap; overflow-wrap:anywhere; padding:10px; background:#e8eef3; border-radius:6px; margin-bottom:10px; }
 .sync-controls [role="status"] { margin-left:10px; }
+
+.archive-heading { grid-column: 1 / -1; margin: 1rem 0 0; font-size: 1.1rem; }
+.audit-list { display: grid; gap: .5rem; margin-block: 1rem; }
+#annual-report select { margin-right: .5rem; }
+
+.recent-list summary { cursor: pointer; padding: 6px 8px; border-radius: 5px; }
+.recent-list summary:focus-visible { outline: 2px solid #346796; outline-offset: -2px; }
+.tree-game > summary { color: #30495e; font-weight: 600; }
+.tree-year { margin-left: 12px; }
+.tree-year > summary { font-size: 12px; color: #526779; }
+.recent-list .tree-year a { margin-left: 12px; white-space: normal; }
+@media (max-width: 760px) {
+  .recent-list { display: block; max-height: 26vh; overflow: auto; }
+  .recent-list .tree-year a { max-width: none; margin-bottom: 2px; }
+}

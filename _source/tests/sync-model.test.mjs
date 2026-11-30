@@ -13,6 +13,7 @@ test('普通同步结果不计入异常，兼容旧记录', () => {
 
 test('原文链接只由有效的文章编号生成', () => {
   assert.equal(officialArticleUrl({ key: 'genshin.web_cn-117708' }), 'https://ys.mihoyo.com/main/news/detail/117708');
+  assert.equal(officialArticleUrl({ key: 'genshin.mys-79798779' }), 'https://www.miyoushe.com/ys/article/79798779');
   assert.equal(officialArticleUrl({ key: 'invalid', articleUrl: 'javascript:alert(1)' }), null);
 });
 

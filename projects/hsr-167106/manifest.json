@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-167106",
+  "title": "此刻，将群星付之一笑",
+  "subtitle": "4.7版本「此刻，将群星付之一笑」专题展示页",
+  "game": "崩坏：星穹铁道",
+  "kind": "版本专题",
+  "eventDate": "2026-10-30",
+  "indexedAt": "2026-11-30",
+  "sourceUrl": "https://act.mihoyo.com/puzzle/hkrpg/e20261024version_2142940ddd/index.html",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2026/10/29/288909600/f6fb9242b33ad846d0f39197421ea84c_8628791513768883730.jpg",
+    "alt": "此刻，将群星付之一笑",
+    "sourceUrl": "https://www.miyoushe.com/sr/article/79216891",
+    "kind": "official-news-cover",
+    "sizeBytes": 312657
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 5,
+  "textureCount": 9,
+  "tags": [
+    "崩坏：星穹铁道",
+    "版本专题"
+  ],
+  "sizeMeasuredOn": "2026-11-30",
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/sr/article/79216891",
+    "title": "4.7版本「此刻，将群星付之一笑」专题展示页",
+    "publishedAt": "2026-10-30T20:35:09+08:00",
+    "source": "https://www.miyoushe.com/sr/article/79216891"
+  },
+  "activitySummary": "4.7 版本专题展示角色、活动及版本内容。",
+  "activityPeriod": "2026 年 10 月 30 日上线",
+  "eligibility": "公开浏览",
+  "importAudit": {
+    "files": 28,
+    "skeletons": 5,
+    "atlases": 5
+  }
+}

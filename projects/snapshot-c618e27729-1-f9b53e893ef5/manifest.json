@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "snapshot-c618e27729-1-f9b53e893ef5",
+  "title": "星穹铁道角色展示 · 2026-11-30 快照",
+  "subtitle": "崩坏：星穹铁道 · 国服",
+  "game": "崩坏：星穹铁道",
+  "kind": "常设网页",
+  "eventDate": "2026-11-30",
+  "indexedAt": "2026-11-30",
+  "sizeMeasuredOn": "2026-11-30",
+  "sourceUrl": "https://sr.mihoyo.com/character",
+  "cover": {
+    "url": "https://sr.mihoyo.com/_nuxt/img/icon_pnkn.6f268cf.png",
+    "alt": "星穹铁道角色展示",
+    "sourceUrl": "https://sr.mihoyo.com/character",
+    "kind": "preview"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 12,
+  "textureCount": 14,
+  "tags": [
+    "崩坏：星穹铁道",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://sr.mihoyo.com/character",
+    "title": "星穹铁道角色展示",
+    "publishedAt": "",
+    "source": "https://sr.mihoyo.com/character"
+  },
+  "activityPeriod": "常设页面，核验于 2026-11-30",
+  "activitySummary": "星穹铁道角色展示",
+  "importAudit": {
+    "files": 12,
+    "skeletons": 12,
+    "atlases": 12
+  },
+  "snapshot": {
+    "sequence": 1,
+    "signature": "f9b53e893ef51170be81a6c84ef7332daf083f169f839244aad6510d36ea0a22"
+  }
+}

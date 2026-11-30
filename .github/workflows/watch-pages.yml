@@ -1,0 +1,81 @@
+name: 国服常设页面 Spine 快照
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 2 * * *'
+
+permissions:
+  contents: read
+
+jobs:
+  due:
+    runs-on: ubuntu-latest
+    outputs:
+      due: ${{ steps.calendar.outputs.due }}
+    steps:
+      - id: calendar
+        name: 按连续十五天计算检查日期
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          elapsed=$(( ($(date -u +%s) / 86400) - ($(date -ud 2026-11-30 +%s) / 86400) ))
+          if [[ "$EVENT" == "workflow_dispatch" || $(( elapsed % 15 )) == 0 ]]; then
+            echo 'due=true' >> "$GITHUB_OUTPUT"
+          fi
+  snapshot:
+    needs: due
+    if: needs.due.outputs.due == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    concurrency:
+      group: news-import-and-deploy
+      cancel-in-progress: false
+    permissions:
+      contents: write
+      pages: write
+    defaults:
+      run:
+        working-directory: _source
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: _source/package-lock.json
+      - run: pip install -r scripts/importer/requirements.txt && npm ci
+      - id: scan
+        run: python scripts/watch-pages.py
+      - if: steps.scan.outputs.changed == 'true'
+        run: npm test && python -m unittest discover -s tests -p 'test_*.py' && npm run build
+      - if: steps.scan.outputs.changed == 'true'
+        name: 追加快照并发布至 Pages
+        working-directory: .
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp -a _source/dist/. ./
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- _source/projects _source/catalog.json _source/watch-history.json projects assets catalog.json index.html
+          git commit -m 'feat(catalog): 追加国服常设页面素材快照'
+          git push origin HEAD:main
+          head=$(git rev-parse HEAD)
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" >/dev/null
+          for attempt in {1..60}; do
+            result=$(gh api "repos/$GITHUB_REPOSITORY/pages/builds/latest" --jq '[.commit,.status] | join(" ")')
+            if [[ "$result" == "$head built" ]]; then exit 0; fi
+            if [[ "$result" == "$head errored" ]]; then exit 1; fi
+            sleep 10
+          done
+          exit 1
+      - if: steps.scan.outputs.changed == 'true'
+        run: node scripts/verify-deployment.mjs https://spine.moyijiangnan.cn/
+      - if: steps.scan.outputs.errors != '0'
+        name: 标出需要重试的入口
+        run: exit 1

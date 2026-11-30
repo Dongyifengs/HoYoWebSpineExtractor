@@ -1,6 +1,6 @@
 # 网页活动自动收录
 
-新闻源：`GET https://news-api.amarea.cn/news/genshin.web_cn`，严格筛选 `网页活动` 标签。默认扫描所有符合条件的新闻，不设置条数上限。
+同步器从新闻聚合接口读取带有 `网页活动` 标签的《原神》公告，并分页检查[原神米游社官方账号](https://www.miyoushe.com/ys/accountCenter/postList?id=75276539)的近期帖子。米游社补查默认回溯 32 天，已有文章保留在队列中。其他游戏也可手工收录到素材目录。
 
 ## 本地运行
 
@@ -14,6 +14,7 @@ npm run dev
 
 ```powershell
 python scripts/sync-news.py                        # 全量检查，已完成且无变化的活动跳过解析
+python scripts/sync-news.py --since 2026-10-30     # 按北京时间的公告发布日期补查，保留历史队列
 python scripts/sync-news.py --diagnose             # 离线汇总问题，不请求接口
 python scripts/sync-news.py --retry-failed         # 只重试失败任务，复用队列和已取得的文章
 python scripts/sync-news.py --retry-failed --category texture  # 只处理贴图问题
@@ -42,6 +43,29 @@ python scripts/sync-news.py --force                # 重新读取正文并解析
 - 仓库只保存索引，不保存下载的 JSON、SKEL、atlas、贴图或 base64 数据。第三方运行时保留其许可。
 
 ## 定时与发布
+
+### 年度公开网页核查
+
+在源码目录运行以下命令。日期使用北京时间，每次核查可沿用同年度的本地扫描缓存。
+
+```sh
+python scripts/audit-year.py --through 2026-11-30
+python scripts/scan-year.py --year 2026
+python scripts/scan-year.py --year 2026 --retry
+python scripts/verify-year.py --year 2026
+python scripts/publish-year.py --through 2026-11-30
+npm run build
+```
+
+年度核查只汇总国服游戏新闻、米游社官方账号、官网、角色展示、联名联动、小游戏、工具页和历史失败入口。会读取公告海报中的二维码，并用同篇官方公告明确公开的提取码核对米哈游素材网盘文件名和 ZIP 目录。抓取与解析只读取公开页面和数据字面量。播放器运行时逐组验证骨骼、皮肤及动作后生成目录。完整入口和重试状态随构建发布为 `annual-audit.json`，网页可按游戏和识别结果筛选。版本取自公告标题或活动当日最近一次已知的版本更新公告，详情中标注依据。
+
+### 常设官网与角色展示快照
+
+国服地址白名单位于 `watch-pages.json`，可加入没有查询参数的官网、角色页和工具页。`watch-pages.yml` 从北京时间 2026-11-30 起按连续 15 天计数，在到期日 10:17 触发识别，也支持手动运行。GitHub 的调度可能延迟。
+
+首次发现 Spine 或骨骼、图集、贴图内容变化时，新建独立的快照项目。相同内容换地址时跳过提交，失败保留历史。清空页面后仍保留旧项目，并在 `watch-history.json` 记录撤下。仓库保存索引、内容摘要和官方资源地址。播放时校验官方文件摘要，源站撤下或覆盖文件后，历史索引仍可查看，旧动画可能无法播放。
+
+### 增量同步
 
 工作流 `.github/workflows/sync-news.yml` 按北京时间 12:30、13:00、14:30、18:00、00:00 检查。GitHub 的调度可能排队延迟。
 

@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "snapshot-48345bbb79-1-9caf94afd883",
+  "title": "崩坏：因缘精灵官网 · 2026-11-30 快照",
+  "subtitle": "崩坏：因缘精灵 · 国服",
+  "game": "崩坏：因缘精灵",
+  "kind": "常设网页",
+  "eventDate": "2026-11-30",
+  "indexedAt": "2026-11-30",
+  "sizeMeasuredOn": "2026-11-30",
+  "sourceUrl": "https://yyjl.mihoyo.com/",
+  "cover": {
+    "url": "https://yyjl.mihoyo.com/images/loading.73a794b1..png",
+    "alt": "崩坏：因缘精灵官网",
+    "sourceUrl": "https://yyjl.mihoyo.com/",
+    "kind": "preview"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 13,
+  "textureCount": 13,
+  "tags": [
+    "崩坏：因缘精灵",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://yyjl.mihoyo.com/",
+    "title": "崩坏：因缘精灵官网",
+    "publishedAt": "",
+    "source": "https://yyjl.mihoyo.com/"
+  },
+  "activityPeriod": "常设页面，核验于 2026-11-30",
+  "activitySummary": "崩坏：因缘精灵官网",
+  "importAudit": {
+    "files": 20,
+    "skeletons": 13,
+    "atlases": 13
+  },
+  "snapshot": {
+    "sequence": 1,
+    "signature": "9caf94afd883acac79c815ade76d68f73cd73f72c1c3017eb67685f890ab7113"
+  }
+}

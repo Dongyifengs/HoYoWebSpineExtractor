@@ -1,0 +1,256 @@
+{
+  "schemaVersion": 1,
+  "projectId": "planet-web-5b6c6bdf3f51",
+  "items": [
+    {
+      "id": "loading_bar",
+      "name": "loading_bar",
+      "version": "4.2.43",
+      "animations": [
+        "0",
+        "in",
+        "loading_0-100"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/planet/event/e20260825draw-c7hw04/index_d54bf10a740fcff90234.js",
+        "format": "embedded-json",
+        "sizeBytes": 2574,
+        "key": "@byte:1071255",
+        "sourceSha256": "ea61b38db113440d42e005a9805b6d9928dce99e5f57bdb9f6ac5234dc1ff7a2"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/planet/event/e20260825draw-c7hw04/index_d54bf10a740fcff90234.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 164,
+        "key": "@byte:15188",
+        "sourceSha256": "ea61b38db113440d42e005a9805b6d9928dce99e5f57bdb9f6ac5234dc1ff7a2"
+      },
+      "textures": [
+        {
+          "page": "loading_bar.png",
+          "url": "https://act.mihoyo.com/planet/event/e20260825draw-c7hw04/index_d54bf10a740fcff90234.js",
+          "format": "embedded-image",
+          "sizeBytes": 1739,
+          "key": "@byte:684956",
+          "sourceSha256": "ea61b38db113440d42e005a9805b6d9928dce99e5f57bdb9f6ac5234dc1ff7a2"
+        }
+      ]
+    },
+    {
+      "id": "loading_bg",
+      "name": "loading_bg",
+      "version": "4.2.43",
+      "animations": [
+        "0",
+        "in",
+        "loop"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/planet/event/e20260825draw-c7hw04/index_d54bf10a740fcff90234.js",
+        "format": "embedded-json",
+        "sizeBytes": 31725,
+        "key": "@byte:1073886",
+        "sourceSha256": "ea61b38db113440d42e005a9805b6d9928dce99e5f57bdb9f6ac5234dc1ff7a2"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/planet/event/e20260825draw-c7hw04/index_d54bf10a740fcff90234.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1050,
+        "key": "@byte:15400",
+        "sourceSha256": "ea61b38db113440d42e005a9805b6d9928dce99e5f57bdb9f6ac5234dc1ff7a2"
+      },
+      "textures": [
+        {
+          "page": "loading_bg.png",
+          "url": "https://act.mihoyo.com/planet/event/e20260825draw-c7hw04/images/loading_bg.597f027d..png",
+          "sizeBytes": 47425
+        }
+      ]
+    },
+    {
+      "id": "loading_icon",
+      "name": "loading_icon",
+      "version": "4.2.43",
+      "animations": [
+        "0",
+        "in",
+        "loop",
+        "out"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/planet/event/e20260825draw-c7hw04/index_d54bf10a740fcff90234.js",
+        "format": "embedded-json",
+        "sizeBytes": 11593,
+        "key": "@byte:1105668",
+        "sourceSha256": "ea61b38db113440d42e005a9805b6d9928dce99e5f57bdb9f6ac5234dc1ff7a2"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/planet/event/e20260825draw-c7hw04/index_d54bf10a740fcff90234.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 378,
+        "key": "@byte:16582",
+        "sourceSha256": "ea61b38db113440d42e005a9805b6d9928dce99e5f57bdb9f6ac5234dc1ff7a2"
+      },
+      "textures": [
+        {
+          "page": "loading_icon.png",
+          "url": "https://act.mihoyo.com/planet/event/e20260825draw-c7hw04/images/loading_icon.2d447d82..png",
+          "sizeBytes": 39943
+        }
+      ]
+    },
+    {
+      "id": "main_bb_a",
+      "name": "main_bb_a",
+      "version": "4.2.43",
+      "animations": [
+        "0",
+        "in",
+        "loop"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/planet/event/e20260825draw-c7hw04/index_d54bf10a740fcff90234.js",
+        "format": "embedded-json",
+        "sizeBytes": 40845,
+        "key": "@byte:1117318",
+        "sourceSha256": "ea61b38db113440d42e005a9805b6d9928dce99e5f57bdb9f6ac5234dc1ff7a2"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/planet/event/e20260825draw-c7hw04/index_d54bf10a740fcff90234.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 642,
+        "key": "@byte:17027",
+        "sourceSha256": "ea61b38db113440d42e005a9805b6d9928dce99e5f57bdb9f6ac5234dc1ff7a2"
+      },
+      "textures": [
+        {
+          "page": "main_bb_a.png",
+          "url": "https://act.mihoyo.com/planet/event/e20260825draw-c7hw04/images/main_bb_a.2da9d131..png",
+          "sizeBytes": 48033
+        }
+      ]
+    },
+    {
+      "id": "main_bb_b",
+      "name": "main_bb_b",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/planet/event/e20260825draw-c7hw04/index_d54bf10a740fcff90234.js",
+        "format": "embedded-json",
+        "sizeBytes": 21818,
+        "key": "@byte:1158246",
+        "sourceSha256": "ea61b38db113440d42e005a9805b6d9928dce99e5f57bdb9f6ac5234dc1ff7a2"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/planet/event/e20260825draw-c7hw04/index_d54bf10a740fcff90234.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 605,
+        "key": "@byte:17767",
+        "sourceSha256": "ea61b38db113440d42e005a9805b6d9928dce99e5f57bdb9f6ac5234dc1ff7a2"
+      },
+      "textures": [
+        {
+          "page": "main_bb_b.png",
+          "url": "https://act.mihoyo.com/planet/event/e20260825draw-c7hw04/images/main_bb_b.7674a654..png",
+          "sizeBytes": 27483
+        }
+      ]
+    },
+    {
+      "id": "main_bb_c",
+      "name": "main_bb_c",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/planet/event/e20260825draw-c7hw04/index_d54bf10a740fcff90234.js",
+        "format": "embedded-json",
+        "sizeBytes": 33181,
+        "key": "@byte:1180126",
+        "sourceSha256": "ea61b38db113440d42e005a9805b6d9928dce99e5f57bdb9f6ac5234dc1ff7a2"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/planet/event/e20260825draw-c7hw04/index_d54bf10a740fcff90234.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 529,
+        "key": "@byte:18468",
+        "sourceSha256": "ea61b38db113440d42e005a9805b6d9928dce99e5f57bdb9f6ac5234dc1ff7a2"
+      },
+      "textures": [
+        {
+          "page": "main_bb_c.png",
+          "url": "https://act.mihoyo.com/planet/event/e20260825draw-c7hw04/images/main_bb_c.fa7300d9..png",
+          "sizeBytes": 30430
+        }
+      ]
+    },
+    {
+      "id": "mian_bg_xx",
+      "name": "mian_bg_xx",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/planet/event/e20260825draw-c7hw04/index_d54bf10a740fcff90234.js",
+        "format": "embedded-json",
+        "sizeBytes": 15088,
+        "key": "@byte:1213386",
+        "sourceSha256": "ea61b38db113440d42e005a9805b6d9928dce99e5f57bdb9f6ac5234dc1ff7a2"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/planet/event/e20260825draw-c7hw04/index_d54bf10a740fcff90234.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1729,
+        "key": "@byte:19086",
+        "sourceSha256": "ea61b38db113440d42e005a9805b6d9928dce99e5f57bdb9f6ac5234dc1ff7a2"
+      },
+      "textures": [
+        {
+          "page": "mian_bg_xx.png",
+          "url": "https://act.mihoyo.com/planet/event/e20260825draw-c7hw04/images/mian_bg_xx.db5c691c..png",
+          "sizeBytes": 152998
+        }
+      ]
+    }
+  ]
+}

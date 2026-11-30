@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "projectId": "hsr-web-02acf38a7eab",
+  "items": [
+    {
+      "id": "yinlang_1",
+      "name": "yinlang_1",
+      "version": "4.2.43",
+      "animations": [
+        "idle"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20260422return-r744pv/index_5a71527c52eb88898c20.js",
+        "format": "embedded-json",
+        "sizeBytes": 76136,
+        "key": "@byte:323359",
+        "sourceSha256": "64303f61c65e9777ed00cc1aa61365be39d2ade29d96322b81d10fe64316a62b"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20260422return-r744pv/index_5a71527c52eb88898c20.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1660,
+        "key": "@byte:43552",
+        "sourceSha256": "64303f61c65e9777ed00cc1aa61365be39d2ade29d96322b81d10fe64316a62b"
+      },
+      "textures": [
+        {
+          "page": "yinlang_1.png",
+          "url": "https://act.mihoyo.com/sr/event/e20260422return-r744pv/images/yinlang_1.4c7c536c..png",
+          "sizeBytes": 317074
+        }
+      ]
+    },
+    {
+      "id": "yinlang_2",
+      "name": "yinlang_2",
+      "version": "4.2.43",
+      "animations": [
+        "idle"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20260422return-r744pv/index_5a71527c52eb88898c20.js",
+        "format": "embedded-json",
+        "sizeBytes": 133950,
+        "key": "@byte:399590",
+        "sourceSha256": "64303f61c65e9777ed00cc1aa61365be39d2ade29d96322b81d10fe64316a62b"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20260422return-r744pv/index_5a71527c52eb88898c20.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1672,
+        "key": "@byte:45364",
+        "sourceSha256": "64303f61c65e9777ed00cc1aa61365be39d2ade29d96322b81d10fe64316a62b"
+      },
+      "textures": [
+        {
+          "page": "yinlang_2.png",
+          "url": "https://act.mihoyo.com/sr/event/e20260422return-r744pv/images/yinlang_2.50f711f6..png",
+          "sizeBytes": 310126
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-18fa3238baf6",
+  "title": "「飘然踏绿茵」——《原神》新角色：流浪者分享H5正式上线",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "官方网页",
+  "eventDate": "2022-12-05",
+  "indexedAt": "2026-11-30",
+  "sizeMeasuredOn": "2026-11-30",
+  "sourceUrl": "https://webstatic.mihoyo.com/ys/event/e20221202wanderer-dwvz/index.html?game_biz=hk4e_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true&plat=common",
+  "cover": {
+    "url": "https://webstatic.mihoyo.com/upload/contentweb/2022/12/05/214cf4b53174a3d5037fbd5723ab1064_4417373875987707822.jpg",
+    "alt": "「飘然踏绿茵」——《原神》新角色：流浪者分享H5正式上线",
+    "sourceUrl": "https://ys.mihoyo.com/main/news/detail/117893",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 17,
+  "textureCount": 18,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://ys.mihoyo.com/main/news/detail/117893",
+    "title": "「飘然踏绿茵」——《原神》新角色：流浪者分享H5正式上线",
+    "publishedAt": "2022-12-05",
+    "source": "https://ys.mihoyo.com/main/news/detail/117893"
+  },
+  "activityPeriod": "公告发布于 2022-12-05",
+  "activitySummary": "「飘然踏绿茵」——《原神》新角色：流浪者分享H5正式上线",
+  "importAudit": {
+    "files": 13,
+    "skeletons": 19,
+    "atlases": 19,
+    "issues": [
+      "front_5.png：贴图地址尚未唯一确认",
+      "front_6.png：贴图地址尚未唯一确认"
+    ]
+  }
+}

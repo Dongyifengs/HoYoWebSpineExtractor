@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-web-277ebe17a3d4",
+  "title": "「幻月新游戏」活动网页上线，参与活动最高可得800星琼！",
+  "subtitle": "崩坏：星穹铁道 · 国服",
+  "game": "崩坏：星穹铁道",
+  "kind": "官方网页",
+  "eventDate": "2026-04-23",
+  "indexedAt": "2026-11-30",
+  "sizeMeasuredOn": "2026-11-30",
+  "sourceUrl": "https://act.mihoyo.com/sr/event/e20260423anniversary-qqm8bq/index.html?game_biz=hkrpg_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true&mode=fullscreen&win_mode=fullscreen&utm_source=bbs&utm_medium=post",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2026/04/22/288909600/521af55e6478f72f882377205498086f_9157553221563047300.jpg",
+    "alt": "「幻月新游戏」活动网页上线，参与活动最高可得800星琼！",
+    "sourceUrl": "https://www.miyoushe.com/sr/article/74844442",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 54,
+  "textureCount": 54,
+  "tags": [
+    "崩坏：星穹铁道",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/sr/article/74844442",
+    "title": "「幻月新游戏」活动网页上线，参与活动最高可得800星琼！",
+    "publishedAt": "2026-04-23",
+    "source": "https://www.miyoushe.com/sr/article/74844442"
+  },
+  "activityPeriod": "公告发布于 2026-04-23",
+  "activitySummary": "「幻月新游戏」活动网页上线，参与活动最高可得800星琼！",
+  "importAudit": {
+    "files": 14,
+    "skeletons": 54,
+    "atlases": 54
+  }
+}
