@@ -315,6 +315,7 @@ async def run(args):
         progress()
         catalog = read(ROOT / 'catalog.json', {})
         manifests = {r['id']: read(ROOT / r['manifest'], {}) for r in catalog['projects']}
+        permanent_urls = {canonical(p['url']) for p in read(ROOT / 'watch-pages.json', [])}
         event_cache = {}
         unavailable = 0
         for row, result in zip(rows, report['items']):
@@ -370,7 +371,7 @@ async def run(args):
                             raise ValueError('官方短链接尚未解析到活动入口：' + link)
                         link = resolved.url
                     existing = next((m for m in manifests.values() if canonical(m['sourceUrl']) == canonical(link)), None)
-                    if existing and existing.get('snapshot'):
+                    if existing and (existing.get('snapshot') or canonical(link) in permanent_urls):
                         ids.append(existing['id'])
                         continue
                     if (not args.force and key.startswith('genshin.mys-') and existing

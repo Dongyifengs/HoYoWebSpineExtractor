@@ -161,6 +161,7 @@ def publish(through):
         if available:
             known[inv.identity(url)] = available[-1]
     source_groups = {}
+    permanent_urls = {inv.identity(p["url"]) for p in read_json(ROOT / "watch-pages.json", [])}
     events = []
     game_ids = {v: k for k, v in inv.PAGES.items()}
     for ident, m in manifests.items():
@@ -174,7 +175,7 @@ def publish(through):
         identity = inv.identity(url)
         status = row.get("noticeOnly") or data.get("status", "pending")
         ident = known.get(identity)
-        if status == "detected" and (not ident or "-web-" in ident):
+        if status == "detected" and (not ident or ("-web-" in ident and identity not in permanent_urls)):
             slug = inv.GAMES[row["gid"]][0] if row["gid"] in inv.GAMES else "nodusfall"
             new_id = slug + "-web-" + hashlib.sha256(identity.encode()).hexdigest()[:12]
             path = scan.result_path(cache, row)
