@@ -1,7 +1,7 @@
 import base64
 import json
 import re
-from urllib.parse import unquote_to_bytes, urljoin, urlsplit
+from urllib.parse import parse_qsl, urlencode, unquote_to_bytes, urljoin, urlsplit, urlunsplit
 
 from bs4 import BeautifulSoup
 
@@ -56,6 +56,7 @@ class Scanner:
         self.title = ""
         self.assets: dict[tuple[str, str], Asset] = {}
         self.refs: set[str] = set()
+        self.activity_pages: set[str] = set()
         self.entry_scripts: set[str] = set()
         self.images: set[str] = set()
         self.scanned: set[str] = set()
@@ -81,10 +82,23 @@ class Scanner:
         if len(value) > 4096 or re.search(r"[\s<>\"'{}|]", value):
             return
         # Some games split the landing page and the playable scene into sibling HTML files.
-        if re.fullmatch(r"(?:\./)?[\w-]+\.html?(?:[?#][^\s]*)?", value, re.I):
+        if suffix(value) in {".htm", ".html"}:
             folder = urljoin(self.page_url, "./")
-            if "/event/" in urlsplit(folder).path and base.startswith(folder):
-                self.refs.add(urljoin(folder, value.split("#", 1)[0]))
+            if "/event/" not in urlsplit(folder).path or not base.startswith(folder):
+                return
+            page = http_url(value, folder)
+            if not page or urljoin(page, "./") != folder:
+                return
+            target = urlsplit(page)
+            if target.path == urlsplit(self.page_url).path:
+                return
+            keys = {key for key, _ in parse_qsl(target.query)}
+            inherited = [(k, v) for k, v in parse_qsl(urlsplit(self.page_url).query)
+                         if k in {"biz", "game_biz", "act_id", "activity_id"} and k not in keys]
+            query = "&".join(filter(None, (target.query, urlencode(inherited))))
+            page = urlunsplit(target._replace(query=query))
+            self.activity_pages.add(page)
+            self.refs.add(page)
             return
         if suffix(value) not in ASSET_EXTS or value.startswith(("data:", "blob:")):
             return

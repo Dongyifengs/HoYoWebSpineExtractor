@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-web-893cb7911232",
+  "title": "米游币抽抽乐-崩坏：星穹铁道专场现已开启！",
+  "subtitle": "崩坏：星穹铁道 · 国服",
+  "game": "崩坏：星穹铁道",
+  "kind": "抽奖互动",
+  "eventDate": "2023-04-25",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/bbs/event/bbs-supplybox/index.html?bbs_presentation_style=fullscreen&bbs_auth_required=true&act_id=e202304171114291&utm_source=mys&utm_medium=mys&utm_campaign=arti",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2023/04/25/80823548/6688e5f7bfec0ba3a223cb69548d9709_7858619249730784472.png",
+    "alt": "米游币抽抽乐-崩坏：星穹铁道专场现已开启！",
+    "sourceUrl": "https://www.miyoushe.com/sr/article/38385824",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 1,
+  "textureCount": 1,
+  "tags": [
+    "崩坏：星穹铁道",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/sr/article/38385824",
+    "title": "米游币抽抽乐-崩坏：星穹铁道专场现已开启！",
+    "publishedAt": "2023-04-25",
+    "source": "https://www.miyoushe.com/sr/article/38385824"
+  },
+  "activityPeriod": "公告发布于 2023-04-25",
+  "activitySummary": "米游币抽抽乐-崩坏：星穹铁道专场现已开启！",
+  "importAudit": {
+    "files": 8,
+    "skeletons": 1,
+    "atlases": 1
+  }
+}

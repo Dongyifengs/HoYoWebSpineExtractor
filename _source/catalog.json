@@ -843,6 +843,46 @@
       "versionSource": "https://www.miyoushe.com/ys/article/46718586"
     },
     {
+      "id": "genshin-118725",
+      "manifest": "projects/genshin-118725/manifest.json",
+      "title": "「小小幕后」网页活动上线，参与可得原石等游戏内奖励",
+      "game": "原神",
+      "eventDate": "2023-12-27",
+      "gameVersion": "4.3",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/46718586"
+    },
+    {
+      "id": "genshin-118724",
+      "manifest": "projects/genshin-118724/manifest.json",
+      "title": "「美露莘的调查问卷」网页活动上线",
+      "game": "原神",
+      "eventDate": "2023-12-25",
+      "gameVersion": "4.3",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/46718586"
+    },
+    {
+      "id": "genshin-118719",
+      "manifest": "projects/genshin-118719/manifest.json",
+      "title": "原神×三星堆博物馆联动H5「开山览物」已上线",
+      "game": "原神",
+      "eventDate": "2023-12-20",
+      "gameVersion": "4.3",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/46718586"
+    },
+    {
+      "id": "genshin-118677",
+      "manifest": "projects/genshin-118677/manifest.json",
+      "title": "「马卡龙作战」",
+      "game": "原神",
+      "eventDate": "2023-12-15",
+      "gameVersion": "4.2",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/45111882"
+    },
+    {
       "id": "genshin-web-3a1e9d028e59",
       "title": "米游币抽抽乐-原神专场现已开启！",
       "game": "原神",
@@ -883,6 +923,16 @@
       "versionSource": "https://www.miyoushe.com/ys/article/45111882"
     },
     {
+      "id": "genshin-web-318752291472",
+      "manifest": "projects/genshin-web-318752291472/manifest.json",
+      "title": "特邀「名侦探」——《原神》新角色：芙宁娜分享H5正式上线",
+      "game": "原神",
+      "eventDate": "2023-11-06",
+      "gameVersion": "4.2",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/45111882"
+    },
+    {
       "id": "genshin-web-22693dba6ae6",
       "title": "4.2新版本「罪人舞步旋」先行展示页现已开启!",
       "game": "原神",
@@ -903,6 +953,26 @@
       "versionSource": "https://www.miyoushe.com/ys/article/43685880"
     },
     {
+      "id": "genshin-118548",
+      "manifest": "projects/genshin-118548/manifest.json",
+      "title": "「机关轰鸣中」",
+      "game": "原神",
+      "eventDate": "2023-10-12",
+      "gameVersion": "4.1",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/43685880"
+    },
+    {
+      "id": "genshin-web-24567df69114",
+      "manifest": "projects/genshin-web-24567df69114/manifest.json",
+      "title": "【网页活动上线】尘星旅梦——参与可得原石等游戏内奖励。",
+      "game": "原神",
+      "eventDate": "2023-09-28",
+      "gameVersion": "4.1",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/43685880"
+    },
+    {
       "id": "genshin-web-b048476cc63f",
       "title": "《原神》三周年游园活动「嘉辰锦时之聚」现已开启",
       "game": "原神",
@@ -913,11 +983,41 @@
       "versionSource": "https://www.miyoushe.com/ys/article/43685880"
     },
     {
+      "id": "genshin-118484",
+      "manifest": "projects/genshin-118484/manifest.json",
+      "title": "「倏忽雨止」",
+      "game": "原神",
+      "eventDate": "2023-09-22",
+      "gameVersion": "4.0",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/42412123"
+    },
+    {
       "id": "genshin-web-473a984b2e98",
       "title": "4.1新版本「向深水中的晨星」先行展示页现已开启！",
       "game": "原神",
       "eventDate": "2023-09-16",
       "manifest": "projects/genshin-web-473a984b2e98/manifest.json",
+      "gameVersion": "4.0",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/42412123"
+    },
+    {
+      "id": "genshin-web-5c8b252bd7a9",
+      "manifest": "projects/genshin-web-5c8b252bd7a9/manifest.json",
+      "title": "米游币抽抽乐-原神专场现已开启！",
+      "game": "原神",
+      "eventDate": "2023-09-15",
+      "gameVersion": "4.0",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/42412123"
+    },
+    {
+      "id": "genshin-118462",
+      "manifest": "projects/genshin-118462/manifest.json",
+      "title": "「寻音序曲」",
+      "game": "原神",
+      "eventDate": "2023-09-12",
       "gameVersion": "4.0",
       "versionBasis": "按同期版本公告归类",
       "versionSource": "https://www.miyoushe.com/ys/article/42412123"
@@ -933,11 +1033,41 @@
       "versionSource": "https://www.miyoushe.com/ys/article/42412123"
     },
     {
+      "id": "genshin-web-1c083a73f737",
+      "manifest": "projects/genshin-web-1c083a73f737/manifest.json",
+      "title": "米游币抽抽乐-原神专场现已开启！",
+      "game": "原神",
+      "eventDate": "2023-08-25",
+      "gameVersion": "4.0",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/42412123"
+    },
+    {
+      "id": "genshin-web-ef304d03fe2c",
+      "manifest": "projects/genshin-web-ef304d03fe2c/manifest.json",
+      "title": "「幕后奇遇」——《原神》新角色：林尼分享H5正式上线",
+      "game": "原神",
+      "eventDate": "2023-08-11",
+      "gameVersion": "3.8",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/40948228"
+    },
+    {
       "id": "genshin-web-2592df3daa76",
       "title": "「幕后奇遇」——《原神》新角色：林尼分享H5正式上线。",
       "game": "原神",
       "eventDate": "2023-08-11",
       "manifest": "projects/genshin-web-2592df3daa76/manifest.json",
+      "gameVersion": "3.8",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/40948228"
+    },
+    {
+      "id": "genshin-web-9a73a4c5fd17",
+      "manifest": "projects/genshin-web-9a73a4c5fd17/manifest.json",
+      "title": "「移光拾影」网页活动现已开启——参与可得原石等奖励",
+      "game": "原神",
+      "eventDate": "2023-08-09",
       "gameVersion": "3.8",
       "versionBasis": "按同期版本公告归类",
       "versionSource": "https://www.miyoushe.com/ys/article/40948228"
@@ -963,6 +1093,16 @@
       "versionSource": "https://www.miyoushe.com/ys/article/40948228"
     },
     {
+      "id": "genshin-web-d0ae55857c04",
+      "manifest": "projects/genshin-web-d0ae55857c04/manifest.json",
+      "title": "米游币抽抽乐-原神专场现已开启！",
+      "game": "原神",
+      "eventDate": "2023-07-14",
+      "gameVersion": "3.8",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/40948228"
+    },
+    {
       "id": "genshin-web-f57cfb60e030",
       "title": "原神☆FES 活动PV",
       "game": "原神",
@@ -973,11 +1113,31 @@
       "versionSource": "https://www.miyoushe.com/ys/article/40948228"
     },
     {
+      "id": "genshin-118300",
+      "manifest": "projects/genshin-118300/manifest.json",
+      "title": "「森林奇旅 寓梦筑林」",
+      "game": "原神",
+      "eventDate": "2023-07-04",
+      "gameVersion": "3.7",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/39650190"
+    },
+    {
       "id": "genshin-web-b77b392fa176",
       "title": "3.8新版本「清夏！乐园？大秘境！」先行展示页现已开启！",
       "game": "原神",
       "eventDate": "2023-06-24",
       "manifest": "projects/genshin-web-b77b392fa176/manifest.json",
+      "gameVersion": "3.7",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/39650190"
+    },
+    {
+      "id": "genshin-web-d9fd7b73f40a",
+      "manifest": "projects/genshin-web-d9fd7b73f40a/manifest.json",
+      "title": "米游币抽抽乐-原神专场现已开启！",
+      "game": "原神",
+      "eventDate": "2023-06-09",
       "gameVersion": "3.7",
       "versionBasis": "按同期版本公告归类",
       "versionSource": "https://www.miyoushe.com/ys/article/39650190"
@@ -1003,6 +1163,26 @@
       "versionSource": "https://www.miyoushe.com/ys/article/37885495"
     },
     {
+      "id": "genshin-118177",
+      "manifest": "projects/genshin-118177/manifest.json",
+      "title": "熠金妙剂",
+      "game": "原神",
+      "eventDate": "2023-05-11",
+      "gameVersion": "3.6",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/37885495"
+    },
+    {
+      "id": "genshin-web-b26afa30f793",
+      "manifest": "projects/genshin-web-b26afa30f793/manifest.json",
+      "title": "米游币抽抽乐-原神专场现已开启！",
+      "game": "原神",
+      "eventDate": "2023-05-05",
+      "gameVersion": "3.6",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/37885495"
+    },
+    {
       "id": "genshin-web-faa3120dce50",
       "title": "「百草入药」——《原神》新角色：白术分享H5正式上线",
       "game": "原神",
@@ -1011,6 +1191,26 @@
       "gameVersion": "3.6",
       "versionBasis": "按同期版本公告归类",
       "versionSource": "https://www.miyoushe.com/ys/article/37885495"
+    },
+    {
+      "id": "genshin-web-813c2829fe33",
+      "manifest": "projects/genshin-web-813c2829fe33/manifest.json",
+      "title": "「百草入药」——《原神》新角色：白术分享H5正式上线",
+      "game": "原神",
+      "eventDate": "2023-04-27",
+      "gameVersion": "3.6",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/37885495"
+    },
+    {
+      "id": "genshin-web-2c1bdbe2afda",
+      "manifest": "projects/genshin-web-2c1bdbe2afda/manifest.json",
+      "title": "米游币抽抽乐-原神专场现已开启！",
+      "game": "原神",
+      "eventDate": "2023-04-07",
+      "gameVersion": "3.5",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/36335711"
     },
     {
       "id": "genshin-web-0e7142ee5f6c",
@@ -1023,11 +1223,51 @@
       "versionSource": "https://www.miyoushe.com/ys/article/36335711"
     },
     {
+      "id": "genshin-web-98568e9f1541",
+      "manifest": "projects/genshin-web-98568e9f1541/manifest.json",
+      "title": "【米游币祈愿盒】原神周边礼包上新！",
+      "game": "原神",
+      "eventDate": "2023-03-17",
+      "gameVersion": "3.5",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/36335711"
+    },
+    {
+      "id": "genshin-web-74fb5dcb17b3",
+      "manifest": "projects/genshin-web-74fb5dcb17b3/manifest.json",
+      "title": "米游币抽抽乐-原神专场现已开启！",
+      "game": "原神",
+      "eventDate": "2023-03-10",
+      "gameVersion": "3.5",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/36335711"
+    },
+    {
+      "id": "genshin-118051",
+      "manifest": "projects/genshin-118051/manifest.json",
+      "title": "「赤沙游记」",
+      "game": "原神",
+      "eventDate": "2023-02-24",
+      "gameVersion": "3.4",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/34384791"
+    },
+    {
       "id": "genshin-web-38bdd914107e",
       "title": "3.5新版本「风花的呼吸」先行展示页现已开启!",
       "game": "原神",
       "eventDate": "2023-02-18",
       "manifest": "projects/genshin-web-38bdd914107e/manifest.json",
+      "gameVersion": "3.4",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/34384791"
+    },
+    {
+      "id": "genshin-118021",
+      "manifest": "projects/genshin-118021/manifest.json",
+      "title": "「星彩漫天」",
+      "game": "原神",
+      "eventDate": "2023-02-05",
       "gameVersion": "3.4",
       "versionBasis": "按同期版本公告归类",
       "versionSource": "https://www.miyoushe.com/ys/article/34384791"
@@ -1051,6 +1291,36 @@
       "gameVersion": "3.4",
       "versionBasis": "按同期版本公告归类",
       "versionSource": "https://www.miyoushe.com/ys/article/34384791"
+    },
+    {
+      "id": "genshin-118020",
+      "manifest": "projects/genshin-118020/manifest.json",
+      "title": "剪彩映虹",
+      "game": "原神",
+      "eventDate": "2023-01-29",
+      "gameVersion": "3.4",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/34384791"
+    },
+    {
+      "id": "genshin-web-88b635a2eaf4",
+      "manifest": "projects/genshin-web-88b635a2eaf4/manifest.json",
+      "title": "米游币抽抽乐-原神专场现已开启！",
+      "game": "原神",
+      "eventDate": "2023-01-27",
+      "gameVersion": "3.4",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/34384791"
+    },
+    {
+      "id": "genshin-117961",
+      "manifest": "projects/genshin-117961/manifest.json",
+      "title": "「智慧的六面」",
+      "game": "原神",
+      "eventDate": "2023-01-13",
+      "gameVersion": "3.3",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/32491551"
     },
     {
       "id": "genshin-web-36f023358ebe",
@@ -1081,168 +1351,6 @@
       "gameVersion": "3.3",
       "versionBasis": "按同期版本公告归类",
       "versionSource": "https://www.miyoushe.com/ys/article/32491551"
-    },
-    {
-      "id": "genshin-118725",
-      "manifest": "projects/genshin-118725/manifest.json",
-      "title": "「小小幕后」网页活动上线，参与可得原石等游戏内奖励",
-      "game": "原神",
-      "eventDate": "2023-12-27",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "genshin-118724",
-      "manifest": "projects/genshin-118724/manifest.json",
-      "title": "「美露莘的调查问卷」网页活动上线",
-      "game": "原神",
-      "eventDate": "2023-12-25",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "genshin-118719",
-      "manifest": "projects/genshin-118719/manifest.json",
-      "title": "原神×三星堆博物馆联动H5「开山览物」已上线",
-      "game": "原神",
-      "eventDate": "2023-12-20",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "genshin-118677",
-      "manifest": "projects/genshin-118677/manifest.json",
-      "title": "「马卡龙作战」",
-      "game": "原神",
-      "eventDate": "2023-12-15",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "genshin-web-318752291472",
-      "manifest": "projects/genshin-web-318752291472/manifest.json",
-      "title": "特邀「名侦探」——《原神》新角色：芙宁娜分享H5正式上线",
-      "game": "原神",
-      "eventDate": "2023-11-06",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "genshin-118548",
-      "manifest": "projects/genshin-118548/manifest.json",
-      "title": "「机关轰鸣中」",
-      "game": "原神",
-      "eventDate": "2023-10-12",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "genshin-web-24567df69114",
-      "manifest": "projects/genshin-web-24567df69114/manifest.json",
-      "title": "【网页活动上线】尘星旅梦——参与可得原石等游戏内奖励。",
-      "game": "原神",
-      "eventDate": "2023-09-28",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "genshin-118484",
-      "manifest": "projects/genshin-118484/manifest.json",
-      "title": "「倏忽雨止」",
-      "game": "原神",
-      "eventDate": "2023-09-22",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "genshin-118462",
-      "manifest": "projects/genshin-118462/manifest.json",
-      "title": "「寻音序曲」",
-      "game": "原神",
-      "eventDate": "2023-09-12",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "genshin-web-ef304d03fe2c",
-      "manifest": "projects/genshin-web-ef304d03fe2c/manifest.json",
-      "title": "「幕后奇遇」——《原神》新角色：林尼分享H5正式上线",
-      "game": "原神",
-      "eventDate": "2023-08-11",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "genshin-web-9a73a4c5fd17",
-      "manifest": "projects/genshin-web-9a73a4c5fd17/manifest.json",
-      "title": "「移光拾影」网页活动现已开启——参与可得原石等奖励",
-      "game": "原神",
-      "eventDate": "2023-08-09",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "genshin-118300",
-      "manifest": "projects/genshin-118300/manifest.json",
-      "title": "「森林奇旅 寓梦筑林」",
-      "game": "原神",
-      "eventDate": "2023-07-04",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "genshin-118177",
-      "manifest": "projects/genshin-118177/manifest.json",
-      "title": "熠金妙剂",
-      "game": "原神",
-      "eventDate": "2023-05-11",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "genshin-web-813c2829fe33",
-      "manifest": "projects/genshin-web-813c2829fe33/manifest.json",
-      "title": "「百草入药」——《原神》新角色：白术分享H5正式上线",
-      "game": "原神",
-      "eventDate": "2023-04-27",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "genshin-118051",
-      "manifest": "projects/genshin-118051/manifest.json",
-      "title": "「赤沙游记」",
-      "game": "原神",
-      "eventDate": "2023-02-24",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "genshin-118021",
-      "manifest": "projects/genshin-118021/manifest.json",
-      "title": "「星彩漫天」",
-      "game": "原神",
-      "eventDate": "2023-02-05",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "genshin-118020",
-      "manifest": "projects/genshin-118020/manifest.json",
-      "title": "剪彩映虹",
-      "game": "原神",
-      "eventDate": "2023-01-29",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "genshin-117961",
-      "manifest": "projects/genshin-117961/manifest.json",
-      "title": "「智慧的六面」",
-      "game": "原神",
-      "eventDate": "2023-01-13",
-      "gameVersion": "",
-      "versionBasis": "未标明"
     },
     {
       "id": "genshin-web-9d26418ef720",
@@ -2111,7 +2219,7 @@
       "manifest": "projects/bh3-web-0473ce07eece/manifest.json",
       "gameVersion": "7.2",
       "versionBasis": "按同期版本公告归类",
-      "versionSource": "https://www.miyoushe.com/bh3/article/46769321"
+      "versionSource": "https://bh3.mihoyo.com/news/693/120462"
     },
     {
       "id": "bh3-web-9f52a2bcf4b0",
@@ -2121,7 +2229,7 @@
       "manifest": "projects/bh3-web-9f52a2bcf4b0/manifest.json",
       "gameVersion": "7.2",
       "versionBasis": "按同期版本公告归类",
-      "versionSource": "https://www.miyoushe.com/bh3/article/46769321"
+      "versionSource": "https://bh3.mihoyo.com/news/693/120462"
     },
     {
       "id": "bh3-web-a4b2611762fe",
@@ -2279,6 +2387,16 @@
       "game": "崩坏3",
       "eventDate": "2023-03-03",
       "manifest": "projects/bh3-web-8eaba267cd5f/manifest.json",
+      "gameVersion": "6.3",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/bh3/article/32842610"
+    },
+    {
+      "id": "bh3-web-31d5b434b33f",
+      "manifest": "projects/bh3-web-31d5b434b33f/manifest.json",
+      "title": "【米游币祈愿盒】全新玩法现已开启！",
+      "game": "崩坏3",
+      "eventDate": "2023-01-18",
       "gameVersion": "6.3",
       "versionBasis": "按同期版本公告归类",
       "versionSource": "https://www.miyoushe.com/bh3/article/32842610"
@@ -2572,11 +2690,29 @@
       "versionBasis": "未标明"
     },
     {
+      "id": "bh2-web-cc6c2acf58a3",
+      "manifest": "projects/bh2-web-cc6c2acf58a3/manifest.json",
+      "title": "米游币抽抽乐-崩坏学园2专场现已开启！",
+      "game": "崩坏学园2",
+      "eventDate": "2023-12-01",
+      "gameVersion": "",
+      "versionBasis": "未标明"
+    },
+    {
       "id": "bh2-web-d4ae3b3f863a",
       "title": "米游币抽抽乐-崩坏学园2专场开启！",
       "game": "崩坏学园2",
       "eventDate": "2023-03-03",
       "manifest": "projects/bh2-web-d4ae3b3f863a/manifest.json",
+      "gameVersion": "",
+      "versionBasis": "未标明"
+    },
+    {
+      "id": "bh2-web-fc27bbf976ae",
+      "manifest": "projects/bh2-web-fc27bbf976ae/manifest.json",
+      "title": "【米游币祈愿盒】崩坏学园2奖品上新！",
+      "game": "崩坏学园2",
+      "eventDate": "2023-01-18",
       "gameVersion": "",
       "versionBasis": "未标明"
     },
@@ -3280,8 +3416,39 @@
       "title": "「群星的寓言」网页活动上线，集启示代码，抽锦鲤奖池！",
       "game": "崩坏：星穹铁道",
       "eventDate": "2023-12-30",
-      "gameVersion": "",
-      "versionBasis": "未标明"
+      "gameVersion": "1.6",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://sr.mihoyo.com/news/114193"
+    },
+    {
+      "id": "hsr-web-9ed02349bc84",
+      "manifest": "projects/hsr-web-9ed02349bc84/manifest.json",
+      "title": "米游币抽抽乐-崩坏：星穹铁道专场现已开启！",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2023-12-08",
+      "gameVersion": "1.5",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://sr.mihoyo.com/news/113652"
+    },
+    {
+      "id": "hsr-web-ccef91180e91",
+      "manifest": "projects/hsr-web-ccef91180e91/manifest.json",
+      "title": "【米游币祈愿盒】崩坏：星穹铁道周边礼包上新！",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2023-11-15",
+      "gameVersion": "1.5",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://sr.mihoyo.com/news/113652"
+    },
+    {
+      "id": "hsr-web-ce9c3ec4b96c",
+      "manifest": "projects/hsr-web-ce9c3ec4b96c/manifest.json",
+      "title": "米游币抽抽乐-崩坏：星穹铁道专场现已开启！",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2023-11-03",
+      "gameVersion": "1.4",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://sr.mihoyo.com/news/113279"
     },
     {
       "id": "hsr-web-90746bde723b",
@@ -3289,6 +3456,36 @@
       "title": "【已开奖】「模拟市场」网页活动开启",
       "game": "崩坏：星穹铁道",
       "eventDate": "2023-10-25",
+      "gameVersion": "1.4",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://sr.mihoyo.com/news/113279"
+    },
+    {
+      "id": "hsr-web-8f7c1e2af6c3",
+      "manifest": "projects/hsr-web-8f7c1e2af6c3/manifest.json",
+      "title": "米游币抽抽乐-崩坏：星穹铁道专场现已开启！",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2023-10-20",
+      "gameVersion": "1.4",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://sr.mihoyo.com/news/113279"
+    },
+    {
+      "id": "hsr-web-87ea4b0f8c64",
+      "manifest": "projects/hsr-web-87ea4b0f8c64/manifest.json",
+      "title": "米游币抽抽乐-崩坏：星穹铁道专场现已开启！",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2023-09-08",
+      "gameVersion": "1.3",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://sr.mihoyo.com/news/112855"
+    },
+    {
+      "id": "hsr-web-17155004670f",
+      "manifest": "projects/hsr-web-17155004670f/manifest.json",
+      "title": "米游币抽抽乐-崩坏：星穹铁道专场现已开启！",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2023-08-11",
       "gameVersion": "",
       "versionBasis": "未标明"
     },
@@ -3302,6 +3499,15 @@
       "versionBasis": "未标明"
     },
     {
+      "id": "hsr-web-ece18023548f",
+      "manifest": "projects/hsr-web-ece18023548f/manifest.json",
+      "title": "米游币抽抽乐-崩坏：星穹铁道专场7月8日开启！",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2023-07-08",
+      "gameVersion": "",
+      "versionBasis": "未标明"
+    },
+    {
       "id": "hsr-web-812a68c8fad9",
       "manifest": "projects/hsr-web-812a68c8fad9/manifest.json",
       "title": "「开『饭』之道」限时网页活动开启",
@@ -3311,11 +3517,38 @@
       "versionBasis": "未标明"
     },
     {
+      "id": "hsr-web-7cc5b58c6b76",
+      "manifest": "projects/hsr-web-7cc5b58c6b76/manifest.json",
+      "title": "米游币抽抽乐-崩坏：星穹铁道专场6月13日开启！",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2023-06-13",
+      "gameVersion": "",
+      "versionBasis": "未标明"
+    },
+    {
       "id": "hsr-web-8c26a45f06c8",
       "title": "「无尽的三月七」网页活动开启！",
       "game": "崩坏：星穹铁道",
       "eventDate": "2023-04-28",
       "manifest": "projects/hsr-web-8c26a45f06c8/manifest.json",
+      "gameVersion": "",
+      "versionBasis": "未标明"
+    },
+    {
+      "id": "hsr-web-d919fd673011",
+      "manifest": "projects/hsr-web-d919fd673011/manifest.json",
+      "title": "【开服福利】社区福利汇总，参与签到及网页活动即得240星琼",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2023-04-26",
+      "gameVersion": "",
+      "versionBasis": "未标明"
+    },
+    {
+      "id": "hsr-web-893cb7911232",
+      "manifest": "projects/hsr-web-893cb7911232/manifest.json",
+      "title": "米游币抽抽乐-崩坏：星穹铁道专场现已开启！",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2023-04-25",
       "gameVersion": "",
       "versionBasis": "未标明"
     },
@@ -3477,6 +3710,16 @@
       "versionSource": "https://www.miyoushe.com/wd/article/34070112"
     },
     {
+      "id": "tot-web-621eef37d6fa",
+      "manifest": "projects/tot-web-621eef37d6fa/manifest.json",
+      "title": "「往岁情衷」三周年网页活动",
+      "game": "未定事件簿",
+      "eventDate": "2023-07-18",
+      "gameVersion": "3.0",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/wd/article/34070112"
+    },
+    {
       "id": "tot-web-ae5e28705421",
       "title": "【米游币抽抽乐】陆景和生日专场开启！",
       "game": "未定事件簿",
@@ -3497,13 +3740,14 @@
       "versionSource": "https://www.miyoushe.com/wd/article/34070112"
     },
     {
-      "id": "tot-web-621eef37d6fa",
-      "manifest": "projects/tot-web-621eef37d6fa/manifest.json",
-      "title": "「往岁情衷」三周年网页活动",
+      "id": "tot-web-5bc1ffd92376",
+      "manifest": "projects/tot-web-5bc1ffd92376/manifest.json",
+      "title": "【米游币祈愿盒】未定事件簿奖品上新！",
       "game": "未定事件簿",
-      "eventDate": "2023-07-18",
-      "gameVersion": "",
-      "versionBasis": "未标明"
+      "eventDate": "2023-01-18",
+      "gameVersion": "3.0",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/wd/article/34070112"
     },
     {
       "id": "tot-web-8da65e17c4bd",
@@ -3967,7 +4211,8 @@
   "auditYears": [
     2026,
     2025,
-    2024
+    2024,
+    2023
   ],
   "projectAliases": {
     "hsr-web-9d2999c6c192": {

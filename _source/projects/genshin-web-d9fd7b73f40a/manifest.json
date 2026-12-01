@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-d9fd7b73f40a",
+  "title": "米游币抽抽乐-原神专场现已开启！",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "抽奖互动",
+  "eventDate": "2023-06-09",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/bbs/event/bbs-supplybox/index.html?bbs_presentation_style=fullscreen&bbs_auth_required=true&act_id=e202305301533191&utm_source=mys&utm_medium=mys&utm_campaign=arti",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2023/06/07/75276550/603a7741a7f8ef22e77b995304759623_796978757960127474.jpeg",
+    "alt": "米游币抽抽乐-原神专场现已开启！",
+    "sourceUrl": "https://www.miyoushe.com/ys/article/40150793",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 1,
+  "textureCount": 1,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/ys/article/40150793",
+    "title": "米游币抽抽乐-原神专场现已开启！",
+    "publishedAt": "2023-06-09",
+    "source": "https://www.miyoushe.com/ys/article/40150793"
+  },
+  "activityPeriod": "公告发布于 2023-06-09",
+  "activitySummary": "米游币抽抽乐-原神专场现已开启！",
+  "importAudit": {
+    "files": 8,
+    "skeletons": 1,
+    "atlases": 1
+  }
+}

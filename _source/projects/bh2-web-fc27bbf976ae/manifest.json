@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "bh2-web-fc27bbf976ae",
+  "title": "【米游币祈愿盒】崩坏学园2奖品上新！",
+  "subtitle": "崩坏学园2 · 国服",
+  "game": "崩坏学园2",
+  "kind": "米游币祈愿盒",
+  "eventDate": "2023-01-18",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/bbs/event/mihoyo-coin/detail.html?biz=bh2",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2023/01/17/75638713/0ebe56efafd7af48f77c0318627e7d8f_7723117624456194454.png",
+    "alt": "【米游币祈愿盒】崩坏学园2奖品上新！",
+    "sourceUrl": "https://www.miyoushe.com/bh2/article/34393799",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 1,
+  "textureCount": 1,
+  "tags": [
+    "崩坏学园2",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/bh2/article/34393799",
+    "title": "【米游币祈愿盒】崩坏学园2奖品上新！",
+    "publishedAt": "2023-01-18",
+    "source": "https://www.miyoushe.com/bh2/article/34393799"
+  },
+  "activityPeriod": "公告发布于 2023-01-18。各期共用此入口，当前可播放资源核验于 2026-12-01",
+  "activitySummary": "【米游币祈愿盒】崩坏学园2奖品上新！",
+  "importAudit": {
+    "files": 9,
+    "skeletons": 1,
+    "atlases": 1,
+    "entryPage": "https://webstatic.mihoyo.com/bbs/event/mihoyo-coin/index.html?mhy_presentation_style=fullscreen&mhy_auth_required=true&biz=bh2&utm_source=bbs&utm_medium=mys&utm_campaign=art",
+    "linkedDetailPage": "https://webstatic.mihoyo.com/bbs/event/mihoyo-coin/detail.html?biz=bh2",
+    "detailScript": "https://webstatic.mihoyo.com/bbs/event/mihoyo-coin/commons_77da1df50d91050c1b0b.js"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-web-d919fd673011",
+  "title": "【开服福利】社区福利汇总，参与签到及网页活动即得240星琼",
+  "subtitle": "崩坏：星穹铁道 · 国服",
+  "game": "崩坏：星穹铁道",
+  "kind": "网页活动",
+  "eventDate": "2023-04-26",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/sr/event/e20230105openingh5-qlg2th/index.html?game_biz=hkrpg_cn&mhy_presentation_style=fullscreen&mhy_hide_status_bar=true&mhy_landscape=true&utm_source=bbs&utm_medium=mys&utm_campaign=arti",
+  "cover": {
+    "url": "https://webstatic.mihoyo.com/sr/event/e20230105openingh5-qlg2th/images/37.13d70173..png",
+    "alt": "【开服福利】社区福利汇总，参与签到及网页活动即得240星琼",
+    "sourceUrl": "https://www.miyoushe.com/sr/article/38473356",
+    "kind": "preview"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 5,
+  "textureCount": 5,
+  "tags": [
+    "崩坏：星穹铁道",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/sr/article/38473356",
+    "title": "【开服福利】社区福利汇总，参与签到及网页活动即得240星琼",
+    "publishedAt": "2023-04-26",
+    "source": "https://www.miyoushe.com/sr/article/38473356"
+  },
+  "activityPeriod": "公告发布于 2023-04-26",
+  "activitySummary": "【开服福利】社区福利汇总，参与签到及网页活动即得240星琼",
+  "importAudit": {
+    "files": 13,
+    "skeletons": 5,
+    "atlases": 5
+  }
+}

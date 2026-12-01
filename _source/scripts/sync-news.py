@@ -236,15 +236,18 @@ async def extract(url, *, allow_partial=False, snapshot=False):
                     ref['integrity'] = integrity_by_url[address]
             if VERBOSE:
                 print(f'  已验证 {len(items)}/{len(matches)}: {name}', flush=True)
+        audit = {'files': len(scanner.scanned), 'skeletons': len(scanner.skeletons), 'atlases': len(scanner.atlases)}
+        if pages := sorted(scanner.activity_pages & scanner.scanned):
+            audit['linkedPages'] = pages
         if issues and items and allow_partial:
-            return items, {'files': len(scanner.scanned), 'skeletons': len(scanner.skeletons), 'atlases': len(scanner.atlases), 'issues': issues}
+            return items, {**audit, 'issues': issues}
         if issues:
             raise AssetValidationError(issues, {'eventUrl': url, 'scannedFiles': len(scanner.scanned), 'skeletonCount': len(scanner.skeletons),
                                                'atlasCount': len(scanner.atlases), 'failedRequests': fetcher.failures})
         if not items:
             missing = f'，另有 {len(fetcher.failures)} 个资源请求失败' if fetcher.failures else ''
             raise EmptyActivity(f'已扫描 {len(scanner.scanned)} 个文件{missing}，已读取的内容中未发现可收录的 Spine 素材')
-        return items, {'files': len(scanner.scanned), 'skeletons': len(scanner.skeletons), 'atlases': len(scanner.atlases)}
+        return items, audit
 
 
 async def run(args):

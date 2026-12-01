@@ -5,7 +5,7 @@ import asyncio
 import hashlib
 import importlib
 from concurrent.futures import ProcessPoolExecutor, as_completed
-from urllib.parse import urljoin, urlsplit
+from urllib.parse import parse_qs, urljoin, urlsplit
 
 import httpx
 from importer.shares import inspect_share
@@ -45,6 +45,17 @@ async def recognize(row):
                 return {"status": "unresolved", "message": "短链未返回可扫描的官方页面"}
     try:
         items, audit = await sync.extract(url, allow_partial=True)
+        # The wish-box index and its detail view open the same game-specific prize pool.
+        entry = urlsplit(url)
+        if (entry.hostname == "webstatic.mihoyo.com"
+                and entry.path.rstrip("/") in {"/bbs/event/mihoyo-coin", "/bbs/event/mihoyo-coin/index.html"}):
+            biz = parse_qs(entry.query).get("biz")
+            for page in audit.get("linkedPages", []):
+                view = urlsplit(page)
+                if (view.hostname == entry.hostname and view.path == "/bbs/event/mihoyo-coin/detail.html"
+                        and biz and parse_qs(view.query).get("biz") == biz):
+                    url = page
+                    break
         return {"status": "detected", "url": url, "items": items, "audit": audit}
     except sync.EmptyActivity as e:
         return {"status": "empty", "url": url, "message": str(e)}

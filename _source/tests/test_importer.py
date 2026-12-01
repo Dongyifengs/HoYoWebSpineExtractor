@@ -36,6 +36,15 @@ class ImporterTests(unittest.TestCase):
         self.assertIn(urljoin(page, 'game.html'), scanner.refs)
         self.assertNotIn(urljoin(page, 'other.html'), scanner.refs)
 
+    def test_absolute_activity_detail_retains_game_without_crossing_directories(self):
+        folder = 'https://webstatic.mihoyo.com/bbs/event/mihoyo-coin/'
+        scanner = Scanner(folder + 'index.html?biz=sr&utm_source=mys')
+        script = folder + 'js/commons.js'
+        scanner.scan_js(f'var page="{folder}detail.html",other="/unrelated/event/detail.html";', script)
+        self.assertEqual(scanner.activity_pages, {folder + 'detail.html?biz=sr'})
+        scanner.reference('rule.html?biz=wd', script)
+        self.assertIn(folder + 'rule.html?biz=wd', scanner.refs)
+
     def test_manifest_with_hashed_files_preserves_texture_identity(self):
         source = 'https://act.mihoyo.com/puzzle/config.js'
         scanner = Scanner(source)

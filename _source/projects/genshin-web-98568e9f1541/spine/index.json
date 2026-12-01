@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "projectId": "genshin-web-98568e9f1541",
+  "items": [
+    {
+      "id": "chouchoule",
+      "name": "chouchoule",
+      "version": "4.0.33",
+      "animations": [
+        "in",
+        "LOOP"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bbs/event/mihoyo-coin/vendors_95d1285f23ad1c5b611f.js",
+        "format": "embedded-json",
+        "sizeBytes": 88338,
+        "key": "@byte:1207194",
+        "sourceSha256": "e7283be68c1442b04fc1c4e187a5c658398a650785b5fca1a409ce75988f8dda"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bbs/event/mihoyo-coin/vendors_95d1285f23ad1c5b611f.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2554,
+        "key": "@byte:1204429",
+        "sourceSha256": "e7283be68c1442b04fc1c4e187a5c658398a650785b5fca1a409ce75988f8dda"
+      },
+      "textures": [
+        {
+          "page": "chouchoule.png",
+          "url": "https://webstatic.mihoyo.com/bbs/event/mihoyo-coin/images/chouchoule.212574c3..png",
+          "sizeBytes": 591552
+        }
+      ]
+    }
+  ]
+}

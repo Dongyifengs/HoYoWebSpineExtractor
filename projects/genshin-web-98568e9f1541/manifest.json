@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-98568e9f1541",
+  "title": "【米游币祈愿盒】原神周边礼包上新！",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "米游币祈愿盒",
+  "eventDate": "2023-03-17",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/bbs/event/mihoyo-coin/detail.html?biz=ys",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2023/03/16/75276550/6607ca28f07f783d484a16acaadde7db_2055833142935790531.png",
+    "alt": "【米游币祈愿盒】原神周边礼包上新！",
+    "sourceUrl": "https://www.miyoushe.com/ys/article/36906263",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 1,
+  "textureCount": 1,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/ys/article/36906263",
+    "title": "【米游币祈愿盒】原神周边礼包上新！",
+    "publishedAt": "2023-03-17",
+    "source": "https://www.miyoushe.com/ys/article/36906263"
+  },
+  "activityPeriod": "公告发布于 2023-03-17。各期共用此入口，当前可播放资源核验于 2026-12-01",
+  "activitySummary": "【米游币祈愿盒】原神周边礼包上新！",
+  "importAudit": {
+    "files": 9,
+    "skeletons": 1,
+    "atlases": 1,
+    "entryPage": "https://webstatic.mihoyo.com/bbs/event/mihoyo-coin/index.html?mhy_presentation_style=fullscreen&mhy_auth_required=true&biz=ys&utm_source=bbs&utm_medium=mys&utm_campaign=arti",
+    "linkedDetailPage": "https://webstatic.mihoyo.com/bbs/event/mihoyo-coin/detail.html?biz=ys",
+    "detailScript": "https://webstatic.mihoyo.com/bbs/event/mihoyo-coin/commons_77da1df50d91050c1b0b.js"
+  }
+}

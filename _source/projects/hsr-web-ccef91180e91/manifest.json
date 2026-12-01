@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-web-ccef91180e91",
+  "title": "【米游币祈愿盒】崩坏：星穹铁道周边礼包上新！",
+  "subtitle": "崩坏：星穹铁道 · 国服",
+  "game": "崩坏：星穹铁道",
+  "kind": "官方网页",
+  "eventDate": "2023-11-15",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/bbs/event/mihoyo-coin/detail.html?biz=sr",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2023/11/15/80823548/3b51ccdebaf5080195070b671cf568da_9067245621007163590.png",
+    "alt": "【米游币祈愿盒】崩坏：星穹铁道周边礼包上新！",
+    "sourceUrl": "https://www.miyoushe.com/sr/article/45510942",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 1,
+  "textureCount": 1,
+  "tags": [
+    "崩坏：星穹铁道",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/sr/article/45510942",
+    "title": "【米游币祈愿盒】崩坏：星穹铁道周边礼包上新！",
+    "publishedAt": "2023-11-15",
+    "source": "https://www.miyoushe.com/sr/article/45510942"
+  },
+  "activityPeriod": "公告发布于 2023-11-15。各期共用此入口，当前可播放资源核验于 2026-12-01",
+  "activitySummary": "【米游币祈愿盒】崩坏：星穹铁道周边礼包上新！",
+  "importAudit": {
+    "files": 13,
+    "skeletons": 1,
+    "atlases": 1,
+    "linkedPages": [
+      "https://webstatic.mihoyo.com/bbs/event/mihoyo-coin/detail.html?biz=sr",
+      "https://webstatic.mihoyo.com/bbs/event/mihoyo-coin/rule.html?biz=sr"
+    ]
+  }
+}
