@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-22693dba6ae6",
+  "title": "4.2新版本「罪人舞步旋」先行展示页现已开启!",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "官方网页",
+  "eventDate": "2023-11-04",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://act.mihoyo.com/ys/event/e20231028preview/index.html?game_biz=hk4e_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true&utm_source=bbs&utm_medium=mys&utm_campaign=arti",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2023/10/26/75276539/51e85078dade78fd133534fe9a5ed126_5254727798442116734.jpg",
+    "alt": "4.2新版本「罪人舞步旋」先行展示页现已开启!",
+    "sourceUrl": "https://www.miyoushe.com/ys/article/45114794",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 17,
+  "textureCount": 20,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/ys/article/45114794",
+    "title": "4.2新版本「罪人舞步旋」先行展示页现已开启!",
+    "publishedAt": "2023-11-04",
+    "source": "https://www.miyoushe.com/ys/article/45114794"
+  },
+  "activityPeriod": "公告发布于 2023-11-04",
+  "activitySummary": "4.2新版本「罪人舞步旋」先行展示页现已开启!",
+  "importAudit": {
+    "files": 10,
+    "skeletons": 17,
+    "atlases": 17
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "bh3-web-5f19713d2623",
+  "title": "米游币抽抽乐-崩坏3专场现已开启！",
+  "subtitle": "崩坏3 · 国服",
+  "game": "崩坏3",
+  "kind": "官方网页",
+  "eventDate": "2023-11-01",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/bbs/event/bbs-event-ccl/index.html?bbs_presentation_style=fullscreen&bbs_auth_required=true&id=e202310231147591&game_biz=bh3&utm_source=mys&utm_medium=bh3&utm_campaign=arti",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2023/10/30/73565533/2579f020408a106466335680049580c3_8061865018666492138.png",
+    "alt": "米游币抽抽乐-崩坏3专场现已开启！",
+    "sourceUrl": "https://www.miyoushe.com/bh3/article/45029312",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 2,
+  "textureCount": 2,
+  "tags": [
+    "崩坏3",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/bh3/article/45029312",
+    "title": "米游币抽抽乐-崩坏3专场现已开启！",
+    "publishedAt": "2023-11-01",
+    "source": "https://www.miyoushe.com/bh3/article/45029312"
+  },
+  "activityPeriod": "公告发布于 2023-11-01",
+  "activitySummary": "米游币抽抽乐-崩坏3专场现已开启！",
+  "importAudit": {
+    "files": 13,
+    "skeletons": 2,
+    "atlases": 2
+  }
+}

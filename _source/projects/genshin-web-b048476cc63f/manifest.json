@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-b048476cc63f",
+  "title": "《原神》三周年游园活动「嘉辰锦时之聚」现已开启",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "官方网页",
+  "eventDate": "2023-09-27",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://act.mihoyo.com/ys/event/e20230927celebration/index.html?game_biz=hk4e_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2023/09/26/75276539/1543018351e27e64c5e04221efff4eac_1827002735858843117.png",
+    "alt": "《原神》三周年游园活动「嘉辰锦时之聚」现已开启",
+    "sourceUrl": "https://www.miyoushe.com/ys/article/43803848",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 39,
+  "textureCount": 39,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/ys/article/43803848",
+    "title": "《原神》三周年游园活动「嘉辰锦时之聚」现已开启",
+    "publishedAt": "2023-09-27",
+    "source": "https://www.miyoushe.com/ys/article/43803848"
+  },
+  "activityPeriod": "公告发布于 2023-09-27",
+  "activitySummary": "《原神》三周年游园活动「嘉辰锦时之聚」现已开启",
+  "importAudit": {
+    "files": 51,
+    "skeletons": 39,
+    "atlases": 39
+  }
+}

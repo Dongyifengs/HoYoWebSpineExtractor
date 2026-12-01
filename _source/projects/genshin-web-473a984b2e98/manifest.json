@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-473a984b2e98",
+  "title": "4.1新版本「向深水中的晨星」先行展示页现已开启！",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "官方网页",
+  "eventDate": "2023-09-16",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://act.mihoyo.com/ys/event/e20230916preview/index.html?game_biz=hk4e_cn&mhy_presentation_style=fullscreen&mhy_landscape=true&mhy_hide_status_bar=true&utm_source=bbs&utm_medium=mys&utm_campaign=arti",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2023/09/15/75276539/2bda710f9a9b53e6fc01612567ee7bb9_3813962110640116637.jpg",
+    "alt": "4.1新版本「向深水中的晨星」先行展示页现已开启！",
+    "sourceUrl": "https://www.miyoushe.com/ys/article/43460710",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 52,
+  "textureCount": 58,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/ys/article/43460710",
+    "title": "4.1新版本「向深水中的晨星」先行展示页现已开启！",
+    "publishedAt": "2023-09-16",
+    "source": "https://www.miyoushe.com/ys/article/43460710"
+  },
+  "activityPeriod": "公告发布于 2023-09-16",
+  "activitySummary": "4.1新版本「向深水中的晨星」先行展示页现已开启！",
+  "importAudit": {
+    "files": 9,
+    "skeletons": 52,
+    "atlases": 52
+  }
+}

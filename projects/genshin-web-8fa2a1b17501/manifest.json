@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-8fa2a1b17501",
+  "title": "4.3新版本「蔷薇与铳枪」先行展示页现已开启！",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "官方网页",
+  "eventDate": "2023-12-09",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://act.mihoyo.com/ys/event/e20231209preview-yh731z/index.html?game_biz=hk4e_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true&mode=fullscreen&utm_source=bbs&utm_medium=mys&utm_campaign=arti",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2023/12/08/75276539/0bccbd448bdc74a6308220f5d9ec1da7_4833682073270513158.jpg",
+    "alt": "4.3新版本「蔷薇与铳枪」先行展示页现已开启！",
+    "sourceUrl": "https://www.miyoushe.com/ys/article/46358464",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 29,
+  "textureCount": 32,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/ys/article/46358464",
+    "title": "4.3新版本「蔷薇与铳枪」先行展示页现已开启！",
+    "publishedAt": "2023-12-09",
+    "source": "https://www.miyoushe.com/ys/article/46358464"
+  },
+  "activityPeriod": "公告发布于 2023-12-09",
+  "activitySummary": "4.3新版本「蔷薇与铳枪」先行展示页现已开启！",
+  "importAudit": {
+    "files": 39,
+    "skeletons": 29,
+    "atlases": 29
+  }
+}

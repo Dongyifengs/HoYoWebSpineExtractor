@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "bh2-web-e6b91806aa37",
+  "title": "米游币抽抽乐-崩坏学园2专场现已开启！",
+  "subtitle": "崩坏学园2 · 国服",
+  "game": "崩坏学园2",
+  "kind": "官方网页",
+  "eventDate": "2023-12-01",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/bbs/event/bbs-supplybox/index.html?bbs_presentation_style=fullscreen&bbs_auth_required=true&act_id=e202311271659411&game_biz=bh2&utm_source=mys&utm_medium=bh2&utm_campaign=arti",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2023/11/28/75638713/f8b644da01d4ccae7adff86865216f12_2143455106735087851.png",
+    "alt": "米游币抽抽乐-崩坏学园2专场现已开启！",
+    "sourceUrl": "https://www.miyoushe.com/bh2/article/46079607",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 1,
+  "textureCount": 1,
+  "tags": [
+    "崩坏学园2",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/bh2/article/46079607",
+    "title": "米游币抽抽乐-崩坏学园2专场现已开启！",
+    "publishedAt": "2023-12-01",
+    "source": "https://www.miyoushe.com/bh2/article/46079607"
+  },
+  "activityPeriod": "公告发布于 2023-12-01",
+  "activitySummary": "米游币抽抽乐-崩坏学园2专场现已开启！",
+  "importAudit": {
+    "files": 8,
+    "skeletons": 1,
+    "atlases": 1
+  }
+}

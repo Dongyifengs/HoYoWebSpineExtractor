@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-8a29f0dae312",
+  "title": "2023原神线上音乐会节目信息公开！",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "官方网页",
+  "eventDate": "2023-12-08",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://act.mihoyo.com/ys/event/e20231208music/index.html?game_biz=hk4e_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_hide_status_bar=true",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2023/12/08/75276539/88fb115d2f3a7e3dd3c5c3a130a2ce92_1820038613106401633.jpg",
+    "alt": "2023原神线上音乐会节目信息公开！",
+    "sourceUrl": "https://www.miyoushe.com/ys/article/46337617",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 73,
+  "textureCount": 74,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/ys/article/46337617",
+    "title": "2023原神线上音乐会节目信息公开！",
+    "publishedAt": "2023-12-08",
+    "source": "https://www.miyoushe.com/ys/article/46337617"
+  },
+  "activityPeriod": "公告发布于 2023-12-08",
+  "activitySummary": "2023原神线上音乐会节目信息公开！",
+  "importAudit": {
+    "files": 17,
+    "skeletons": 77,
+    "atlases": 79,
+    "issues": [
+      "other_pgy_a.png：贴图地址尚未唯一确认",
+      "other_pgy_a_m.png：贴图地址尚未唯一确认",
+      "other_pgy_b.png：贴图地址尚未唯一确认",
+      "other_pgy_b_m.png：贴图地址尚未唯一确认"
+    ]
+  }
+}

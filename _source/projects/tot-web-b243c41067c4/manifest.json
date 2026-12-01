@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "tot-web-b243c41067c4",
+  "title": "米游币抽抽乐-夏彦生日专场现已开启！",
+  "subtitle": "未定事件簿 · 国服",
+  "game": "未定事件簿",
+  "kind": "官方网页",
+  "eventDate": "2023-12-04",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/bbs/event/bbs-supplybox/index.html?bbs_presentation_style=fullscreen&bbs_auth_required=true&act_id=e202311282120071&utm_source=mys&utm_medium=mys&utm_campaign=arti",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2023/11/30/76089446/656ba3a618a3be0728ce2d821257943c_5469337371636590103.jpeg",
+    "alt": "米游币抽抽乐-夏彦生日专场现已开启！",
+    "sourceUrl": "https://www.miyoushe.com/wd/article/46186438",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 1,
+  "textureCount": 1,
+  "tags": [
+    "未定事件簿",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/wd/article/46186438",
+    "title": "米游币抽抽乐-夏彦生日专场现已开启！",
+    "publishedAt": "2023-12-04",
+    "source": "https://www.miyoushe.com/wd/article/46186438"
+  },
+  "activityPeriod": "公告发布于 2023-12-04",
+  "activitySummary": "米游币抽抽乐-夏彦生日专场现已开启！",
+  "importAudit": {
+    "files": 8,
+    "skeletons": 1,
+    "atlases": 1
+  }
+}

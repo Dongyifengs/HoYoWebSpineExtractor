@@ -1,0 +1,562 @@
+{
+  "schemaVersion": 1,
+  "projectId": "genshin-web-84cf909450e4",
+  "items": [
+    {
+      "id": "bg_oo",
+      "name": "bg_oo",
+      "version": "4.0-from-4.1.23",
+      "animations": [
+        "00",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/ys/event/bbs-achievements-search/vendors_0b932e0b0b9aa08d60ca.js",
+        "format": "embedded-json",
+        "sizeBytes": 25807,
+        "key": "@byte:1222059",
+        "sourceSha256": "409d8169e55f3572a2bd8e856c377aea43eea66a918dd6bd79008294a57b271a"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/ys/event/bbs-achievements-search/vendors_0b932e0b0b9aa08d60ca.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 296,
+        "key": "@byte:1090425",
+        "sourceSha256": "409d8169e55f3572a2bd8e856c377aea43eea66a918dd6bd79008294a57b271a"
+      },
+      "textures": [
+        {
+          "page": "bg_oo.png",
+          "url": "https://act.mihoyo.com/act/ys/event/bbs-achievements-search/images/bg_oo.6d43ff00..png",
+          "sizeBytes": 267112
+        }
+      ]
+    },
+    {
+      "id": "loading_bg_quan",
+      "name": "loading_bg_quan",
+      "version": "4.0-from-4.1.23",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/ys/event/bbs-achievements-search/vendors_0b932e0b0b9aa08d60ca.js",
+        "format": "embedded-json",
+        "sizeBytes": 8175,
+        "key": "@byte:1257642",
+        "sourceSha256": "409d8169e55f3572a2bd8e856c377aea43eea66a918dd6bd79008294a57b271a"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/ys/event/bbs-achievements-search/vendors_0b932e0b0b9aa08d60ca.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2377,
+        "key": "@byte:1079802",
+        "sourceSha256": "409d8169e55f3572a2bd8e856c377aea43eea66a918dd6bd79008294a57b271a"
+      },
+      "textures": [
+        {
+          "page": "loading_bg_quan.png",
+          "url": "https://act.mihoyo.com/act/ys/event/bbs-achievements-search/images/loading_bg_quan.b8c1a357..png",
+          "sizeBytes": 327009
+        }
+      ]
+    },
+    {
+      "id": "loading_bg_yun",
+      "name": "loading_bg_yun",
+      "version": "4.0-from-4.1.23",
+      "animations": [
+        "a",
+        "all",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/ys/event/bbs-achievements-search/vendors_0b932e0b0b9aa08d60ca.js",
+        "format": "embedded-json",
+        "sizeBytes": 16922,
+        "key": "@byte:1265855",
+        "sourceSha256": "409d8169e55f3572a2bd8e856c377aea43eea66a918dd6bd79008294a57b271a"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/ys/event/bbs-achievements-search/vendors_0b932e0b0b9aa08d60ca.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1264,
+        "key": "@byte:1082378",
+        "sourceSha256": "409d8169e55f3572a2bd8e856c377aea43eea66a918dd6bd79008294a57b271a"
+      },
+      "textures": [
+        {
+          "page": "loading_bg_yun.png",
+          "url": "https://act.mihoyo.com/act/ys/event/bbs-achievements-search/images/loading_bg_yun.ed58983f..png",
+          "sizeBytes": 150888
+        }
+      ]
+    },
+    {
+      "id": "loading_btn",
+      "name": "loading_btn",
+      "version": "4.0-from-4.1.23",
+      "animations": [
+        "a",
+        "click"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/ys/event/bbs-achievements-search/vendors_0b932e0b0b9aa08d60ca.js",
+        "format": "embedded-json",
+        "sizeBytes": 13433,
+        "key": "@byte:1282815",
+        "sourceSha256": "409d8169e55f3572a2bd8e856c377aea43eea66a918dd6bd79008294a57b271a"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/ys/event/bbs-achievements-search/vendors_0b932e0b0b9aa08d60ca.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 607,
+        "key": "@byte:1083738",
+        "sourceSha256": "409d8169e55f3572a2bd8e856c377aea43eea66a918dd6bd79008294a57b271a"
+      },
+      "textures": [
+        {
+          "page": "loading_btn.png",
+          "url": "https://act.mihoyo.com/act/ys/event/bbs-achievements-search/images/loading_btn.4d388d93..png",
+          "sizeBytes": 149536
+        }
+      ]
+    },
+    {
+      "id": "loading_jz_a",
+      "name": "loading_jz_a",
+      "version": "4.0-from-4.1.23",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/ys/event/bbs-achievements-search/vendors_0b932e0b0b9aa08d60ca.js",
+        "format": "embedded-json",
+        "sizeBytes": 1289,
+        "key": "@byte:1296286",
+        "sourceSha256": "409d8169e55f3572a2bd8e856c377aea43eea66a918dd6bd79008294a57b271a"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/ys/event/bbs-achievements-search/vendors_0b932e0b0b9aa08d60ca.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 424,
+        "key": "@byte:1084420",
+        "sourceSha256": "409d8169e55f3572a2bd8e856c377aea43eea66a918dd6bd79008294a57b271a"
+      },
+      "textures": [
+        {
+          "page": "loading_jz_a.png",
+          "url": "https://act.mihoyo.com/act/ys/event/bbs-achievements-search/images/loading_jz_a.126c155f..png",
+          "sizeBytes": 389118
+        }
+      ]
+    },
+    {
+      "id": "loading_jz_c",
+      "name": "loading_jz_c",
+      "version": "4.0-from-4.1.23",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/ys/event/bbs-achievements-search/vendors_0b932e0b0b9aa08d60ca.js",
+        "format": "embedded-json",
+        "sizeBytes": 11243,
+        "key": "@byte:1297613",
+        "sourceSha256": "409d8169e55f3572a2bd8e856c377aea43eea66a918dd6bd79008294a57b271a"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/ys/event/bbs-achievements-search/vendors_0b932e0b0b9aa08d60ca.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 332,
+        "key": "@byte:1084902",
+        "sourceSha256": "409d8169e55f3572a2bd8e856c377aea43eea66a918dd6bd79008294a57b271a"
+      },
+      "textures": [
+        {
+          "page": "loading_jz_c.png",
+          "url": "https://act.mihoyo.com/act/ys/event/bbs-achievements-search/images/loading_jz_c.b8ad157e..png",
+          "sizeBytes": 450585
+        }
+      ]
+    },
+    {
+      "id": "loading_jz_d",
+      "name": "loading_jz_d",
+      "version": "4.0-from-4.1.23",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/ys/event/bbs-achievements-search/vendors_0b932e0b0b9aa08d60ca.js",
+        "format": "embedded-json",
+        "sizeBytes": 9941,
+        "key": "@byte:1308900",
+        "sourceSha256": "409d8169e55f3572a2bd8e856c377aea43eea66a918dd6bd79008294a57b271a"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/ys/event/bbs-achievements-search/vendors_0b932e0b0b9aa08d60ca.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 411,
+        "key": "@byte:1085285",
+        "sourceSha256": "409d8169e55f3572a2bd8e856c377aea43eea66a918dd6bd79008294a57b271a"
+      },
+      "textures": [
+        {
+          "page": "loading_jz_d.png",
+          "url": "https://act.mihoyo.com/act/ys/event/bbs-achievements-search/images/loading_jz_d.df5d5052..png",
+          "sizeBytes": 236024
+        }
+      ]
+    },
+    {
+      "id": "loading_jz_f",
+      "name": "loading_jz_f",
+      "version": "4.2.33",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/ys/event/bbs-achievements-search/vendors_0b932e0b0b9aa08d60ca.js",
+        "format": "embedded-json",
+        "sizeBytes": 8785,
+        "key": "@byte:1319273",
+        "sourceSha256": "409d8169e55f3572a2bd8e856c377aea43eea66a918dd6bd79008294a57b271a"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/ys/event/bbs-achievements-search/vendors_0b932e0b0b9aa08d60ca.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 338,
+        "key": "@byte:1318874",
+        "sourceSha256": "409d8169e55f3572a2bd8e856c377aea43eea66a918dd6bd79008294a57b271a"
+      },
+      "textures": [
+        {
+          "page": "loading_jz_f.png",
+          "url": "https://act.mihoyo.com/act/ys/event/bbs-achievements-search/images/loading_jz_f.5fa9c440..png",
+          "sizeBytes": 259103
+        }
+      ]
+    },
+    {
+      "id": "loading_jz_g",
+      "name": "loading_jz_g",
+      "version": "4.2.33",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/ys/event/bbs-achievements-search/vendors_0b932e0b0b9aa08d60ca.js",
+        "format": "embedded-json",
+        "sizeBytes": 14821,
+        "key": "@byte:1328557",
+        "sourceSha256": "409d8169e55f3572a2bd8e856c377aea43eea66a918dd6bd79008294a57b271a"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/ys/event/bbs-achievements-search/vendors_0b932e0b0b9aa08d60ca.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 400,
+        "key": "@byte:1328091",
+        "sourceSha256": "409d8169e55f3572a2bd8e856c377aea43eea66a918dd6bd79008294a57b271a"
+      },
+      "textures": [
+        {
+          "page": "loading_jz_g.png",
+          "url": "https://act.mihoyo.com/act/ys/event/bbs-achievements-search/images/loading_jz_g.b7ecb352..png",
+          "sizeBytes": 91986
+        }
+      ]
+    },
+    {
+      "id": "loading_liuxing",
+      "name": "loading_liuxing",
+      "version": "4.0-from-4.1.23",
+      "animations": [
+        "b",
+        "c"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/ys/event/bbs-achievements-search/vendors_0b932e0b0b9aa08d60ca.js",
+        "format": "embedded-json",
+        "sizeBytes": 3212,
+        "key": "@byte:1343420",
+        "sourceSha256": "409d8169e55f3572a2bd8e856c377aea43eea66a918dd6bd79008294a57b271a"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/ys/event/bbs-achievements-search/vendors_0b932e0b0b9aa08d60ca.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 117,
+        "key": "@byte:1085755",
+        "sourceSha256": "409d8169e55f3572a2bd8e856c377aea43eea66a918dd6bd79008294a57b271a"
+      },
+      "textures": [
+        {
+          "page": "loading_liuxing.png",
+          "url": "https://act.mihoyo.com/act/ys/event/bbs-achievements-search/vendors_0b932e0b0b9aa08d60ca.js",
+          "format": "embedded-image",
+          "sizeBytes": 3194,
+          "key": "@byte:4766367",
+          "sourceSha256": "409d8169e55f3572a2bd8e856c377aea43eea66a918dd6bd79008294a57b271a"
+        }
+      ]
+    },
+    {
+      "id": "loading_liuxing_a",
+      "name": "loading_liuxing_a",
+      "version": "4.0-from-4.1.23",
+      "animations": [
+        "animation",
+        "guan"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/ys/event/bbs-achievements-search/vendors_0b932e0b0b9aa08d60ca.js",
+        "format": "embedded-json",
+        "sizeBytes": 6041,
+        "key": "@byte:1346670",
+        "sourceSha256": "409d8169e55f3572a2bd8e856c377aea43eea66a918dd6bd79008294a57b271a"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/ys/event/bbs-achievements-search/vendors_0b932e0b0b9aa08d60ca.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 221,
+        "key": "@byte:1085908",
+        "sourceSha256": "409d8169e55f3572a2bd8e856c377aea43eea66a918dd6bd79008294a57b271a"
+      },
+      "textures": [
+        {
+          "page": "loading_liuxing_a.png",
+          "url": "https://act.mihoyo.com/act/ys/event/bbs-achievements-search/images/loading_liuxing_a.feae5112..png",
+          "sizeBytes": 45301
+        }
+      ]
+    },
+    {
+      "id": "loading_paimen",
+      "name": "loading_paimen",
+      "version": "4.0-from-4.1.23",
+      "animations": [
+        "daiji",
+        "lizi",
+        "头_抬起",
+        "头_正常",
+        "说话"
+      ],
+      "skins": [
+        "default",
+        "朝右",
+        "朝左"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/ys/event/bbs-achievements-search/vendors_0b932e0b0b9aa08d60ca.js",
+        "format": "embedded-json",
+        "sizeBytes": 105158,
+        "key": "@byte:1352749",
+        "sourceSha256": "409d8169e55f3572a2bd8e856c377aea43eea66a918dd6bd79008294a57b271a"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/ys/event/bbs-achievements-search/vendors_0b932e0b0b9aa08d60ca.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1573,
+        "key": "@byte:1086171",
+        "sourceSha256": "409d8169e55f3572a2bd8e856c377aea43eea66a918dd6bd79008294a57b271a"
+      },
+      "textures": [
+        {
+          "page": "loading_paimen.png",
+          "url": "https://act.mihoyo.com/act/ys/event/bbs-achievements-search/images/loading_paimen.93b26ff5..png",
+          "sizeBytes": 80769
+        }
+      ]
+    },
+    {
+      "id": "loading_user_kong",
+      "name": "loading_user_kong",
+      "version": "4.0-from-4.1.23",
+      "animations": [
+        "头_抬头",
+        "头_正常",
+        "指2走",
+        "指in",
+        "指loop",
+        "指out",
+        "站",
+        "走",
+        "走2指",
+        "走指loop"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/ys/event/bbs-achievements-search/vendors_0b932e0b0b9aa08d60ca.js",
+        "format": "embedded-json",
+        "sizeBytes": 114056,
+        "key": "@byte:1457991",
+        "sourceSha256": "409d8169e55f3572a2bd8e856c377aea43eea66a918dd6bd79008294a57b271a"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/ys/event/bbs-achievements-search/vendors_0b932e0b0b9aa08d60ca.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1099,
+        "key": "@byte:1087878",
+        "sourceSha256": "409d8169e55f3572a2bd8e856c377aea43eea66a918dd6bd79008294a57b271a"
+      },
+      "textures": [
+        {
+          "page": "loading_user_kong.png",
+          "url": "https://act.mihoyo.com/act/ys/event/bbs-achievements-search/images/loading_user_kong.79d0f097..png",
+          "sizeBytes": 125186
+        }
+      ]
+    },
+    {
+      "id": "loading_user_ying",
+      "name": "loading_user_ying",
+      "version": "4.0-from-4.1.23",
+      "animations": [
+        "头_抬头",
+        "头_正常",
+        "指2走",
+        "指in",
+        "指loop",
+        "指out",
+        "站",
+        "走",
+        "走2指",
+        "走指loop"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/ys/event/bbs-achievements-search/vendors_0b932e0b0b9aa08d60ca.js",
+        "format": "embedded-json",
+        "sizeBytes": 106321,
+        "key": "@byte:1572127",
+        "sourceSha256": "409d8169e55f3572a2bd8e856c377aea43eea66a918dd6bd79008294a57b271a"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/ys/event/bbs-achievements-search/vendors_0b932e0b0b9aa08d60ca.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 845,
+        "key": "@byte:1089077",
+        "sourceSha256": "409d8169e55f3572a2bd8e856c377aea43eea66a918dd6bd79008294a57b271a"
+      },
+      "textures": [
+        {
+          "page": "loading_user_ying.png",
+          "url": "https://act.mihoyo.com/act/ys/event/bbs-achievements-search/images/loading_user_ying.d062a94e..png",
+          "sizeBytes": 133627
+        }
+      ]
+    },
+    {
+      "id": "loading_xx",
+      "name": "loading_xx",
+      "version": "4.0-from-4.1.23",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/ys/event/bbs-achievements-search/vendors_0b932e0b0b9aa08d60ca.js",
+        "format": "embedded-json",
+        "sizeBytes": 3037,
+        "key": "@byte:1678510",
+        "sourceSha256": "409d8169e55f3572a2bd8e856c377aea43eea66a918dd6bd79008294a57b271a"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/ys/event/bbs-achievements-search/vendors_0b932e0b0b9aa08d60ca.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 236,
+        "key": "@byte:1090010",
+        "sourceSha256": "409d8169e55f3572a2bd8e856c377aea43eea66a918dd6bd79008294a57b271a"
+      },
+      "textures": [
+        {
+          "page": "loading_xx.png",
+          "url": "https://act.mihoyo.com/act/ys/event/bbs-achievements-search/vendors_0b932e0b0b9aa08d60ca.js",
+          "format": "embedded-image",
+          "sizeBytes": 10308,
+          "key": "@byte:4771055",
+          "sourceSha256": "409d8169e55f3572a2bd8e856c377aea43eea66a918dd6bd79008294a57b271a"
+        }
+      ]
+    }
+  ]
+}
