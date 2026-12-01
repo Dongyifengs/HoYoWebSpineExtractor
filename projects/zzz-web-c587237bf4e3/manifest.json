@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "zzz-web-c587237bf4e3",
+  "title": "「若能化作天琴」有奖网页活动现已开启，完成系列任务必得菲林等",
+  "subtitle": "绝区零 · 国服",
+  "game": "绝区零",
+  "kind": "网页活动",
+  "eventDate": "2025-01-17",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://act.mihoyo.com/zzz/event/e20250117-star-x2u55q/index.html?channel=default&game_biz=nap_cn&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true&mhy_presentation_style=fullscreen&utm_source=media&utm_medium=mys&utm_campaign=article",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2025/01/17/152039148/c0c1ceb41a5d45fc6bce4bb27ba48eaf_4053388515845225883.png",
+    "alt": "「若能化作天琴」有奖网页活动现已开启，完成系列任务必得菲林等",
+    "sourceUrl": "https://www.miyoushe.com/zzz/article/61128798",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 12,
+  "textureCount": 14,
+  "tags": [
+    "绝区零",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/zzz/article/61128798",
+    "title": "「若能化作天琴」有奖网页活动现已开启，完成系列任务必得菲林等",
+    "publishedAt": "2025-01-17",
+    "source": "https://www.miyoushe.com/zzz/article/61128798"
+  },
+  "activityPeriod": "公告发布于 2025-01-17",
+  "activitySummary": "「若能化作天琴」有奖网页活动现已开启，完成系列任务必得菲林等",
+  "importAudit": {
+    "files": 14,
+    "skeletons": 13,
+    "atlases": 13,
+    "issues": [
+      "YJY_2.png：贴图地址尚未唯一确认"
+    ]
+  }
+}

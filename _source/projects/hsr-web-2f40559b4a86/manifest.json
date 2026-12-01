@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-web-2f40559b4a86",
+  "title": "「重返群星之旅」回归网页活动上线，最高可得480星琼等好礼！",
+  "subtitle": "崩坏：星穹铁道 · 国服",
+  "game": "崩坏：星穹铁道",
+  "kind": "网页活动",
+  "eventDate": "2025-04-09",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://act.mihoyo.com/sr/event/e20250409reflow-eor2gd/index.html?game_biz=hkrpg_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true&mode=fullscreen&win_mode=fullscreen&utm_source=bbs&utm_medium=post",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2025/04/08/288909600/e76cd850f04430c999077c911cf5a565_6079127270595748556.jpg",
+    "alt": "「重返群星之旅」回归网页活动上线，最高可得480星琼等好礼！",
+    "sourceUrl": "https://www.miyoushe.com/sr/article/63350507",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 2,
+  "textureCount": 2,
+  "tags": [
+    "崩坏：星穹铁道",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/sr/article/63350507",
+    "title": "「重返群星之旅」回归网页活动上线，最高可得480星琼等好礼！",
+    "publishedAt": "2025-04-09",
+    "source": "https://www.miyoushe.com/sr/article/63350507"
+  },
+  "activityPeriod": "公告发布于 2025-04-09",
+  "activitySummary": "「重返群星之旅」回归网页活动上线，最高可得480星琼等好礼！",
+  "importAudit": {
+    "files": 14,
+    "skeletons": 2,
+    "atlases": 2
+  }
+}

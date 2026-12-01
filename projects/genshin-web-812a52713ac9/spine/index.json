@@ -1,0 +1,561 @@
+{
+  "schemaVersion": 1,
+  "projectId": "genshin-web-812a52713ac9",
+  "items": [
+    {
+      "id": "c_yun_d",
+      "name": "c_yun_d",
+      "version": "4.0-from-4.1.23",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/ys/event/e20251203ugc-0315w9/index_c3e56ec3f3e91ead8c77.js",
+        "format": "embedded-json",
+        "sizeBytes": 2649,
+        "key": "@byte:650331",
+        "sourceSha256": "c89250a78fbc3e895b120888ce8370747ccc744fb9dbbf2d724e6f93f741bbd1"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/ys/event/e20251203ugc-0315w9/index_c3e56ec3f3e91ead8c77.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 83,
+        "key": "@byte:650148",
+        "sourceSha256": "c89250a78fbc3e895b120888ce8370747ccc744fb9dbbf2d724e6f93f741bbd1"
+      },
+      "textures": [
+        {
+          "page": "c_yun_d.png",
+          "url": "https://act.mihoyo.com/ys/event/e20251203ugc-0315w9/index_c3e56ec3f3e91ead8c77.js",
+          "format": "embedded-image",
+          "sizeBytes": 9852,
+          "key": "@byte:635119",
+          "sourceSha256": "c89250a78fbc3e895b120888ce8370747ccc744fb9dbbf2d724e6f93f741bbd1"
+        }
+      ]
+    },
+    {
+      "id": "card_minicard_renwu",
+      "name": "card_minicard_renwu",
+      "version": "4.2.42",
+      "animations": [
+        "animation",
+        "click"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/ys/event/e20251203ugc-0315w9/index_c3e56ec3f3e91ead8c77.js",
+        "format": "embedded-json",
+        "sizeBytes": 14186,
+        "key": "@byte:653344",
+        "sourceSha256": "c89250a78fbc3e895b120888ce8370747ccc744fb9dbbf2d724e6f93f741bbd1"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/ys/event/e20251203ugc-0315w9/index_c3e56ec3f3e91ead8c77.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 335,
+        "key": "@byte:652882",
+        "sourceSha256": "c89250a78fbc3e895b120888ce8370747ccc744fb9dbbf2d724e6f93f741bbd1"
+      },
+      "textures": [
+        {
+          "page": "card_minicard_renwu.png",
+          "url": "https://act.mihoyo.com/ys/event/e20251203ugc-0315w9/images/card_minicard_renwu.3c39d5e1..png",
+          "sizeBytes": 352140
+        }
+      ]
+    },
+    {
+      "id": "kv_light",
+      "name": "kv_light",
+      "version": "4.2.42",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/ys/event/e20251203ugc-0315w9/index_c3e56ec3f3e91ead8c77.js",
+        "format": "embedded-json",
+        "sizeBytes": 815,
+        "key": "@byte:666495",
+        "sourceSha256": "c89250a78fbc3e895b120888ce8370747ccc744fb9dbbf2d724e6f93f741bbd1"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/ys/event/e20251203ugc-0315w9/index_c3e56ec3f3e91ead8c77.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 87,
+        "key": "@byte:666307",
+        "sourceSha256": "c89250a78fbc3e895b120888ce8370747ccc744fb9dbbf2d724e6f93f741bbd1"
+      },
+      "textures": [
+        {
+          "page": "kv_light.png",
+          "url": "https://act.mihoyo.com/ys/event/e20251203ugc-0315w9/images/kv_light.49325ce2..png",
+          "sizeBytes": 788184
+        }
+      ]
+    },
+    {
+      "id": "loading_bar",
+      "name": "loading_bar",
+      "version": "4.2.42",
+      "animations": [
+        "0",
+        "animation",
+        "in",
+        "loading_0-100"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/ys/event/e20251203ugc-0315w9/index_c3e56ec3f3e91ead8c77.js",
+        "format": "embedded-json",
+        "sizeBytes": 3088,
+        "key": "@byte:667599",
+        "sourceSha256": "c89250a78fbc3e895b120888ce8370747ccc744fb9dbbf2d724e6f93f741bbd1"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/ys/event/e20251203ugc-0315w9/index_c3e56ec3f3e91ead8c77.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 182,
+        "key": "@byte:667306",
+        "sourceSha256": "c89250a78fbc3e895b120888ce8370747ccc744fb9dbbf2d724e6f93f741bbd1"
+      },
+      "textures": [
+        {
+          "page": "loading_bar.png",
+          "url": "https://act.mihoyo.com/ys/event/e20251203ugc-0315w9/images/loading_bar.5ccad493..png",
+          "sizeBytes": 30519
+        }
+      ]
+    },
+    {
+      "id": "mainbg_guanmu",
+      "name": "mainbg_guanmu",
+      "version": "4.2.42",
+      "animations": [
+        "l",
+        "r"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/ys/event/e20251203ugc-0315w9/index_c3e56ec3f3e91ead8c77.js",
+        "format": "embedded-json",
+        "sizeBytes": 7021,
+        "key": "@byte:670671",
+        "sourceSha256": "c89250a78fbc3e895b120888ce8370747ccc744fb9dbbf2d724e6f93f741bbd1"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/ys/event/e20251203ugc-0315w9/index_c3e56ec3f3e91ead8c77.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 109,
+        "key": "@byte:670456",
+        "sourceSha256": "c89250a78fbc3e895b120888ce8370747ccc744fb9dbbf2d724e6f93f741bbd1"
+      },
+      "textures": [
+        {
+          "page": "mainbg_guanmu.png",
+          "url": "https://act.mihoyo.com/ys/event/e20251203ugc-0315w9/images/mainbg_guanmu.4dfdd93d..png",
+          "sizeBytes": 31772
+        }
+      ]
+    },
+    {
+      "id": "mainbg_tree",
+      "name": "mainbg_tree",
+      "version": "4.2.42",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/ys/event/e20251203ugc-0315w9/index_c3e56ec3f3e91ead8c77.js",
+        "format": "embedded-json",
+        "sizeBytes": 21154,
+        "key": "@byte:677671",
+        "sourceSha256": "c89250a78fbc3e895b120888ce8370747ccc744fb9dbbf2d724e6f93f741bbd1"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/ys/event/e20251203ugc-0315w9/index_c3e56ec3f3e91ead8c77.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 251,
+        "key": "@byte:677303",
+        "sourceSha256": "c89250a78fbc3e895b120888ce8370747ccc744fb9dbbf2d724e6f93f741bbd1"
+      },
+      "textures": [
+        {
+          "page": "mainbg_tree.png",
+          "url": "https://act.mihoyo.com/ys/event/e20251203ugc-0315w9/images/mainbg_tree.db87f3b5..png",
+          "sizeBytes": 544952
+        }
+      ]
+    },
+    {
+      "id": "mainbg_xingxing",
+      "name": "mainbg_xingxing",
+      "version": "4.2.42",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/ys/event/e20251203ugc-0315w9/index_c3e56ec3f3e91ead8c77.js",
+        "format": "embedded-json",
+        "sizeBytes": 3717,
+        "key": "@byte:697842",
+        "sourceSha256": "c89250a78fbc3e895b120888ce8370747ccc744fb9dbbf2d724e6f93f741bbd1"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/ys/event/e20251203ugc-0315w9/index_c3e56ec3f3e91ead8c77.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 323,
+        "key": "@byte:697393",
+        "sourceSha256": "c89250a78fbc3e895b120888ce8370747ccc744fb9dbbf2d724e6f93f741bbd1"
+      },
+      "textures": [
+        {
+          "page": "mainbg_xingxing.png",
+          "url": "https://act.mihoyo.com/ys/event/e20251203ugc-0315w9/images/mainbg_xingxing.b46026b5..png",
+          "sizeBytes": 24313
+        }
+      ]
+    },
+    {
+      "id": "p1_sonw",
+      "name": "p1_sonw",
+      "version": "4.2.42",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/ys/event/e20251203ugc-0315w9/index_c3e56ec3f3e91ead8c77.js",
+        "format": "embedded-json",
+        "sizeBytes": 13693,
+        "key": "@byte:702000",
+        "sourceSha256": "c89250a78fbc3e895b120888ce8370747ccc744fb9dbbf2d724e6f93f741bbd1"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/ys/event/e20251203ugc-0315w9/index_c3e56ec3f3e91ead8c77.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 786,
+        "key": "@byte:701065",
+        "sourceSha256": "c89250a78fbc3e895b120888ce8370747ccc744fb9dbbf2d724e6f93f741bbd1"
+      },
+      "textures": [
+        {
+          "page": "p1_sonw.png",
+          "url": "https://act.mihoyo.com/ys/event/e20251203ugc-0315w9/images/p1_sonw.58046a0e..png",
+          "sizeBytes": 352574
+        }
+      ]
+    },
+    {
+      "id": "p2_er_a",
+      "name": "p2_er_a",
+      "version": "4.2.42",
+      "animations": [
+        "动作_待机"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/ys/event/e20251203ugc-0315w9/index_c3e56ec3f3e91ead8c77.js",
+        "format": "embedded-json",
+        "sizeBytes": 200527,
+        "key": "@byte:719015",
+        "sourceSha256": "c89250a78fbc3e895b120888ce8370747ccc744fb9dbbf2d724e6f93f741bbd1"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/ys/event/e20251203ugc-0315w9/index_c3e56ec3f3e91ead8c77.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 4399,
+        "key": "@byte:714254",
+        "sourceSha256": "c89250a78fbc3e895b120888ce8370747ccc744fb9dbbf2d724e6f93f741bbd1"
+      },
+      "textures": [
+        {
+          "page": "p2_er_a.png",
+          "url": "https://act.mihoyo.com/ys/event/e20251203ugc-0315w9/images/p2_er_a.59481367..png",
+          "sizeBytes": 1914156
+        }
+      ]
+    },
+    {
+      "id": "p2_er_b",
+      "name": "p2_er_b",
+      "version": "4.2.42",
+      "animations": [
+        "动作_待机"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/ys/event/e20251203ugc-0315w9/index_c3e56ec3f3e91ead8c77.js",
+        "format": "embedded-json",
+        "sizeBytes": 170572,
+        "key": "@byte:907512",
+        "sourceSha256": "c89250a78fbc3e895b120888ce8370747ccc744fb9dbbf2d724e6f93f741bbd1"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/ys/event/e20251203ugc-0315w9/index_c3e56ec3f3e91ead8c77.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 4249,
+        "key": "@byte:902900",
+        "sourceSha256": "c89250a78fbc3e895b120888ce8370747ccc744fb9dbbf2d724e6f93f741bbd1"
+      },
+      "textures": [
+        {
+          "page": "p2_er_b.png",
+          "url": "https://act.mihoyo.com/ys/event/e20251203ugc-0315w9/images/p2_er_b.5241a4f5..png",
+          "sizeBytes": 1071516
+        }
+      ]
+    },
+    {
+      "id": "p2_er_c",
+      "name": "p2_er_c",
+      "version": "4.2.42",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/ys/event/e20251203ugc-0315w9/index_c3e56ec3f3e91ead8c77.js",
+        "format": "embedded-json",
+        "sizeBytes": 59967,
+        "key": "@byte:1065046",
+        "sourceSha256": "c89250a78fbc3e895b120888ce8370747ccc744fb9dbbf2d724e6f93f741bbd1"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/ys/event/e20251203ugc-0315w9/index_c3e56ec3f3e91ead8c77.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1387,
+        "key": "@byte:1063472",
+        "sourceSha256": "c89250a78fbc3e895b120888ce8370747ccc744fb9dbbf2d724e6f93f741bbd1"
+      },
+      "textures": [
+        {
+          "page": "p2_er_c.png",
+          "url": "https://act.mihoyo.com/ys/event/e20251203ugc-0315w9/images/p2_er_c.21db147b..png",
+          "sizeBytes": 480727
+        }
+      ]
+    },
+    {
+      "id": "p2_er_d",
+      "name": "p2_er_d",
+      "version": "4.2.42",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/ys/event/e20251203ugc-0315w9/index_c3e56ec3f3e91ead8c77.js",
+        "format": "embedded-json",
+        "sizeBytes": 82034,
+        "key": "@byte:1121897",
+        "sourceSha256": "c89250a78fbc3e895b120888ce8370747ccc744fb9dbbf2d724e6f93f741bbd1"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/ys/event/e20251203ugc-0315w9/index_c3e56ec3f3e91ead8c77.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1758,
+        "key": "@byte:1119927",
+        "sourceSha256": "c89250a78fbc3e895b120888ce8370747ccc744fb9dbbf2d724e6f93f741bbd1"
+      },
+      "textures": [
+        {
+          "page": "p2_er_d.png",
+          "url": "https://act.mihoyo.com/ys/event/e20251203ugc-0315w9/images/p2_er_d.be8a929e..png",
+          "sizeBytes": 260311
+        }
+      ]
+    },
+    {
+      "id": "p2_er_e",
+      "name": "p2_er_e",
+      "version": "4.2.42",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/ys/event/e20251203ugc-0315w9/index_c3e56ec3f3e91ead8c77.js",
+        "format": "embedded-json",
+        "sizeBytes": 64385,
+        "key": "@byte:1198209",
+        "sourceSha256": "c89250a78fbc3e895b120888ce8370747ccc744fb9dbbf2d724e6f93f741bbd1"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/ys/event/e20251203ugc-0315w9/index_c3e56ec3f3e91ead8c77.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1174,
+        "key": "@byte:1196859",
+        "sourceSha256": "c89250a78fbc3e895b120888ce8370747ccc744fb9dbbf2d724e6f93f741bbd1"
+      },
+      "textures": [
+        {
+          "page": "p2_er_e.png",
+          "url": "https://act.mihoyo.com/ys/event/e20251203ugc-0315w9/images/p2_er_e.6821802d..png",
+          "sizeBytes": 175105
+        }
+      ]
+    },
+    {
+      "id": "p2_er_f",
+      "name": "p2_er_f",
+      "version": "4.2.42",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/ys/event/e20251203ugc-0315w9/index_c3e56ec3f3e91ead8c77.js",
+        "format": "embedded-json",
+        "sizeBytes": 51144,
+        "key": "@byte:1258531",
+        "sourceSha256": "c89250a78fbc3e895b120888ce8370747ccc744fb9dbbf2d724e6f93f741bbd1"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/ys/event/e20251203ugc-0315w9/index_c3e56ec3f3e91ead8c77.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1222,
+        "key": "@byte:1257132",
+        "sourceSha256": "c89250a78fbc3e895b120888ce8370747ccc744fb9dbbf2d724e6f93f741bbd1"
+      },
+      "textures": [
+        {
+          "page": "p2_er_f.png",
+          "url": "https://act.mihoyo.com/ys/event/e20251203ugc-0315w9/images/p2_er_f.6409a444..png",
+          "sizeBytes": 283088
+        }
+      ]
+    },
+    {
+      "id": "p2_er_g",
+      "name": "p2_er_g",
+      "version": "4.2.42",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/ys/event/e20251203ugc-0315w9/index_c3e56ec3f3e91ead8c77.js",
+        "format": "embedded-json",
+        "sizeBytes": 64052,
+        "key": "@byte:1306804",
+        "sourceSha256": "c89250a78fbc3e895b120888ce8370747ccc744fb9dbbf2d724e6f93f741bbd1"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/ys/event/e20251203ugc-0315w9/index_c3e56ec3f3e91ead8c77.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1174,
+        "key": "@byte:1305453",
+        "sourceSha256": "c89250a78fbc3e895b120888ce8370747ccc744fb9dbbf2d724e6f93f741bbd1"
+      },
+      "textures": [
+        {
+          "page": "p2_er_g.png",
+          "url": "https://act.mihoyo.com/ys/event/e20251203ugc-0315w9/images/p2_er_g.b0027dc5..png",
+          "sizeBytes": 261771
+        }
+      ]
+    },
+    {
+      "id": "renwu_liwu",
+      "name": "renwu_liwu",
+      "version": "4.2.42",
+      "animations": [
+        "0",
+        "animation",
+        "in",
+        "out"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/ys/event/e20251203ugc-0315w9/index_c3e56ec3f3e91ead8c77.js",
+        "format": "embedded-json",
+        "sizeBytes": 13202,
+        "key": "@byte:1365780",
+        "sourceSha256": "c89250a78fbc3e895b120888ce8370747ccc744fb9dbbf2d724e6f93f741bbd1"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/ys/event/e20251203ugc-0315w9/index_c3e56ec3f3e91ead8c77.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 220,
+        "key": "@byte:1365447",
+        "sourceSha256": "c89250a78fbc3e895b120888ce8370747ccc744fb9dbbf2d724e6f93f741bbd1"
+      },
+      "textures": [
+        {
+          "page": "renwu_liwu.png",
+          "url": "https://act.mihoyo.com/ys/event/e20251203ugc-0315w9/images/renwu_liwu.3b75af8b..png",
+          "sizeBytes": 67650
+        }
+      ]
+    }
+  ]
+}

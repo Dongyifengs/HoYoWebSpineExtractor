@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "zzz-web-0f00aa459083",
+  "title": "「下一站：卫非地！」2.0版本预约活动现已上线！",
+  "subtitle": "绝区零 · 国服",
+  "game": "绝区零",
+  "kind": "小游戏 / 互动",
+  "eventDate": "2025-05-23",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://act.mihoyo.com/zzz/event/e20250523collection-zspbz1/index.html?game_biz=nap_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_hide_status_bar=true&utm_source=oomys",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2025/05/23/152039148/5fa02119b29ce3485dc527e82ee9f714_7149117020582069652.png",
+    "alt": "「下一站：卫非地！」2.0版本预约活动现已上线！",
+    "sourceUrl": "https://www.miyoushe.com/zzz/article/64647210",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 4,
+  "textureCount": 11,
+  "tags": [
+    "绝区零",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/zzz/article/64647210",
+    "title": "「下一站：卫非地！」2.0版本预约活动现已上线！",
+    "publishedAt": "2025-05-23",
+    "source": "https://www.miyoushe.com/zzz/article/64647210"
+  },
+  "activityPeriod": "公告发布于 2025-05-23",
+  "activitySummary": "「下一站：卫非地！」2.0版本预约活动现已上线！",
+  "importAudit": {
+    "files": 16,
+    "skeletons": 4,
+    "atlases": 4
+  }
+}

@@ -1,0 +1,837 @@
+{
+  "schemaVersion": 1,
+  "projectId": "bh3-web-afa24d0f841d",
+  "items": [
+    {
+      "id": "background",
+      "name": "background",
+      "version": "4.2.38",
+      "animations": [
+        "亮_背景"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/spines-bundle_22491d3b356a6e4b457a.js",
+        "format": "embedded-json",
+        "sizeBytes": 12348,
+        "key": "@byte:46117",
+        "sourceSha256": "594f4f955e671940efd80be240bab760669aa6dde075dc336c222434575f0cd9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/spines-bundle_22491d3b356a6e4b457a.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1751,
+        "key": "@byte:111",
+        "sourceSha256": "594f4f955e671940efd80be240bab760669aa6dde075dc336c222434575f0cd9"
+      },
+      "textures": [
+        {
+          "page": "background.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/images/background.10b403b3..png",
+          "sizeBytes": 2463371
+        },
+        {
+          "page": "background_2.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/images/background_2.9dedda40..png",
+          "sizeBytes": 2216094
+        }
+      ]
+    },
+    {
+      "id": "bladestrike",
+      "name": "bladestrike",
+      "version": "4.0-from-4.1-from-4.2.33",
+      "animations": [
+        "待机_投影"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/spines-bundle_22491d3b356a6e4b457a.js",
+        "format": "embedded-json",
+        "sizeBytes": 146120,
+        "key": "@byte:58522",
+        "sourceSha256": "594f4f955e671940efd80be240bab760669aa6dde075dc336c222434575f0cd9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/spines-bundle_22491d3b356a6e4b457a.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3024,
+        "key": "@byte:1999",
+        "sourceSha256": "594f4f955e671940efd80be240bab760669aa6dde075dc336c222434575f0cd9"
+      },
+      "textures": [
+        {
+          "page": "bladestrike.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/images/bladestrike.a3fcc479..png",
+          "sizeBytes": 488145
+        }
+      ]
+    },
+    {
+      "id": "book-light",
+      "name": "book-light",
+      "version": "4.2.38",
+      "animations": [
+        "亮书_idle",
+        "亮书_trans"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/spines-bundle_22491d3b356a6e4b457a.js",
+        "format": "embedded-json",
+        "sizeBytes": 12784,
+        "key": "@byte:204771",
+        "sourceSha256": "594f4f955e671940efd80be240bab760669aa6dde075dc336c222434575f0cd9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/spines-bundle_22491d3b356a6e4b457a.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 336,
+        "key": "@byte:5255",
+        "sourceSha256": "594f4f955e671940efd80be240bab760669aa6dde075dc336c222434575f0cd9"
+      },
+      "textures": [
+        {
+          "page": "book-light.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/images/book-light.2e4ee51d..png",
+          "sizeBytes": 1563177
+        }
+      ]
+    },
+    {
+      "id": "book",
+      "name": "book",
+      "version": "4.2.38",
+      "animations": [
+        "暗书_idle",
+        "暗书_trans"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/spines-bundle_22491d3b356a6e4b457a.js",
+        "format": "embedded-json",
+        "sizeBytes": 12711,
+        "key": "@byte:217620",
+        "sourceSha256": "594f4f955e671940efd80be240bab760669aa6dde075dc336c222434575f0cd9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/spines-bundle_22491d3b356a6e4b457a.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 342,
+        "key": "@byte:5642",
+        "sourceSha256": "594f4f955e671940efd80be240bab760669aa6dde075dc336c222434575f0cd9"
+      },
+      "textures": [
+        {
+          "page": "book.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/images/book.2d1ef9d9..png",
+          "sizeBytes": 1497183
+        }
+      ]
+    },
+    {
+      "id": "enemy-1",
+      "name": "enemy-1",
+      "version": "4.0-from-4.1-from-4.2.33",
+      "animations": [
+        "daiji"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/spines-bundle_22491d3b356a6e4b457a.js",
+        "format": "embedded-json",
+        "sizeBytes": 49651,
+        "key": "@byte:230394",
+        "sourceSha256": "594f4f955e671940efd80be240bab760669aa6dde075dc336c222434575f0cd9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/spines-bundle_22491d3b356a6e4b457a.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 241,
+        "key": "@byte:6035",
+        "sourceSha256": "594f4f955e671940efd80be240bab760669aa6dde075dc336c222434575f0cd9"
+      },
+      "textures": [
+        {
+          "page": "enemy-1.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/images/enemy-1.98fa915e..png",
+          "sizeBytes": 401714
+        }
+      ]
+    },
+    {
+      "id": "enemy-2",
+      "name": "enemy-2",
+      "version": "4.0-from-4.1-from-4.2.33",
+      "animations": [
+        "daiji"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/spines-bundle_22491d3b356a6e4b457a.js",
+        "format": "embedded-json",
+        "sizeBytes": 34097,
+        "key": "@byte:280137",
+        "sourceSha256": "594f4f955e671940efd80be240bab760669aa6dde075dc336c222434575f0cd9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/spines-bundle_22491d3b356a6e4b457a.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 261,
+        "key": "@byte:6325",
+        "sourceSha256": "594f4f955e671940efd80be240bab760669aa6dde075dc336c222434575f0cd9"
+      },
+      "textures": [
+        {
+          "page": "enemy-2.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/images/enemy-2.5c5c8620..png",
+          "sizeBytes": 506606
+        }
+      ]
+    },
+    {
+      "id": "herrscher_of_origin",
+      "name": "herrscher_of_origin",
+      "version": "4.0-from-4.1-from-4.2.33",
+      "animations": [
+        "待机",
+        "拿剑"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/spines-bundle_22491d3b356a6e4b457a.js",
+        "format": "embedded-json",
+        "sizeBytes": 147822,
+        "key": "@byte:314302",
+        "sourceSha256": "594f4f955e671940efd80be240bab760669aa6dde075dc336c222434575f0cd9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/spines-bundle_22491d3b356a6e4b457a.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1292,
+        "key": "@byte:6636",
+        "sourceSha256": "594f4f955e671940efd80be240bab760669aa6dde075dc336c222434575f0cd9"
+      },
+      "textures": [
+        {
+          "page": "herrscher_of_origin.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/images/herrscher_of_origin.4b526f8a..png",
+          "sizeBytes": 541539
+        }
+      ]
+    },
+    {
+      "id": "kiana_new",
+      "name": "kiana_new",
+      "version": "4.0-from-4.1-from-4.2.33",
+      "animations": [
+        "半躺无猫耳",
+        "半躺猫耳",
+        "卖萌",
+        "卖萌待机",
+        "哭泣",
+        "哭泣待机",
+        "待机",
+        "惊讶",
+        "惊讶待机",
+        "打鼓1",
+        "打鼓2",
+        "放松",
+        "犯困",
+        "生气",
+        "生气待机",
+        "疑问",
+        "眯眼笑",
+        "笔记本1",
+        "笔记本2",
+        "美味佳肴",
+        "黑暗料理"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/spines-bundle_22491d3b356a6e4b457a.js",
+        "format": "embedded-json",
+        "sizeBytes": 1033589,
+        "key": "@byte:462241",
+        "sourceSha256": "594f4f955e671940efd80be240bab760669aa6dde075dc336c222434575f0cd9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/spines-bundle_22491d3b356a6e4b457a.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 4731,
+        "key": "@byte:8051",
+        "sourceSha256": "594f4f955e671940efd80be240bab760669aa6dde075dc336c222434575f0cd9"
+      },
+      "textures": [
+        {
+          "page": "kiana_new.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/images/kiana_new.926137b8..png",
+          "sizeBytes": 1238093
+        }
+      ]
+    },
+    {
+      "id": "klein",
+      "name": "klein",
+      "version": "4.0-from-4.1-from-4.2.33",
+      "animations": [
+        "待机"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/spines-bundle_22491d3b356a6e4b457a.js",
+        "format": "embedded-json",
+        "sizeBytes": 72339,
+        "key": "@byte:1496018",
+        "sourceSha256": "594f4f955e671940efd80be240bab760669aa6dde075dc336c222434575f0cd9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/spines-bundle_22491d3b356a6e4b457a.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1651,
+        "key": "@byte:13108",
+        "sourceSha256": "594f4f955e671940efd80be240bab760669aa6dde075dc336c222434575f0cd9"
+      },
+      "textures": [
+        {
+          "page": "klein.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/images/klein.8c2f498a..png",
+          "sizeBytes": 645080
+        }
+      ]
+    },
+    {
+      "id": "main_kiana",
+      "name": "main_kiana",
+      "version": "4.2.38",
+      "animations": [
+        "亮_idle",
+        "暗_idle"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/spines-bundle_22491d3b356a6e4b457a.js",
+        "format": "embedded-json",
+        "sizeBytes": 366468,
+        "key": "@byte:1568508",
+        "sourceSha256": "594f4f955e671940efd80be240bab760669aa6dde075dc336c222434575f0cd9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/spines-bundle_22491d3b356a6e4b457a.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 5203,
+        "key": "@byte:14896",
+        "sourceSha256": "594f4f955e671940efd80be240bab760669aa6dde075dc336c222434575f0cd9"
+      },
+      "textures": [
+        {
+          "page": "main_kiana.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/images/main_kiana.f5f7fc3b..png",
+          "sizeBytes": 834265
+        },
+        {
+          "page": "main_kiana_2.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/images/main_kiana_2.ac36743d..png",
+          "sizeBytes": 945133
+        },
+        {
+          "page": "main_kiana_3.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/images/main_kiana_3.36de205f..png",
+          "sizeBytes": 1333791
+        },
+        {
+          "page": "main_kiana_4.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/images/main_kiana_4.457c6f3d..png",
+          "sizeBytes": 942248
+        }
+      ]
+    },
+    {
+      "id": "mei",
+      "name": "mei",
+      "version": "4.0-from-4.1-from-4.2.33",
+      "animations": [
+        "待机_投影"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/spines-bundle_22491d3b356a6e4b457a.js",
+        "format": "embedded-json",
+        "sizeBytes": 127550,
+        "key": "@byte:1935313",
+        "sourceSha256": "594f4f955e671940efd80be240bab760669aa6dde075dc336c222434575f0cd9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/spines-bundle_22491d3b356a6e4b457a.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2822,
+        "key": "@byte:20457",
+        "sourceSha256": "594f4f955e671940efd80be240bab760669aa6dde075dc336c222434575f0cd9"
+      },
+      "textures": [
+        {
+          "page": "mei.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/images/mei.b7716ee7..png",
+          "sizeBytes": 643260
+        }
+      ]
+    },
+    {
+      "id": "rabbit",
+      "name": "rabbit",
+      "version": "4.0-from-4.1-from-4.2.33",
+      "animations": [
+        "daiji"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/spines-bundle_22491d3b356a6e4b457a.js",
+        "format": "embedded-json",
+        "sizeBytes": 129718,
+        "key": "@byte:2063016",
+        "sourceSha256": "594f4f955e671940efd80be240bab760669aa6dde075dc336c222434575f0cd9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/spines-bundle_22491d3b356a6e4b457a.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1398,
+        "key": "@byte:23509",
+        "sourceSha256": "594f4f955e671940efd80be240bab760669aa6dde075dc336c222434575f0cd9"
+      },
+      "textures": [
+        {
+          "page": "rabbit.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/images/rabbit.60219e2f..png",
+          "sizeBytes": 582906
+        }
+      ]
+    },
+    {
+      "id": "spine",
+      "name": "业魔凯文",
+      "version": "4.0-from-4.1-from-4.2.33",
+      "animations": [
+        "daiji"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/spines-bundle_22491d3b356a6e4b457a.js",
+        "format": "embedded-json",
+        "sizeBytes": 158746,
+        "key": "@byte:2192987",
+        "sourceSha256": "594f4f955e671940efd80be240bab760669aa6dde075dc336c222434575f0cd9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/spines-bundle_22491d3b356a6e4b457a.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2015,
+        "key": "@byte:25034",
+        "sourceSha256": "594f4f955e671940efd80be240bab760669aa6dde075dc336c222434575f0cd9"
+      },
+      "textures": [
+        {
+          "page": "业魔凯文.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/images/%E4%B8%9A%E9%AD%94%E5%87%AF%E6%96%87.b92b1c2f..png",
+          "sizeBytes": 530378
+        }
+      ]
+    },
+    {
+      "id": "spine-84222dfb",
+      "name": "夏装凯文",
+      "version": "4.0-from-4.1-from-4.2.33",
+      "animations": [
+        "daiji"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/spines-bundle_22491d3b356a6e4b457a.js",
+        "format": "embedded-json",
+        "sizeBytes": 89498,
+        "key": "@byte:2351984",
+        "sourceSha256": "594f4f955e671940efd80be240bab760669aa6dde075dc336c222434575f0cd9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/spines-bundle_22491d3b356a6e4b457a.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1436,
+        "key": "@byte:27222",
+        "sourceSha256": "594f4f955e671940efd80be240bab760669aa6dde075dc336c222434575f0cd9"
+      },
+      "textures": [
+        {
+          "page": "夏装凯文.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/images/%E5%A4%8F%E8%A3%85%E5%87%AF%E6%96%87.ed67989e..png",
+          "sizeBytes": 221554
+        }
+      ]
+    },
+    {
+      "id": "spine-f55efedd",
+      "name": "战车布洛妮娅",
+      "version": "4.0-from-4.1-from-4.2.33",
+      "animations": [
+        "待机"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/spines-bundle_22491d3b356a6e4b457a.js",
+        "format": "embedded-json",
+        "sizeBytes": 165966,
+        "key": "@byte:2441643",
+        "sourceSha256": "594f4f955e671940efd80be240bab760669aa6dde075dc336c222434575f0cd9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/spines-bundle_22491d3b356a6e4b457a.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1637,
+        "key": "@byte:28792",
+        "sourceSha256": "594f4f955e671940efd80be240bab760669aa6dde075dc336c222434575f0cd9"
+      },
+      "textures": [
+        {
+          "page": "战车布洛妮娅.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/images/%E6%88%98%E8%BD%A6%E5%B8%83%E6%B4%9B%E5%A6%AE%E5%A8%85.3c664efc..png",
+          "sizeBytes": 854800
+        }
+      ]
+    },
+    {
+      "id": "spine-9f82c6e2",
+      "name": "游侠琪亚娜",
+      "version": "4.0-from-4.1-from-4.2.33",
+      "animations": [
+        "空中推"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/spines-bundle_22491d3b356a6e4b457a.js",
+        "format": "embedded-json",
+        "sizeBytes": 293574,
+        "key": "@byte:2607758",
+        "sourceSha256": "594f4f955e671940efd80be240bab760669aa6dde075dc336c222434575f0cd9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/spines-bundle_22491d3b356a6e4b457a.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2404,
+        "key": "@byte:30569",
+        "sourceSha256": "594f4f955e671940efd80be240bab760669aa6dde075dc336c222434575f0cd9"
+      },
+      "textures": [
+        {
+          "page": "游侠琪亚娜.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/images/%E6%B8%B8%E4%BE%A0%E7%90%AA%E4%BA%9A%E5%A8%9C.20328a9a..png",
+          "sizeBytes": 362411
+        }
+      ]
+    },
+    {
+      "id": "spine-c72f2d7e",
+      "name": "炸弹",
+      "version": "4.0-from-4.1-from-4.2.33",
+      "animations": [
+        "zhadan1",
+        "zhadan2"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/spines-bundle_22491d3b356a6e4b457a.js",
+        "format": "embedded-json",
+        "sizeBytes": 26606,
+        "key": "@byte:2901650",
+        "sourceSha256": "594f4f955e671940efd80be240bab760669aa6dde075dc336c222434575f0cd9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/spines-bundle_22491d3b356a6e4b457a.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 565,
+        "key": "@byte:33159",
+        "sourceSha256": "594f4f955e671940efd80be240bab760669aa6dde075dc336c222434575f0cd9"
+      },
+      "textures": [
+        {
+          "page": "炸弹.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/images/%E7%82%B8%E5%BC%B9.825c948c..png",
+          "sizeBytes": 943371
+        }
+      ]
+    },
+    {
+      "id": "spine-93190880",
+      "name": "白练琪亚娜",
+      "version": "4.0-from-4.1-from-4.2.33",
+      "animations": [
+        "开心_起跳"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/spines-bundle_22491d3b356a6e4b457a.js",
+        "format": "embedded-json",
+        "sizeBytes": 99866,
+        "key": "@byte:2928317",
+        "sourceSha256": "594f4f955e671940efd80be240bab760669aa6dde075dc336c222434575f0cd9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/spines-bundle_22491d3b356a6e4b457a.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1051,
+        "key": "@byte:33796",
+        "sourceSha256": "594f4f955e671940efd80be240bab760669aa6dde075dc336c222434575f0cd9"
+      },
+      "textures": [
+        {
+          "page": "白练琪亚娜.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/images/%E7%99%BD%E7%BB%83%E7%90%AA%E4%BA%9A%E5%A8%9C.475f0431..png",
+          "sizeBytes": 329721
+        }
+      ]
+    },
+    {
+      "id": "spine-f3ecdcf2",
+      "name": "真理布洛妮娅",
+      "version": "4.0-from-4.1-from-4.2.33",
+      "animations": [
+        "待机",
+        "待机2"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/spines-bundle_22491d3b356a6e4b457a.js",
+        "format": "embedded-json",
+        "sizeBytes": 155131,
+        "key": "@byte:3028316",
+        "sourceSha256": "594f4f955e671940efd80be240bab760669aa6dde075dc336c222434575f0cd9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/spines-bundle_22491d3b356a6e4b457a.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1531,
+        "key": "@byte:34950",
+        "sourceSha256": "594f4f955e671940efd80be240bab760669aa6dde075dc336c222434575f0cd9"
+      },
+      "textures": [
+        {
+          "page": "真理布洛妮娅.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/images/%E7%9C%9F%E7%90%86%E5%B8%83%E6%B4%9B%E5%A6%AE%E5%A8%85.a5a52725..png",
+          "sizeBytes": 566214
+        }
+      ]
+    },
+    {
+      "id": "spine-7c10bc62",
+      "name": "空律",
+      "version": "4.0-from-4.1-from-4.2.33",
+      "animations": [
+        "daiji"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/spines-bundle_22491d3b356a6e4b457a.js",
+        "format": "embedded-json",
+        "sizeBytes": 175995,
+        "key": "@byte:3183624",
+        "sourceSha256": "594f4f955e671940efd80be240bab760669aa6dde075dc336c222434575f0cd9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/spines-bundle_22491d3b356a6e4b457a.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1804,
+        "key": "@byte:36620",
+        "sourceSha256": "594f4f955e671940efd80be240bab760669aa6dde075dc336c222434575f0cd9"
+      },
+      "textures": [
+        {
+          "page": "空律.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/images/%E7%A9%BA%E5%BE%8B.f55b61e9..png",
+          "sizeBytes": 713741
+        }
+      ]
+    },
+    {
+      "id": "spine-4e72e4e8",
+      "name": "终焉琪亚娜",
+      "version": "4.0-from-4.1-from-4.2.33",
+      "animations": [
+        "开心_起跳",
+        "空中射击",
+        "空中射击2"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/spines-bundle_22491d3b356a6e4b457a.js",
+        "format": "embedded-json",
+        "sizeBytes": 204148,
+        "key": "@byte:3359988",
+        "sourceSha256": "594f4f955e671940efd80be240bab760669aa6dde075dc336c222434575f0cd9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/spines-bundle_22491d3b356a6e4b457a.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2382,
+        "key": "@byte:38579",
+        "sourceSha256": "594f4f955e671940efd80be240bab760669aa6dde075dc336c222434575f0cd9"
+      },
+      "textures": [
+        {
+          "page": "终焉琪亚娜.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/images/%E7%BB%88%E7%84%89%E7%90%AA%E4%BA%9A%E5%A8%9C.82ad5f76..png",
+          "sizeBytes": 588006
+        }
+      ]
+    },
+    {
+      "id": "spine-6f3d0d6c",
+      "name": "绯红芽衣",
+      "version": "4.0-from-4.1-from-4.2.33",
+      "animations": [
+        "待机"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/spines-bundle_22491d3b356a6e4b457a.js",
+        "format": "embedded-json",
+        "sizeBytes": 103856,
+        "key": "@byte:3564275",
+        "sourceSha256": "594f4f955e671940efd80be240bab760669aa6dde075dc336c222434575f0cd9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/spines-bundle_22491d3b356a6e4b457a.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 935,
+        "key": "@byte:41154",
+        "sourceSha256": "594f4f955e671940efd80be240bab760669aa6dde075dc336c222434575f0cd9"
+      },
+      "textures": [
+        {
+          "page": "绯红芽衣.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/images/%E7%BB%AF%E7%BA%A2%E8%8A%BD%E8%A1%A3.d260cb01..png",
+          "sizeBytes": 349982
+        }
+      ]
+    },
+    {
+      "id": "spine-7d9f19ca",
+      "name": "薪炎琪亚娜",
+      "version": "4.0-from-4.1-from-4.2.33",
+      "animations": [
+        "咸鱼大剑",
+        "正常大剑"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/spines-bundle_22491d3b356a6e4b457a.js",
+        "format": "embedded-json",
+        "sizeBytes": 147298,
+        "key": "@byte:3668281",
+        "sourceSha256": "594f4f955e671940efd80be240bab760669aa6dde075dc336c222434575f0cd9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/spines-bundle_22491d3b356a6e4b457a.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1489,
+        "key": "@byte:42185",
+        "sourceSha256": "594f4f955e671940efd80be240bab760669aa6dde075dc336c222434575f0cd9"
+      },
+      "textures": [
+        {
+          "page": "薪炎琪亚娜.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250113kiana/images/%E8%96%AA%E7%82%8E%E7%90%AA%E4%BA%9A%E5%A8%9C.fc6a0173..png",
+          "sizeBytes": 521846
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "tot-web-0398ae1cb1b4",
+  "title": "米游币抽抽乐-陆景和生日场现已开启！",
+  "subtitle": "未定事件簿 · 国服",
+  "game": "未定事件簿",
+  "kind": "官方网页",
+  "eventDate": "2025-06-21",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/bbs/event/bbs-supplybox/index.html?bbs_presentation_style=fullscreen&bbs_auth_required=true&act_id=e202506181530081&game_biz=nxx&utm_source=mys&utm_medium=mys&utm_campaign=arti",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2025/06/19/76089446/6503d95c1c4d9895991bea11e1ceea4b_4119369408556982997.png",
+    "alt": "米游币抽抽乐-陆景和生日场现已开启！",
+    "sourceUrl": "https://www.miyoushe.com/wd/article/65574410",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 1,
+  "textureCount": 1,
+  "tags": [
+    "未定事件簿",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/wd/article/65574410",
+    "title": "米游币抽抽乐-陆景和生日场现已开启！",
+    "publishedAt": "2025-06-21",
+    "source": "https://www.miyoushe.com/wd/article/65574410"
+  },
+  "activityPeriod": "公告发布于 2025-06-21",
+  "activitySummary": "米游币抽抽乐-陆景和生日场现已开启！",
+  "importAudit": {
+    "files": 8,
+    "skeletons": 1,
+    "atlases": 1
+  }
+}

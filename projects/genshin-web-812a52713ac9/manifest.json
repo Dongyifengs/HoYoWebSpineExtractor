@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-812a52713ac9",
+  "title": "「千“雪”度假村，派对聚奇域！」——《原神》网页活动更新！",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "网页活动",
+  "eventDate": "2025-12-21",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://act.mihoyo.com/ys/event/e20251203ugc-0315w9/index.html?game_biz=hk4e_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true&utm_source=bbs&utm_medium=mys&utm_campaign=arti",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2025/12/19/75276539/ff7751ff5fed21281a510a1c4b77283f_1330713288805296516.jpg",
+    "alt": "「千“雪”度假村，派对聚奇域！」——《原神》网页活动更新！",
+    "sourceUrl": "https://www.miyoushe.com/ys/article/71667855",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 16,
+  "textureCount": 16,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/ys/article/71667855",
+    "title": "「千“雪”度假村，派对聚奇域！」——《原神》网页活动更新！",
+    "publishedAt": "2025-12-21",
+    "source": "https://www.miyoushe.com/ys/article/71667855"
+  },
+  "activityPeriod": "公告发布于 2025-12-21",
+  "activitySummary": "「千“雪”度假村，派对聚奇域！」——《原神》网页活动更新！",
+  "importAudit": {
+    "files": 14,
+    "skeletons": 16,
+    "atlases": 16
+  }
+}

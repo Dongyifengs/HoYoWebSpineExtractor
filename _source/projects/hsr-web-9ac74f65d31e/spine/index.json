@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "projectId": "hsr-web-9ac74f65d31e",
+  "items": [
+    {
+      "id": "daheita",
+      "name": "daheita",
+      "version": "4.2.33",
+      "animations": [
+        "待机"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250115reflow-634x03/index_725eb3b1d5205432364c.js",
+        "format": "embedded-json",
+        "sizeBytes": 223652,
+        "key": "@byte:246875",
+        "sourceSha256": "c8e1c21de8490de49878eac0c9ad0fcf4a72e592567ae2127b2f4c405214e066"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250115reflow-634x03/index_725eb3b1d5205432364c.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2044,
+        "key": "@byte:70265",
+        "sourceSha256": "c8e1c21de8490de49878eac0c9ad0fcf4a72e592567ae2127b2f4c405214e066"
+      },
+      "textures": [
+        {
+          "page": "daheita.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250115reflow-634x03/images/daheita.f314327b..png",
+          "sizeBytes": 442553
+        }
+      ]
+    }
+  ]
+}

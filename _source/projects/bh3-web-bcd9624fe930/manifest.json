@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "bh3-web-bcd9624fe930",
+  "title": "【公告】漫途的拾光留影丨完成数据回顾获取水晶等奖励",
+  "subtitle": "崩坏3 · 国服",
+  "game": "崩坏3",
+  "kind": "官方网页",
+  "eventDate": "2025-09-29",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/index.html?game_biz=bh3_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2025/09/28/73565430/2dba776a25e6a2c82ec1c7d214aa6460_3139926925121446311.png",
+    "alt": "【公告】漫途的拾光留影丨完成数据回顾获取水晶等奖励",
+    "sourceUrl": "https://www.miyoushe.com/bh3/article/69059376",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 34,
+  "textureCount": 35,
+  "tags": [
+    "崩坏3",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/bh3/article/69059376",
+    "title": "【公告】漫途的拾光留影丨完成数据回顾获取水晶等奖励",
+    "publishedAt": "2025-09-29",
+    "source": "https://www.miyoushe.com/bh3/article/69059376"
+  },
+  "activityPeriod": "公告发布于 2025-09-29",
+  "activitySummary": "【公告】漫途的拾光留影丨完成数据回顾获取水晶等奖励",
+  "importAudit": {
+    "files": 51,
+    "skeletons": 34,
+    "atlases": 34
+  }
+}

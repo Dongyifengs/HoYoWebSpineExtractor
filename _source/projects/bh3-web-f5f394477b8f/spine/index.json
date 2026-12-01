@@ -1,0 +1,315 @@
+{
+  "schemaVersion": 1,
+  "projectId": "bh3-web-f5f394477b8f",
+  "items": [
+    {
+      "id": "open_smoke",
+      "name": "open_smoke",
+      "version": "4.2.39",
+      "animations": [
+        "in-out"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250501business-iq2gbu/index_4889c2219eced1a8d1f3.js",
+        "format": "embedded-json",
+        "sizeBytes": 130145,
+        "key": "@byte:134044",
+        "sourceSha256": "987199c7666ab7e08c0de7e605465509fcca84a1616afcfcad042d54fc8d0fbb"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250501business-iq2gbu/index_4889c2219eced1a8d1f3.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 806,
+        "key": "@byte:1838818",
+        "sourceSha256": "987199c7666ab7e08c0de7e605465509fcca84a1616afcfcad042d54fc8d0fbb"
+      },
+      "textures": [
+        {
+          "page": "open_smoke.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250501business-iq2gbu/images/open_smoke.9f83ffe1..png",
+          "sizeBytes": 401418
+        }
+      ]
+    },
+    {
+      "id": "box",
+      "name": "box",
+      "version": "4.2.39",
+      "animations": [
+        "1阿饱出现",
+        "1阿饱离场_box消失",
+        "2阿饱离场_走路循环",
+        "箱子动"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250501business-iq2gbu/index_4889c2219eced1a8d1f3.js",
+        "format": "embedded-json",
+        "sizeBytes": 70405,
+        "key": "@byte:329911",
+        "sourceSha256": "987199c7666ab7e08c0de7e605465509fcca84a1616afcfcad042d54fc8d0fbb"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250501business-iq2gbu/index_4889c2219eced1a8d1f3.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 683,
+        "key": "@byte:1305589",
+        "sourceSha256": "987199c7666ab7e08c0de7e605465509fcca84a1616afcfcad042d54fc8d0fbb"
+      },
+      "textures": [
+        {
+          "page": "box.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250501business-iq2gbu/images/box.5ebb9e2c..png",
+          "sizeBytes": 112553
+        }
+      ]
+    },
+    {
+      "id": "hand_hint",
+      "name": "hand_hint",
+      "version": "4.1.20",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250501business-iq2gbu/index_4889c2219eced1a8d1f3.js",
+        "format": "embedded-json",
+        "sizeBytes": 6419,
+        "key": "@byte:589668",
+        "sourceSha256": "987199c7666ab7e08c0de7e605465509fcca84a1616afcfcad042d54fc8d0fbb"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250501business-iq2gbu/index_4889c2219eced1a8d1f3.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 127,
+        "key": "@byte:1334263",
+        "sourceSha256": "987199c7666ab7e08c0de7e605465509fcca84a1616afcfcad042d54fc8d0fbb"
+      },
+      "textures": [
+        {
+          "page": "hand_hint.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250501business-iq2gbu/index_4889c2219eced1a8d1f3.js",
+          "format": "embedded-image",
+          "sizeBytes": 3276,
+          "key": "@byte:30145",
+          "sourceSha256": "987199c7666ab7e08c0de7e605465509fcca84a1616afcfcad042d54fc8d0fbb"
+        }
+      ]
+    },
+    {
+      "id": "zhi",
+      "name": "zhi",
+      "version": "4.2.39",
+      "animations": [
+        "主界面用角色动画/box_扔",
+        "主界面用角色动画/box_拿箱子",
+        "主界面用角色动画/box_搬箱子",
+        "主界面用角色动画/叉腰生气",
+        "主界面用角色动画/叉腰笑",
+        "主界面用角色动画/听钱包_卖萌",
+        "主界面用角色动画/听钱包_难受",
+        "主界面用角色动画/看账单in",
+        "主界面用角色动画/看账单loop",
+        "主界面用角色动画/看账单out",
+        "主界面用角色动画/瞌睡",
+        "主界面用角色动画/走路_快走",
+        "主界面用角色动画/走路_慢",
+        "主界面用角色动画/走路_正常",
+        "主界面用角色动画/难受",
+        "剧情用角色动画/常规待机",
+        "剧情用角色动画/忽悠到钱了",
+        "剧情用角色动画/摊手_得意",
+        "剧情用角色动画/摊手_微笑",
+        "剧情用角色动画/摊手_无奈",
+        "剧情用角色动画/远眺",
+        "剧情用角色动画/远眺_卖萌",
+        "剧情用角色动画/远眺_得意",
+        "剧情用角色动画/远眺_微笑",
+        "表情/卖萌",
+        "表情/吃惊呆",
+        "表情/得意",
+        "表情/微笑",
+        "表情/无奈",
+        "表情/说话_单独口型",
+        "表情/说话_抬手呼吸动作",
+        "表情/闭眼",
+        "表情/闭眼闭嘴睡觉"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250501business-iq2gbu/index_4889c2219eced1a8d1f3.js",
+        "format": "embedded-json",
+        "sizeBytes": 323538,
+        "key": "@byte:724127",
+        "sourceSha256": "987199c7666ab7e08c0de7e605465509fcca84a1616afcfcad042d54fc8d0fbb"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250501business-iq2gbu/index_4889c2219eced1a8d1f3.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3014,
+        "key": "@byte:1306350",
+        "sourceSha256": "987199c7666ab7e08c0de7e605465509fcca84a1616afcfcad042d54fc8d0fbb"
+      },
+      "textures": [
+        {
+          "page": "zhi.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250501business-iq2gbu/images/zhi.1a2dd2ce..png",
+          "sizeBytes": 250512
+        }
+      ]
+    },
+    {
+      "id": "loading_bao",
+      "name": "loading_bao",
+      "version": "4.2.39",
+      "animations": [
+        "接住箱子",
+        "站立",
+        "站立接住箱子",
+        "走路",
+        "蹦跳出去"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250501business-iq2gbu/index_4889c2219eced1a8d1f3.js",
+        "format": "embedded-json",
+        "sizeBytes": 38603,
+        "key": "@byte:1255392",
+        "sourceSha256": "987199c7666ab7e08c0de7e605465509fcca84a1616afcfcad042d54fc8d0fbb"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250501business-iq2gbu/index_4889c2219eced1a8d1f3.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 542,
+        "key": "@byte:63815",
+        "sourceSha256": "987199c7666ab7e08c0de7e605465509fcca84a1616afcfcad042d54fc8d0fbb"
+      },
+      "textures": [
+        {
+          "page": "loading_bao.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250501business-iq2gbu/images/loading_bao.797e51e0..png",
+          "sizeBytes": 52120
+        }
+      ]
+    },
+    {
+      "id": "li",
+      "name": "li",
+      "version": "4.2.39",
+      "animations": [
+        "主界面用角色动画/box_扔",
+        "主界面用角色动画/box_拿箱子",
+        "主界面用角色动画/box_搬箱子",
+        "主界面用角色动画/叉腰笑",
+        "主界面用角色动画/看账单in",
+        "主界面用角色动画/看账单loop",
+        "主界面用角色动画/看账单out",
+        "主界面用角色动画/练武",
+        "主界面用角色动画/翻找",
+        "主界面用角色动画/走路_快走",
+        "主界面用角色动画/走路_慢",
+        "主界面用角色动画/走路_正常",
+        "剧情用角色动画/常规待机",
+        "剧情用角色动画/摊手_得意",
+        "剧情用角色动画/摊手_微笑",
+        "剧情用角色动画/摊手_无奈",
+        "剧情用角色动画/远眺",
+        "剧情用角色动画/远眺_卖萌",
+        "剧情用角色动画/远眺_得意",
+        "剧情用角色动画/远眺_微笑",
+        "表情/卖萌",
+        "表情/吃惊呆",
+        "表情/得意",
+        "表情/微笑",
+        "表情/无奈",
+        "表情/说话_单独口型",
+        "表情/说话_抬手呼吸动作",
+        "表情/闭眼",
+        "表情/闭眼闭嘴睡觉",
+        "表情/难受"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250501business-iq2gbu/index_4889c2219eced1a8d1f3.js",
+        "format": "embedded-json",
+        "sizeBytes": 289972,
+        "key": "@byte:1343524",
+        "sourceSha256": "987199c7666ab7e08c0de7e605465509fcca84a1616afcfcad042d54fc8d0fbb"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250501business-iq2gbu/index_4889c2219eced1a8d1f3.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2798,
+        "key": "@byte:496312",
+        "sourceSha256": "987199c7666ab7e08c0de7e605465509fcca84a1616afcfcad042d54fc8d0fbb"
+      },
+      "textures": [
+        {
+          "page": "li.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250501business-iq2gbu/images/li.14ed7267..png",
+          "sizeBytes": 237504
+        }
+      ]
+    },
+    {
+      "id": "smoke",
+      "name": "smoke",
+      "version": "4.1.21",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250501business-iq2gbu/index_4889c2219eced1a8d1f3.js",
+        "format": "embedded-json",
+        "sizeBytes": 8110,
+        "key": "@byte:1726710",
+        "sourceSha256": "987199c7666ab7e08c0de7e605465509fcca84a1616afcfcad042d54fc8d0fbb"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250501business-iq2gbu/index_4889c2219eced1a8d1f3.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1384,
+        "key": "@byte:1867940",
+        "sourceSha256": "987199c7666ab7e08c0de7e605465509fcca84a1616afcfcad042d54fc8d0fbb"
+      },
+      "textures": [
+        {
+          "page": "smoke.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250501business-iq2gbu/images/smoke.8454c456..png",
+          "sizeBytes": 216307
+        }
+      ]
+    }
+  ]
+}

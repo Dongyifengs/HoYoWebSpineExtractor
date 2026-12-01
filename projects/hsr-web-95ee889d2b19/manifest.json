@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-web-95ee889d2b19",
+  "title": "差分宇宙专题页图鉴上线",
+  "subtitle": "崩坏：星穹铁道 · 国服",
+  "game": "崩坏：星穹铁道",
+  "kind": "官方网页",
+  "eventDate": "2025-05-19",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://act.miyoushe.com/sr/event/gt-aio/divergent-universe/index.html?mhy_presentation_style=fullscreen%20&utm_source=mkt&utm_medium=gw#/archive",
+  "cover": {
+    "url": "https://fastcdn.mihoyo.com/content-v2/hkrpg/155958/8474873a1ac2d3d6abe10e7d4dbda98a_7310161775963815044.png",
+    "alt": "差分宇宙专题页图鉴上线",
+    "sourceUrl": "https://sr.mihoyo.com/news/155958",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 1,
+  "textureCount": 1,
+  "tags": [
+    "崩坏：星穹铁道",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://sr.mihoyo.com/news/155958",
+    "title": "差分宇宙专题页图鉴上线",
+    "publishedAt": "2025-05-19",
+    "source": "https://sr.mihoyo.com/news/155958"
+  },
+  "activityPeriod": "公告发布于 2025-05-19",
+  "activitySummary": "差分宇宙专题页图鉴上线",
+  "importAudit": {
+    "files": 141,
+    "skeletons": 1,
+    "atlases": 1
+  }
+}

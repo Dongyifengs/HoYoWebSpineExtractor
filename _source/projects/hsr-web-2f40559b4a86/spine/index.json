@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "projectId": "hsr-web-2f40559b4a86",
+  "items": [
+    {
+      "id": "xiadie",
+      "name": "xiadie",
+      "version": "4.2.33",
+      "animations": [
+        "待机"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250409reflow-eor2gd/index_a442640038eb12e695b1.js",
+        "format": "embedded-json",
+        "sizeBytes": 180492,
+        "key": "@byte:6621",
+        "sourceSha256": "b66cd196fa5d686c79a81508942064f3284abe1967926e762464475b4fddaa68"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250409reflow-eor2gd/index_a442640038eb12e695b1.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1514,
+        "key": "@byte:233764",
+        "sourceSha256": "b66cd196fa5d686c79a81508942064f3284abe1967926e762464475b4fddaa68"
+      },
+      "textures": [
+        {
+          "page": "xiadie.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250409reflow-eor2gd/images/xiadie.318877d4..png",
+          "sizeBytes": 495489
+        }
+      ]
+    },
+    {
+      "id": "qilamei",
+      "name": "qilamei",
+      "version": "4.2.33",
+      "animations": [
+        "待机-坐",
+        "待机-站"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250409reflow-eor2gd/index_a442640038eb12e695b1.js",
+        "format": "embedded-json",
+        "sizeBytes": 210161,
+        "key": "@byte:328634",
+        "sourceSha256": "b66cd196fa5d686c79a81508942064f3284abe1967926e762464475b4fddaa68"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250409reflow-eor2gd/index_a442640038eb12e695b1.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1499,
+        "key": "@byte:275733",
+        "sourceSha256": "b66cd196fa5d686c79a81508942064f3284abe1967926e762464475b4fddaa68"
+      },
+      "textures": [
+        {
+          "page": "qilamei.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250409reflow-eor2gd/images/qilamei.25129031..png",
+          "sizeBytes": 143245
+        }
+      ]
+    }
+  ]
+}

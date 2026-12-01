@@ -1,0 +1,3350 @@
+{
+  "schemaVersion": 1,
+  "projectId": "hsr-web-c052a51df39e",
+  "items": [
+    {
+      "id": "1001",
+      "name": "1001",
+      "version": "4.2.33",
+      "animations": [
+        "emoji_0",
+        "emoji_1",
+        "emoji_2",
+        "emoji_3",
+        "emoji_4",
+        "emoji_5",
+        "idel"
+      ],
+      "skins": [
+        "default",
+        "坐-左"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/other/ava/1001.c3cd2fbc.json",
+        "format": "json",
+        "sizeBytes": 422558
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 5356,
+        "key": "@byte:9346434",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "1001.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/1001.42e21bed..png",
+          "sizeBytes": 301307
+        }
+      ]
+    },
+    {
+      "id": "1002",
+      "name": "1002",
+      "version": "4.2.40",
+      "animations": [
+        "emoji_0",
+        "emoji_1",
+        "emoji_2",
+        "emoji_3",
+        "emoji_4",
+        "emoji_5",
+        "idel"
+      ],
+      "skins": [
+        "default",
+        "坐"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/other/ava/1002.8cd8a9aa.json",
+        "format": "json",
+        "sizeBytes": 238040
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3061,
+        "key": "@byte:9352217",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "1002.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/1002.15c3639a..png",
+          "sizeBytes": 273866
+        }
+      ]
+    },
+    {
+      "id": "1003",
+      "name": "1003",
+      "version": "4.2.40",
+      "animations": [
+        "emoji_0",
+        "emoji_1",
+        "emoji_2",
+        "emoji_3",
+        "emoji_4",
+        "emoji_5",
+        "idel"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/other/ava/1003.388ec200.json",
+        "format": "json",
+        "sizeBytes": 245439
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3327,
+        "key": "@byte:9355570",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "1003.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/1003.4e004dad..png",
+          "sizeBytes": 232350
+        }
+      ]
+    },
+    {
+      "id": "1004",
+      "name": "1004",
+      "version": "4.2.40",
+      "animations": [
+        "emoji_0",
+        "emoji_1",
+        "emoji_2",
+        "emoji_3",
+        "emoji_4",
+        "emoji_5",
+        "idel"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/other/ava/1004.ca5b7824.json",
+        "format": "json",
+        "sizeBytes": 193006
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3575,
+        "key": "@byte:9359191",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "1004.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/1004.54ee84f2..png",
+          "sizeBytes": 263785
+        }
+      ]
+    },
+    {
+      "id": "1005",
+      "name": "1005",
+      "version": "4.2.40",
+      "animations": [
+        "emoji_0",
+        "emoji_1",
+        "emoji_2",
+        "emoji_3",
+        "emoji_4",
+        "emoji_5",
+        "idel"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/other/ava/1005.578cebb5.json",
+        "format": "json",
+        "sizeBytes": 277511
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 4352,
+        "key": "@byte:9363079",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "1005.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/1005.58716afa..png",
+          "sizeBytes": 371188
+        }
+      ]
+    },
+    {
+      "id": "1006",
+      "name": "1006",
+      "version": "4.2.40",
+      "animations": [
+        "emoji_0",
+        "emoji_1",
+        "emoji_2",
+        "emoji_3",
+        "emoji_4",
+        "emoji_5",
+        "idel"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/other/ava/1006.ce906991.json",
+        "format": "json",
+        "sizeBytes": 194319
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2531,
+        "key": "@byte:9367799",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "1006.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/1006.2c52791b..png",
+          "sizeBytes": 264515
+        }
+      ]
+    },
+    {
+      "id": "1013",
+      "name": "1013",
+      "version": "4.2.40",
+      "animations": [
+        "emoji_0",
+        "emoji_1",
+        "emoji_2",
+        "emoji_3",
+        "emoji_4",
+        "emoji_5",
+        "idel"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/other/ava/1013.4e010532.json",
+        "format": "json",
+        "sizeBytes": 277507
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1669,
+        "key": "@byte:9370585",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "1013.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/1013.f59818ca..png",
+          "sizeBytes": 336394
+        }
+      ]
+    },
+    {
+      "id": "1101",
+      "name": "1101",
+      "version": "4.2.40",
+      "animations": [
+        "emoji_0",
+        "emoji_1",
+        "emoji_2",
+        "emoji_3",
+        "emoji_4",
+        "emoji_5",
+        "idel"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/other/ava/1101.927e74b8.json",
+        "format": "json",
+        "sizeBytes": 185856
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2098,
+        "key": "@byte:9372464",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "1101.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/1101.b71a35c4..png",
+          "sizeBytes": 251352
+        }
+      ]
+    },
+    {
+      "id": "1102",
+      "name": "1102",
+      "version": "4.2.40",
+      "animations": [
+        "emoji_0",
+        "emoji_1",
+        "emoji_2",
+        "emoji_3",
+        "emoji_4",
+        "emoji_5",
+        "idel"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/other/ava/1102.e9078cb9.json",
+        "format": "json",
+        "sizeBytes": 101877
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2540,
+        "key": "@byte:9374780",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "1102.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/1102.726cacf6..png",
+          "sizeBytes": 222257
+        }
+      ]
+    },
+    {
+      "id": "1108",
+      "name": "1108",
+      "version": "4.2.40",
+      "animations": [
+        "emoji_0",
+        "emoji_1",
+        "emoji_2",
+        "emoji_3",
+        "emoji_4",
+        "emoji_5",
+        "idel"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/other/ava/1108.3834f704.json",
+        "format": "json",
+        "sizeBytes": 216282
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1398,
+        "key": "@byte:9377576",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "1108.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/1108.9d1afff7..png",
+          "sizeBytes": 176216
+        }
+      ]
+    },
+    {
+      "id": "1112",
+      "name": "1112",
+      "version": "4.2.40",
+      "animations": [
+        "emoji_0",
+        "emoji_1",
+        "emoji_2",
+        "emoji_3",
+        "emoji_4",
+        "emoji_5",
+        "idel"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/other/ava/1112.0982fb0f.json",
+        "format": "json",
+        "sizeBytes": 229544
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1715,
+        "key": "@byte:9379165",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "1112.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/1112.2d7332f5..png",
+          "sizeBytes": 178589
+        }
+      ]
+    },
+    {
+      "id": "1201",
+      "name": "1201",
+      "version": "4.2.40",
+      "animations": [
+        "emoji_0",
+        "emoji_1",
+        "emoji_2",
+        "emoji_3",
+        "emoji_4",
+        "emoji_5",
+        "idel"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/other/ava/1201.0ba0484b.json",
+        "format": "json",
+        "sizeBytes": 208599
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3009,
+        "key": "@byte:9381093",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "1201.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/1201.7681f4f3..png",
+          "sizeBytes": 193537
+        }
+      ]
+    },
+    {
+      "id": "1203",
+      "name": "1203",
+      "version": "4.2.40",
+      "animations": [
+        "emoji_0",
+        "emoji_1",
+        "emoji_2",
+        "emoji_3",
+        "emoji_4",
+        "emoji_5",
+        "idel"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/other/ava/1203.d5baa398.json",
+        "format": "json",
+        "sizeBytes": 193794
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2280,
+        "key": "@byte:9384381",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "1203.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/1203.274a2d2f..png",
+          "sizeBytes": 240055
+        }
+      ]
+    },
+    {
+      "id": "1204",
+      "name": "1204",
+      "version": "4.2.40",
+      "animations": [
+        "emoji_0",
+        "emoji_1",
+        "emoji_2",
+        "emoji_3",
+        "emoji_4",
+        "emoji_5",
+        "idel"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/other/ava/1204.b48c46be.json",
+        "format": "json",
+        "sizeBytes": 227579
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2483,
+        "key": "@byte:9386898",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "1204.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/1204.e3ff0881..png",
+          "sizeBytes": 407476
+        }
+      ]
+    },
+    {
+      "id": "1205",
+      "name": "1205",
+      "version": "4.2.40",
+      "animations": [
+        "emoji_0",
+        "emoji_1",
+        "emoji_2",
+        "emoji_3",
+        "emoji_4",
+        "emoji_5",
+        "idel"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/other/ava/1205.41ba9db6.json",
+        "format": "json",
+        "sizeBytes": 197265
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2105,
+        "key": "@byte:9389632",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "1205.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/1205.d002ee76..png",
+          "sizeBytes": 236261
+        }
+      ]
+    },
+    {
+      "id": "1206",
+      "name": "1206",
+      "version": "4.2.33",
+      "animations": [
+        "emoji_0",
+        "emoji_1",
+        "emoji_2",
+        "emoji_3",
+        "emoji_4",
+        "emoji_5",
+        "idel"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/other/ava/1206.747dbd39.json",
+        "format": "json",
+        "sizeBytes": 186441
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2223,
+        "key": "@byte:9391958",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "1206.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/1206.7350ef26..png",
+          "sizeBytes": 284128
+        }
+      ]
+    },
+    {
+      "id": "1207",
+      "name": "1207",
+      "version": "4.2.33",
+      "animations": [
+        "emoji_0",
+        "emoji_1",
+        "emoji_2",
+        "emoji_3",
+        "emoji_4",
+        "emoji_5",
+        "idel"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/other/ava/1207.9a17c0ca.json",
+        "format": "json",
+        "sizeBytes": 199852
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2603,
+        "key": "@byte:9394418",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "1207.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/1207.d9804e14..png",
+          "sizeBytes": 353225
+        }
+      ]
+    },
+    {
+      "id": "1208",
+      "name": "1208",
+      "version": "4.2.40",
+      "animations": [
+        "emoji_0",
+        "emoji_1",
+        "emoji_2",
+        "emoji_3",
+        "emoji_4",
+        "emoji_5",
+        "idel"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/other/ava/1208.bb3aff29.json",
+        "format": "json",
+        "sizeBytes": 209893
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3019,
+        "key": "@byte:9397274",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "1208.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/1208.d3db23d2..png",
+          "sizeBytes": 376480
+        }
+      ]
+    },
+    {
+      "id": "1209",
+      "name": "1209",
+      "version": "4.2.40",
+      "animations": [
+        "emoji_0",
+        "emoji_1",
+        "emoji_2",
+        "emoji_3",
+        "emoji_4",
+        "emoji_5",
+        "idel"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/other/ava/1209.0fe375e8.json",
+        "format": "json",
+        "sizeBytes": 248937
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2920,
+        "key": "@byte:9400575",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "1209.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/1209.f5fb68c6..png",
+          "sizeBytes": 211543
+        }
+      ]
+    },
+    {
+      "id": "1210",
+      "name": "1210",
+      "version": "4.2.40",
+      "animations": [
+        "emoji_0",
+        "emoji_1",
+        "emoji_2",
+        "emoji_3",
+        "emoji_4",
+        "emoji_5",
+        "idel"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/other/ava/1210.349e9e04.json",
+        "format": "json",
+        "sizeBytes": 266316
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3545,
+        "key": "@byte:9403775",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "1210.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/1210.a704b401..png",
+          "sizeBytes": 384161
+        }
+      ]
+    },
+    {
+      "id": "1212",
+      "name": "1212",
+      "version": "4.2.40",
+      "animations": [
+        "easteregg",
+        "emoji_0",
+        "emoji_1",
+        "emoji_2",
+        "emoji_3",
+        "emoji_4",
+        "emoji_5",
+        "idel"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/other/ava/1212.e5195b05.json",
+        "format": "json",
+        "sizeBytes": 92512
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2271,
+        "key": "@byte:9407626",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "1212.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/1212.70f345a4..png",
+          "sizeBytes": 225659
+        }
+      ]
+    },
+    {
+      "id": "1213",
+      "name": "1213",
+      "version": "4.2.40",
+      "animations": [
+        "emoji_0",
+        "emoji_1",
+        "emoji_2",
+        "emoji_3",
+        "emoji_4",
+        "emoji_5",
+        "idel"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/other/ava/1213.0563e349.json",
+        "format": "json",
+        "sizeBytes": 177390
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2777,
+        "key": "@byte:9410131",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "1213.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/1213.83b05caa..png",
+          "sizeBytes": 264345
+        }
+      ]
+    },
+    {
+      "id": "1217",
+      "name": "1217",
+      "version": "4.2.40",
+      "animations": [
+        "emoji_0",
+        "emoji_1",
+        "emoji_2",
+        "emoji_3",
+        "emoji_4",
+        "emoji_5",
+        "idel",
+        "头Y"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/other/ava/1217.a0eaaa9f.json",
+        "format": "json",
+        "sizeBytes": 127899
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2358,
+        "key": "@byte:9413175",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "1217.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/1217.a9b76589..png",
+          "sizeBytes": 305967
+        }
+      ]
+    },
+    {
+      "id": "1218",
+      "name": "1218",
+      "version": "4.2.40",
+      "animations": [
+        "emoji_0",
+        "emoji_1",
+        "emoji_2",
+        "emoji_3",
+        "emoji_4",
+        "emoji_5",
+        "idel"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/other/ava/1218.d5ca5327.json",
+        "format": "json",
+        "sizeBytes": 349110
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3483,
+        "key": "@byte:9415776",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "1218.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/1218.07bf3850..png",
+          "sizeBytes": 331712
+        }
+      ]
+    },
+    {
+      "id": "1220",
+      "name": "1220",
+      "version": "4.2.40",
+      "animations": [
+        "emoji_0",
+        "emoji_1",
+        "emoji_2",
+        "emoji_3",
+        "emoji_4",
+        "emoji_5",
+        "idel"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/other/ava/1220.b713fdea.json",
+        "format": "json",
+        "sizeBytes": 350353
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2569,
+        "key": "@byte:9419562",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "1220.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/1220.d0767288..png",
+          "sizeBytes": 345655
+        }
+      ]
+    },
+    {
+      "id": "1221",
+      "name": "1221",
+      "version": "4.2.40",
+      "animations": [
+        "emoji_0",
+        "emoji_1",
+        "emoji_2",
+        "emoji_3",
+        "emoji_4",
+        "emoji_5",
+        "idel"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/other/ava/1221.952a6339.json",
+        "format": "json",
+        "sizeBytes": 306630
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3400,
+        "key": "@byte:9422401",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "1221.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/1221.448df95a..png",
+          "sizeBytes": 317196
+        }
+      ]
+    },
+    {
+      "id": "1222",
+      "name": "1222",
+      "version": "4.2.40",
+      "animations": [
+        "emoji_0",
+        "emoji_1",
+        "emoji_2",
+        "emoji_3",
+        "emoji_4",
+        "emoji_5",
+        "idel"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/other/ava/1222.f6728b5a.json",
+        "format": "json",
+        "sizeBytes": 285984
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2023,
+        "key": "@byte:9426099",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "1222.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/1222.2dd5b808..png",
+          "sizeBytes": 213658
+        }
+      ]
+    },
+    {
+      "id": "1223",
+      "name": "1223",
+      "version": "4.2.40",
+      "animations": [
+        "emoji_0",
+        "emoji_1",
+        "emoji_2",
+        "emoji_3",
+        "emoji_4",
+        "emoji_5",
+        "idel"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/other/ava/1223.c58c16f3.json",
+        "format": "json",
+        "sizeBytes": 267556
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2134,
+        "key": "@byte:9428360",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "1223.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/1223.6cc822b7..png",
+          "sizeBytes": 237146
+        }
+      ]
+    },
+    {
+      "id": "1224",
+      "name": "1224",
+      "version": "4.2.40",
+      "animations": [
+        "emoji_0",
+        "emoji_1",
+        "emoji_2",
+        "emoji_3",
+        "emoji_4",
+        "emoji_5",
+        "idel"
+      ],
+      "skins": [
+        "default",
+        "红"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/other/ava/1224.190b5673.json",
+        "format": "json",
+        "sizeBytes": 241252
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3095,
+        "key": "@byte:9430728",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "1224.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/1224.9415fc6f..png",
+          "sizeBytes": 211030
+        }
+      ]
+    },
+    {
+      "id": "1225",
+      "name": "1225",
+      "version": "4.2.40",
+      "animations": [
+        "emoji_0",
+        "emoji_1",
+        "emoji_2",
+        "emoji_3",
+        "emoji_4",
+        "emoji_5",
+        "idel"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/other/ava/1225.7a78cb13.json",
+        "format": "json",
+        "sizeBytes": 370704
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3740,
+        "key": "@byte:9434091",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "1225.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/1225.e879be3f..png",
+          "sizeBytes": 331064
+        }
+      ]
+    },
+    {
+      "id": "1302",
+      "name": "1302",
+      "version": "4.2.40",
+      "animations": [
+        "emoji_0",
+        "emoji_1",
+        "emoji_2",
+        "emoji_3",
+        "emoji_4",
+        "emoji_5",
+        "idel"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/other/ava/1302.1a88ff13.json",
+        "format": "json",
+        "sizeBytes": 209643
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2940,
+        "key": "@byte:9438152",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "1302.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/1302.c6ed8b24..png",
+          "sizeBytes": 299140
+        }
+      ]
+    },
+    {
+      "id": "1303",
+      "name": "1303",
+      "version": "4.2.40",
+      "animations": [
+        "emoji_0",
+        "emoji_1",
+        "emoji_2",
+        "emoji_3",
+        "emoji_4",
+        "emoji_5",
+        "idel"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/other/ava/1303.ab76c36e.json",
+        "format": "json",
+        "sizeBytes": 238640
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1463,
+        "key": "@byte:9441360",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "1303.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/1303.0a7bd3bb..png",
+          "sizeBytes": 189472
+        }
+      ]
+    },
+    {
+      "id": "1304",
+      "name": "1304",
+      "version": "4.2.40",
+      "animations": [
+        "emoji_0",
+        "emoji_1",
+        "emoji_2",
+        "emoji_3",
+        "emoji_4",
+        "emoji_5",
+        "idel"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/other/ava/1304.9f86b3cb.json",
+        "format": "json",
+        "sizeBytes": 309908
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3232,
+        "key": "@byte:9443017",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "1304.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/1304.a6ea0832..png",
+          "sizeBytes": 234838
+        }
+      ]
+    },
+    {
+      "id": "1305",
+      "name": "1305",
+      "version": "4.2.40",
+      "animations": [
+        "emoji_0",
+        "emoji_1",
+        "emoji_2",
+        "emoji_3",
+        "emoji_4",
+        "emoji_5",
+        "idel"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/other/ava/1305.41172ea6.json",
+        "format": "json",
+        "sizeBytes": 240780
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1557,
+        "key": "@byte:9446537",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "1305.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/1305.4a62e928..png",
+          "sizeBytes": 181787
+        }
+      ]
+    },
+    {
+      "id": "1306",
+      "name": "1306",
+      "version": "4.2.40",
+      "animations": [
+        "emoji_0",
+        "emoji_1",
+        "emoji_2",
+        "emoji_3",
+        "emoji_4",
+        "emoji_5",
+        "idel"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/other/ava/1306.0048b425.json",
+        "format": "json",
+        "sizeBytes": 306212
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2538,
+        "key": "@byte:9448297",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "1306.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/1306.48a6771d..png",
+          "sizeBytes": 488885
+        }
+      ]
+    },
+    {
+      "id": "1307",
+      "name": "1307",
+      "version": "4.2.40",
+      "animations": [
+        "emoji_0",
+        "emoji_1",
+        "emoji_2",
+        "emoji_3",
+        "emoji_4",
+        "emoji_5",
+        "idel"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/other/ava/1307.8b67f9d8.json",
+        "format": "json",
+        "sizeBytes": 338417
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1833,
+        "key": "@byte:9451097",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "1307.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/1307.939f2bd4..png",
+          "sizeBytes": 338845
+        }
+      ]
+    },
+    {
+      "id": "1308",
+      "name": "1308",
+      "version": "4.2.40",
+      "animations": [
+        "emoji_0",
+        "emoji_1",
+        "emoji_2",
+        "emoji_3",
+        "emoji_4",
+        "emoji_5",
+        "idel"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/other/ava/1308.9b4beee9.json",
+        "format": "json",
+        "sizeBytes": 314632
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2804,
+        "key": "@byte:9453149",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "1308.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/1308.2c64cc42..png",
+          "sizeBytes": 264030
+        }
+      ]
+    },
+    {
+      "id": "1309",
+      "name": "1309",
+      "version": "4.2.40",
+      "animations": [
+        "emoji_0",
+        "emoji_1",
+        "emoji_2",
+        "emoji_3",
+        "emoji_4",
+        "emoji_5",
+        "idel"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/other/ava/1309.7c81cbcc.json",
+        "format": "json",
+        "sizeBytes": 315927
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3507,
+        "key": "@byte:9456217",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "1309.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/1309.88ad6afe..png",
+          "sizeBytes": 394264
+        }
+      ]
+    },
+    {
+      "id": "1310",
+      "name": "1310",
+      "version": "4.2.33",
+      "animations": [
+        "emoji_0",
+        "emoji_1",
+        "emoji_2",
+        "emoji_3",
+        "emoji_4",
+        "emoji_5",
+        "idel"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/other/ava/1310.ae25d222.json",
+        "format": "json",
+        "sizeBytes": 339662
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3428,
+        "key": "@byte:9460024",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "1310.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/1310.1414968c..png",
+          "sizeBytes": 411762
+        }
+      ]
+    },
+    {
+      "id": "1311",
+      "name": "1311",
+      "version": "4.2.40",
+      "animations": [
+        "emoji_0",
+        "emoji_1",
+        "emoji_2",
+        "emoji_3",
+        "emoji_4",
+        "emoji_5",
+        "idel"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/other/ava/1311.7d2af108.json",
+        "format": "json",
+        "sizeBytes": 84364
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1228,
+        "key": "@byte:9463748",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "1311.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/1311.ef2926b6..png",
+          "sizeBytes": 148358
+        }
+      ]
+    },
+    {
+      "id": "1312",
+      "name": "1312",
+      "version": "4.2.40",
+      "animations": [
+        "emoji_0",
+        "emoji_1",
+        "emoji_2",
+        "emoji_3",
+        "emoji_4",
+        "emoji_5",
+        "idel"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/other/ava/1312.363eb278.json",
+        "format": "json",
+        "sizeBytes": 273521
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3114,
+        "key": "@byte:9465158",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "1312.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/1312.21d39aef..png",
+          "sizeBytes": 201240
+        }
+      ]
+    },
+    {
+      "id": "1313",
+      "name": "1313",
+      "version": "4.2.40",
+      "animations": [
+        "emoji_0",
+        "emoji_1",
+        "emoji_2",
+        "emoji_3",
+        "emoji_4",
+        "emoji_5",
+        "idel"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/other/ava/1313.8a6963a1.json",
+        "format": "json",
+        "sizeBytes": 290491
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2501,
+        "key": "@byte:9468551",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "1313.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/1313.3ea276d6..png",
+          "sizeBytes": 364909
+        }
+      ]
+    },
+    {
+      "id": "1314",
+      "name": "1314",
+      "version": "4.2.40",
+      "animations": [
+        "emoji_0",
+        "emoji_1",
+        "emoji_2",
+        "emoji_3",
+        "emoji_4",
+        "emoji_5",
+        "idel"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/other/ava/1314.0b66a9de.json",
+        "format": "json",
+        "sizeBytes": 284986
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3102,
+        "key": "@byte:9471303",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "1314.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/1314.1098fb63..png",
+          "sizeBytes": 471750
+        }
+      ]
+    },
+    {
+      "id": "1315",
+      "name": "1315",
+      "version": "4.2.40",
+      "animations": [
+        "emoji_0",
+        "emoji_1",
+        "emoji_2",
+        "emoji_3",
+        "emoji_4",
+        "emoji_5",
+        "idel"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/other/ava/1315.9f3a5dfc.json",
+        "format": "json",
+        "sizeBytes": 266108
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1742,
+        "key": "@byte:9474676",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "1315.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/1315.7f2a776e..png",
+          "sizeBytes": 222251
+        }
+      ]
+    },
+    {
+      "id": "1317",
+      "name": "1317",
+      "version": "4.2.40",
+      "animations": [
+        "emoji_0",
+        "emoji_1",
+        "emoji_2",
+        "emoji_3",
+        "emoji_4",
+        "emoji_5",
+        "idel"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/other/ava/1317.478f00a4.json",
+        "format": "json",
+        "sizeBytes": 290035
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1602,
+        "key": "@byte:9476624",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "1317.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/1317.48cc5e75..png",
+          "sizeBytes": 236896
+        }
+      ]
+    },
+    {
+      "id": "1401",
+      "name": "1401",
+      "version": "4.2.40",
+      "animations": [
+        "emoji_0",
+        "emoji_1",
+        "emoji_2",
+        "emoji_3",
+        "emoji_4",
+        "emoji_5",
+        "idel"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/other/ava/1401.959c4485.json",
+        "format": "json",
+        "sizeBytes": 301278
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3529,
+        "key": "@byte:9478422",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "1401.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/1401.6cf6f064..png",
+          "sizeBytes": 344590
+        }
+      ]
+    },
+    {
+      "id": "1402",
+      "name": "1402",
+      "version": "4.2.40",
+      "animations": [
+        "emoji_0",
+        "emoji_1",
+        "emoji_2",
+        "emoji_3",
+        "emoji_4",
+        "emoji_5",
+        "idel"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/other/ava/1402.89d38c6b.json",
+        "format": "json",
+        "sizeBytes": 421969
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3955,
+        "key": "@byte:9482254",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "1402.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/1402.2796d0e8..png",
+          "sizeBytes": 320135
+        }
+      ]
+    },
+    {
+      "id": "1403",
+      "name": "1403",
+      "version": "4.2.40",
+      "animations": [
+        "emoji_0",
+        "emoji_1",
+        "emoji_2",
+        "emoji_3",
+        "emoji_4",
+        "emoji_5",
+        "idel"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/other/ava/1403.db910bd2.json",
+        "format": "json",
+        "sizeBytes": 433960
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 9477,
+        "key": "@byte:9486541",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "1403.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/1403.158977ce..png",
+          "sizeBytes": 616053
+        }
+      ]
+    },
+    {
+      "id": "1404",
+      "name": "1404",
+      "version": "4.2.40",
+      "animations": [
+        "emoji_0",
+        "emoji_1",
+        "emoji_2",
+        "emoji_3",
+        "emoji_4",
+        "emoji_5",
+        "idel"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/other/ava/1404.4313ec70.json",
+        "format": "json",
+        "sizeBytes": 329468
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3997,
+        "key": "@byte:9496630",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "1404.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/1404.f1066d2f..png",
+          "sizeBytes": 303605
+        }
+      ]
+    },
+    {
+      "id": "1405",
+      "name": "1405",
+      "version": "4.2.40",
+      "animations": [
+        "emoji_0",
+        "emoji_1",
+        "emoji_2",
+        "emoji_3",
+        "emoji_4",
+        "emoji_5",
+        "idel"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/other/ava/1405.9de97a5d.json",
+        "format": "json",
+        "sizeBytes": 312857
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1686,
+        "key": "@byte:9500968",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "1405.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/1405.39cee091..png",
+          "sizeBytes": 235501
+        }
+      ]
+    },
+    {
+      "id": "1407",
+      "name": "1407",
+      "version": "4.2.40",
+      "animations": [
+        "emoji_0",
+        "emoji_1",
+        "emoji_2",
+        "emoji_3",
+        "emoji_4",
+        "emoji_5",
+        "idel"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/other/ava/1407.bf6bfaff.json",
+        "format": "json",
+        "sizeBytes": 220884
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1411,
+        "key": "@byte:9502867",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "1407.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/1407.3a3b619b..png",
+          "sizeBytes": 279880
+        }
+      ]
+    },
+    {
+      "id": "1408",
+      "name": "1408",
+      "version": "4.2.40",
+      "animations": [
+        "emoji_0",
+        "emoji_1",
+        "emoji_2",
+        "emoji_3",
+        "emoji_4",
+        "emoji_5",
+        "idel"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/other/ava/1408.9da84a71.json",
+        "format": "json",
+        "sizeBytes": 350976
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1423,
+        "key": "@byte:9504463",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "1408.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/1408.dc9ee571..png",
+          "sizeBytes": 207848
+        }
+      ]
+    },
+    {
+      "id": "8001",
+      "name": "8001",
+      "version": "4.2.40",
+      "animations": [
+        "emoji_0",
+        "emoji_1",
+        "emoji_2",
+        "emoji_3",
+        "emoji_4",
+        "emoji_5",
+        "idel"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/other/ava/8001.e0e0d9bf.json",
+        "format": "json",
+        "sizeBytes": 202783
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2024,
+        "key": "@byte:9506079",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "8001.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/8001.d9e18ebb..png",
+          "sizeBytes": 263540
+        }
+      ]
+    },
+    {
+      "id": "8002",
+      "name": "8002",
+      "version": "4.2.40",
+      "animations": [
+        "emoji_0",
+        "emoji_1",
+        "emoji_2",
+        "emoji_3",
+        "emoji_4",
+        "emoji_5",
+        "idel"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/other/ava/8002.2c35ebdc.json",
+        "format": "json",
+        "sizeBytes": 208449
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1687,
+        "key": "@byte:9508338",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "8002.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/8002.e36197ed..png",
+          "sizeBytes": 190080
+        }
+      ]
+    },
+    {
+      "id": "9001",
+      "name": "9001",
+      "version": "4.2.40",
+      "animations": [
+        "emoji_0",
+        "emoji_1",
+        "emoji_2",
+        "emoji_3",
+        "emoji_4",
+        "emoji_5",
+        "idel"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/other/ava/9001.03e7ad9b.json",
+        "format": "json",
+        "sizeBytes": 210616
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2347,
+        "key": "@byte:9510234",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "9001.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/9001.3cda44f3..png",
+          "sizeBytes": 255582
+        }
+      ]
+    },
+    {
+      "id": "a_p1_guangaopei_a",
+      "name": "a_p1_guangaopei_a",
+      "version": "4.2.33",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/spine/a_p1_guangaopei_a.637b9a30.json",
+        "format": "json",
+        "sizeBytes": 16723
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 146,
+        "key": "@byte:8813427",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "a_p1_guangaopei_a.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/a_p1_guangaopei_a.69a405d9..png",
+          "sizeBytes": 279197
+        }
+      ]
+    },
+    {
+      "id": "a_p1_guangaopei_c",
+      "name": "a_p1_guangaopei_c",
+      "version": "4.2.33",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/spine/a_p1_guangaopei_c.25d9c9b0.json",
+        "format": "json",
+        "sizeBytes": 18268
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 150,
+        "key": "@byte:8813610",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "a_p1_guangaopei_c.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/a_p1_guangaopei_c.d1448a17..png",
+          "sizeBytes": 212141
+        }
+      ]
+    },
+    {
+      "id": "a_p6_--e",
+      "name": "a_p6_鲸鱼e",
+      "version": "4.2.33",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/spine/a_p6_%E9%B2%B8%E9%B1%BCe.3b818dee.json",
+        "format": "json",
+        "sizeBytes": 14613
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 222,
+        "key": "@byte:8821221",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "a_p6_鲸鱼e.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/a_p6_%E9%B2%B8%E9%B1%BCe.701ed4ea..png",
+          "sizeBytes": 21168
+        }
+      ]
+    },
+    {
+      "id": "che_yinwu",
+      "name": "che_yinwu",
+      "version": "4.2.33",
+      "animations": [
+        "0",
+        "in",
+        "loop",
+        "out"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/spine/che_yinwu.33993784.json",
+        "format": "json",
+        "sizeBytes": 27460
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 931,
+        "key": "@byte:8774260",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "che_yinwu.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/che_yinwu.adda0d70..png",
+          "sizeBytes": 67376
+        }
+      ]
+    },
+    {
+      "id": "date_a1_yun_a",
+      "name": "date_a1_yun_a",
+      "version": "4.2.33",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/spine/date_a1_yun_a.88f83b1f.json",
+        "format": "json",
+        "sizeBytes": 1186
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 137,
+        "key": "@byte:8748610",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "date_a1_yun_a.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/date_a1_yun_a.910ddb29..png",
+          "sizeBytes": 260572
+        }
+      ]
+    },
+    {
+      "id": "date_e_deng",
+      "name": "date_e_deng",
+      "version": "4.2.33",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/spine/date_e_deng.c5a756e6.json",
+        "format": "json",
+        "sizeBytes": 861
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 140,
+        "key": "@byte:8839863",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "date_e_deng.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/date_e_deng.0d663357..png",
+          "sizeBytes": 22817
+        }
+      ]
+    },
+    {
+      "id": "date_f_ball_fg",
+      "name": "date_f_ball_fg",
+      "version": "4.2.33",
+      "animations": [
+        "a",
+        "a2",
+        "a3",
+        "a4",
+        "a5",
+        "a6",
+        "a7"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/spine/date_f_ball_fg.a901bcaa.json",
+        "format": "json",
+        "sizeBytes": 11060
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 83,
+        "key": "@byte:8841471",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "date_f_ball_fg.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+          "format": "embedded-image",
+          "sizeBytes": 2669,
+          "key": "@byte:4648073",
+          "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+        }
+      ]
+    },
+    {
+      "id": "date_f_logo_fg",
+      "name": "date_f_logo_fg",
+      "version": "4.2.33",
+      "animations": [
+        "a",
+        "b"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/spine/date_f_logo_fg.ad4dc2d2.json",
+        "format": "json",
+        "sizeBytes": 782
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 101,
+        "key": "@byte:8842349",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "date_f_logo_fg.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/date_f_logo_fg.ce214d3d..png",
+          "sizeBytes": 34339
+        }
+      ]
+    },
+    {
+      "id": "date_f_zhi_lukou_dizhuo",
+      "name": "date_f_zhi_lukou_dizhuo",
+      "version": "4.2.33",
+      "animations": [
+        "a",
+        "b"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/spine/date_f_zhi_lukou_dizhuo.08c13553.json",
+        "format": "json",
+        "sizeBytes": 2187
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 186,
+        "key": "@byte:8842951",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "date_f_zhi_lukou_dizhuo.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/date_f_zhi_lukou_dizhuo.a59d78e0..png",
+          "sizeBytes": 29796
+        }
+      ]
+    },
+    {
+      "id": "date_g_huo",
+      "name": "date_g_huo",
+      "version": "4.2.33",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/spine/date_g_huo.b4075fec.json",
+        "format": "json",
+        "sizeBytes": 2988
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 139,
+        "key": "@byte:8845306",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "date_g_huo.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/date_g_huo.2d3562a8..png",
+          "sizeBytes": 21603
+        }
+      ]
+    },
+    {
+      "id": "date_j_icon",
+      "name": "date_j_icon",
+      "version": "4.2.33",
+      "animations": [
+        "a",
+        "a2b",
+        "b"
+      ],
+      "skins": [
+        "default",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/spine/date_j_icon.e8f9b9c0.json",
+        "format": "json",
+        "sizeBytes": 3628
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 276,
+        "key": "@byte:8855474",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "date_j_icon.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/date_j_icon.270a51ca..png",
+          "sizeBytes": 212987
+        }
+      ]
+    },
+    {
+      "id": "end_bolinbolin",
+      "name": "end_bolinbolin",
+      "version": "4.2.33",
+      "animations": [
+        "0",
+        "in",
+        "loop"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/spine/end_bolinbolin.e697d198.json",
+        "format": "json",
+        "sizeBytes": 1290
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 107,
+        "key": "@byte:8768118",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "end_bolinbolin.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/end_bolinbolin.1dd83284..png",
+          "sizeBytes": 33755
+        }
+      ]
+    },
+    {
+      "id": "end_yinhua",
+      "name": "end_yinhua",
+      "version": "4.2.33",
+      "animations": [
+        "4a",
+        "4b",
+        "4c",
+        "abcd2"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/spine/end_yinhua.16abb3b0.json",
+        "format": "json",
+        "sizeBytes": 752366
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 260,
+        "key": "@byte:8825786",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "end_yinhua.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/end_yinhua.13ee5824..png",
+          "sizeBytes": 30129
+        }
+      ]
+    },
+    {
+      "id": "huochetou",
+      "name": "huochetou",
+      "version": "4.2.33",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/spine/huochetou.416958b0.json",
+        "format": "json",
+        "sizeBytes": 5610
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 487,
+        "key": "@byte:8821895",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "huochetou.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/huochetou.61a8a140..png",
+          "sizeBytes": 320896
+        }
+      ]
+    },
+    {
+      "id": "index_mengpao_a",
+      "name": "index_mengpao_a",
+      "version": "4.2.33",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/spine/index_mengpao_a.a5c4b70d.json",
+        "format": "json",
+        "sizeBytes": 3356
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 335,
+        "key": "@byte:8782196",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "index_mengpao_a.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/index_mengpao_a.22e1a7bb..png",
+          "sizeBytes": 63804
+        }
+      ]
+    },
+    {
+      "id": "index_mengpao_b",
+      "name": "index_mengpao_b",
+      "version": "4.2.33",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/spine/index_mengpao_b.4f65acfa.json",
+        "format": "json",
+        "sizeBytes": 3422
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 338,
+        "key": "@byte:8782583",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "index_mengpao_b.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/index_mengpao_b.784e2a42..png",
+          "sizeBytes": 46885
+        }
+      ]
+    },
+    {
+      "id": "index_mengpao_c",
+      "name": "index_mengpao_c",
+      "version": "4.2.33",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/spine/index_mengpao_c.373e2213.json",
+        "format": "json",
+        "sizeBytes": 1010
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 130,
+        "key": "@byte:8782973",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "index_mengpao_c.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+          "format": "embedded-image",
+          "sizeBytes": 11117,
+          "key": "@byte:565670",
+          "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+        }
+      ]
+    },
+    {
+      "id": "index_pop_bg",
+      "name": "index_pop_bg",
+      "version": "4.2.33",
+      "animations": [
+        "in",
+        "light",
+        "loop",
+        "out"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/spine/index_pop_bg.ce65cd8a.json",
+        "format": "json",
+        "sizeBytes": 58353
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1021,
+        "key": "@byte:8789281",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "index_pop_bg.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/index_pop_bg.10ba32d9..png",
+          "sizeBytes": 710051
+        }
+      ]
+    },
+    {
+      "id": "p1_4_pinmu_yinlan",
+      "name": "p1_4_pinmu_yinlan",
+      "version": "4.2.33",
+      "animations": [
+        "in",
+        "loop"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/spine/p1_4_pinmu_yinlan.01c58573.json",
+        "format": "json",
+        "sizeBytes": 35582
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 568,
+        "key": "@byte:8833733",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "p1_4_pinmu_yinlan.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/p1_4_pinmu_yinlan.d8788d41..png",
+          "sizeBytes": 643360
+        }
+      ]
+    },
+    {
+      "id": "p2_2_brid_a",
+      "name": "p2_2_brid_a",
+      "version": "4.2.33",
+      "animations": [
+        "daiji",
+        "fly",
+        "stop"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/spine/p2_2_brid_a.2e900d8f.json",
+        "format": "json",
+        "sizeBytes": 8680
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 592,
+        "key": "@byte:8857574",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "p2_2_brid_a.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/p2_2_brid_a.72b4539d..png",
+          "sizeBytes": 74046
+        }
+      ]
+    },
+    {
+      "id": "p2_2_brid_b",
+      "name": "p2_2_brid_b",
+      "version": "4.2.33",
+      "animations": [
+        "daiji",
+        "fly",
+        "fly2stop",
+        "talk"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/spine/p2_2_brid_b.0c8e7da6.json",
+        "format": "json",
+        "sizeBytes": 20684
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 720,
+        "key": "@byte:8858234",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "p2_2_brid_b.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/p2_2_brid_b.ab21f6c1..png",
+          "sizeBytes": 91854
+        }
+      ]
+    },
+    {
+      "id": "p2_2_brid_c",
+      "name": "p2_2_brid_c",
+      "version": "4.2.33",
+      "animations": [
+        "daiji",
+        "fly",
+        "fly2stop",
+        "talk"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/spine/p2_2_brid_c.5a0b0ea7.json",
+        "format": "json",
+        "sizeBytes": 20543
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 725,
+        "key": "@byte:8859031",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "p2_2_brid_c.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/p2_2_brid_c.10f2586d..png",
+          "sizeBytes": 95371
+        }
+      ]
+    },
+    {
+      "id": "p2_2_brid_d",
+      "name": "p2_2_brid_d",
+      "version": "4.2.33",
+      "animations": [
+        "daiji",
+        "fly",
+        "fly2stop",
+        "talk"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/spine/p2_2_brid_d.10fcf6a0.json",
+        "format": "json",
+        "sizeBytes": 21301
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 684,
+        "key": "@byte:8859833",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "p2_2_brid_d.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/p2_2_brid_d.62713152..png",
+          "sizeBytes": 86322
+        }
+      ]
+    },
+    {
+      "id": "p2_2_brid_e",
+      "name": "p2_2_brid_e",
+      "version": "4.2.33",
+      "animations": [
+        "daiji",
+        "fly",
+        "fly2stop",
+        "talk"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/spine/p2_2_brid_e.5a9c6d36.json",
+        "format": "json",
+        "sizeBytes": 20720
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 773,
+        "key": "@byte:8860590",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "p2_2_brid_e.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/p2_2_brid_e.cc37d7d5..png",
+          "sizeBytes": 90221
+        }
+      ]
+    },
+    {
+      "id": "p2_2_landeng",
+      "name": "p2_2_landeng",
+      "version": "4.2.33",
+      "animations": [
+        "l",
+        "l2",
+        "l3",
+        "r",
+        "r2",
+        "r3"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/spine/p2_2_landeng.16be562b.json",
+        "format": "json",
+        "sizeBytes": 1839
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 103,
+        "key": "@byte:8861811",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "p2_2_landeng.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/p2_2_landeng.033ce643..png",
+          "sizeBytes": 26453
+        }
+      ]
+    },
+    {
+      "id": "p2_3_textbg",
+      "name": "p2_3_textbg",
+      "version": "4.2.33",
+      "animations": [
+        "a",
+        "a2b",
+        "b",
+        "c"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/spine/p2_3_textbg.812ff13f.json",
+        "format": "json",
+        "sizeBytes": 4867
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 173,
+        "key": "@byte:8870186",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "p2_3_textbg.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/p2_3_textbg.cc44aa5a..png",
+          "sizeBytes": 189605
+        }
+      ]
+    },
+    {
+      "id": "p2_4_jinzhou_a",
+      "name": "p2_4_jinzhou_a",
+      "version": "4.2.33",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/spine/p2_4_jinzhou_a.a969c1b4.json",
+        "format": "json",
+        "sizeBytes": 14521
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 403,
+        "key": "@byte:8863766",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "p2_4_jinzhou_a.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/p2_4_jinzhou_a.9c54a02d..png",
+          "sizeBytes": 818049
+        }
+      ]
+    },
+    {
+      "id": "p2_6_jinzhu",
+      "name": "p2_6_jinzhu",
+      "version": "4.2.33",
+      "animations": [
+        "0",
+        "a",
+        "a2b",
+        "b",
+        "in"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/spine/p2_6_jinzhu.6389ee46.json",
+        "format": "json",
+        "sizeBytes": 12389
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 661,
+        "key": "@byte:8872918",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "p2_6_jinzhu.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/p2_6_jinzhu.40741aa4..png",
+          "sizeBytes": 364408
+        }
+      ]
+    },
+    {
+      "id": "p2_6_niao",
+      "name": "p2_6_niao",
+      "version": "4.2.33",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/spine/p2_6_niao.a424bcf5.json",
+        "format": "json",
+        "sizeBytes": 4848
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 432,
+        "key": "@byte:8873650",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "p2_6_niao.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+          "format": "embedded-image",
+          "sizeBytes": 4544,
+          "key": "@byte:106276",
+          "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+        }
+      ]
+    },
+    {
+      "id": "p2_7_haibao_b",
+      "name": "p2_7_haibao_b",
+      "version": "4.2.33",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/spine/p2_7_haibao_b.7cc887d8.json",
+        "format": "json",
+        "sizeBytes": 2686
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 236,
+        "key": "@byte:8877753",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "p2_7_haibao_b.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/p2_7_haibao_b.46317f20..png",
+          "sizeBytes": 17865
+        }
+      ]
+    },
+    {
+      "id": "p3_7_st_a",
+      "name": "p3_7_st_a",
+      "version": "4.2.33",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/spine/p3_7_st_a.bfd5baab.json",
+        "format": "json",
+        "sizeBytes": 1971
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 316,
+        "key": "@byte:8851304",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "p3_7_st_a.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/p3_7_st_a.8dca01cf..png",
+          "sizeBytes": 428493
+        }
+      ]
+    },
+    {
+      "id": "p3_7_st_b",
+      "name": "p3_7_st_b",
+      "version": "4.2.33",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/spine/p3_7_st_b.65326c23.json",
+        "format": "json",
+        "sizeBytes": 1550
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 257,
+        "key": "@byte:8851670",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "p3_7_st_b.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/p3_7_st_b.77cc287a..png",
+          "sizeBytes": 267800
+        }
+      ]
+    },
+    {
+      "id": "p3_7_st_c",
+      "name": "p3_7_st_c",
+      "version": "4.2.33",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/spine/p3_7_st_c.465cca0f.json",
+        "format": "json",
+        "sizeBytes": 896
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 146,
+        "key": "@byte:8851973",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "p3_7_st_c.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/p3_7_st_c.7dab24b0..png",
+          "sizeBytes": 272454
+        }
+      ]
+    },
+    {
+      "id": "p3_7_st_d",
+      "name": "p3_7_st_d",
+      "version": "4.2.33",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/spine/p3_7_st_d.05971efb.json",
+        "format": "json",
+        "sizeBytes": 1562
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 257,
+        "key": "@byte:8852157",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "p3_7_st_d.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/p3_7_st_d.bc0d79b3..png",
+          "sizeBytes": 362899
+        }
+      ]
+    },
+    {
+      "id": "p3_7_st_e",
+      "name": "p3_7_st_e",
+      "version": "4.2.33",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/spine/p3_7_st_e.7fd3e9ab.json",
+        "format": "json",
+        "sizeBytes": 1475
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 247,
+        "key": "@byte:8852460",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "p3_7_st_e.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/p3_7_st_e.ce735b1c..png",
+          "sizeBytes": 252289
+        }
+      ]
+    },
+    {
+      "id": "pop_youchuo",
+      "name": "pop_youchuo",
+      "version": "4.2.33",
+      "animations": [
+        "a",
+        "a2b",
+        "b"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/spine/pop_youchuo.8ddb08a0.json",
+        "format": "json",
+        "sizeBytes": 870
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 76,
+        "key": "@byte:8791086",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "pop_youchuo.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/pop_youchuo.f2e28447..png",
+          "sizeBytes": 17715
+        }
+      ]
+    },
+    {
+      "id": "win_box",
+      "name": "win_box",
+      "version": "4.2.33",
+      "animations": [
+        "0",
+        "in"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/node_modules/@effect/rpg-20250426-3year/dist/effect/spine/win_box.f3a7ba15.json",
+        "format": "json",
+        "sizeBytes": 23648
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/vendors_381609fe368242ce9083.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 632,
+        "key": "@byte:8768259",
+        "sourceSha256": "c6692842f3587e7089a9a53a524fcde8896ea56bcc4178de0df5e710369dd471"
+      },
+      "textures": [
+        {
+          "page": "win_box.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/images/win_box.d04a0adb..png",
+          "sizeBytes": 244122
+        }
+      ]
+    }
+  ]
+}

@@ -93,6 +93,46 @@
       "versionSource": "https://www.miyoushe.com/ys/article/71124325"
     },
     {
+      "id": "genshin-web-812a52713ac9",
+      "title": "「千“雪”度假村，派对聚奇域！」——《原神》网页活动更新！",
+      "game": "原神",
+      "eventDate": "2025-12-21",
+      "manifest": "projects/genshin-web-812a52713ac9/manifest.json",
+      "gameVersion": "月之三",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/71124325"
+    },
+    {
+      "id": "genshin-web-6bace13f9b69",
+      "title": "千星奇域「绘境之旅」网页活动已开启，参与得重现晶簇、奇偶动作",
+      "game": "原神",
+      "eventDate": "2025-10-22",
+      "manifest": "projects/genshin-web-6bace13f9b69/manifest.json",
+      "gameVersion": "月之二",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/69755071"
+    },
+    {
+      "id": "genshin-web-7d9847867007",
+      "title": "千星奇域「启星之约」网页活动已开启，参与得原石、奇偶装扮！",
+      "game": "原神",
+      "eventDate": "2025-10-10",
+      "manifest": "projects/genshin-web-7d9847867007/manifest.json",
+      "gameVersion": "月之一",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/68247143"
+    },
+    {
+      "id": "genshin-web-447975e6bf4b",
+      "title": "预言已显，新月将临。",
+      "game": "原神",
+      "eventDate": "2025-03-10",
+      "manifest": "projects/genshin-web-447975e6bf4b/manifest.json",
+      "gameVersion": "5.4",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/61842407"
+    },
+    {
       "id": "genshin-159931",
       "manifest": "projects/genshin-159931/manifest.json",
       "title": "追迹寻心",
@@ -815,6 +855,46 @@
       "versionSource": "https://bh3.mihoyo.com/news/693/165337"
     },
     {
+      "id": "bh3-web-2ea7309f4aa1",
+      "title": "【已开奖】「跨梦巅峰决斗！」活动开启，参与讨论赢水晶",
+      "game": "崩坏3",
+      "eventDate": "2025-11-06",
+      "manifest": "projects/bh3-web-2ea7309f4aa1/manifest.json",
+      "gameVersion": "8.5",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://bh3.mihoyo.com/news/693/159834"
+    },
+    {
+      "id": "bh3-web-bcd9624fe930",
+      "title": "【公告】漫途的拾光留影丨完成数据回顾获取水晶等奖励",
+      "game": "崩坏3",
+      "eventDate": "2025-09-29",
+      "manifest": "projects/bh3-web-bcd9624fe930/manifest.json",
+      "gameVersion": "8.5",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://bh3.mihoyo.com/news/693/159834"
+    },
+    {
+      "id": "bh3-web-f5f394477b8f",
+      "title": "【公告】商界双侠：云津市集 | 参与活动获取圣痕、水晶等奖励",
+      "game": "崩坏3",
+      "eventDate": "2025-04-30",
+      "manifest": "projects/bh3-web-f5f394477b8f/manifest.json",
+      "gameVersion": "8.2",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://bh3.mihoyo.com/news/693/155226"
+    },
+    {
+      "id": "bh3-web-afa24d0f841d",
+      "title": "【公告】月海寻忆丨参与网页活动获取3★活动圣痕、水晶等奖励",
+      "game": "崩坏3",
+      "eventDate": "2025-01-13",
+      "manifest": "projects/bh3-web-afa24d0f841d/manifest.json",
+      "gameVersion": "8.0",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/bh3/article/60123932"
+    },
+    {
       "id": "snapshot-48345bbb79-1-9caf94afd883",
       "manifest": "projects/snapshot-48345bbb79-1-9caf94afd883/manifest.json",
       "game": "崩坏：因缘精灵",
@@ -1001,6 +1081,146 @@
       "versionBasis": "未标明"
     },
     {
+      "id": "hsr-web-1aa3f09e6f84",
+      "title": "米游币抽抽乐-星穹铁道专场现已开启！",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2025-12-19",
+      "manifest": "projects/hsr-web-1aa3f09e6f84/manifest.json",
+      "gameVersion": "3.8",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://sr.mihoyo.com/news/161536"
+    },
+    {
+      "id": "hsr-web-7835d84c348f",
+      "title": "「差分宇宙：千面英雄」V3.8 更新说明",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2025-12-12",
+      "manifest": "projects/hsr-web-7835d84c348f/manifest.json",
+      "gameVersion": "3.7",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://sr.mihoyo.com/news/160730"
+    },
+    {
+      "id": "hsr-web-05ef3c6e5be9",
+      "title": "米游币抽抽乐-星穹铁道专场现已开启！",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2025-11-07",
+      "manifest": "projects/hsr-web-05ef3c6e5be9/manifest.json",
+      "gameVersion": "3.7",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://sr.mihoyo.com/news/160730"
+    },
+    {
+      "id": "hsr-web-1a9a6b03c4d1",
+      "title": "「重返群星之旅」回归网页活动上线，最高可得480星琼等好礼！",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2025-11-05",
+      "manifest": "projects/hsr-web-1a9a6b03c4d1/manifest.json",
+      "gameVersion": "3.7",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://sr.mihoyo.com/news/160730"
+    },
+    {
+      "id": "hsr-web-0b4d1d5f45d5",
+      "title": "米游币抽抽乐-星穹铁道专场现已开启！",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2025-09-26",
+      "manifest": "projects/hsr-web-0b4d1d5f45d5/manifest.json",
+      "gameVersion": "3.6",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://sr.mihoyo.com/news/159624"
+    },
+    {
+      "id": "hsr-web-6bb135ad266c",
+      "title": "米游币抽抽乐-星穹铁道专场现已开启！",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2025-08-15",
+      "manifest": "projects/hsr-web-6bb135ad266c/manifest.json",
+      "gameVersion": "3.5",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://sr.mihoyo.com/news/158596"
+    },
+    {
+      "id": "hsr-web-1bd460e6a5b0",
+      "title": "米游币抽抽乐-星穹铁道专场现已开启！",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2025-07-04",
+      "manifest": "projects/hsr-web-1bd460e6a5b0/manifest.json",
+      "gameVersion": "3.4",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://sr.mihoyo.com/news/157434"
+    },
+    {
+      "id": "hsr-web-2394edb2087c",
+      "title": "「重返群星之旅」回归网页活动上线，最高可得480星琼等好礼！",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2025-07-02",
+      "manifest": "projects/hsr-web-2394edb2087c/manifest.json",
+      "gameVersion": "3.4",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://sr.mihoyo.com/news/157434"
+    },
+    {
+      "id": "hsr-web-95ee889d2b19",
+      "title": "差分宇宙专题页图鉴上线",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2025-05-19",
+      "manifest": "projects/hsr-web-95ee889d2b19/manifest.json",
+      "gameVersion": "3.2",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://sr.mihoyo.com/news/155405"
+    },
+    {
+      "id": "hsr-web-c052a51df39e",
+      "title": "【已开奖】「《星穹列车年度开拓报告》」网页活动开启",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2025-04-26",
+      "manifest": "projects/hsr-web-c052a51df39e/manifest.json",
+      "gameVersion": "3.2",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://sr.mihoyo.com/news/155405"
+    },
+    {
+      "id": "hsr-web-2f40559b4a86",
+      "title": "「重返群星之旅」回归网页活动上线，最高可得480星琼等好礼！",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2025-04-09",
+      "manifest": "projects/hsr-web-2f40559b4a86/manifest.json",
+      "gameVersion": "3.2",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://sr.mihoyo.com/news/155405"
+    },
+    {
+      "id": "hsr-web-2080bd903959",
+      "title": "差分宇宙：千面英雄攻略大全工具上线",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2025-02-26",
+      "manifest": "projects/hsr-web-2080bd903959/manifest.json",
+      "gameVersion": "3.1",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://sr.mihoyo.com/news/154467"
+    },
+    {
+      "id": "hsr-web-ca6c8c6cbdd6",
+      "title": "差分宇宙：千面英雄专题页现已上线",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2025-02-14",
+      "manifest": "projects/hsr-web-ca6c8c6cbdd6/manifest.json",
+      "gameVersion": "3.0",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://sr.mihoyo.com/news/127984"
+    },
+    {
+      "id": "hsr-web-9ac74f65d31e",
+      "title": "「重返群星之旅」回归网页活动上线，最高可得480星琼等好礼！",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2025-01-15",
+      "manifest": "projects/hsr-web-9ac74f65d31e/manifest.json",
+      "gameVersion": "3.0",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://sr.mihoyo.com/news/127984"
+    },
+    {
       "id": "hsr-web-c68721224ab5",
       "manifest": "projects/hsr-web-c68721224ab5/manifest.json",
       "title": "「群星的寓言」网页活动上线，集启示代码，抽锦鲤奖池！",
@@ -1073,6 +1293,25 @@
       "versionBasis": "未标明"
     },
     {
+      "id": "tot-web-0398ae1cb1b4",
+      "title": "米游币抽抽乐-陆景和生日场现已开启！",
+      "game": "未定事件簿",
+      "eventDate": "2025-06-21",
+      "manifest": "projects/tot-web-0398ae1cb1b4/manifest.json",
+      "gameVersion": "5.1",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/wd/article/64961530"
+    },
+    {
+      "id": "tot-web-cc9e4bfb4ce1",
+      "title": "米游币抽抽乐-左然生日场现已开启！",
+      "game": "未定事件簿",
+      "eventDate": "2025-04-26",
+      "manifest": "projects/tot-web-cc9e4bfb4ce1/manifest.json",
+      "gameVersion": "",
+      "versionBasis": "未标明"
+    },
+    {
       "id": "tot-web-621eef37d6fa",
       "manifest": "projects/tot-web-621eef37d6fa/manifest.json",
       "title": "「往岁情衷」三周年网页活动",
@@ -1141,6 +1380,46 @@
       "versionBasis": "未标明"
     },
     {
+      "id": "zzz-web-8274dafe00ea",
+      "title": "【已开奖】分享你的「金绳奖」，赢取菲林与周边好礼！",
+      "game": "绝区零",
+      "eventDate": "2025-06-06",
+      "manifest": "projects/zzz-web-8274dafe00ea/manifest.json",
+      "gameVersion": "2.0",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/zzz/article/65021855"
+    },
+    {
+      "id": "zzz-web-0f00aa459083",
+      "title": "「下一站：卫非地！」2.0版本预约活动现已上线！",
+      "game": "绝区零",
+      "eventDate": "2025-05-23",
+      "manifest": "projects/zzz-web-0f00aa459083/manifest.json",
+      "gameVersion": "2.0",
+      "versionBasis": "公告标注",
+      "versionSource": "https://www.miyoushe.com/zzz/article/64647210"
+    },
+    {
+      "id": "zzz-web-064eed3dedaf",
+      "title": "「美梦如约而至」活动说明",
+      "game": "绝区零",
+      "eventDate": "2025-01-24",
+      "manifest": "projects/zzz-web-064eed3dedaf/manifest.json",
+      "gameVersion": "1.5",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/zzz/article/61281650"
+    },
+    {
+      "id": "zzz-web-c587237bf4e3",
+      "title": "「若能化作天琴」有奖网页活动现已开启，完成系列任务必得菲林等",
+      "game": "绝区零",
+      "eventDate": "2025-01-17",
+      "manifest": "projects/zzz-web-c587237bf4e3/manifest.json",
+      "gameVersion": "1.4",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/zzz/article/60268151"
+    },
+    {
       "id": "zzz-web-2be980ca0446",
       "manifest": "projects/zzz-web-2be980ca0446/manifest.json",
       "title": "网页活动 |「 三明治香气的梦想」开启，赢取测试资格！",
@@ -1150,5 +1429,5 @@
       "versionBasis": "未标明"
     }
   ],
-  "updatedAt": "2026-11-30"
+  "updatedAt": "2026-12-01"
 }

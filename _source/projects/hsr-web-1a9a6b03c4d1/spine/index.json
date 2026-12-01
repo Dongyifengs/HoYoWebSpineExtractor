@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "projectId": "hsr-web-1a9a6b03c4d1",
+  "items": [
+    {
+      "id": "xilian",
+      "name": "xilian",
+      "version": "4.2.43",
+      "animations": [
+        "待机"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20251105return-tb31ya/index_7a05cbc392cbf27fb266.js",
+        "format": "embedded-json",
+        "sizeBytes": 345609,
+        "key": "@byte:153068",
+        "sourceSha256": "f9698f358841c18f7545cf8ccde21f21d8d8dae8b6b712fe7bef22319a071696"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20251105return-tb31ya/index_7a05cbc392cbf27fb266.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3725,
+        "key": "@byte:587065",
+        "sourceSha256": "f9698f358841c18f7545cf8ccde21f21d8d8dae8b6b712fe7bef22319a071696"
+      },
+      "textures": [
+        {
+          "page": "xilian.png",
+          "url": "https://act.mihoyo.com/sr/event/e20251105return-tb31ya/images/xilian.65143c40..png",
+          "sizeBytes": 1620842
+        },
+        {
+          "page": "xilian_2.png",
+          "url": "https://act.mihoyo.com/sr/event/e20251105return-tb31ya/images/xilian_2.c3428f29..png",
+          "sizeBytes": 712278
+        }
+      ]
+    }
+  ]
+}

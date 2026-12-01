@@ -1,0 +1,1222 @@
+{
+  "schemaVersion": 1,
+  "projectId": "bh3-web-bcd9624fe930",
+  "items": [
+    {
+      "id": "loading_now",
+      "name": "loading_now",
+      "version": "4.2.43",
+      "animations": [
+        "0未加载状态",
+        "1加载过程",
+        "小飞机"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/loading_now.json",
+        "format": "json",
+        "sizeBytes": 1724
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/index_ba3961e72964443c7b76.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 207,
+        "key": "@byte:88369",
+        "sourceSha256": "ba37dc66d28e1a18e76855685034f8904e7b407d3da003f8ef2ad62f792674be"
+      },
+      "textures": [
+        {
+          "page": "loading_now.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/loading_now..png",
+          "sizeBytes": 14788
+        }
+      ]
+    },
+    {
+      "id": "s1_l_",
+      "name": "s1_l_立式气球",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s1_L_%E7%AB%8B%E5%BC%8F%E6%B0%94%E7%90%83.json",
+        "format": "json",
+        "sizeBytes": 28463
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/index_ba3961e72964443c7b76.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 680,
+        "key": "@byte:1153832",
+        "sourceSha256": "ba37dc66d28e1a18e76855685034f8904e7b407d3da003f8ef2ad62f792674be"
+      },
+      "textures": [
+        {
+          "page": "s1_L_立式气球.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s1_L_%E7%AB%8B%E5%BC%8F%E6%B0%94%E7%90%83..png",
+          "sizeBytes": 199466
+        }
+      ]
+    },
+    {
+      "id": "s1_aili",
+      "name": "s1_aili",
+      "version": "4.2.43",
+      "animations": [
+        "动作_吃完糕点_坐姿",
+        "动作_吃糕点_坐姿",
+        "动作_坐姿待机",
+        "空姿势",
+        "表情_眨眼",
+        "表情_说话",
+        "表情_高兴",
+        "表情_默认"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s1_aili.json",
+        "format": "json",
+        "sizeBytes": 269538
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/index_ba3961e72964443c7b76.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3153,
+        "key": "@byte:1012203",
+        "sourceSha256": "ba37dc66d28e1a18e76855685034f8904e7b407d3da003f8ef2ad62f792674be"
+      },
+      "textures": [
+        {
+          "page": "s1_aili.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s1_aili..png",
+          "sizeBytes": 596672
+        }
+      ]
+    },
+    {
+      "id": "s1_aiyana",
+      "name": "s1_aiyana",
+      "version": "4.2.43",
+      "animations": [
+        "动作_吃完糕点",
+        "动作_吃糕点",
+        "动作_待机",
+        "空姿势",
+        "表情_星星眼",
+        "表情_高兴",
+        "表情_默认",
+        "表情_默认_说话"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s1_aiyana.json",
+        "format": "json",
+        "sizeBytes": 252175
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/index_ba3961e72964443c7b76.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1934,
+        "key": "@byte:1051952",
+        "sourceSha256": "ba37dc66d28e1a18e76855685034f8904e7b407d3da003f8ef2ad62f792674be"
+      },
+      "textures": [
+        {
+          "page": "s1_aiyana.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s1_aiyana..png",
+          "sizeBytes": 210626
+        }
+      ]
+    },
+    {
+      "id": "s1_",
+      "name": "s1_天上气球",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s1_%E5%A4%A9%E4%B8%8A%E6%B0%94%E7%90%83.json",
+        "format": "json",
+        "sizeBytes": 17934
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/index_ba3961e72964443c7b76.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 477,
+        "key": "@byte:252236",
+        "sourceSha256": "ba37dc66d28e1a18e76855685034f8904e7b407d3da003f8ef2ad62f792674be"
+      },
+      "textures": [
+        {
+          "page": "s1_天上气球.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s1_%E5%A4%A9%E4%B8%8A%E6%B0%94%E7%90%83..png",
+          "sizeBytes": 32539
+        }
+      ]
+    },
+    {
+      "id": "s2_giftcar",
+      "name": "s2_giftcar",
+      "version": "4.2.43",
+      "animations": [
+        "无泡面",
+        "默认"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s2_giftcar.json",
+        "format": "json",
+        "sizeBytes": 877
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/index_ba3961e72964443c7b76.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 232,
+        "key": "@byte:102303",
+        "sourceSha256": "ba37dc66d28e1a18e76855685034f8904e7b407d3da003f8ef2ad62f792674be"
+      },
+      "textures": [
+        {
+          "page": "s2_giftcar.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s2_giftcar..png",
+          "sizeBytes": 97027
+        }
+      ]
+    },
+    {
+      "id": "s2_kelaiyin",
+      "name": "s2_kelaiyin",
+      "version": "4.2.43",
+      "animations": [
+        "动作_切换右",
+        "动作_切换左",
+        "动作_坐姿待机",
+        "动作_待机",
+        "动作_惊讶",
+        "动作_惊讶待机",
+        "动作_拿水晶",
+        "动作_操控平板",
+        "动作_操控平板待机",
+        "动作_擦汗",
+        "动作_放零食",
+        "动作_走",
+        "动作_走推车",
+        "动作_走空手",
+        "动作_跑",
+        "动作_跑机械",
+        "动作_跳上凳子",
+        "动作_跳下凳子",
+        "表情_默认"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s2_kelaiyin.json",
+        "format": "json",
+        "sizeBytes": 209768
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/index_ba3961e72964443c7b76.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1906,
+        "key": "@byte:113647",
+        "sourceSha256": "ba37dc66d28e1a18e76855685034f8904e7b407d3da003f8ef2ad62f792674be"
+      },
+      "textures": [
+        {
+          "page": "s2_kelaiyin.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s2_kelaiyin..png",
+          "sizeBytes": 182851
+        }
+      ]
+    },
+    {
+      "id": "s3_handphone",
+      "name": "s3_handphone",
+      "version": "4.2.43",
+      "animations": [
+        "1默认",
+        "2响了",
+        "2响了b"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s3_handphone.json",
+        "format": "json",
+        "sizeBytes": 8593
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/index_ba3961e72964443c7b76.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 399,
+        "key": "@byte:1043077",
+        "sourceSha256": "ba37dc66d28e1a18e76855685034f8904e7b407d3da003f8ef2ad62f792674be"
+      },
+      "textures": [
+        {
+          "page": "s3_handphone.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s3_handphone..png",
+          "sizeBytes": 9057
+        }
+      ]
+    },
+    {
+      "id": "s3_paomian",
+      "name": "s3_paomian",
+      "version": "4.2.43",
+      "animations": [
+        "默认位置a",
+        "默认位置b"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s3_paomian.json",
+        "format": "json",
+        "sizeBytes": 734
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/index_ba3961e72964443c7b76.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 149,
+        "key": "@byte:1133181",
+        "sourceSha256": "ba37dc66d28e1a18e76855685034f8904e7b407d3da003f8ef2ad62f792674be"
+      },
+      "textures": [
+        {
+          "page": "s3_paomian.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s3_paomian..png",
+          "sizeBytes": 15980
+        }
+      ]
+    },
+    {
+      "id": "s3_qiyna",
+      "name": "s3_qiyna",
+      "version": "4.2.43",
+      "animations": [
+        "动作_待机",
+        "动作_惊讶待机",
+        "动作_惊讶泡面掉了",
+        "动作_抱零食开心循环",
+        "动作_抱零食循环",
+        "动作_拿零食",
+        "动作_空",
+        "动作_给水晶",
+        "动作_走路",
+        "表情_向前看",
+        "表情_惊讶",
+        "表情_高兴",
+        "表情_默认"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s3_qiyna.json",
+        "format": "json",
+        "sizeBytes": 242411
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/index_ba3961e72964443c7b76.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2969,
+        "key": "@byte:1158400",
+        "sourceSha256": "ba37dc66d28e1a18e76855685034f8904e7b407d3da003f8ef2ad62f792674be"
+      },
+      "textures": [
+        {
+          "page": "s3_qiyna.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s3_qiyna..png",
+          "sizeBytes": 568630
+        }
+      ]
+    },
+    {
+      "id": "s5_blackmoke",
+      "name": "s5_blackmoke",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s5_blackmoke.json",
+        "format": "json",
+        "sizeBytes": 208083
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/index_ba3961e72964443c7b76.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 691,
+        "key": "@byte:1057990",
+        "sourceSha256": "ba37dc66d28e1a18e76855685034f8904e7b407d3da003f8ef2ad62f792674be"
+      },
+      "textures": [
+        {
+          "page": "s5_blackmoke.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s5_blackmoke..png",
+          "sizeBytes": 371809
+        }
+      ]
+    },
+    {
+      "id": "s5_game",
+      "name": "s5_game",
+      "version": "4.2.43",
+      "animations": [
+        "in",
+        "游戏机在沙发"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s5_game.json",
+        "format": "json",
+        "sizeBytes": 1152
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/index_ba3961e72964443c7b76.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 122,
+        "key": "@byte:1010550",
+        "sourceSha256": "ba37dc66d28e1a18e76855685034f8904e7b407d3da003f8ef2ad62f792674be"
+      },
+      "textures": [
+        {
+          "page": "s5_game.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s5_game..png",
+          "sizeBytes": 10210
+        }
+      ]
+    },
+    {
+      "id": "s5_heliya",
+      "name": "s5_heliya",
+      "version": "4.2.43",
+      "animations": [
+        "姿势_idle",
+        "空姿势",
+        "表情惊讶",
+        "表情认真",
+        "说话",
+        "飘带",
+        "s5/s5_1game",
+        "s5/s5_2game_fast",
+        "s5/s5_3game_over",
+        "s5/s5_4game_over_jumpdown",
+        "s5/s5_5game_run",
+        "s5/s5_6game_idle",
+        "s5/s5_7game_run_left",
+        "s6/s6_1fight_idle",
+        "s6/s6_3shufu",
+        "s7/s7_fight_go",
+        "s7/s7_fight_idle",
+        "s7/s7_tang",
+        "s7/s7_变装"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s5_heliya.json",
+        "format": "json",
+        "sizeBytes": 155583
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/index_ba3961e72964443c7b76.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2165,
+        "key": "@byte:168277",
+        "sourceSha256": "ba37dc66d28e1a18e76855685034f8904e7b407d3da003f8ef2ad62f792674be"
+      },
+      "textures": [
+        {
+          "page": "s5_heliya.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s5_heliya..png",
+          "sizeBytes": 206526
+        }
+      ]
+    },
+    {
+      "id": "s5_kelali",
+      "name": "s5_kelali",
+      "version": "4.2.43",
+      "animations": [
+        "姿势_空",
+        "游戏机在沙发",
+        "飘带",
+        "s5/s5_1game",
+        "s5/s5_2game_fast",
+        "s5/s5_3game_over",
+        "s5/s5_4game_disappear"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s5_kelali.json",
+        "format": "json",
+        "sizeBytes": 120355
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/index_ba3961e72964443c7b76.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1672,
+        "key": "@byte:100361",
+        "sourceSha256": "ba37dc66d28e1a18e76855685034f8904e7b407d3da003f8ef2ad62f792674be"
+      },
+      "textures": [
+        {
+          "page": "s5_kelali.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s5_kelali..png",
+          "sizeBytes": 174407
+        }
+      ]
+    },
+    {
+      "id": "s5_",
+      "name": "s5_植株",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s5_%E6%A4%8D%E6%A0%AA.json",
+        "format": "json",
+        "sizeBytes": 12949
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/index_ba3961e72964443c7b76.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 312,
+        "key": "@byte:258206",
+        "sourceSha256": "ba37dc66d28e1a18e76855685034f8904e7b407d3da003f8ef2ad62f792674be"
+      },
+      "textures": [
+        {
+          "page": "s5_植株.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s5_%E6%A4%8D%E6%A0%AA..png",
+          "sizeBytes": 71237
+        }
+      ]
+    },
+    {
+      "id": "s6_lituosite",
+      "name": "s6_lituosite",
+      "version": "4.2.43",
+      "animations": [
+        "空姿势",
+        "飘带",
+        "s6/1_idle",
+        "s6/施法",
+        "s6/施法idle"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s6_lituosite.json",
+        "format": "json",
+        "sizeBytes": 112777
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/index_ba3961e72964443c7b76.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1338,
+        "key": "@byte:89119",
+        "sourceSha256": "ba37dc66d28e1a18e76855685034f8904e7b407d3da003f8ef2ad62f792674be"
+      },
+      "textures": [
+        {
+          "page": "s6_lituosite.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s6_lituosite..png",
+          "sizeBytes": 276528
+        }
+      ]
+    },
+    {
+      "id": "s7_mohe",
+      "name": "s7_mohe",
+      "version": "4.2.43",
+      "animations": [
+        "0_left",
+        "0_right",
+        "姿势idle",
+        "表情向前看",
+        "飘带",
+        "s5/s5_2game_fast",
+        "s7/s7_1fight",
+        "s7/s7_2fight_go",
+        "s7/s7_3fight_knee",
+        "s7/s7_变装",
+        "s7/s7_变身用fly",
+        "s7/s7_变身用idle",
+        "s7/s7_变身用下蹲",
+        "s7/s7_复仇面具",
+        "s8/s8_fight_go",
+        "s8/s8_fly_down"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s7_mohe.json",
+        "format": "json",
+        "sizeBytes": 148445
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/index_ba3961e72964443c7b76.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2730,
+        "key": "@byte:165123",
+        "sourceSha256": "ba37dc66d28e1a18e76855685034f8904e7b407d3da003f8ef2ad62f792674be"
+      },
+      "textures": [
+        {
+          "page": "s7_mohe.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s7_mohe..png",
+          "sizeBytes": 436139
+        }
+      ]
+    },
+    {
+      "id": "s7_",
+      "name": "s7_云",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s7_%E4%BA%91.json",
+        "format": "json",
+        "sizeBytes": 32750
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/index_ba3961e72964443c7b76.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 728,
+        "key": "@byte:141500",
+        "sourceSha256": "ba37dc66d28e1a18e76855685034f8904e7b407d3da003f8ef2ad62f792674be"
+      },
+      "textures": [
+        {
+          "page": "s7_云.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s7_%E4%BA%91..png",
+          "sizeBytes": 646750
+        },
+        {
+          "page": "s7_云_2.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s7_%E4%BA%91_2..png",
+          "sizeBytes": 450313
+        }
+      ]
+    },
+    {
+      "id": "s7_-6e9fd08a",
+      "name": "s7_前景雾",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s7_%E5%89%8D%E6%99%AF%E9%9B%BE.json",
+        "format": "json",
+        "sizeBytes": 658
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/index_ba3961e72964443c7b76.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 150,
+        "key": "@byte:198214",
+        "sourceSha256": "ba37dc66d28e1a18e76855685034f8904e7b407d3da003f8ef2ad62f792674be"
+      },
+      "textures": [
+        {
+          "page": "s7_前景雾.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s7_%E5%89%8D%E6%99%AF%E9%9B%BE..png",
+          "sizeBytes": 13580
+        }
+      ]
+    },
+    {
+      "id": "s7_-a8350e94",
+      "name": "s7_闪光特效",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s7_%E9%97%AA%E5%85%89%E7%89%B9%E6%95%88.json",
+        "format": "json",
+        "sizeBytes": 6009
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/index_ba3961e72964443c7b76.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 915,
+        "key": "@byte:198483",
+        "sourceSha256": "ba37dc66d28e1a18e76855685034f8904e7b407d3da003f8ef2ad62f792674be"
+      },
+      "textures": [
+        {
+          "page": "s7_闪光特效.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s7_%E9%97%AA%E5%85%89%E7%89%B9%E6%95%88..png",
+          "sizeBytes": 60112
+        }
+      ]
+    },
+    {
+      "id": "s8_l_",
+      "name": "s8_l_白雾",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s8_L_%E7%99%BD%E9%9B%BE.json",
+        "format": "json",
+        "sizeBytes": 7173
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/index_ba3961e72964443c7b76.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 129,
+        "key": "@byte:253278",
+        "sourceSha256": "ba37dc66d28e1a18e76855685034f8904e7b407d3da003f8ef2ad62f792674be"
+      },
+      "textures": [
+        {
+          "page": "s8_L_白雾.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s8_L_%E7%99%BD%E9%9B%BE..png",
+          "sizeBytes": 107965
+        }
+      ]
+    },
+    {
+      "id": "s8_r_",
+      "name": "s8_r_白雾",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s8_R_%E7%99%BD%E9%9B%BE.json",
+        "format": "json",
+        "sizeBytes": 7634
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/index_ba3961e72964443c7b76.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 129,
+        "key": "@byte:500",
+        "sourceSha256": "ba37dc66d28e1a18e76855685034f8904e7b407d3da003f8ef2ad62f792674be"
+      },
+      "textures": [
+        {
+          "page": "s8_R_白雾.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s8_R_%E7%99%BD%E9%9B%BE..png",
+          "sizeBytes": 116341
+        }
+      ]
+    },
+    {
+      "id": "s8_boss",
+      "name": "s8_boss",
+      "version": "4.2.43",
+      "animations": [
+        "idle",
+        "idle_fight"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s8_boss.json",
+        "format": "json",
+        "sizeBytes": 57996
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/index_ba3961e72964443c7b76.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 743,
+        "key": "@byte:137777",
+        "sourceSha256": "ba37dc66d28e1a18e76855685034f8904e7b407d3da003f8ef2ad62f792674be"
+      },
+      "textures": [
+        {
+          "page": "s8_boss.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s8_boss..png",
+          "sizeBytes": 484882
+        }
+      ]
+    },
+    {
+      "id": "s8_leiyela",
+      "name": "s8_leiyela",
+      "version": "4.2.43",
+      "animations": [
+        "表情生气",
+        "飘带",
+        "s8/飞idle"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s8_leiyela.json",
+        "format": "json",
+        "sizeBytes": 132128
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/index_ba3961e72964443c7b76.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1497,
+        "key": "@byte:1144165",
+        "sourceSha256": "ba37dc66d28e1a18e76855685034f8904e7b407d3da003f8ef2ad62f792674be"
+      },
+      "textures": [
+        {
+          "page": "s8_leiyela.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s8_leiyela..png",
+          "sizeBytes": 267550
+        }
+      ]
+    },
+    {
+      "id": "s8_longniang",
+      "name": "s8_longniang",
+      "version": "4.2.43",
+      "animations": [
+        "0_left",
+        "0_right",
+        "1_idle",
+        "2_walking_default",
+        "2_walking_left",
+        "2_walking_right",
+        "3_applaud",
+        "4_wavehands",
+        "5_special_ani",
+        "空姿势",
+        "表情吃惊",
+        "表情开心",
+        "表情正常",
+        "表情认真",
+        "飘带",
+        "s5/s5_2game_fast",
+        "s8/s8_fight_go",
+        "s8/s8_fight_idle"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s8_longniang.json",
+        "format": "json",
+        "sizeBytes": 166288
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/index_ba3961e72964443c7b76.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2197,
+        "key": "@byte:149823",
+        "sourceSha256": "ba37dc66d28e1a18e76855685034f8904e7b407d3da003f8ef2ad62f792674be"
+      },
+      "textures": [
+        {
+          "page": "s8_longniang.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s8_longniang..png",
+          "sizeBytes": 401676
+        }
+      ]
+    },
+    {
+      "id": "s8_",
+      "name": "s8_白云",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s8_%E7%99%BD%E4%BA%91.json",
+        "format": "json",
+        "sizeBytes": 15354
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/index_ba3961e72964443c7b76.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 378,
+        "key": "@byte:742",
+        "sourceSha256": "ba37dc66d28e1a18e76855685034f8904e7b407d3da003f8ef2ad62f792674be"
+      },
+      "textures": [
+        {
+          "page": "s8_白云.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s8_%E7%99%BD%E4%BA%91..png",
+          "sizeBytes": 323766
+        }
+      ]
+    },
+    {
+      "id": "s8_-86b32c16",
+      "name": "s8_黑云",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s8_%E9%BB%91%E4%BA%91.json",
+        "format": "json",
+        "sizeBytes": 28000
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/index_ba3961e72964443c7b76.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 522,
+        "key": "@byte:1010774",
+        "sourceSha256": "ba37dc66d28e1a18e76855685034f8904e7b407d3da003f8ef2ad62f792674be"
+      },
+      "textures": [
+        {
+          "page": "s8_黑云.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s8_%E9%BB%91%E4%BA%91..png",
+          "sizeBytes": 446738
+        }
+      ]
+    },
+    {
+      "id": "s9_boluoniya",
+      "name": "s9_boluoniya",
+      "version": "4.2.43",
+      "animations": [
+        "动作_待机",
+        "表情_默认"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s9_boluoniya.json",
+        "format": "json",
+        "sizeBytes": 149875
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/index_ba3961e72964443c7b76.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2559,
+        "key": "@byte:249447",
+        "sourceSha256": "ba37dc66d28e1a18e76855685034f8904e7b407d3da003f8ef2ad62f792674be"
+      },
+      "textures": [
+        {
+          "page": "s9_boluoniya.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s9_boluoniya..png",
+          "sizeBytes": 284563
+        }
+      ]
+    },
+    {
+      "id": "s9_qiyana",
+      "name": "s9_qiyana",
+      "version": "4.2.43",
+      "animations": [
+        "动作_待机",
+        "动作_抚摸年糕待机循环",
+        "动作_抚摸年糕循环",
+        "动作_抱年糕",
+        "表情_年糕高兴",
+        "表情_琪亚娜高兴",
+        "表情_琪亚娜默认",
+        "表情_琪亚娜默认—高兴"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s9_qiyana.json",
+        "format": "json",
+        "sizeBytes": 287937
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/index_ba3961e72964443c7b76.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3597,
+        "key": "@byte:1168120",
+        "sourceSha256": "ba37dc66d28e1a18e76855685034f8904e7b407d3da003f8ef2ad62f792674be"
+      },
+      "textures": [
+        {
+          "page": "s9_qiyana.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s9_qiyana..png",
+          "sizeBytes": 667146
+        }
+      ]
+    },
+    {
+      "id": "s9_yayi",
+      "name": "s9_yayi",
+      "version": "4.2.43",
+      "animations": [
+        "动作_待机",
+        "表情_默认"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s9_yayi.json",
+        "format": "json",
+        "sizeBytes": 100125
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/index_ba3961e72964443c7b76.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1297,
+        "key": "@byte:112204",
+        "sourceSha256": "ba37dc66d28e1a18e76855685034f8904e7b407d3da003f8ef2ad62f792674be"
+      },
+      "textures": [
+        {
+          "page": "s9_yayi.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/s9_yayi..png",
+          "sizeBytes": 166890
+        }
+      ]
+    },
+    {
+      "id": "sy_",
+      "name": "sy_相框",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/sy_%E7%9B%B8%E6%A1%86.json",
+        "format": "json",
+        "sizeBytes": 20882
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/index_ba3961e72964443c7b76.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 835,
+        "key": "@byte:1154605",
+        "sourceSha256": "ba37dc66d28e1a18e76855685034f8904e7b407d3da003f8ef2ad62f792674be"
+      },
+      "textures": [
+        {
+          "page": "sy_相框.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/sy_%E7%9B%B8%E6%A1%86..png",
+          "sizeBytes": 378708
+        }
+      ]
+    },
+    {
+      "id": "trans1",
+      "name": "trans1",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/trans1.json",
+        "format": "json",
+        "sizeBytes": 613
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/index_ba3961e72964443c7b76.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2440,
+        "key": "@byte:138846",
+        "sourceSha256": "ba37dc66d28e1a18e76855685034f8904e7b407d3da003f8ef2ad62f792674be"
+      },
+      "textures": [
+        {
+          "page": "trans1.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/trans1..png",
+          "sizeBytes": 83780
+        }
+      ]
+    },
+    {
+      "id": "trans2",
+      "name": "trans2",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/trans2.json",
+        "format": "json",
+        "sizeBytes": 614
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/index_ba3961e72964443c7b76.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1416,
+        "key": "@byte:109781",
+        "sourceSha256": "ba37dc66d28e1a18e76855685034f8904e7b407d3da003f8ef2ad62f792674be"
+      },
+      "textures": [
+        {
+          "page": "trans2.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/trans2..png",
+          "sizeBytes": 415874
+        }
+      ]
+    },
+    {
+      "id": "trans3",
+      "name": "trans3",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/trans3.json",
+        "format": "json",
+        "sizeBytes": 654
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/index_ba3961e72964443c7b76.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2151,
+        "key": "@byte:1155906",
+        "sourceSha256": "ba37dc66d28e1a18e76855685034f8904e7b407d3da003f8ef2ad62f792674be"
+      },
+      "textures": [
+        {
+          "page": "trans3.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20250919anniversary-pf5r10/spine/trans3..png",
+          "sizeBytes": 75819
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "schemaVersion": 1,
+  "projectId": "zzz-web-0f00aa459083",
+  "items": [
+    {
+      "id": "dog",
+      "name": "dog",
+      "version": "4.2.40",
+      "animations": [
+        "idle2",
+        "jingya"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20250523collection-zspbz1/commons_32762d65c820b5ac6b16.js",
+        "format": "embedded-json",
+        "sizeBytes": 123022,
+        "key": "@byte:186262",
+        "sourceSha256": "4d1a49c2bc27eef6f9e5c59f0d4588096d5fe54b84d227be47bdbbe5138c094d"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20250523collection-zspbz1/commons_32762d65c820b5ac6b16.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1472,
+        "key": "@byte:1186343",
+        "sourceSha256": "4d1a49c2bc27eef6f9e5c59f0d4588096d5fe54b84d227be47bdbbe5138c094d"
+      },
+      "textures": [
+        {
+          "page": "dog.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20250523collection-zspbz1/images/dog.a1f9260b..png",
+          "sizeBytes": 488595
+        }
+      ]
+    },
+    {
+      "id": "wugui",
+      "name": "wugui",
+      "version": "4.2.40",
+      "animations": [
+        "end",
+        "idle",
+        "open",
+        "shake"
+      ],
+      "skins": [
+        "default",
+        "1",
+        "2",
+        "3",
+        "4_1",
+        "4_2",
+        "5_1",
+        "5_2",
+        "6_1",
+        "6_2",
+        "7",
+        "8_1",
+        "8_2",
+        "8_3",
+        "9_1",
+        "9_2",
+        "9_3",
+        "10_1",
+        "10_2",
+        "10_3",
+        "11_1",
+        "11_2",
+        "11_3",
+        "12_1",
+        "12_2",
+        "12_3",
+        "13_1",
+        "13_2",
+        "13_3",
+        "14",
+        "15",
+        "16"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20250523collection-zspbz1/commons_32762d65c820b5ac6b16.js",
+        "format": "embedded-json",
+        "sizeBytes": 153196,
+        "key": "@byte:383256",
+        "sourceSha256": "4d1a49c2bc27eef6f9e5c59f0d4588096d5fe54b84d227be47bdbbe5138c094d"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20250523collection-zspbz1/commons_32762d65c820b5ac6b16.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1430,
+        "key": "@byte:69186",
+        "sourceSha256": "4d1a49c2bc27eef6f9e5c59f0d4588096d5fe54b84d227be47bdbbe5138c094d"
+      },
+      "textures": [
+        {
+          "page": "wugui.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20250523collection-zspbz1/images/wugui.8937c4cf..png",
+          "sizeBytes": 1320345
+        }
+      ]
+    },
+    {
+      "id": "loading_kv_0508",
+      "name": "loading_kv_0508",
+      "version": "4.2.40",
+      "animations": [
+        "Idle"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20250523collection-zspbz1/vendors_ce743c670ee9d4707c3c.js",
+        "format": "embedded-json",
+        "sizeBytes": 843669,
+        "key": "@byte:1207411",
+        "sourceSha256": "f097d1d717b7eda669798708c76b1837832c4d6a2d1fa5de170648f947e8f83a"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20250523collection-zspbz1/vendors_ce743c670ee9d4707c3c.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 11997,
+        "key": "@byte:1194614",
+        "sourceSha256": "f097d1d717b7eda669798708c76b1837832c4d6a2d1fa5de170648f947e8f83a"
+      },
+      "textures": [
+        {
+          "page": "loading_kv_0508.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20250523collection-zspbz1/images/loading_kv_0508.dbd8abf5..png",
+          "sizeBytes": 2881020
+        },
+        {
+          "page": "loading_kv_0508_2.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20250523collection-zspbz1/images/loading_kv_0508_2.f3612aa8..png",
+          "sizeBytes": 1308479
+        },
+        {
+          "page": "loading_kv_0508_3.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20250523collection-zspbz1/images/loading_kv_0508_3.46c0eee6..png",
+          "sizeBytes": 2544485
+        },
+        {
+          "page": "loading_kv_0508_4.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20250523collection-zspbz1/images/loading_kv_0508_4.b80e738b..png",
+          "sizeBytes": 236331
+        }
+      ]
+    },
+    {
+      "id": "kv_0508_m",
+      "name": "kv_0508_m",
+      "version": "4.2.40",
+      "animations": [
+        "Idle"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20250523collection-zspbz1/vendors_ce743c670ee9d4707c3c.js",
+        "format": "embedded-json",
+        "sizeBytes": 854176,
+        "key": "@byte:5786082",
+        "sourceSha256": "f097d1d717b7eda669798708c76b1837832c4d6a2d1fa5de170648f947e8f83a"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20250523collection-zspbz1/vendors_ce743c670ee9d4707c3c.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 12027,
+        "key": "@byte:5773252",
+        "sourceSha256": "f097d1d717b7eda669798708c76b1837832c4d6a2d1fa5de170648f947e8f83a"
+      },
+      "textures": [
+        {
+          "page": "kv_0508_m.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20250523collection-zspbz1/images/kv_0508_m.037ab34c..png",
+          "sizeBytes": 2625947
+        },
+        {
+          "page": "kv_0508_m_2.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20250523collection-zspbz1/images/kv_0508_m_2.c194fbd7..png",
+          "sizeBytes": 1615590
+        },
+        {
+          "page": "kv_0508_m_3.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20250523collection-zspbz1/images/kv_0508_m_3.5c05e6e2..png",
+          "sizeBytes": 2930563
+        },
+        {
+          "page": "kv_0508_m_4.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20250523collection-zspbz1/images/kv_0508_m_4.4b10334b..png",
+          "sizeBytes": 378125
+        },
+        {
+          "page": "kv_0508_m_5.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20250523collection-zspbz1/images/kv_0508_m_5.3af20903..png",
+          "sizeBytes": 255864
+        }
+      ]
+    }
+  ]
+}

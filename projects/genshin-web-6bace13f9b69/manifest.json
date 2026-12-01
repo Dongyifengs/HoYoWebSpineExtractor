@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-6bace13f9b69",
+  "title": "千星奇域「绘境之旅」网页活动已开启，参与得重现晶簇、奇偶动作",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "网页活动",
+  "eventDate": "2025-10-22",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://act.mihoyo.com/ys/event/e20251022ugc-9x16wi/index.html?game_biz=hk4e_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true&utm_source=bbs&utm_medium=mys&utm_campaign=arti",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2025/10/21/75276539/ec3a333da028e50da966c1db5d658e22_8985639092354592586.jpg",
+    "alt": "千星奇域「绘境之旅」网页活动已开启，参与得重现晶簇、奇偶动作",
+    "sourceUrl": "https://www.miyoushe.com/ys/article/69843071",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 21,
+  "textureCount": 21,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/ys/article/69843071",
+    "title": "千星奇域「绘境之旅」网页活动已开启，参与得重现晶簇、奇偶动作",
+    "publishedAt": "2025-10-22",
+    "source": "https://www.miyoushe.com/ys/article/69843071"
+  },
+  "activityPeriod": "公告发布于 2025-10-22",
+  "activitySummary": "千星奇域「绘境之旅」网页活动已开启，参与得重现晶簇、奇偶动作",
+  "importAudit": {
+    "files": 37,
+    "skeletons": 21,
+    "atlases": 21
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "projectId": "hsr-web-2394edb2087c",
+  "items": [
+    {
+      "id": "baie",
+      "name": "baie",
+      "version": "4.2.43",
+      "animations": [
+        "待机"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/e20250702reflow-5fua4n/index_7fa27bae10d56a7be9da.js",
+        "format": "embedded-json",
+        "sizeBytes": 261144,
+        "key": "@byte:184665",
+        "sourceSha256": "cae63a909473c9cd8719868209867908325a6d09c3a12fc2bf30d79257f8fad6"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/e20250702reflow-5fua4n/index_7fa27bae10d56a7be9da.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2910,
+        "key": "@byte:159795",
+        "sourceSha256": "cae63a909473c9cd8719868209867908325a6d09c3a12fc2bf30d79257f8fad6"
+      },
+      "textures": [
+        {
+          "page": "baie.png",
+          "url": "https://act.mihoyo.com/sr/event/e20250702reflow-5fua4n/images/baie.05d08245..png",
+          "sizeBytes": 799286
+        }
+      ]
+    }
+  ]
+}

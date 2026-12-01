@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "projectId": "hsr-web-7835d84c348f",
+  "items": [
+    {
+      "id": "loading_icon1",
+      "name": "loading_icon1",
+      "version": "4.2.43",
+      "animations": [
+        "Loop"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.miyoushe.com/sr/event/gt-aio/divergent-universe/2183.682cb42f.js",
+        "format": "embedded-json",
+        "sizeBytes": 48947,
+        "key": "@byte:1057424",
+        "sourceSha256": "017f6675e17ca8195cfd64759b73b95423215a2f648cd7729dadbc66e7fbd98d"
+      },
+      "atlas": {
+        "url": "https://act.miyoushe.com/sr/event/gt-aio/divergent-universe/2183.682cb42f.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2251,
+        "key": "@byte:1055034",
+        "sourceSha256": "017f6675e17ca8195cfd64759b73b95423215a2f648cd7729dadbc66e7fbd98d"
+      },
+      "textures": [
+        {
+          "page": "loading_icon1.png",
+          "url": "https://act.miyoushe.com/sr/event/gt-aio/divergent-universe/loading_icon1.de7e59b1.png",
+          "sizeBytes": 652130
+        }
+      ]
+    }
+  ]
+}

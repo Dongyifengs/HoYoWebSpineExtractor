@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "bh3-web-f5f394477b8f",
+  "title": "【公告】商界双侠：云津市集 | 参与活动获取圣痕、水晶等奖励",
+  "subtitle": "崩坏3 · 国服",
+  "game": "崩坏3",
+  "kind": "官方网页",
+  "eventDate": "2025-04-30",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://act.mihoyo.com/bh3/event/e20250501business-iq2gbu/index.html?game_biz=bh3_cn&&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2025/04/28/73565430/a8b29b90b673a1865e85a405402819c9_8963003195788469601.png",
+    "alt": "【公告】商界双侠：云津市集 | 参与活动获取圣痕、水晶等奖励",
+    "sourceUrl": "https://www.miyoushe.com/bh3/article/64015675",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 7,
+  "textureCount": 7,
+  "tags": [
+    "崩坏3",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/bh3/article/64015675",
+    "title": "【公告】商界双侠：云津市集 | 参与活动获取圣痕、水晶等奖励",
+    "publishedAt": "2025-04-30",
+    "source": "https://www.miyoushe.com/bh3/article/64015675"
+  },
+  "activityPeriod": "公告发布于 2025-04-30",
+  "activitySummary": "【公告】商界双侠：云津市集 | 参与活动获取圣痕、水晶等奖励",
+  "importAudit": {
+    "files": 13,
+    "skeletons": 7,
+    "atlases": 7
+  }
+}

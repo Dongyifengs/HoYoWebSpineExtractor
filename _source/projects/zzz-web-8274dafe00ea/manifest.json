@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "zzz-web-8274dafe00ea",
+  "title": "【已开奖】分享你的「金绳奖」，赢取菲林与周边好礼！",
+  "subtitle": "绝区零 · 国服",
+  "game": "绝区零",
+  "kind": "官方网页",
+  "eventDate": "2025-06-06",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://act.mihoyo.com/zzz/event/e20250606-anniversary-iqr63r/index.html?game_biz=nap_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true&utm_source=media&utm_medium=mys&utm_campaign=article",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2025/06/05/152039149/5cae76448c74b092bafca340c7186d24_5720420394686643282.png",
+    "alt": "【已开奖】分享你的「金绳奖」，赢取菲林与周边好礼！",
+    "sourceUrl": "https://www.miyoushe.com/zzz/article/65034428",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 35,
+  "textureCount": 35,
+  "tags": [
+    "绝区零",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/zzz/article/65034428",
+    "title": "【已开奖】分享你的「金绳奖」，赢取菲林与周边好礼！",
+    "publishedAt": "2025-06-06",
+    "source": "https://www.miyoushe.com/zzz/article/65034428"
+  },
+  "activityPeriod": "公告发布于 2025-06-06",
+  "activitySummary": "【已开奖】分享你的「金绳奖」，赢取菲林与周边好礼！",
+  "importAudit": {
+    "files": 14,
+    "skeletons": 35,
+    "atlases": 35
+  }
+}

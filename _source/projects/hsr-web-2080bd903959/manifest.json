@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-web-2080bd903959",
+  "title": "差分宇宙：千面英雄攻略大全工具上线",
+  "subtitle": "崩坏：星穹铁道 · 国服",
+  "game": "崩坏：星穹铁道",
+  "kind": "官方网页",
+  "eventDate": "2025-02-26",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://act.miyoushe.com/sr/event/gt-aio/divergent-universe/index.html?sign_type=2&auth_appid=rpgsimulator&authkey_ver=1&win_mode=fullscreen&mode=fullscreen&open_bbs=0&mhy_presentation_style=fullscreen&utm_source=mkt&utm_medium=gw",
+  "cover": {
+    "url": "https://fastcdn.mihoyo.com/content-v2/hkrpg/154494/9eba28a6d73c75c690dcb5569de81a52_9144912273468535098.png",
+    "alt": "差分宇宙：千面英雄攻略大全工具上线",
+    "sourceUrl": "https://sr.mihoyo.com/news/154494",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 1,
+  "textureCount": 1,
+  "tags": [
+    "崩坏：星穹铁道",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://sr.mihoyo.com/news/154494",
+    "title": "差分宇宙：千面英雄攻略大全工具上线",
+    "publishedAt": "2025-02-26",
+    "source": "https://sr.mihoyo.com/news/154494"
+  },
+  "activityPeriod": "公告发布于 2025-02-26",
+  "activitySummary": "差分宇宙：千面英雄攻略大全工具上线",
+  "importAudit": {
+    "files": 141,
+    "skeletons": 1,
+    "atlases": 1
+  }
+}

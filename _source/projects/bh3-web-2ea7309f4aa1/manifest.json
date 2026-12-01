@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "bh3-web-2ea7309f4aa1",
+  "title": "【已开奖】「跨梦巅峰决斗！」活动开启，参与讨论赢水晶",
+  "subtitle": "崩坏3 · 国服",
+  "game": "崩坏3",
+  "kind": "官方网页",
+  "eventDate": "2025-11-06",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/index.html?game_biz=bh3_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2025/11/05/73565533/7b6cca6fbb312de9324c89017217e65f_1084843018050869523.png",
+    "alt": "【已开奖】「跨梦巅峰决斗！」活动开启，参与讨论赢水晶",
+    "sourceUrl": "https://www.miyoushe.com/bh3/article/70343665",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 25,
+  "textureCount": 25,
+  "tags": [
+    "崩坏3",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/bh3/article/70343665",
+    "title": "【已开奖】「跨梦巅峰决斗！」活动开启，参与讨论赢水晶",
+    "publishedAt": "2025-11-06",
+    "source": "https://www.miyoushe.com/bh3/article/70343665"
+  },
+  "activityPeriod": "公告发布于 2025-11-06",
+  "activitySummary": "【已开奖】「跨梦巅峰决斗！」活动开启，参与讨论赢水晶",
+  "importAudit": {
+    "files": 13,
+    "skeletons": 25,
+    "atlases": 25
+  }
+}

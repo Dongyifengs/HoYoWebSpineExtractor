@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "zzz-web-064eed3dedaf",
+  "title": "「美梦如约而至」活动说明",
+  "subtitle": "绝区零 · 国服",
+  "game": "绝区零",
+  "kind": "官方网页",
+  "eventDate": "2025-01-24",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://act.mihoyo.com/zzz/event/e20250124year-z2p5y6/index.html?game_biz=nap_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true&utm_source=media&utm_medium=mys&utm_campaign=article",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2025/01/24/152039148/8e4221fa5dd97b42da39b913a871a071_1013585406723674043.png",
+    "alt": "「美梦如约而至」活动说明",
+    "sourceUrl": "https://www.miyoushe.com/zzz/article/61356202",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 13,
+  "textureCount": 13,
+  "tags": [
+    "绝区零",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/zzz/article/61356202",
+    "title": "「美梦如约而至」活动说明",
+    "publishedAt": "2025-01-24",
+    "source": "https://www.miyoushe.com/zzz/article/61356202"
+  },
+  "activityPeriod": "公告发布于 2025-01-24",
+  "activitySummary": "「美梦如约而至」活动说明",
+  "importAudit": {
+    "files": 13,
+    "skeletons": 13,
+    "atlases": 26
+  }
+}

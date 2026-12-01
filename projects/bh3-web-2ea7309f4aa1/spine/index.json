@@ -1,0 +1,1010 @@
+{
+  "schemaVersion": 1,
+  "projectId": "bh3-web-2ea7309f4aa1",
+  "items": [
+    {
+      "id": "scene_3",
+      "name": "scene_3",
+      "version": "4.0-from-4.1-from-4.2.29",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/index_4496cf7f134283c2caba.js",
+        "format": "embedded-json",
+        "sizeBytes": 11522,
+        "key": "@byte:94548",
+        "sourceSha256": "de2fac71bedb358787d77af873ac44b0c976e7efc3b049f55ffc5ce870f02c26"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/index_4496cf7f134283c2caba.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 745,
+        "key": "@byte:377885",
+        "sourceSha256": "de2fac71bedb358787d77af873ac44b0c976e7efc3b049f55ffc5ce870f02c26"
+      },
+      "textures": [
+        {
+          "page": "scene_3.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/images/scene_3.7cf990ae..png",
+          "sizeBytes": 1202632
+        }
+      ]
+    },
+    {
+      "id": "scene_1",
+      "name": "scene_1",
+      "version": "4.0-from-4.1-from-4.2.33",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/index_4496cf7f134283c2caba.js",
+        "format": "embedded-json",
+        "sizeBytes": 2100,
+        "key": "@byte:123286",
+        "sourceSha256": "de2fac71bedb358787d77af873ac44b0c976e7efc3b049f55ffc5ce870f02c26"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/index_4496cf7f134283c2caba.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 209,
+        "key": "@byte:106528",
+        "sourceSha256": "de2fac71bedb358787d77af873ac44b0c976e7efc3b049f55ffc5ce870f02c26"
+      },
+      "textures": [
+        {
+          "page": "scene_1.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/images/scene_1.a3aefc80..png",
+          "sizeBytes": 400996
+        }
+      ]
+    },
+    {
+      "id": "xiaoyoulandaier",
+      "name": "xiaoyoulandaier",
+      "version": "4.2.43",
+      "animations": [
+        "attack",
+        "big_skill",
+        "dodge",
+        "hit",
+        "ko",
+        "standby",
+        "win"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/index_4496cf7f134283c2caba.js",
+        "format": "embedded-json",
+        "sizeBytes": 233847,
+        "key": "@byte:143866",
+        "sourceSha256": "de2fac71bedb358787d77af873ac44b0c976e7efc3b049f55ffc5ce870f02c26"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/index_4496cf7f134283c2caba.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 7179,
+        "key": "@byte:401424",
+        "sourceSha256": "de2fac71bedb358787d77af873ac44b0c976e7efc3b049f55ffc5ce870f02c26"
+      },
+      "textures": [
+        {
+          "page": "xiaoyoulandaier.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/images/xiaoyoulandaier.37feb1b3..png",
+          "sizeBytes": 1013181
+        }
+      ]
+    },
+    {
+      "id": "loading_aijiang",
+      "name": "loading_aijiang",
+      "version": "4.0.64",
+      "animations": [
+        "standby"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/index_4496cf7f134283c2caba.js",
+        "format": "embedded-json",
+        "sizeBytes": 95523,
+        "key": "@byte:419404",
+        "sourceSha256": "de2fac71bedb358787d77af873ac44b0c976e7efc3b049f55ffc5ce870f02c26"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/index_4496cf7f134283c2caba.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2369,
+        "key": "@byte:1594753",
+        "sourceSha256": "de2fac71bedb358787d77af873ac44b0c976e7efc3b049f55ffc5ce870f02c26"
+      },
+      "textures": [
+        {
+          "page": "loading_aijiang.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/images/loading_aijiang.49f776df..png",
+          "sizeBytes": 387188
+        }
+      ]
+    },
+    {
+      "id": "buff_skill_l",
+      "name": "buff_skill_l",
+      "version": "4.2.43",
+      "animations": [
+        "skill_chenxue",
+        "skill_daya",
+        "skill_delisha",
+        "skill_deng",
+        "skill_heliya",
+        "skill_kelali",
+        "skill_lisushang",
+        "skill_lita",
+        "skill_longniang",
+        "skill_mohuaheliya",
+        "skill_qiyana",
+        "skill_selapeimu",
+        "skill_selimu",
+        "skill_songque",
+        "skill_weita",
+        "skill_xina",
+        "skill_xunmengzhe",
+        "skill_yayi",
+        "skill_youlandaier"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/index_4496cf7f134283c2caba.js",
+        "format": "embedded-json",
+        "sizeBytes": 179869,
+        "key": "@byte:516512",
+        "sourceSha256": "de2fac71bedb358787d77af873ac44b0c976e7efc3b049f55ffc5ce870f02c26"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/index_4496cf7f134283c2caba.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 4221,
+        "key": "@byte:6812487",
+        "sourceSha256": "de2fac71bedb358787d77af873ac44b0c976e7efc3b049f55ffc5ce870f02c26"
+      },
+      "textures": [
+        {
+          "page": "buff_skill_L.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/images/buff_skill_L.ba223b57..png",
+          "sizeBytes": 2638123
+        }
+      ]
+    },
+    {
+      "id": "scene_4",
+      "name": "scene_4",
+      "version": "4.0-from-4.1-from-4.2.29",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/index_4496cf7f134283c2caba.js",
+        "format": "embedded-json",
+        "sizeBytes": 489369,
+        "key": "@byte:713707",
+        "sourceSha256": "de2fac71bedb358787d77af873ac44b0c976e7efc3b049f55ffc5ce870f02c26"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/index_4496cf7f134283c2caba.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1432,
+        "key": "@byte:2952451",
+        "sourceSha256": "de2fac71bedb358787d77af873ac44b0c976e7efc3b049f55ffc5ce870f02c26"
+      },
+      "textures": [
+        {
+          "page": "scene_4.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/images/scene_4.d76cf8a8..png",
+          "sizeBytes": 1407174
+        }
+      ]
+    },
+    {
+      "id": "daaijiang",
+      "name": "daaijiang",
+      "version": "4.2.43",
+      "animations": [
+        "standby"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/index_4496cf7f134283c2caba.js",
+        "format": "embedded-json",
+        "sizeBytes": 137258,
+        "key": "@byte:1227122",
+        "sourceSha256": "de2fac71bedb358787d77af873ac44b0c976e7efc3b049f55ffc5ce870f02c26"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/index_4496cf7f134283c2caba.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2137,
+        "key": "@byte:7019588",
+        "sourceSha256": "de2fac71bedb358787d77af873ac44b0c976e7efc3b049f55ffc5ce870f02c26"
+      },
+      "textures": [
+        {
+          "page": "daaijiang.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/images/daaijiang.db638f33..png",
+          "sizeBytes": 210872
+        }
+      ]
+    },
+    {
+      "id": "ajieta",
+      "name": "ajieta",
+      "version": "4.2.43",
+      "animations": [
+        "standby"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/index_4496cf7f134283c2caba.js",
+        "format": "embedded-json",
+        "sizeBytes": 137602,
+        "key": "@byte:1387406",
+        "sourceSha256": "de2fac71bedb358787d77af873ac44b0c976e7efc3b049f55ffc5ce870f02c26"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/index_4496cf7f134283c2caba.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2078,
+        "key": "@byte:4318315",
+        "sourceSha256": "de2fac71bedb358787d77af873ac44b0c976e7efc3b049f55ffc5ce870f02c26"
+      },
+      "textures": [
+        {
+          "page": "ajieta.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/images/ajieta.fdc6e175..png",
+          "sizeBytes": 236007
+        }
+      ]
+    },
+    {
+      "id": "scene_2",
+      "name": "scene_2",
+      "version": "4.0-from-4.1-from-4.2.29",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/index_4496cf7f134283c2caba.js",
+        "format": "embedded-json",
+        "sizeBytes": 66805,
+        "key": "@byte:1525610",
+        "sourceSha256": "de2fac71bedb358787d77af873ac44b0c976e7efc3b049f55ffc5ce870f02c26"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/index_4496cf7f134283c2caba.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1203,
+        "key": "@byte:5129357",
+        "sourceSha256": "de2fac71bedb358787d77af873ac44b0c976e7efc3b049f55ffc5ce870f02c26"
+      },
+      "textures": [
+        {
+          "page": "scene_2.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/images/scene_2.05c6d7c9..png",
+          "sizeBytes": 1834837
+        }
+      ]
+    },
+    {
+      "id": "xunmengzhe",
+      "name": "xunmengzhe",
+      "version": "4.0-from-4.1.24",
+      "animations": [
+        "attack",
+        "big_skill",
+        "dodge",
+        "hit",
+        "ko",
+        "lose",
+        "standby",
+        "win"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/index_4496cf7f134283c2caba.js",
+        "format": "embedded-json",
+        "sizeBytes": 206389,
+        "key": "@byte:1597516",
+        "sourceSha256": "de2fac71bedb358787d77af873ac44b0c976e7efc3b049f55ffc5ce870f02c26"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/index_4496cf7f134283c2caba.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2457,
+        "key": "@byte:1384650",
+        "sourceSha256": "de2fac71bedb358787d77af873ac44b0c976e7efc3b049f55ffc5ce870f02c26"
+      },
+      "textures": [
+        {
+          "page": "xunmengzhe.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/images/xunmengzhe.83c26736..png",
+          "sizeBytes": 350530
+        }
+      ]
+    },
+    {
+      "id": "pop_text",
+      "name": "pop_text",
+      "version": "4.2.43",
+      "animations": [
+        "命中率升高",
+        "命中率降低",
+        "回血",
+        "已被支配",
+        "引爆标记",
+        "影子+1",
+        "护盾",
+        "支配结束",
+        "攻击升高",
+        "攻击降低",
+        "无法行动",
+        "浮空状态",
+        "混乱状态",
+        "瘫痪状态",
+        "眩晕",
+        "结束浮空",
+        "结束混乱状态",
+        "结束瘫痪",
+        "结束麻痹",
+        "速度升高",
+        "速度降低",
+        "防御升高",
+        "防御降低",
+        "麻痹状态"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/index_4496cf7f134283c2caba.js",
+        "format": "embedded-json",
+        "sizeBytes": 199599,
+        "key": "@byte:1825527",
+        "sourceSha256": "de2fac71bedb358787d77af873ac44b0c976e7efc3b049f55ffc5ce870f02c26"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/index_4496cf7f134283c2caba.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1778,
+        "key": "@byte:1592448",
+        "sourceSha256": "de2fac71bedb358787d77af873ac44b0c976e7efc3b049f55ffc5ce870f02c26"
+      },
+      "textures": [
+        {
+          "page": "pop_text.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/images/pop_text.3e312b3e..png",
+          "sizeBytes": 156846
+        }
+      ]
+    },
+    {
+      "id": "daya",
+      "name": "daya",
+      "version": "4.0-from-4.1.24",
+      "animations": [
+        "attack",
+        "big_skill",
+        "dodge",
+        "hit",
+        "ko",
+        "lose",
+        "standby",
+        "win"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/index_4496cf7f134283c2caba.js",
+        "format": "embedded-json",
+        "sizeBytes": 355644,
+        "key": "@byte:2048876",
+        "sourceSha256": "de2fac71bedb358787d77af873ac44b0c976e7efc3b049f55ffc5ce870f02c26"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/index_4496cf7f134283c2caba.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3754,
+        "key": "@byte:3675096",
+        "sourceSha256": "de2fac71bedb358787d77af873ac44b0c976e7efc3b049f55ffc5ce870f02c26"
+      },
+      "textures": [
+        {
+          "page": "daya.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/images/daya.d06a52f2..png",
+          "sizeBytes": 598590
+        }
+      ]
+    },
+    {
+      "id": "yayi",
+      "name": "yayi",
+      "version": "4.0.64",
+      "animations": [
+        "attack",
+        "attack_big_skill",
+        "big_skill1",
+        "big_skill2",
+        "big_skill3",
+        "dodge",
+        "dodge_big_skill2",
+        "hit",
+        "hit_big_skill",
+        "ko",
+        "ko_big_skill",
+        "lose",
+        "standby",
+        "win"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/index_4496cf7f134283c2caba.js",
+        "format": "embedded-json",
+        "sizeBytes": 480295,
+        "key": "@byte:2404863",
+        "sourceSha256": "de2fac71bedb358787d77af873ac44b0c976e7efc3b049f55ffc5ce870f02c26"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/index_4496cf7f134283c2caba.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3722,
+        "key": "@byte:2953996",
+        "sourceSha256": "de2fac71bedb358787d77af873ac44b0c976e7efc3b049f55ffc5ce870f02c26"
+      },
+      "textures": [
+        {
+          "page": "yayi.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/images/yayi.a8a8b0ff..png",
+          "sizeBytes": 473866
+        }
+      ]
+    },
+    {
+      "id": "buff",
+      "name": "buff",
+      "version": "4.1.24",
+      "animations": [
+        "attackup",
+        "baoqi",
+        "defdow",
+        "defup",
+        "huifu"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/index_4496cf7f134283c2caba.js",
+        "format": "embedded-json",
+        "sizeBytes": 40248,
+        "key": "@byte:2958669",
+        "sourceSha256": "de2fac71bedb358787d77af873ac44b0c976e7efc3b049f55ffc5ce870f02c26"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/index_4496cf7f134283c2caba.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2172,
+        "key": "@byte:1820143",
+        "sourceSha256": "de2fac71bedb358787d77af873ac44b0c976e7efc3b049f55ffc5ce870f02c26"
+      },
+      "textures": [
+        {
+          "page": "buff.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/images/buff.457be646..png",
+          "sizeBytes": 266124
+        }
+      ]
+    },
+    {
+      "id": "scene_5",
+      "name": "scene_5",
+      "version": "4.0-from-4.1-from-4.2.29",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/index_4496cf7f134283c2caba.js",
+        "format": "embedded-json",
+        "sizeBytes": 659579,
+        "key": "@byte:3015372",
+        "sourceSha256": "de2fac71bedb358787d77af873ac44b0c976e7efc3b049f55ffc5ce870f02c26"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/index_4496cf7f134283c2caba.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2209,
+        "key": "@byte:267",
+        "sourceSha256": "de2fac71bedb358787d77af873ac44b0c976e7efc3b049f55ffc5ce870f02c26"
+      },
+      "textures": [
+        {
+          "page": "scene_5.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/images/scene_5.3edd606a..png",
+          "sizeBytes": 1594679
+        }
+      ]
+    },
+    {
+      "id": "scene_6",
+      "name": "scene_6",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/index_4496cf7f134283c2caba.js",
+        "format": "embedded-json",
+        "sizeBytes": 55987,
+        "key": "@byte:3727800",
+        "sourceSha256": "de2fac71bedb358787d77af873ac44b0c976e7efc3b049f55ffc5ce870f02c26"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/index_4496cf7f134283c2caba.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 523,
+        "key": "@byte:4317036",
+        "sourceSha256": "de2fac71bedb358787d77af873ac44b0c976e7efc3b049f55ffc5ce870f02c26"
+      },
+      "textures": [
+        {
+          "page": "scene_6.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/images/scene_6.7461e0c6..png",
+          "sizeBytes": 2449758
+        }
+      ]
+    },
+    {
+      "id": "lita",
+      "name": "lita",
+      "version": "4.2.43",
+      "animations": [
+        "attack",
+        "big_skill",
+        "dodge",
+        "hit",
+        "ko",
+        "passive",
+        "standby",
+        "win"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/index_4496cf7f134283c2caba.js",
+        "format": "embedded-json",
+        "sizeBytes": 216238,
+        "key": "@byte:3784503",
+        "sourceSha256": "de2fac71bedb358787d77af873ac44b0c976e7efc3b049f55ffc5ce870f02c26"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/index_4496cf7f134283c2caba.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 4921,
+        "key": "@byte:4791124",
+        "sourceSha256": "de2fac71bedb358787d77af873ac44b0c976e7efc3b049f55ffc5ce870f02c26"
+      },
+      "textures": [
+        {
+          "page": "lita.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/images/lita.2f04a035..png",
+          "sizeBytes": 2431459
+        }
+      ]
+    },
+    {
+      "id": "xinchunqiyana",
+      "name": "xinchunqiyana",
+      "version": "4.2.43",
+      "animations": [
+        "attack",
+        "big_skill",
+        "dodge",
+        "hit",
+        "ko",
+        "standby",
+        "win"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/index_4496cf7f134283c2caba.js",
+        "format": "embedded-json",
+        "sizeBytes": 269101,
+        "key": "@byte:4024729",
+        "sourceSha256": "de2fac71bedb358787d77af873ac44b0c976e7efc3b049f55ffc5ce870f02c26"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/index_4496cf7f134283c2caba.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 6243,
+        "key": "@byte:2938264",
+        "sourceSha256": "de2fac71bedb358787d77af873ac44b0c976e7efc3b049f55ffc5ce870f02c26"
+      },
+      "textures": [
+        {
+          "page": "xinchunqiyana.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/images/xinchunqiyana.e482a31c..png",
+          "sizeBytes": 1128331
+        }
+      ]
+    },
+    {
+      "id": "heliya",
+      "name": "heliya",
+      "version": "4.2.43",
+      "animations": [
+        "attack",
+        "big_skill",
+        "dodge",
+        "hit",
+        "ko",
+        "standby",
+        "win"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/index_4496cf7f134283c2caba.js",
+        "format": "embedded-json",
+        "sizeBytes": 254984,
+        "key": "@byte:4346421",
+        "sourceSha256": "de2fac71bedb358787d77af873ac44b0c976e7efc3b049f55ffc5ce870f02c26"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/index_4496cf7f134283c2caba.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 5304,
+        "key": "@byte:4785357",
+        "sourceSha256": "de2fac71bedb358787d77af873ac44b0c976e7efc3b049f55ffc5ce870f02c26"
+      },
+      "textures": [
+        {
+          "page": "heliya.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/images/heliya.55af310e..png",
+          "sizeBytes": 1394877
+        }
+      ]
+    },
+    {
+      "id": "delisha",
+      "name": "delisha",
+      "version": "4.0-from-4.1.24",
+      "animations": [
+        "attack",
+        "big_skill",
+        "dodge",
+        "hit",
+        "ko",
+        "lose",
+        "standby",
+        "win"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/index_4496cf7f134283c2caba.js",
+        "format": "embedded-json",
+        "sizeBytes": 327997,
+        "key": "@byte:4799600",
+        "sourceSha256": "de2fac71bedb358787d77af873ac44b0c976e7efc3b049f55ffc5ce870f02c26"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/index_4496cf7f134283c2caba.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 5440,
+        "key": "@byte:3698984",
+        "sourceSha256": "de2fac71bedb358787d77af873ac44b0c976e7efc3b049f55ffc5ce870f02c26"
+      },
+      "textures": [
+        {
+          "page": "delisha.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/images/delisha.a8d9387e..png",
+          "sizeBytes": 633425
+        }
+      ]
+    },
+    {
+      "id": "weita",
+      "name": "weita",
+      "version": "4.0-from-4.1.24",
+      "animations": [
+        "attack",
+        "attack_big_skill",
+        "big_skill1",
+        "big_skill2",
+        "big_skill3",
+        "big_skill4",
+        "dodge",
+        "dodge_big_skill",
+        "hit",
+        "hit_big_skill",
+        "ko",
+        "ko_big_skill",
+        "lose",
+        "standby",
+        "win"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/index_4496cf7f134283c2caba.js",
+        "format": "embedded-json",
+        "sizeBytes": 896451,
+        "key": "@byte:5130769",
+        "sourceSha256": "de2fac71bedb358787d77af873ac44b0c976e7efc3b049f55ffc5ce870f02c26"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/index_4496cf7f134283c2caba.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2885,
+        "key": "@byte:2934802",
+        "sourceSha256": "de2fac71bedb358787d77af873ac44b0c976e7efc3b049f55ffc5ce870f02c26"
+      },
+      "textures": [
+        {
+          "page": "weita.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/images/weita.d7be2721..png",
+          "sizeBytes": 657466
+        }
+      ]
+    },
+    {
+      "id": "lisushang",
+      "name": "lisushang",
+      "version": "4.2.43",
+      "animations": [
+        "attack",
+        "big_skill",
+        "dodge",
+        "hit",
+        "ko",
+        "standby",
+        "win"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/index_4496cf7f134283c2caba.js",
+        "format": "embedded-json",
+        "sizeBytes": 448891,
+        "key": "@byte:6037311",
+        "sourceSha256": "de2fac71bedb358787d77af873ac44b0c976e7efc3b049f55ffc5ce870f02c26"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/index_4496cf7f134283c2caba.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 5561,
+        "key": "@byte:4613736",
+        "sourceSha256": "de2fac71bedb358787d77af873ac44b0c976e7efc3b049f55ffc5ce870f02c26"
+      },
+      "textures": [
+        {
+          "page": "lisushang.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/images/lisushang.a3014600..png",
+          "sizeBytes": 3179227
+        }
+      ]
+    },
+    {
+      "id": "chenxue",
+      "name": "chenxue",
+      "version": "4.2.43",
+      "animations": [
+        "attack",
+        "big_skill",
+        "dodge",
+        "hit",
+        "ko",
+        "standby",
+        "win"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/index_4496cf7f134283c2caba.js",
+        "format": "embedded-json",
+        "sizeBytes": 313205,
+        "key": "@byte:6488099",
+        "sourceSha256": "de2fac71bedb358787d77af873ac44b0c976e7efc3b049f55ffc5ce870f02c26"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/index_4496cf7f134283c2caba.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 5085,
+        "key": "@byte:391442",
+        "sourceSha256": "de2fac71bedb358787d77af873ac44b0c976e7efc3b049f55ffc5ce870f02c26"
+      },
+      "textures": [
+        {
+          "page": "chenxue.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/images/chenxue.3f683f32..png",
+          "sizeBytes": 553821
+        }
+      ]
+    },
+    {
+      "id": "buff_skill_r",
+      "name": "buff_skill_r",
+      "version": "4.2.43",
+      "animations": [
+        "skill_chenxue",
+        "skill_daya",
+        "skill_delisha",
+        "skill_deng",
+        "skill_heliya",
+        "skill_kelali",
+        "skill_lisushang",
+        "skill_lita",
+        "skill_longniang",
+        "skill_mohuaheliya",
+        "skill_qiyana",
+        "skill_selapeimu",
+        "skill_selimu",
+        "skill_songque",
+        "skill_weita",
+        "skill_xina",
+        "skill_xunmengzhe",
+        "skill_yayi",
+        "skill_youlandaier"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/index_4496cf7f134283c2caba.js",
+        "format": "embedded-json",
+        "sizeBytes": 178398,
+        "key": "@byte:6834032",
+        "sourceSha256": "de2fac71bedb358787d77af873ac44b0c976e7efc3b049f55ffc5ce870f02c26"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/index_4496cf7f134283c2caba.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 4221,
+        "key": "@byte:1815603",
+        "sourceSha256": "de2fac71bedb358787d77af873ac44b0c976e7efc3b049f55ffc5ce870f02c26"
+      },
+      "textures": [
+        {
+          "page": "buff_skill_R.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/images/buff_skill_R.ba223b57..png",
+          "sizeBytes": 2638123
+        }
+      ]
+    },
+    {
+      "id": "kelali",
+      "name": "kelali",
+      "version": "4.2.43",
+      "animations": [
+        "attack",
+        "big_skill",
+        "dodge",
+        "hit",
+        "ko",
+        "standby",
+        "win"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/index_4496cf7f134283c2caba.js",
+        "format": "embedded-json",
+        "sizeBytes": 322126,
+        "key": "@byte:7022611",
+        "sourceSha256": "de2fac71bedb358787d77af873ac44b0c976e7efc3b049f55ffc5ce870f02c26"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/index_4496cf7f134283c2caba.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 8842,
+        "key": "@byte:378791",
+        "sourceSha256": "de2fac71bedb358787d77af873ac44b0c976e7efc3b049f55ffc5ce870f02c26"
+      },
+      "textures": [
+        {
+          "page": "kelali.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20251106bet-fight/images/kelali.e82a7609..png",
+          "sizeBytes": 1736684
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-447975e6bf4b",
+  "title": "预言已显，新月将临。",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "官方网页",
+  "eventDate": "2025-03-10",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://ys.mihoyo.com/moon?game_biz=hk4e_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2025/03/07/75276539/bbfcf8c887fb41dcb0a252d1c57fe91c_7818864224400246010.png",
+    "alt": "预言已显，新月将临。",
+    "sourceUrl": "https://www.miyoushe.com/ys/article/62563098",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 14,
+  "textureCount": 15,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/ys/article/62563098",
+    "title": "预言已显，新月将临。",
+    "publishedAt": "2025-03-10",
+    "source": "https://www.miyoushe.com/ys/article/62563098"
+  },
+  "activityPeriod": "公告发布于 2025-03-10",
+  "activitySummary": "预言已显，新月将临。",
+  "importAudit": {
+    "files": 13,
+    "skeletons": 14,
+    "atlases": 14
+  }
+}
