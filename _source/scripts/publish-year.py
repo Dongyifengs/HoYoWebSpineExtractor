@@ -96,6 +96,8 @@ def project(row, data, ident, through):
         "activitySummary": data.get("audit", {}).get("pageTitle") or title,
         "importAudit": data["audit"],
     }
+    if row.get("edition"):
+        m["activityPeriod"] += "。各期共用此入口，当前可播放资源核验于 " + through
     write_json(directory / "manifest.json", m)
     write_json(directory / "cover.json", cover)
     write_json(
@@ -136,6 +138,18 @@ def group_signature(gid, url, items):
     )
 
 
+def recurring_editions(records):
+    dates = {}
+    for record in records:
+        key = (record["gid"], inv.identity(record["url"]))
+        dates.setdefault(key, set()).add(record["date"])
+    return {key: days for key, days in dates.items() if len(days) > 1}
+
+
+def edition_for(editions, gid, url, day):
+    return day if day in editions.get((gid, inv.identity(url)), ()) else ""
+
+
 def archive_key(ref):
     version = ref.get("gameVersion", "")
     if version.startswith("月之") and version[-1] in "一二三四五六七八":
@@ -155,7 +169,14 @@ def publish(through, checked_on=None, supplements=()):
     catalog = read_json(ROOT / "catalog.json")
     versions = read_json(cache / "versions.json")
     manifests = {r["id"]: read_json(ROOT / r["manifest"]) for r in catalog["projects"]}
-    known = {inv.identity(m["sourceUrl"]): k for k, m in manifests.items()}
+    game_ids = {v: k for k, v in inv.PAGES.items()}
+    editions = recurring_editions(read_json(ROOT / "scripts/importer/confirmed-entries.json", []))
+    known = {}
+    for ident, manifest in manifests.items():
+        gid = game_ids.get(manifest["game"])
+        url = manifest["sourceUrl"]
+        edition = edition_for(editions, gid, url, manifest["eventDate"])
+        known[(gid, inv.identity(url), edition)] = ident
     for url, snapshots in read_json(ROOT / "watch-history.json", {"pages": {}})[
         "pages"
     ].items():
@@ -163,18 +184,18 @@ def publish(through, checked_on=None, supplements=()):
             r["projectId"] for r in snapshots if r.get("projectId") in manifests
         ]
         if available:
-            known[inv.identity(url)] = available[-1]
+            ident = available[-1]
+            known[(game_ids.get(manifests[ident]["game"]), inv.identity(url), "")] = ident
     source_groups = {}
     permanent_urls = {
         inv.identity(p["url"]) for p in read_json(ROOT / "watch-pages.json", [])
     }
     events = []
-    game_ids = {v: k for k, v in inv.PAGES.items()}
     for ident, m in manifests.items():
         index = read_json(ROOT / "projects" / ident / m["spineIndex"])
-        source_groups[
-            group_signature(game_ids.get(m["game"]), m["sourceUrl"], index["items"])
-        ] = ident
+        gid = game_ids.get(m["game"])
+        edition = edition_for(editions, gid, m["sourceUrl"], m["eventDate"])
+        source_groups[(group_signature(gid, m["sourceUrl"], index["items"]), edition)] = ident
     candidates = {}
     for directory in (cache, *supplements):
         rows = read_json(directory / "entries.json", [])
@@ -212,9 +233,9 @@ def publish(through, checked_on=None, supplements=()):
         url = data.get("url", row["url"])
         identity = inv.identity(url)
         status = row.get("noticeOnly") or data.get("status", "pending")
-        ident = known.get(identity)
-        if ident and manifests[ident]["game"] != inv.PAGES[row["gid"]]:
-            ident = None
+        edition = edition_for(editions, row["gid"], url, row["date"])
+        project_key = (row["gid"], identity, edition)
+        ident = known.get(project_key)
         retired = (
             row["url"].startswith("https://mhyurl.cn/")
             and url != row["url"]
@@ -226,7 +247,8 @@ def publish(through, checked_on=None, supplements=()):
             not ident or ("-web-" in ident and identity not in permanent_urls)
         ):
             slug = inv.GAMES[row["gid"]][0] if row["gid"] in inv.GAMES else "nodusfall"
-            new_id = slug + "-web-" + hashlib.sha256(identity.encode()).hexdigest()[:12]
+            project_source = identity + ("|" + edition if edition else "")
+            new_id = slug + "-web-" + hashlib.sha256(project_source.encode()).hexdigest()[:12]
             verified = rank[0]
             rejected = set(proof.get("rejected", []))
             items = [
@@ -235,7 +257,7 @@ def publish(through, checked_on=None, supplements=()):
                 if verified and item["id"] not in rejected
             ]
             if items:
-                signature = group_signature(row["gid"], url, items)
+                signature = (group_signature(row["gid"], url, items), edition)
                 ident = source_groups.get(signature) or ident or new_id
                 update = ident not in manifests
                 if (
@@ -249,14 +271,14 @@ def publish(through, checked_on=None, supplements=()):
                     )["items"]
                     update = {i["id"] for i in old_items} <= {i["id"] for i in items}
                 if update:
-                    m = project(row, {**data, "items": items}, ident, checked_on)
+                    m = project({**row, "edition": edition}, {**data, "items": items}, ident, checked_on)
                     if ident not in manifests:
                         catalog["projects"].append(
                             {"id": ident, "manifest": f"projects/{ident}/manifest.json"}
                         )
                     manifests[ident] = m
                 source_groups[signature] = ident
-                known[identity] = ident
+                known[project_key] = ident
             else:
                 status = "unmatched"
         event = {

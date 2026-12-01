@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "projectId": "zzz-web-e1d58d396a45",
+  "items": [
+    {
+      "id": "card_icon",
+      "name": "card_icon",
+      "version": "4.0-from-4.1.21",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bbs/event/bbs-event-ccl/vendors_3de89656423490c89b8e.js",
+        "format": "embedded-json",
+        "sizeBytes": 2648,
+        "key": "@byte:1232749",
+        "sourceSha256": "064d00a24b45956fd4c899adc839d1909ae8a92c294746a1ebf8843eeff2d1ce"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bbs/event/bbs-event-ccl/vendors_3de89656423490c89b8e.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 65,
+        "key": "@byte:1232642",
+        "sourceSha256": "064d00a24b45956fd4c899adc839d1909ae8a92c294746a1ebf8843eeff2d1ce"
+      },
+      "textures": [
+        {
+          "page": "card_icon.png",
+          "url": "https://webstatic.mihoyo.com/bbs/event/bbs-event-ccl/vendors_3de89656423490c89b8e.js",
+          "format": "embedded-image",
+          "sizeBytes": 93,
+          "key": "@byte:3068975",
+          "sourceSha256": "064d00a24b45956fd4c899adc839d1909ae8a92c294746a1ebf8843eeff2d1ce"
+        }
+      ]
+    },
+    {
+      "id": "default_spine",
+      "name": "default_spine",
+      "version": "4.0.19",
+      "animations": [
+        "animation",
+        "out"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bbs/event/bbs-event-ccl/vendors_3de89656423490c89b8e.js",
+        "format": "embedded-json",
+        "sizeBytes": 74178,
+        "key": "@byte:1236434",
+        "sourceSha256": "064d00a24b45956fd4c899adc839d1909ae8a92c294746a1ebf8843eeff2d1ce"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bbs/event/bbs-event-ccl/vendors_3de89656423490c89b8e.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 913,
+        "key": "@byte:1235426",
+        "sourceSha256": "064d00a24b45956fd4c899adc839d1909ae8a92c294746a1ebf8843eeff2d1ce"
+      },
+      "textures": [
+        {
+          "page": "DEFAULT_SPINE.png",
+          "url": "https://webstatic.mihoyo.com/bbs/event/bbs-event-ccl/images/DEFAULT_SPINE.e0bdab40..png",
+          "sizeBytes": 2868428
+        }
+      ]
+    }
+  ]
+}

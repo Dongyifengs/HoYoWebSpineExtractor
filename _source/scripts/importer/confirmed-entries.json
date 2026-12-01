@@ -167,5 +167,21 @@
     "article": "https://www.miyoushe.com/wd/article/31965553",
     "url": "https://webstatic.mihoyo.com/bbs/event/mihoyo-coin/detail.html?biz=wd",
     "activityType": "米游币祈愿盒"
+  },
+  {
+    "gid": 1,
+    "date": "2021-06-17",
+    "title": "【活动】异世探宝 | Web活动正式开启！",
+    "article": "https://www.miyoushe.com/bh3/article/6869051",
+    "url": "https://webstatic.mihoyo.com/bh3/event/e20210617people/home.html?bbs_auth_required=true&now=1623901966150",
+    "activityType": "网页活动"
+  },
+  {
+    "gid": 1,
+    "date": "2022-08-15",
+    "title": "薪火之路",
+    "article": "https://www.miyoushe.com/bh3/article/27344209",
+    "url": "https://webstatic.mihoyo.com/bh3/event/e20220816welfare/index.html?game_biz=bh3_cn&lang=zh-cn",
+    "activityType": "网页活动"
   }
 ]

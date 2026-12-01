@@ -6,11 +6,39 @@ import unittest
 from pathlib import Path
 from unittest.mock import AsyncMock, patch
 
+import httpx
+
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 watcher = importlib.import_module("watch-pages")
 
 
 class WatchPageTests(unittest.IsolatedAsyncioTestCase):
+    async def test_broken_entry_script_keeps_last_snapshot(self):
+        url = "https://sr.mihoyo.com/"
+        source = b'<base href="/archive/"><script src="app.js"></script>'
+        client = httpx.AsyncClient
+
+        def respond(request):
+            if str(request.url) == url:
+                return httpx.Response(200, headers={"content-type": "text/html"}, content=source)
+            self.assertEqual(str(request.url), url + "archive/app.js")
+            return httpx.Response(404)
+
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            watcher.write_json(root / "watch-pages.json", [{"gameId": 6, "url": url, "title": "官网"}])
+            watcher.write_json(root / "catalog.json", {"projects": [{"id": "first"}]})
+            previous = {"pages": {url: [{"signature": "prior", "count": 1, "projectId": "first"}]}}
+            watcher.write_json(root / "watch-history.json", previous)
+            transport = httpx.MockTransport(respond)
+            with (
+                patch.object(watcher, "ROOT", root),
+                patch.object(httpx, "AsyncClient", side_effect=lambda **kw: client(transport=transport, **kw)),
+            ):
+                self.assertEqual(await watcher.watch("2026-12-15"), 1)
+            self.assertEqual(watcher.read_json(root / "watch-history.json"), previous)
+            self.assertEqual(watcher.read_json(root / "catalog.json")["projects"], [{"id": "first"}])
+
     async def test_append_change_preserve_first_snapshot_and_skip_identical_content(
         self,
     ):

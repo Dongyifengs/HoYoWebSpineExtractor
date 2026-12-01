@@ -5,6 +5,24 @@ import {createLoadQueue} from './load-queue.js';
 
 export const runtimeVersion = group => (group.version || '').match(/^\d+\.\d+/)?.[0];
 export const preferredAnimation = names => names?.find(name => /loop/i.test(name)) || names?.[0] || '';
+
+function rectangle(x, y, width, height) {
+  return width > 0 && height > 0 && [x, y, width, height].every(Number.isFinite)
+    ? {x, y, width, height} : null;
+}
+
+export function measurePreviewBounds(configured, skeleton, Vector2) {
+  const override = configured && rectangle(configured.x ?? 0, configured.y ?? 0, configured.width, configured.height);
+  if (override) return override;
+  const offset = new Vector2(), size = new Vector2();
+  skeleton.getBounds(offset, size, []);
+  const visible = rectangle(offset.x, offset.y, size.x, size.y);
+  if (visible) return visible;
+  // The first animation frame can hide every slot, even for a skeleton far from the origin.
+  const {x = 0, y = 0, width, height} = skeleton.data;
+  return rectangle(x, y, width, height) || {x: -100, y: -100, width: 200, height: 200};
+}
+
 export async function loadRuntime(version) {
   const minor = runtimeVersion({version});
   if (minor === '4.2') return import('@esotericsoftware/spine-webgl');
@@ -84,21 +102,9 @@ class Surface {
     }
     this.setState(true);
     this.updateWorld();
-    this.bounds = this.measureBounds();
+    this.bounds = measurePreviewBounds(this.group.bounds, this.skeleton, r.Vector2);
     this.ready = true;
     this.callbacks.ready?.(this);
-  }
-  measureBounds() {
-    const b = this.group.bounds;
-    if (b && b.width > 0 && b.height > 0 && [b.width, b.height, b.x || 0, b.y || 0].every(Number.isFinite)) {
-      return {x: b.x || 0, y: b.y || 0, width: b.width, height: b.height};
-    }
-    const offset = new this.pool.runtime.Vector2(), size = new this.pool.runtime.Vector2();
-    this.skeleton.getBounds(offset, size, []);
-    if (size.x > 0 && size.y > 0 && [offset.x, offset.y, size.x, size.y].every(Number.isFinite)) {
-      return {x: offset.x, y: offset.y, width: size.x, height: size.y};
-    }
-    return {x: -100, y: -100, width: 200, height: 200};
   }
   setState(restart = false) {
     if (!this.skeleton) return;

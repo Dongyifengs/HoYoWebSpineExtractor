@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-web-9d2999c6c192",
+  "title": "「异器盈界」现已开启",
+  "subtitle": "崩坏：星穹铁道 · 国服",
+  "game": "崩坏：星穹铁道",
+  "kind": "官方网页",
+  "eventDate": "2025-01-01",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://sr.mihoyo.com/cloud/?utm_source=mys#/",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2024/12/31/288909600/04239fd6f5d88cb2de6850fb3b84ecb1_4958960343454028242.png",
+    "alt": "「异器盈界」现已开启",
+    "sourceUrl": "https://www.miyoushe.com/sr/article/60661440",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 12,
+  "textureCount": 14,
+  "tags": [
+    "崩坏：星穹铁道",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/sr/article/60661440",
+    "title": "「异器盈界」现已开启",
+    "publishedAt": "2025-01-01",
+    "source": "https://www.miyoushe.com/sr/article/60661440"
+  },
+  "activityPeriod": "公告发布于 2025-01-01",
+  "activitySummary": "「异器盈界」现已开启",
+  "importAudit": {
+    "files": 59,
+    "skeletons": 12,
+    "atlases": 12
+  }
+}

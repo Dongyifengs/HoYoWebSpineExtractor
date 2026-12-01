@@ -56,6 +56,7 @@ class Scanner:
         self.title = ""
         self.assets: dict[tuple[str, str], Asset] = {}
         self.refs: set[str] = set()
+        self.entry_scripts: set[str] = set()
         self.images: set[str] = set()
         self.scanned: set[str] = set()
         self.public_paths: set[str] = set()
@@ -152,6 +153,8 @@ class Scanner:
                 url = http_url(script["src"], base)
                 if url:
                     self.refs.add(url)
+                    if source == self.page_url:
+                        self.entry_scripts.add(url)
             elif script.string:
                 if script.get("type") in {"application/json", "application/ld+json", "importmap"}:
                     try:

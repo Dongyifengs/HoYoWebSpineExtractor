@@ -103,7 +103,7 @@ def square_pot_variant(expected, actual):
     return actual == (side, side)
 
 
-async def crawl(scanner, fetcher):
+async def crawl(scanner, fetcher, *, require_entry_scripts=False):
     while True:
         pending = sorted(scanner.refs - scanner.scanned - fetcher.attempted)
         if not pending:
@@ -113,9 +113,12 @@ async def crawl(scanner, fetcher):
         batch = pending[:fetcher.options.concurrency]
         if VERBOSE:
             print(f'  扫描 {len(scanner.scanned)} / 待扫描 {len(pending)}，骨骼 {len(scanner.skeletons)}，图集 {len(scanner.atlases)}', flush=True)
-        for resource in await asyncio.gather(*(fetcher.get(u, scanner.page_url) for u in batch)):
+        resources = await asyncio.gather(*(fetcher.get(u, scanner.page_url) for u in batch))
+        for address, resource in zip(batch, resources):
             if resource:
                 await asyncio.to_thread(scanner.scan, resource)
+            elif require_entry_scripts and address in scanner.entry_scripts:
+                raise ValueError('常设页面入口脚本读取失败：' + address)
 
 
 async def extract(url, *, allow_partial=False, snapshot=False):
@@ -127,7 +130,7 @@ async def extract(url, *, allow_partial=False, snapshot=False):
             raise ValueError('活动入口读取失败：' + fetcher.failures.get(url, url))
         scanner.page_url = resource.url
         await asyncio.to_thread(scanner.scan, resource)
-        await crawl(scanner, fetcher)
+        await crawl(scanner, fetcher, require_entry_scripts=snapshot)
         matches = pair_assets(scanner.skeletons, scanner.atlases)
         items, issues = [], []
         integrity_by_url = {}

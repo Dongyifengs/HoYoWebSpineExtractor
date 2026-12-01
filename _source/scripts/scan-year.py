@@ -114,10 +114,9 @@ def main(args):
                 and urlsplit(r["url"]).hostname == "minas.mihoyo.com"
                 and not data.get("shareChecked")
             )
-            target = urlsplit(data.get("url", r["url"]))
             recheck = args.recheck_pages and r["date"][:4] == str(args.year) and (
                 data.get("status") in {"empty", "unmatched", "unresolved"} or partial
-            ) and ("/event/" in target.path or "/puzzle/" in target.path or target.hostname == "mhyurl.cn")
+            )
             if (
                 data
                 and not recheck

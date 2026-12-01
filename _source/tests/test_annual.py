@@ -61,6 +61,28 @@ class AnnualTests(unittest.IsolatedAsyncioTestCase):
         self.assertEqual(key(base + "first"), key(base + "first&mys_medium=sr"))
         self.assertNotEqual(key(base + "first"), key(base + "second"))
 
+    def test_confirmed_entry_uses_its_own_anniversary(self):
+        from tempfile import TemporaryDirectory
+
+        url = "https://act.mihoyo.com/bbs/event/coin/detail.html?biz=wd"
+        key = "4|" + inventory.identity(url)
+        entries = [
+            {"gid": 4, "date": day, "title": day, "article": url, "url": url}
+            for day in ("2024-01-17", "2023-01-18", "2022-11-24")
+        ]
+        editions = publisher.recurring_editions(entries)
+        self.assertEqual(publisher.edition_for(editions, 4, url, "2023-01-18"), "2023-01-18")
+        self.assertEqual(publisher.edition_for(editions, 4, url, "2022-11-24"), "2022-11-24")
+        self.assertEqual(publisher.edition_for(editions, 3, url, "2023-01-18"), "")
+        with TemporaryDirectory() as temp, patch.object(inventory, "ROOT", Path(temp)):
+            root = Path(temp)
+            inventory.write_json(root / "scripts/importer/confirmed-entries.json", entries)
+            inventory.write_json(root / "catalog.json", {"projects": []})
+            for entry in entries:
+                cache = root / entry["date"][:4]
+                result = inventory.build_list(cache, {}, entry["date"])
+                self.assertEqual(result[key]["date"], entry["date"])
+
     def test_overseas_business_on_shared_domains_is_excluded(self):
         base = "https://act.mihoyo.com/sr/event/demo/index.html"
         self.assertIsNone(inventory.page_url(base + "?game_biz=hkrpg_os"))

@@ -3,7 +3,6 @@
 import argparse
 import asyncio
 import html
-import json
 import re
 from datetime import date
 from pathlib import Path
@@ -12,6 +11,7 @@ from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 import httpx
 from importer.campaigns import article_text, campaign_type, posters
 from importer.hoyonews import gakuen_notices, supplement
+from importer.news import delta_blocks
 from importer.urls import http_url, partner_host
 from importer.year_sources import (
     GAMES,
@@ -182,15 +182,25 @@ def page_url(raw):
     )
 
 
+def delta_strings(value):
+    if isinstance(value, str):
+        yield value
+    elif isinstance(value, dict):
+        for field, child in value.items():
+            # delta_blocks yields the decoded operations from each nested fold.
+            if field != "fold":
+                yield from delta_strings(child)
+    elif isinstance(value, list):
+        for child in value:
+            yield from delta_strings(child)
+
+
 def linked(row):
-    text = row.get("structured") or ""
-    try:
-        tree = json.loads(text)
-        text = json.dumps(tree, ensure_ascii=False)
-    except ValueError:
-        pass
-    text += " " + (row.get("link") or "") + " " + (row.get("snippet") or "")
-    raw = URLS.findall(html.unescape(text).replace("\\/", "/"))
+    structured = row.get("structured") or ""
+    blocks = list(delta_blocks(structured))
+    parts = list(delta_strings(blocks)) if blocks else [structured]
+    parts.extend((row.get("link") or "", row.get("snippet") or ""))
+    raw = URLS.findall(html.unescape(" ".join(parts)).replace("\\/", "/"))
     return {
         u
         for value in raw
@@ -432,7 +442,7 @@ def build_list(cache, rows, through):
         url = (
             page_url(entry["url"]) if not entry.get("noticeOnly") else entry["article"]
         )
-        if url and entry["date"] <= through:
+        if url and entry["date"].startswith(year) and entry["date"] <= through:
             key = f"{entry['gid']}|" + identity(url)
             urls[key] = {**entry, "url": url, "key": key, "region": "cn", "cover": ""}
     by_game = {name: g for g, name in PAGES.items()}
