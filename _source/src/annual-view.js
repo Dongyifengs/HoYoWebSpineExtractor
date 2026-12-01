@@ -107,6 +107,7 @@ export function renderAudit(host, report, projectUrl) {
       const meta = node('p', 'field-note', [item.game, day, versionLabel(item), item.activityType, item.partial ? '部分素材可预览' : labels[item.status], scan].filter(Boolean).join(' · '));
       row.append(title, meta);
       const links = [
+        ['公告活动入口', item.entryUrl && item.entryUrl !== item.url && item.entryUrl, true],
         ['原网页', item.url !== item.article && item.url, true],
         [snapshot ? '官方原址' : '来源', item.article, true],
         ['关联公告', item.referringArticle, true],
@@ -123,6 +124,22 @@ export function renderAudit(host, report, projectUrl) {
         row.append(link, document.createTextNode('　'));
       }
       if (item.note && item.status !== 'indexed') row.append(node('p', 'field-note', item.note));
+      if (item.occurrences?.length) {
+        const rounds = node('details');
+        rounds.append(node('summary', '', `祈愿盒换奖公告（${item.occurrences.length} 轮）`));
+        const notices = node('ul');
+        for (const occurrence of item.occurrences) {
+          const notice = node('li');
+          const original = node('a', '', occurrence.title);
+          original.href = occurrence.article;
+          original.target = '_blank';
+          original.rel = 'noopener noreferrer';
+          notice.append(document.createTextNode(`${occurrence.date} · `), original);
+          notices.append(notice);
+        }
+        rounds.append(notices);
+        row.append(rounds);
+      }
       list.append(row);
     }
   }

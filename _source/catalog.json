@@ -1353,6 +1353,36 @@
       "versionSource": "https://www.miyoushe.com/ys/article/32491551"
     },
     {
+      "id": "genshin-117921",
+      "manifest": "projects/genshin-117921/manifest.json",
+      "title": "《原神》百鬼戏话网页活动上线",
+      "game": "原神",
+      "eventDate": "2022-12-21",
+      "gameVersion": "3.3",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/32491551"
+    },
+    {
+      "id": "genshin-117919",
+      "manifest": "projects/genshin-117919/manifest.json",
+      "title": "「来自提瓦特的祝福」网页活动现已开启",
+      "game": "原神",
+      "eventDate": "2022-12-20",
+      "gameVersion": "3.3",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/32491551"
+    },
+    {
+      "id": "genshin-web-f0ef2e9cfebb",
+      "manifest": "projects/genshin-web-f0ef2e9cfebb/manifest.json",
+      "title": "米游币抽抽乐-原神专场现已开启！",
+      "game": "原神",
+      "eventDate": "2022-12-16",
+      "gameVersion": "3.3",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/32491551"
+    },
+    {
       "id": "genshin-web-9d26418ef720",
       "title": "「再小的约定，都是勇敢的开始」 - 招商银行联动H5上线",
       "game": "原神",
@@ -1373,6 +1403,16 @@
       "versionSource": "https://www.miyoushe.com/ys/article/30977118"
     },
     {
+      "id": "genshin-web-18fa3238baf6",
+      "manifest": "projects/genshin-web-18fa3238baf6/manifest.json",
+      "title": "「飘然踏绿茵」——《原神》新角色：流浪者分享H5正式上线",
+      "game": "原神",
+      "eventDate": "2022-12-05",
+      "gameVersion": "3.2",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/30977118"
+    },
+    {
       "id": "genshin-web-d83aa7a84620",
       "title": "3.3新版本「六入尽明，诸相皆无」先行展示页现已开启！",
       "game": "原神",
@@ -1381,6 +1421,36 @@
       "gameVersion": "3.2",
       "versionBasis": "按同期版本公告归类",
       "versionSource": "https://www.miyoushe.com/ys/article/30977118"
+    },
+    {
+      "id": "genshin-117857",
+      "manifest": "projects/genshin-117857/manifest.json",
+      "title": "《原神》无忧梦乡网页活动现已上线",
+      "game": "原神",
+      "eventDate": "2022-11-25",
+      "gameVersion": "3.2",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/30977118"
+    },
+    {
+      "id": "genshin-web-f6e810f1ad97",
+      "manifest": "projects/genshin-web-f6e810f1ad97/manifest.json",
+      "title": "米游币抽抽乐-原神专场现已开启！",
+      "game": "原神",
+      "eventDate": "2022-11-18",
+      "gameVersion": "3.2",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/30977118"
+    },
+    {
+      "id": "genshin-117798",
+      "manifest": "projects/genshin-117798/manifest.json",
+      "title": "「愿慧梦成真」",
+      "game": "原神",
+      "eventDate": "2022-10-28",
+      "gameVersion": "3.1",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/29470078"
     },
     {
       "id": "genshin-web-9c7bf90ee994",
@@ -1413,6 +1483,16 @@
       "versionSource": "https://www.miyoushe.com/ys/article/29470078"
     },
     {
+      "id": "genshin-117756",
+      "manifest": "projects/genshin-117756/manifest.json",
+      "title": "「回应心意之舞」",
+      "game": "原神",
+      "eventDate": "2022-10-08",
+      "gameVersion": "3.1",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/29470078"
+    },
+    {
       "id": "genshin-web-307037bf0e2d",
       "title": "「回应心意之舞」——《原神》新角色：妮露分享H5正式上线",
       "game": "原神",
@@ -1433,6 +1513,16 @@
       "versionSource": "https://www.miyoushe.com/ys/article/29470078"
     },
     {
+      "id": "genshin-117747",
+      "manifest": "projects/genshin-117747/manifest.json",
+      "title": "《原神》「林间寻游」网页活动现已开启",
+      "game": "原神",
+      "eventDate": "2022-09-29",
+      "gameVersion": "3.1",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/29470078"
+    },
+    {
       "id": "genshin-web-85693d8bb652",
       "title": "【已开奖】「林间寻游」网页活动现已开启！参与得原石等奖励~",
       "game": "原神",
@@ -1441,6 +1531,56 @@
       "gameVersion": "3.1",
       "versionBasis": "按同期版本公告归类",
       "versionSource": "https://www.miyoushe.com/ys/article/29470078"
+    },
+    {
+      "id": "genshin-web-9324be919cf2",
+      "manifest": "projects/genshin-web-9324be919cf2/manifest.json",
+      "title": "米游币抽抽乐-原神专场现已开启！",
+      "game": "原神",
+      "eventDate": "2022-09-29",
+      "gameVersion": "3.1",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/29470078"
+    },
+    {
+      "id": "genshin-web-2b3a75520189",
+      "manifest": "projects/genshin-web-2b3a75520189/manifest.json",
+      "title": "《原神》绘忆星辰网页活动现已上线",
+      "game": "原神",
+      "eventDate": "2022-09-28",
+      "gameVersion": "3.1",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/29470078"
+    },
+    {
+      "id": "genshin-web-f218e9bc8825",
+      "manifest": "projects/genshin-web-f218e9bc8825/manifest.json",
+      "title": "【签到有奖】「相遇之礼」累签活动开启！",
+      "game": "原神",
+      "eventDate": "2022-09-28",
+      "gameVersion": "3.1",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/29470078"
+    },
+    {
+      "id": "genshin-117708",
+      "manifest": "projects/genshin-117708/manifest.json",
+      "title": "《原神》线上音乐会2022网页活动现已开启",
+      "game": "原神",
+      "eventDate": "2022-09-25",
+      "gameVersion": "3.0",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/27827691"
+    },
+    {
+      "id": "genshin-117704",
+      "manifest": "projects/genshin-117704/manifest.json",
+      "title": "「炽沙的考验」",
+      "game": "原神",
+      "eventDate": "2022-09-23",
+      "gameVersion": "3.0",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/27827691"
     },
     {
       "id": "genshin-web-6def2e344192",
@@ -1473,11 +1613,41 @@
       "versionSource": "https://www.miyoushe.com/ys/article/27827691"
     },
     {
+      "id": "genshin-web-9429c447e66e",
+      "manifest": "projects/genshin-web-9429c447e66e/manifest.json",
+      "title": "米游币抽抽乐-原神专场现已开启！",
+      "game": "原神",
+      "eventDate": "2022-09-02",
+      "gameVersion": "3.0",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/27827691"
+    },
+    {
+      "id": "genshin-117604",
+      "manifest": "projects/genshin-117604/manifest.json",
+      "title": "「巡林小队，出发！」",
+      "game": "原神",
+      "eventDate": "2022-08-19",
+      "gameVersion": "2.8",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/25443489"
+    },
+    {
       "id": "genshin-web-54eb77e60b79",
       "title": "「巡林小队，出发！」—《原神》新角色：提纳里分享H5正式上线",
       "game": "原神",
       "eventDate": "2022-08-19",
       "manifest": "projects/genshin-web-54eb77e60b79/manifest.json",
+      "gameVersion": "2.8",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/25443489"
+    },
+    {
+      "id": "genshin-117596",
+      "manifest": "projects/genshin-117596/manifest.json",
+      "title": "纸间奇旅",
+      "game": "原神",
+      "eventDate": "2022-08-17",
       "gameVersion": "2.8",
       "versionBasis": "按同期版本公告归类",
       "versionSource": "https://www.miyoushe.com/ys/article/25443489"
@@ -1493,6 +1663,36 @@
       "versionSource": "https://www.miyoushe.com/ys/article/25443489"
     },
     {
+      "id": "genshin-117550",
+      "manifest": "projects/genshin-117550/manifest.json",
+      "title": "《原神》「海上绮梦录」网页活动限时开启",
+      "game": "原神",
+      "eventDate": "2022-07-22",
+      "gameVersion": "2.8",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/25443489"
+    },
+    {
+      "id": "genshin-web-e64da7147bae",
+      "manifest": "projects/genshin-web-e64da7147bae/manifest.json",
+      "title": "米游币抽抽乐-原神专场现已开启！",
+      "game": "原神",
+      "eventDate": "2022-07-15",
+      "gameVersion": "2.8",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/25443489"
+    },
+    {
+      "id": "genshin-117499",
+      "manifest": "projects/genshin-117499/manifest.json",
+      "title": "《原神》「蹦蹦史莱姆」网页活动限时开启",
+      "game": "原神",
+      "eventDate": "2022-07-04",
+      "gameVersion": "2.7",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/23340384"
+    },
+    {
       "id": "genshin-web-3a3a543a3648",
       "title": "2.8新版本「仲夏！幻夜？奇想曲！」先行展示页现已开启！",
       "game": "原神",
@@ -1501,6 +1701,26 @@
       "gameVersion": "2.7",
       "versionBasis": "按同期版本公告归类",
       "versionSource": "https://www.miyoushe.com/ys/article/23340384"
+    },
+    {
+      "id": "genshin-web-7c350872f691",
+      "manifest": "projects/genshin-web-7c350872f691/manifest.json",
+      "title": "米游币抽抽乐-原神专场现已开启！",
+      "game": "原神",
+      "eventDate": "2022-06-10",
+      "gameVersion": "2.7",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/23340384"
+    },
+    {
+      "id": "genshin-117422",
+      "manifest": "projects/genshin-117422/manifest.json",
+      "title": "「引君入彀」",
+      "game": "原神",
+      "eventDate": "2022-05-26",
+      "gameVersion": "2.6",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/19691956"
     },
     {
       "id": "genshin-web-776bd14350dc",
@@ -1523,6 +1743,16 @@
       "versionSource": "https://www.miyoushe.com/ys/article/19691956"
     },
     {
+      "id": "genshin-117386",
+      "manifest": "projects/genshin-117386/manifest.json",
+      "title": "《原神》「假日冒险？出发！」网页活动现已开启",
+      "game": "原神",
+      "eventDate": "2022-04-29",
+      "gameVersion": "2.6",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/19691956"
+    },
+    {
       "id": "genshin-web-11d5e7bd1576",
       "title": "【已开奖】「假日冒险？出发！」网页活动现已开启！参与得原石等",
       "game": "原神",
@@ -1531,6 +1761,36 @@
       "gameVersion": "2.6",
       "versionBasis": "按同期版本公告归类",
       "versionSource": "https://www.miyoushe.com/ys/article/19691956"
+    },
+    {
+      "id": "genshin-117381",
+      "manifest": "projects/genshin-117381/manifest.json",
+      "title": "《原神》「轻风雅游」网页活动现已开启",
+      "game": "原神",
+      "eventDate": "2022-04-22",
+      "gameVersion": "2.6",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/19691956"
+    },
+    {
+      "id": "genshin-web-f00cf576cc6e",
+      "manifest": "projects/genshin-web-f00cf576cc6e/manifest.json",
+      "title": "米游币抽抽乐-原神专场现已开启！",
+      "game": "原神",
+      "eventDate": "2022-04-01",
+      "gameVersion": "2.6",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/19691956"
+    },
+    {
+      "id": "genshin-117330",
+      "manifest": "projects/genshin-117330/manifest.json",
+      "title": "「花开有时」",
+      "game": "原神",
+      "eventDate": "2022-03-25",
+      "gameVersion": "2.5",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/17699231"
     },
     {
       "id": "genshin-web-69a1b10cc909",
@@ -1553,6 +1813,26 @@
       "versionSource": "https://www.miyoushe.com/ys/article/17699231"
     },
     {
+      "id": "genshin-web-b63b5b555f23",
+      "manifest": "projects/genshin-web-b63b5b555f23/manifest.json",
+      "title": "米游币抽抽乐-原神专场现已开启！",
+      "game": "原神",
+      "eventDate": "2022-02-18",
+      "gameVersion": "2.5",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/17699231"
+    },
+    {
+      "id": "genshin-117251",
+      "manifest": "projects/genshin-117251/manifest.json",
+      "title": "「狐行花坂 漫步世间」",
+      "game": "原神",
+      "eventDate": "2022-02-11",
+      "gameVersion": "2.4",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/14130060"
+    },
+    {
       "id": "genshin-web-5600499c3d35",
       "title": "「狐行花坂 漫步世间」——《原神》八重神子分享H5正式上线。",
       "game": "原神",
@@ -1573,184 +1853,14 @@
       "versionSource": "https://www.miyoushe.com/ys/article/14130060"
     },
     {
-      "id": "genshin-117921",
-      "manifest": "projects/genshin-117921/manifest.json",
-      "title": "《原神》百鬼戏话网页活动上线",
-      "game": "原神",
-      "eventDate": "2022-12-21",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "genshin-117919",
-      "manifest": "projects/genshin-117919/manifest.json",
-      "title": "「来自提瓦特的祝福」网页活动现已开启",
-      "game": "原神",
-      "eventDate": "2022-12-20",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "genshin-web-18fa3238baf6",
-      "manifest": "projects/genshin-web-18fa3238baf6/manifest.json",
-      "title": "「飘然踏绿茵」——《原神》新角色：流浪者分享H5正式上线",
-      "game": "原神",
-      "eventDate": "2022-12-05",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "genshin-117857",
-      "manifest": "projects/genshin-117857/manifest.json",
-      "title": "《原神》无忧梦乡网页活动现已上线",
-      "game": "原神",
-      "eventDate": "2022-11-25",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "genshin-117798",
-      "manifest": "projects/genshin-117798/manifest.json",
-      "title": "「愿慧梦成真」",
-      "game": "原神",
-      "eventDate": "2022-10-28",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "genshin-117756",
-      "manifest": "projects/genshin-117756/manifest.json",
-      "title": "「回应心意之舞」",
-      "game": "原神",
-      "eventDate": "2022-10-08",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "genshin-117747",
-      "manifest": "projects/genshin-117747/manifest.json",
-      "title": "《原神》「林间寻游」网页活动现已开启",
-      "game": "原神",
-      "eventDate": "2022-09-29",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "genshin-web-2b3a75520189",
-      "manifest": "projects/genshin-web-2b3a75520189/manifest.json",
-      "title": "《原神》绘忆星辰网页活动现已上线",
-      "game": "原神",
-      "eventDate": "2022-09-28",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "genshin-117708",
-      "manifest": "projects/genshin-117708/manifest.json",
-      "title": "《原神》线上音乐会2022网页活动现已开启",
-      "game": "原神",
-      "eventDate": "2022-09-25",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "genshin-117704",
-      "manifest": "projects/genshin-117704/manifest.json",
-      "title": "「炽沙的考验」",
-      "game": "原神",
-      "eventDate": "2022-09-23",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "genshin-117604",
-      "manifest": "projects/genshin-117604/manifest.json",
-      "title": "「巡林小队，出发！」",
-      "game": "原神",
-      "eventDate": "2022-08-19",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "genshin-117596",
-      "manifest": "projects/genshin-117596/manifest.json",
-      "title": "纸间奇旅",
-      "game": "原神",
-      "eventDate": "2022-08-17",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "genshin-117550",
-      "manifest": "projects/genshin-117550/manifest.json",
-      "title": "《原神》「海上绮梦录」网页活动限时开启",
-      "game": "原神",
-      "eventDate": "2022-07-22",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "genshin-117499",
-      "manifest": "projects/genshin-117499/manifest.json",
-      "title": "《原神》「蹦蹦史莱姆」网页活动限时开启",
-      "game": "原神",
-      "eventDate": "2022-07-04",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "genshin-117422",
-      "manifest": "projects/genshin-117422/manifest.json",
-      "title": "「引君入彀」",
-      "game": "原神",
-      "eventDate": "2022-05-26",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "genshin-117386",
-      "manifest": "projects/genshin-117386/manifest.json",
-      "title": "《原神》「假日冒险？出发！」网页活动现已开启",
-      "game": "原神",
-      "eventDate": "2022-04-29",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "genshin-117381",
-      "manifest": "projects/genshin-117381/manifest.json",
-      "title": "《原神》「轻风雅游」网页活动现已开启",
-      "game": "原神",
-      "eventDate": "2022-04-22",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "genshin-117330",
-      "manifest": "projects/genshin-117330/manifest.json",
-      "title": "「花开有时」",
-      "game": "原神",
-      "eventDate": "2022-03-25",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "genshin-117251",
-      "manifest": "projects/genshin-117251/manifest.json",
-      "title": "「狐行花坂 漫步世间」",
-      "game": "原神",
-      "eventDate": "2022-02-11",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
       "id": "genshin-117235",
       "manifest": "projects/genshin-117235/manifest.json",
       "title": "「流彩贺佳节」网页活动现已开启",
       "game": "原神",
       "eventDate": "2022-01-29",
-      "gameVersion": "",
-      "versionBasis": "未标明"
+      "gameVersion": "2.4",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/14130060"
     },
     {
       "id": "genshin-117223",
@@ -1758,8 +1868,19 @@
       "title": "《原神》尘歌宴仙归网页活动现已上线",
       "game": "原神",
       "eventDate": "2022-01-28",
-      "gameVersion": "",
-      "versionBasis": "未标明"
+      "gameVersion": "2.4",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/14130060"
+    },
+    {
+      "id": "genshin-web-ab2fe4995443",
+      "manifest": "projects/genshin-web-ab2fe4995443/manifest.json",
+      "title": "米游币抽抽乐-原神专场现已开启！",
+      "game": "原神",
+      "eventDate": "2022-01-07",
+      "gameVersion": "2.4",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/14130060"
     },
     {
       "id": "genshin-web-c06d9e505fd7",
@@ -2432,6 +2553,16 @@
       "versionSource": "https://bh3.mihoyo.com/news/693/120194"
     },
     {
+      "id": "bh3-web-5f9610ddfc67",
+      "manifest": "projects/bh3-web-5f9610ddfc67/manifest.json",
+      "title": "【米游币祈愿盒】全新玩法现已开启！",
+      "game": "崩坏3",
+      "eventDate": "2022-11-24",
+      "gameVersion": "6.2",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://bh3.mihoyo.com/news/693/120194"
+    },
+    {
       "id": "bh3-web-a6617234f715",
       "title": "【活动】米游币抽抽乐-崩坏3专场现已开启！",
       "game": "崩坏3",
@@ -2713,6 +2844,15 @@
       "title": "【米游币祈愿盒】崩坏学园2奖品上新！",
       "game": "崩坏学园2",
       "eventDate": "2023-01-18",
+      "gameVersion": "",
+      "versionBasis": "未标明"
+    },
+    {
+      "id": "bh2-web-dbd398ae01c7",
+      "manifest": "projects/bh2-web-dbd398ae01c7/manifest.json",
+      "title": "【米游币祈愿盒】崩坏学园2奖品上新！",
+      "game": "崩坏学园2",
+      "eventDate": "2022-11-24",
       "gameVersion": "",
       "versionBasis": "未标明"
     },
@@ -3760,6 +3900,16 @@
       "versionSource": "https://www.miyoushe.com/wd/article/29484892"
     },
     {
+      "id": "tot-web-53bba271e5e6",
+      "manifest": "projects/tot-web-53bba271e5e6/manifest.json",
+      "title": "【米游币祈愿盒】未定事件簿奖品上新！",
+      "game": "未定事件簿",
+      "eventDate": "2022-11-24",
+      "gameVersion": "2.7",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/wd/article/29484892"
+    },
+    {
       "id": "tot-web-7fe267c12caf",
       "title": "【米游币抽抽乐】莫弈生日专场开启！",
       "game": "未定事件簿",
@@ -4212,7 +4362,8 @@
     2026,
     2025,
     2024,
-    2023
+    2023,
+    2022
   ],
   "projectAliases": {
     "hsr-web-9d2999c6c192": {

@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "bh3-web-5f9610ddfc67",
+  "title": "【米游币祈愿盒】全新玩法现已开启！",
+  "subtitle": "崩坏3 · 国服",
+  "game": "崩坏3",
+  "kind": "官方网页",
+  "eventDate": "2022-11-24",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/bbs/event/mihoyo-coin/detail.html?biz=bh3",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2022/11/24/73565533/8851530b7b74dc9557c5beb50ec22937_4629221986558858189.png",
+    "alt": "【米游币祈愿盒】全新玩法现已开启！",
+    "sourceUrl": "https://www.miyoushe.com/bh3/article/31965971",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 1,
+  "textureCount": 1,
+  "tags": [
+    "崩坏3",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/bh3/article/31965971",
+    "title": "【米游币祈愿盒】全新玩法现已开启！",
+    "publishedAt": "2022-11-24",
+    "source": "https://www.miyoushe.com/bh3/article/31965971"
+  },
+  "activityPeriod": "公告发布于 2022-11-24。各期共用此入口，当前可播放资源核验于 2026-12-01",
+  "activitySummary": "【米游币祈愿盒】全新玩法现已开启！",
+  "importAudit": {
+    "files": 13,
+    "skeletons": 1,
+    "atlases": 1,
+    "linkedPages": [
+      "https://webstatic.mihoyo.com/bbs/event/mihoyo-coin/detail.html?biz=bh3",
+      "https://webstatic.mihoyo.com/bbs/event/mihoyo-coin/rule.html?biz=bh3"
+    ]
+  }
+}

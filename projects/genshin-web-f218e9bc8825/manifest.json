@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-f218e9bc8825",
+  "title": "【签到有奖】「相遇之礼」累签活动开启！",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "官方网页",
+  "eventDate": "2022-09-28",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/bbs/event/e20220906yka/index.html?bbs_presentation_style=fullscreen&utm_source=bbs&utm_medium=mys&utm_campaign=arti",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2022/09/27/75276550/e0a8e69f29ce9e462b5a31136e24ee86_1752926493590102390.png",
+    "alt": "【签到有奖】「相遇之礼」累签活动开启！",
+    "sourceUrl": "https://www.miyoushe.com/ys/article/29461757",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 6,
+  "textureCount": 6,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/ys/article/29461757",
+    "title": "【签到有奖】「相遇之礼」累签活动开启！",
+    "publishedAt": "2022-09-28",
+    "source": "https://www.miyoushe.com/ys/article/29461757"
+  },
+  "activityPeriod": "公告发布于 2022-09-28",
+  "activitySummary": "【签到有奖】「相遇之礼」累签活动开启！",
+  "importAudit": {
+    "files": 13,
+    "skeletons": 6,
+    "atlases": 6
+  }
+}

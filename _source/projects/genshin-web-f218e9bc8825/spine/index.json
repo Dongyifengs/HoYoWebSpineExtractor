@@ -1,0 +1,218 @@
+{
+  "schemaVersion": 1,
+  "projectId": "genshin-web-f218e9bc8825",
+  "items": [
+    {
+      "id": "card",
+      "name": "card",
+      "version": "4.1.08",
+      "animations": [
+        "in",
+        "loop",
+        "out",
+        "over"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bbs/event/e20220906yka/vendors_6d8bcd7356786ccafe33.js",
+        "format": "embedded-json",
+        "sizeBytes": 5737,
+        "key": "@byte:1458388",
+        "sourceSha256": "28733a52002751ceaca8e20a9712e9dedee70883e4966a51fd54a46a50e5cf64"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bbs/event/e20220906yka/vendors_6d8bcd7356786ccafe33.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 311,
+        "key": "@byte:1458021",
+        "sourceSha256": "28733a52002751ceaca8e20a9712e9dedee70883e4966a51fd54a46a50e5cf64"
+      },
+      "textures": [
+        {
+          "page": "card.png",
+          "url": "https://webstatic.mihoyo.com/bbs/event/e20220906yka/images/card.1a525c7e..png",
+          "sizeBytes": 126948
+        }
+      ]
+    },
+    {
+      "id": "card_box",
+      "name": "card_box",
+      "version": "4.1.08",
+      "animations": [
+        "loop",
+        "out"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bbs/event/e20220906yka/vendors_6d8bcd7356786ccafe33.js",
+        "format": "embedded-json",
+        "sizeBytes": 23136,
+        "key": "@byte:1464753",
+        "sourceSha256": "28733a52002751ceaca8e20a9712e9dedee70883e4966a51fd54a46a50e5cf64"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bbs/event/e20220906yka/vendors_6d8bcd7356786ccafe33.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 529,
+        "key": "@byte:1464154",
+        "sourceSha256": "28733a52002751ceaca8e20a9712e9dedee70883e4966a51fd54a46a50e5cf64"
+      },
+      "textures": [
+        {
+          "page": "card_box.png",
+          "url": "https://webstatic.mihoyo.com/bbs/event/e20220906yka/images/card_box.0909a859..png",
+          "sizeBytes": 160478
+        }
+      ]
+    },
+    {
+      "id": "paimen",
+      "name": "paimen",
+      "version": "4.0-from-4.1.09",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bbs/event/e20220906yka/vendors_6d8bcd7356786ccafe33.js",
+        "format": "embedded-json",
+        "sizeBytes": 52251,
+        "key": "@byte:1490309",
+        "sourceSha256": "28733a52002751ceaca8e20a9712e9dedee70883e4966a51fd54a46a50e5cf64"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bbs/event/e20220906yka/vendors_6d8bcd7356786ccafe33.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2181,
+        "key": "@byte:1487946",
+        "sourceSha256": "28733a52002751ceaca8e20a9712e9dedee70883e4966a51fd54a46a50e5cf64"
+      },
+      "textures": [
+        {
+          "page": "paimen.png",
+          "url": "https://webstatic.mihoyo.com/bbs/event/e20220906yka/images/paimen.27b4e2c2..png",
+          "sizeBytes": 421192
+        }
+      ]
+    },
+    {
+      "id": "card_box_pc",
+      "name": "card_box_pc",
+      "version": "4.1.09",
+      "animations": [
+        "loop",
+        "out"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bbs/event/e20220906yka/vendors_6d8bcd7356786ccafe33.js",
+        "format": "embedded-json",
+        "sizeBytes": 45198,
+        "key": "@byte:1576316",
+        "sourceSha256": "28733a52002751ceaca8e20a9712e9dedee70883e4966a51fd54a46a50e5cf64"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bbs/event/e20220906yka/vendors_6d8bcd7356786ccafe33.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 617,
+        "key": "@byte:1575621",
+        "sourceSha256": "28733a52002751ceaca8e20a9712e9dedee70883e4966a51fd54a46a50e5cf64"
+      },
+      "textures": [
+        {
+          "page": "card_box_pc.png",
+          "url": "https://webstatic.mihoyo.com/bbs/event/e20220906yka/images/card_box_pc.541d2065..png",
+          "sizeBytes": 239113
+        }
+      ]
+    },
+    {
+      "id": "card_pc",
+      "name": "card_pc",
+      "version": "4.1.09",
+      "animations": [
+        "in",
+        "loop",
+        "out",
+        "over"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bbs/event/e20220906yka/vendors_6d8bcd7356786ccafe33.js",
+        "format": "embedded-json",
+        "sizeBytes": 5468,
+        "key": "@byte:1621876",
+        "sourceSha256": "28733a52002751ceaca8e20a9712e9dedee70883e4966a51fd54a46a50e5cf64"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bbs/event/e20220906yka/vendors_6d8bcd7356786ccafe33.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 232,
+        "key": "@byte:1621593",
+        "sourceSha256": "28733a52002751ceaca8e20a9712e9dedee70883e4966a51fd54a46a50e5cf64"
+      },
+      "textures": [
+        {
+          "page": "card_pc.png",
+          "url": "https://webstatic.mihoyo.com/bbs/event/e20220906yka/images/card_pc.af23ec50..png",
+          "sizeBytes": 168518
+        }
+      ]
+    },
+    {
+      "id": "paimen_pc",
+      "name": "paimen_pc",
+      "version": "4.1.09",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bbs/event/e20220906yka/vendors_6d8bcd7356786ccafe33.js",
+        "format": "embedded-json",
+        "sizeBytes": 52245,
+        "key": "@byte:1629739",
+        "sourceSha256": "28733a52002751ceaca8e20a9712e9dedee70883e4966a51fd54a46a50e5cf64"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bbs/event/e20220906yka/vendors_6d8bcd7356786ccafe33.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2184,
+        "key": "@byte:1627373",
+        "sourceSha256": "28733a52002751ceaca8e20a9712e9dedee70883e4966a51fd54a46a50e5cf64"
+      },
+      "textures": [
+        {
+          "page": "paimen_pc.png",
+          "url": "https://webstatic.mihoyo.com/bbs/event/e20220906yka/images/paimen_pc.27b4e2c2..png",
+          "sizeBytes": 421192
+        }
+      ]
+    }
+  ]
+}

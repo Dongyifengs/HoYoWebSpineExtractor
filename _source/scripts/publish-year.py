@@ -9,6 +9,7 @@ from collections import Counter
 from copy import deepcopy
 from datetime import date
 from pathlib import Path
+from urllib.parse import parse_qs, urlsplit
 
 from importer.year_sources import read_json, write_json
 
@@ -212,7 +213,55 @@ def correct_snapshot_event(event, aliases, sources, manifests):
             event[key] = correction[key]
 
 
-def update_snapshot_report(report, catalog, sources, manifests):
+def verified_wishbox_views(seeds):
+    views = {}
+    for seed in seeds:
+        index = seed.get("wishboxIndex")
+        if not index:
+            continue
+        detail = seed["url"]
+        biz = parse_qs(urlsplit(index).query).get("biz", [])
+        folder = "https://webstatic.mihoyo.com/bbs/event/mihoyo-coin"
+        if (len(biz) != 1 or inv.identity(index) != folder + "?biz=" + biz[0]
+                or inv.identity(detail) != folder + "/detail.html?biz=" + biz[0]):
+            continue
+        for url in (index, detail):
+            key = (inv.PAGES[seed["gid"]], seed["date"], seed["article"], inv.identity(url))
+            views[key] = seed
+    return views
+
+
+def merge_wishbox_events(events, views):
+    groups = {}
+    for event in events:
+        key = (event.get("game"), event.get("date"), event.get("article"), inv.identity(event["url"]))
+        seed = views.get(key)
+        if seed:
+            groups.setdefault((*key[:3], inv.identity(seed["url"])), []).append(event)
+    duplicates = set()
+    for key, rows in groups.items():
+        seed = views[key]
+        index, detail = seed["wishboxIndex"], seed["url"]
+        by_project = {}
+        for row in rows:
+            if row["status"] == "indexed" and row.get("projectId"):
+                by_project.setdefault(row["projectId"], []).append(row)
+        for matches in by_project.values():
+            kept = matches[0]
+            kept.update(url=detail, entryUrl=index)
+            if seed.get("occurrences"):
+                kept["occurrences"] = seed["occurrences"]
+            kept["attempts"] = max(r.get("attempts", 0) for r in matches)
+            kept["postersRead"] = max(r.get("postersRead", 0) for r in matches)
+            duplicates.update(id(r) for r in matches[1:])
+        if len(by_project) == 1:
+            # Older reports may still label the very same notice's index as unmatched.
+            duplicates.update(id(r) for r in rows if r["status"] == "unmatched"
+                              and not r.get("projectId") and inv.identity(r["url"]) == inv.identity(index))
+    return [row for row in events if id(row) not in duplicates]
+
+
+def update_snapshot_report(report, catalog, sources, manifests, wishbox_views=None):
     for event in report["events"]:
         correct_snapshot_event(event, catalog["projectAliases"], sources, manifests)
     indexed = {e["projectId"]: e for e in report["events"] if e.get("status") == "indexed" and e.get("projectId")}
@@ -230,6 +279,8 @@ def update_snapshot_report(report, catalog, sources, manifests):
                      url=manifest["sourceUrl"], article=manifest["sourceUrl"],
                      activityType="常设页快照", gameVersion="", versionBasis="未标明")
         event.pop("versionSource", None)
+    if wishbox_views:
+        report["events"] = merge_wishbox_events(report["events"], wishbox_views)
     report["counts"] = dict(Counter(e["status"] for e in report["events"]))
     projects = Counter(m["game"] for m in manifests.values()
                        if m["eventDate"][:4] == str(report["year"]))
@@ -543,14 +594,15 @@ def publish(through, checked_on=None, supplements=()):
         ),
         "events": events,
     }
-    update_snapshot_report(report, catalog, sources, manifests)
+    wishbox_views = verified_wishbox_views(seeds)
+    update_snapshot_report(report, catalog, sources, manifests, wishbox_views)
     current_path = folder / ("annual-audit.json" if year == 2026 else f"history/{year}.json")
     for prior_path in (folder / "annual-audit.json", *sorted((folder / "history").glob("????.json"))):
         if prior_path == current_path or not prior_path.exists():
             continue
         previous = read_json(prior_path)
         before = deepcopy(previous)
-        update_snapshot_report(previous, catalog, sources, manifests)
+        update_snapshot_report(previous, catalog, sources, manifests, wishbox_views)
         if before != previous:
             write_json(prior_path, previous)
     write_json(

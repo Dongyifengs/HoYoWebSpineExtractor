@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "tot-web-53bba271e5e6",
+  "title": "【米游币祈愿盒】未定事件簿奖品上新！",
+  "subtitle": "未定事件簿 · 国服",
+  "game": "未定事件簿",
+  "kind": "官方网页",
+  "eventDate": "2022-11-24",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/bbs/event/mihoyo-coin/detail.html?biz=wd",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2022/11/23/76089446/84f8f51b7149f2f1ae8459057389c641_1333957784541945879.jpg",
+    "alt": "【米游币祈愿盒】未定事件簿奖品上新！",
+    "sourceUrl": "https://www.miyoushe.com/wd/article/31965553",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 1,
+  "textureCount": 1,
+  "tags": [
+    "未定事件簿",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/wd/article/31965553",
+    "title": "【米游币祈愿盒】未定事件簿奖品上新！",
+    "publishedAt": "2022-11-24",
+    "source": "https://www.miyoushe.com/wd/article/31965553"
+  },
+  "activityPeriod": "公告发布于 2022-11-24。各期共用此入口，当前可播放资源核验于 2026-12-01",
+  "activitySummary": "【米游币祈愿盒】未定事件簿奖品上新！",
+  "importAudit": {
+    "files": 13,
+    "skeletons": 1,
+    "atlases": 1,
+    "linkedPages": [
+      "https://webstatic.mihoyo.com/bbs/event/mihoyo-coin/detail.html?biz=wd",
+      "https://webstatic.mihoyo.com/bbs/event/mihoyo-coin/rule.html?biz=wd"
+    ]
+  }
+}
