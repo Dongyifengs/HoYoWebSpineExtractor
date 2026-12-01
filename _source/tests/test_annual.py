@@ -115,6 +115,12 @@ class AnnualTests(unittest.IsolatedAsyncioTestCase):
                 self.assertEqual(assets(record["id"]), assets(record["snapshotId"]))
                 self.assertTrue((root / "projects" / record["id"] / "index.html").is_file())
 
+    def test_import_uses_public_parameters_only(self):
+        base = "https://act.mihoyo.com/bbs/event/demo"
+        source = base + "?accessToken=fixture&id=activity#/todos?session_token=fixture&tab=2"
+        self.assertEqual(inventory.page_url(source), base + "?id=activity#/todos?tab=2")
+        self.assertEqual(inventory.identity(source), inventory.identity(base + "?id=activity#/todos?tab=2"))
+
     def test_short_link_next_to_chinese_prose(self):
         url = "https://mhyurl.cn/lBWmJKdxk"
         row = {"title": "小活动", "snippet": url + "，还有机会受邀参与哦！"}

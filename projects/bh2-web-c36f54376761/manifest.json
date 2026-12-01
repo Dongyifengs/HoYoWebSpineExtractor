@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "bh2-web-c36f54376761",
+  "title": "【活动】米游币抽抽乐-崩崩酷暑大作战！",
+  "subtitle": "崩坏学园2 · 国服",
+  "game": "崩坏学园2",
+  "kind": "抽奖互动",
+  "eventDate": "2020-08-07",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/bbs/event/bbs-supplybox/index.html?bbs_presentation_style=fullscreen&bbs_auth_required=true&act_id=e202008032236081&utm_source=mys&utm_medium=article&utm_campaign=4",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2020/08/07/6083067/d42665d94c85d2d2e764c99a68bc2ee7_4229555279034753291.png",
+    "alt": "【活动】米游币抽抽乐-崩崩酷暑大作战！",
+    "sourceUrl": "https://www.miyoushe.com/bh2/article/1564787",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 1,
+  "textureCount": 1,
+  "tags": [
+    "崩坏学园2",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/bh2/article/1564787",
+    "title": "【活动】米游币抽抽乐-崩崩酷暑大作战！",
+    "publishedAt": "2020-08-07",
+    "source": "https://www.miyoushe.com/bh2/article/1564787"
+  },
+  "activityPeriod": "公告发布于 2020-08-07",
+  "activitySummary": "【活动】米游币抽抽乐-崩崩酷暑大作战！",
+  "importAudit": {
+    "files": 8,
+    "skeletons": 1,
+    "atlases": 1
+  }
+}

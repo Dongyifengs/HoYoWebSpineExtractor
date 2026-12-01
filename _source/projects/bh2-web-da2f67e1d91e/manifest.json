@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "bh2-web-da2f67e1d91e",
+  "title": "【活动】崩坏学园2「miHoYo CROSS」专场抽抽乐",
+  "subtitle": "崩坏学园2 · 国服",
+  "game": "崩坏学园2",
+  "kind": "抽奖互动",
+  "eventDate": "2020-11-27",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/bbs/event/bbs-supplybox/index.html?bbs_presentation_style=fullscreen&bbs_auth_required=true&act_id=e202011262210491&utm_source=mys&utm_medium=pc&utm_campaign=8",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2020/11/27/75638713/b52fdc91539f94a56b6dc9c6dbeeb67c_6567167539026479281.jpeg",
+    "alt": "【活动】崩坏学园2「miHoYo CROSS」专场抽抽乐",
+    "sourceUrl": "https://www.miyoushe.com/bh2/article/2848549",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 1,
+  "textureCount": 1,
+  "tags": [
+    "崩坏学园2",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/bh2/article/2848549",
+    "title": "【活动】崩坏学园2「miHoYo CROSS」专场抽抽乐",
+    "publishedAt": "2020-11-27",
+    "source": "https://www.miyoushe.com/bh2/article/2848549"
+  },
+  "activityPeriod": "公告发布于 2020-11-27",
+  "activitySummary": "【活动】崩坏学园2「miHoYo CROSS」专场抽抽乐",
+  "importAudit": {
+    "files": 8,
+    "skeletons": 1,
+    "atlases": 1
+  }
+}

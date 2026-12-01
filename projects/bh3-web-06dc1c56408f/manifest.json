@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "bh3-web-06dc1c56408f",
+  "title": "【活动】联动即将开启！分享领SP角色补给卡，还可参与抽奖！",
+  "subtitle": "崩坏3 · 国服",
+  "game": "崩坏3",
+  "kind": "联动 / 联名",
+  "eventDate": "2020-12-22",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/bh3/event/e20201221eva/index.html?utm_source=qr&utm_medium=bbs",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2020/12/22/73565430/ed072744ae7e43a2f46879958b85b6c4_3801040366729987137.jpg",
+    "alt": "【活动】联动即将开启！分享领SP角色补给卡，还可参与抽奖！",
+    "sourceUrl": "https://www.miyoushe.com/bh3/article/3246762",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 22,
+  "textureCount": 22,
+  "tags": [
+    "崩坏3",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/bh3/article/3246762",
+    "title": "【活动】联动即将开启！分享领SP角色补给卡，还可参与抽奖！",
+    "publishedAt": "2020-12-22",
+    "source": "https://www.miyoushe.com/bh3/article/3246762"
+  },
+  "activityPeriod": "公告发布于 2020-12-22",
+  "activitySummary": "【活动】联动即将开启！分享领SP角色补给卡，还可参与抽奖！",
+  "importAudit": {
+    "files": 82,
+    "skeletons": 22,
+    "atlases": 22
+  }
+}

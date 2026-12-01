@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-26fec4c9bf8b",
+  "title": "【已开奖】可莉日常大揭秘！米游币抽抽乐现已上线！",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "抽奖互动",
+  "eventDate": "2020-07-27",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/bbs/event/bbs-supplybox/index.html?bbs_presentation_style=fullscreen&bbs_auth_required=true&act_id=e202007212202511",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2020/07/27/86ff603556da74a01b2deb190a293d93_8662660277423230626.png",
+    "alt": "【已开奖】可莉日常大揭秘！米游币抽抽乐现已上线！",
+    "sourceUrl": "https://www.miyoushe.com/ys/article/1512020",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 1,
+  "textureCount": 1,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/ys/article/1512020",
+    "title": "【已开奖】可莉日常大揭秘！米游币抽抽乐现已上线！",
+    "publishedAt": "2020-07-27",
+    "source": "https://www.miyoushe.com/ys/article/1512020"
+  },
+  "activityPeriod": "公告发布于 2020-07-27",
+  "activitySummary": "【已开奖】可莉日常大揭秘！米游币抽抽乐现已上线！",
+  "importAudit": {
+    "files": 8,
+    "skeletons": 1,
+    "atlases": 1
+  }
+}

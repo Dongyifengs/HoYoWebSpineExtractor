@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-d29d152439d4",
+  "title": "【已开奖】弦上回音——为温迪庆生赢「启程测试」资格",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "小游戏 / 互动",
+  "eventDate": "2020-06-12",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/ys/event/e20200612music/index.html?utm_source=ys&utm_medium=news&utm_campaign=10",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2020/06/12/75276550/883be45e75edfa3ca3f80e3e233a2450_1381319839832940065.png",
+    "alt": "【已开奖】弦上回音——为温迪庆生赢「启程测试」资格",
+    "sourceUrl": "https://www.miyoushe.com/ys/article/1301565",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 18,
+  "textureCount": 18,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/ys/article/1301565",
+    "title": "【已开奖】弦上回音——为温迪庆生赢「启程测试」资格",
+    "publishedAt": "2020-06-12",
+    "source": "https://www.miyoushe.com/ys/article/1301565"
+  },
+  "activityPeriod": "公告发布于 2020-06-12",
+  "activitySummary": "【已开奖】弦上回音——为温迪庆生赢「启程测试」资格",
+  "importAudit": {
+    "files": 10,
+    "skeletons": 18,
+    "atlases": 18
+  }
+}

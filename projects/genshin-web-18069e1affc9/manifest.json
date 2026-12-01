@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-18069e1affc9",
+  "title": "1.2新版本「白垩与黑龙」先行展示页现已开启！",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "官方网页",
+  "eventDate": "2020-12-20",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/ys/event/e20201216new/index.html?bbs_landscape=true&bbs_presentation_style=fullscreen",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2020/12/20/75276545/fa9a4a8352c5668a3b0eca6bd05ed110_8936934771060181934.jpg",
+    "alt": "1.2新版本「白垩与黑龙」先行展示页现已开启！",
+    "sourceUrl": "https://www.miyoushe.com/ys/article/3222305",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 11,
+  "textureCount": 12,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/ys/article/3222305",
+    "title": "1.2新版本「白垩与黑龙」先行展示页现已开启！",
+    "publishedAt": "2020-12-20",
+    "source": "https://www.miyoushe.com/ys/article/3222305"
+  },
+  "activityPeriod": "公告发布于 2020-12-20",
+  "activitySummary": "1.2新版本「白垩与黑龙」先行展示页现已开启！",
+  "importAudit": {
+    "files": 9,
+    "skeletons": 12,
+    "atlases": 12,
+    "issues": [
+      "dragmodel.png：贴图地址尚未唯一确认"
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-f726a2328d24",
+  "title": "原神公测狂欢，海量周边大放送！",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "官方网页",
+  "eventDate": "2020-09-30",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/bbs/event/bbs-supplybox/index.html?bbs_presentation_style=fullscreen&bbs_auth_required=true&act_id=e202009021940531&utm_source=mys&utm_medium=article&utm_campaign=4",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2020/09/30/75276550/282a80e55d3f95999bc1124682ba56c0_2520996503763499666.jpg",
+    "alt": "原神公测狂欢，海量周边大放送！",
+    "sourceUrl": "https://www.miyoushe.com/ys/article/1939588",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 1,
+  "textureCount": 1,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/ys/article/1939588",
+    "title": "原神公测狂欢，海量周边大放送！",
+    "publishedAt": "2020-09-30",
+    "source": "https://www.miyoushe.com/ys/article/1939588"
+  },
+  "activityPeriod": "公告发布于 2020-09-30",
+  "activitySummary": "原神公测狂欢，海量周边大放送！",
+  "importAudit": {
+    "files": 8,
+    "skeletons": 1,
+    "atlases": 1
+  }
+}

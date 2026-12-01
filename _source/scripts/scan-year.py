@@ -8,6 +8,7 @@ from concurrent.futures import ProcessPoolExecutor, as_completed
 from urllib.parse import parse_qs, urljoin, urlsplit
 
 import httpx
+from importer.public_data import strip_private_parameters
 from importer.shares import inspect_share
 from importer.year_sources import read_json, write_json
 
@@ -16,7 +17,7 @@ sync = importlib.import_module("sync-news")
 
 
 async def recognize(row):
-    url = row["url"]
+    url = strip_private_parameters(row["url"])
     if urlsplit(url).hostname == "minas.mihoyo.com" and urlsplit(url).path.startswith(
         "/d/"
     ):
@@ -150,7 +151,7 @@ def main(args):
                 i,
                 len(futures),
                 future.result(),
-                futures[future]["key"][:115],
+                strip_private_parameters(futures[future]["key"])[:115],
                 flush=True,
             )
 

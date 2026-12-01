@@ -1,0 +1,642 @@
+{
+  "schemaVersion": 1,
+  "projectId": "genshin-web-d29d152439d4",
+  "items": [
+    {
+      "id": "shitou",
+      "name": "shitou",
+      "version": "3.8.95",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20200612music/bundle_3cd49b55a63eefc07745.js",
+        "format": "embedded-json",
+        "sizeBytes": 31056,
+        "key": "@byte:153422",
+        "sourceSha256": "72b043cd644c6c53c41e05ada91db1a1f96317d01fd6e4ac3012a2cf22f083d3"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20200612music/bundle_3cd49b55a63eefc07745.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1034,
+        "key": "@byte:184521",
+        "sourceSha256": "72b043cd644c6c53c41e05ada91db1a1f96317d01fd6e4ac3012a2cf22f083d3"
+      },
+      "textures": [
+        {
+          "page": "shitou.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20200612music/images/shitou.100282bc.png",
+          "sizeBytes": 6330
+        }
+      ]
+    },
+    {
+      "id": "wind_ending",
+      "name": "wind_ending",
+      "version": "3.8.95",
+      "animations": [
+        "good",
+        "in",
+        "loop",
+        "loser",
+        "win"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20200612music/bundle_3cd49b55a63eefc07745.js",
+        "format": "embedded-json",
+        "sizeBytes": 158472,
+        "key": "@byte:185668",
+        "sourceSha256": "72b043cd644c6c53c41e05ada91db1a1f96317d01fd6e4ac3012a2cf22f083d3"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20200612music/bundle_3cd49b55a63eefc07745.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3833,
+        "key": "@byte:344267",
+        "sourceSha256": "72b043cd644c6c53c41e05ada91db1a1f96317d01fd6e4ac3012a2cf22f083d3"
+      },
+      "textures": [
+        {
+          "page": "wind_ending.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20200612music/images/wind_ending.0f877d05.png",
+          "sizeBytes": 63841
+        }
+      ]
+    },
+    {
+      "id": "fengzhongzhi",
+      "name": "fengzhongzhi",
+      "version": "3.8.95",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20200612music/bundle_3cd49b55a63eefc07745.js",
+        "format": "embedded-json",
+        "sizeBytes": 1900,
+        "key": "@byte:348409",
+        "sourceSha256": "72b043cd644c6c53c41e05ada91db1a1f96317d01fd6e4ac3012a2cf22f083d3"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20200612music/bundle_3cd49b55a63eefc07745.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 461,
+        "key": "@byte:350338",
+        "sourceSha256": "72b043cd644c6c53c41e05ada91db1a1f96317d01fd6e4ac3012a2cf22f083d3"
+      },
+      "textures": [
+        {
+          "page": "fengzhongzhi.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20200612music/images/fengzhongzhi.6324001b.png",
+          "sizeBytes": 10923
+        }
+      ]
+    },
+    {
+      "id": "game_btn",
+      "name": "game_btn",
+      "version": "3.8.95",
+      "animations": [
+        "loop",
+        "out"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20200612music/bundle_3cd49b55a63eefc07745.js",
+        "format": "embedded-json",
+        "sizeBytes": 1961,
+        "key": "@byte:350870",
+        "sourceSha256": "72b043cd644c6c53c41e05ada91db1a1f96317d01fd6e4ac3012a2cf22f083d3"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20200612music/bundle_3cd49b55a63eefc07745.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 272,
+        "key": "@byte:352860",
+        "sourceSha256": "72b043cd644c6c53c41e05ada91db1a1f96317d01fd6e4ac3012a2cf22f083d3"
+      },
+      "textures": [
+        {
+          "page": "game_btn.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20200612music/images/game_btn.16d3e16d.png",
+          "sizeBytes": 8266
+        }
+      ]
+    },
+    {
+      "id": "fengshu_lizi",
+      "name": "fengshu_lizi",
+      "version": "3.8.95",
+      "animations": [
+        "boom1",
+        "boom2",
+        "boom3",
+        "boom4"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20200612music/bundle_3cd49b55a63eefc07745.js",
+        "format": "embedded-json",
+        "sizeBytes": 23395,
+        "key": "@byte:353189",
+        "sourceSha256": "72b043cd644c6c53c41e05ada91db1a1f96317d01fd6e4ac3012a2cf22f083d3"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20200612music/bundle_3cd49b55a63eefc07745.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 175,
+        "key": "@byte:376613",
+        "sourceSha256": "72b043cd644c6c53c41e05ada91db1a1f96317d01fd6e4ac3012a2cf22f083d3"
+      },
+      "textures": [
+        {
+          "page": "fengshu_lizi.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20200612music/images/fengshu_lizi.7bad742a.png",
+          "sizeBytes": 269
+        }
+      ]
+    },
+    {
+      "id": "miss_good",
+      "name": "miss_good",
+      "version": "3.8.95",
+      "animations": [
+        "good",
+        "great",
+        "miss",
+        "perfect"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20200612music/bundle_3cd49b55a63eefc07745.js",
+        "format": "embedded-json",
+        "sizeBytes": 2151,
+        "key": "@byte:376838",
+        "sourceSha256": "72b043cd644c6c53c41e05ada91db1a1f96317d01fd6e4ac3012a2cf22f083d3"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20200612music/bundle_3cd49b55a63eefc07745.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 451,
+        "key": "@byte:379018",
+        "sourceSha256": "72b043cd644c6c53c41e05ada91db1a1f96317d01fd6e4ac3012a2cf22f083d3"
+      },
+      "textures": [
+        {
+          "page": "miss_good.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20200612music/images/miss_good.43cd7293.png",
+          "sizeBytes": 12360
+        }
+      ]
+    },
+    {
+      "id": "qing",
+      "name": "qing",
+      "version": "3.8.95",
+      "animations": [
+        "animation",
+        "in",
+        "loop",
+        "out"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20200612music/bundle_3cd49b55a63eefc07745.js",
+        "format": "embedded-json",
+        "sizeBytes": 8869,
+        "key": "@byte:379540",
+        "sourceSha256": "72b043cd644c6c53c41e05ada91db1a1f96317d01fd6e4ac3012a2cf22f083d3"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20200612music/bundle_3cd49b55a63eefc07745.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 269,
+        "key": "@byte:388438",
+        "sourceSha256": "72b043cd644c6c53c41e05ada91db1a1f96317d01fd6e4ac3012a2cf22f083d3"
+      },
+      "textures": [
+        {
+          "page": "qing.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20200612music/images/qing.06fabb95.png",
+          "sizeBytes": 37446
+        }
+      ]
+    },
+    {
+      "id": "button",
+      "name": "button",
+      "version": "3.8.95",
+      "animations": [
+        "play_in",
+        "play_loop",
+        "play_out",
+        "replay_in",
+        "replay_loop",
+        "replay_out",
+        "win_in",
+        "win_loop",
+        "win_out"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20200612music/bundle_3cd49b55a63eefc07745.js",
+        "format": "embedded-json",
+        "sizeBytes": 3399,
+        "key": "@byte:388764",
+        "sourceSha256": "72b043cd644c6c53c41e05ada91db1a1f96317d01fd6e4ac3012a2cf22f083d3"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20200612music/bundle_3cd49b55a63eefc07745.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 478,
+        "key": "@byte:392192",
+        "sourceSha256": "72b043cd644c6c53c41e05ada91db1a1f96317d01fd6e4ac3012a2cf22f083d3"
+      },
+      "textures": [
+        {
+          "page": "button.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20200612music/images/button.75c89926.png",
+          "sizeBytes": 4505
+        }
+      ]
+    },
+    {
+      "id": "cao_b1",
+      "name": "cao_b1",
+      "version": "3.8.95",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20200612music/bundle_3cd49b55a63eefc07745.js",
+        "format": "embedded-json",
+        "sizeBytes": 5295,
+        "key": "@byte:392741",
+        "sourceSha256": "72b043cd644c6c53c41e05ada91db1a1f96317d01fd6e4ac3012a2cf22f083d3"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20200612music/bundle_3cd49b55a63eefc07745.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 174,
+        "key": "@byte:398079",
+        "sourceSha256": "72b043cd644c6c53c41e05ada91db1a1f96317d01fd6e4ac3012a2cf22f083d3"
+      },
+      "textures": [
+        {
+          "page": "cao_b1.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20200612music/images/cao_b1.96f656dc.png",
+          "sizeBytes": 83486
+        }
+      ]
+    },
+    {
+      "id": "cao_b2",
+      "name": "cao_b2",
+      "version": "3.8.95",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20200612music/bundle_3cd49b55a63eefc07745.js",
+        "format": "embedded-json",
+        "sizeBytes": 4321,
+        "key": "@byte:398303",
+        "sourceSha256": "72b043cd644c6c53c41e05ada91db1a1f96317d01fd6e4ac3012a2cf22f083d3"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20200612music/bundle_3cd49b55a63eefc07745.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 173,
+        "key": "@byte:402655",
+        "sourceSha256": "72b043cd644c6c53c41e05ada91db1a1f96317d01fd6e4ac3012a2cf22f083d3"
+      },
+      "textures": [
+        {
+          "page": "cao_b2.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20200612music/images/cao_b2.2fa8932e.png",
+          "sizeBytes": 70897
+        }
+      ]
+    },
+    {
+      "id": "caochong",
+      "name": "caochong",
+      "version": "3.8.95",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20200612music/bundle_3cd49b55a63eefc07745.js",
+        "format": "embedded-json",
+        "sizeBytes": 57912,
+        "key": "@byte:402878",
+        "sourceSha256": "72b043cd644c6c53c41e05ada91db1a1f96317d01fd6e4ac3012a2cf22f083d3"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20200612music/bundle_3cd49b55a63eefc07745.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1858,
+        "key": "@byte:460867",
+        "sourceSha256": "72b043cd644c6c53c41e05ada91db1a1f96317d01fd6e4ac3012a2cf22f083d3"
+      },
+      "textures": [
+        {
+          "page": "caochong.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20200612music/images/caochong.13d4e62a.png",
+          "sizeBytes": 89040
+        }
+      ]
+    },
+    {
+      "id": "diming",
+      "name": "diming",
+      "version": "3.8.95",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20200612music/bundle_3cd49b55a63eefc07745.js",
+        "format": "embedded-json",
+        "sizeBytes": 20768,
+        "key": "@byte:462894",
+        "sourceSha256": "72b043cd644c6c53c41e05ada91db1a1f96317d01fd6e4ac3012a2cf22f083d3"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20200612music/bundle_3cd49b55a63eefc07745.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 570,
+        "key": "@byte:483697",
+        "sourceSha256": "72b043cd644c6c53c41e05ada91db1a1f96317d01fd6e4ac3012a2cf22f083d3"
+      },
+      "textures": [
+        {
+          "page": "diming.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20200612music/images/diming.a3b76819.png",
+          "sizeBytes": 344123
+        }
+      ]
+    },
+    {
+      "id": "mengdecheng",
+      "name": "mengdecheng",
+      "version": "3.8.95",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20200612music/bundle_3cd49b55a63eefc07745.js",
+        "format": "embedded-json",
+        "sizeBytes": 25770,
+        "key": "@byte:484345",
+        "sourceSha256": "72b043cd644c6c53c41e05ada91db1a1f96317d01fd6e4ac3012a2cf22f083d3"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20200612music/bundle_3cd49b55a63eefc07745.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 464,
+        "key": "@byte:510144",
+        "sourceSha256": "72b043cd644c6c53c41e05ada91db1a1f96317d01fd6e4ac3012a2cf22f083d3"
+      },
+      "textures": [
+        {
+          "page": "mengdecheng.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20200612music/images/mengdecheng.8c0eed81.png",
+          "sizeBytes": 169475
+        }
+      ]
+    },
+    {
+      "id": "peimeng",
+      "name": "peimeng",
+      "version": "3.8.95",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20200612music/bundle_3cd49b55a63eefc07745.js",
+        "format": "embedded-json",
+        "sizeBytes": 39748,
+        "key": "@byte:510679",
+        "sourceSha256": "72b043cd644c6c53c41e05ada91db1a1f96317d01fd6e4ac3012a2cf22f083d3"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20200612music/bundle_3cd49b55a63eefc07745.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1664,
+        "key": "@byte:550488",
+        "sourceSha256": "72b043cd644c6c53c41e05ada91db1a1f96317d01fd6e4ac3012a2cf22f083d3"
+      },
+      "textures": [
+        {
+          "page": "peimeng.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20200612music/images/peimeng.41624a20.png",
+          "sizeBytes": 21314
+        }
+      ]
+    },
+    {
+      "id": "pugonyin6",
+      "name": "pugonyin6",
+      "version": "3.8.95",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20200612music/bundle_3cd49b55a63eefc07745.js",
+        "format": "embedded-json",
+        "sizeBytes": 7711,
+        "key": "@byte:552314",
+        "sourceSha256": "72b043cd644c6c53c41e05ada91db1a1f96317d01fd6e4ac3012a2cf22f083d3"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20200612music/bundle_3cd49b55a63eefc07745.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1106,
+        "key": "@byte:560054",
+        "sourceSha256": "72b043cd644c6c53c41e05ada91db1a1f96317d01fd6e4ac3012a2cf22f083d3"
+      },
+      "textures": [
+        {
+          "page": "pugonyin6.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20200612music/images/pugonyin6.4470052f.png",
+          "sizeBytes": 2680
+        }
+      ]
+    },
+    {
+      "id": "title",
+      "name": "title",
+      "version": "3.8.95",
+      "animations": [
+        "in",
+        "loop",
+        "out"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20200612music/bundle_3cd49b55a63eefc07745.js",
+        "format": "embedded-json",
+        "sizeBytes": 20904,
+        "key": "@byte:561280",
+        "sourceSha256": "72b043cd644c6c53c41e05ada91db1a1f96317d01fd6e4ac3012a2cf22f083d3"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20200612music/bundle_3cd49b55a63eefc07745.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1966,
+        "key": "@byte:582213",
+        "sourceSha256": "72b043cd644c6c53c41e05ada91db1a1f96317d01fd6e4ac3012a2cf22f083d3"
+      },
+      "textures": [
+        {
+          "page": "title.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20200612music/images/title.d5c142e8.png",
+          "sizeBytes": 25277
+        }
+      ]
+    },
+    {
+      "id": "user",
+      "name": "user",
+      "version": "3.8.95",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20200612music/bundle_3cd49b55a63eefc07745.js",
+        "format": "embedded-json",
+        "sizeBytes": 93694,
+        "key": "@byte:584362",
+        "sourceSha256": "72b043cd644c6c53c41e05ada91db1a1f96317d01fd6e4ac3012a2cf22f083d3"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20200612music/bundle_3cd49b55a63eefc07745.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3346,
+        "key": "@byte:678171",
+        "sourceSha256": "72b043cd644c6c53c41e05ada91db1a1f96317d01fd6e4ac3012a2cf22f083d3"
+      },
+      "textures": [
+        {
+          "page": "user.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20200612music/images/user.5ccf51b9.png",
+          "sizeBytes": 63429
+        }
+      ]
+    },
+    {
+      "id": "wind",
+      "name": "wind",
+      "version": "3.8.95",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20200612music/bundle_3cd49b55a63eefc07745.js",
+        "format": "embedded-json",
+        "sizeBytes": 27836,
+        "key": "@byte:681798",
+        "sourceSha256": "72b043cd644c6c53c41e05ada91db1a1f96317d01fd6e4ac3012a2cf22f083d3"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20200612music/bundle_3cd49b55a63eefc07745.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1738,
+        "key": "@byte:709689",
+        "sourceSha256": "72b043cd644c6c53c41e05ada91db1a1f96317d01fd6e4ac3012a2cf22f083d3"
+      },
+      "textures": [
+        {
+          "page": "wind.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20200612music/images/wind.6dcd6d80.png",
+          "sizeBytes": 16997
+        }
+      ]
+    }
+  ]
+}

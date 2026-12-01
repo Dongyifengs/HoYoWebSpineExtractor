@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "projectId": "bh3-web-f8304a43a4c8",
+  "items": [
+    {
+      "id": "zoom",
+      "name": "zoom",
+      "version": "3.8.99",
+      "animations": [
+        "zoomIn",
+        "zoomOut"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20201221etopic/bundle_b5685ab7beb985f9f36e.js",
+        "format": "embedded-json",
+        "sizeBytes": 1879,
+        "key": "@byte:131970",
+        "sourceSha256": "3e493b5bb1dcb6f70b269d93c45466593980ad3fa4c96d7e6ad5a909e1ea1976"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20201221etopic/bundle_b5685ab7beb985f9f36e.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 372,
+        "key": "@byte:131530",
+        "sourceSha256": "3e493b5bb1dcb6f70b269d93c45466593980ad3fa4c96d7e6ad5a909e1ea1976"
+      },
+      "textures": [
+        {
+          "page": "zoom.png",
+          "url": "https://webstatic.mihoyo.com/bh3/event/e20201221etopic/bundle_b5685ab7beb985f9f36e.js",
+          "format": "embedded-image",
+          "sizeBytes": 3182,
+          "key": "@byte:97448",
+          "sourceSha256": "3e493b5bb1dcb6f70b269d93c45466593980ad3fa4c96d7e6ad5a909e1ea1976"
+        }
+      ]
+    }
+  ]
+}

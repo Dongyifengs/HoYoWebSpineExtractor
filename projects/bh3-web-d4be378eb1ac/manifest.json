@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "bh3-web-d4be378eb1ac",
+  "title": "【4.4互动讨论】不灭星锚登舰，参与答题赢周边！",
+  "subtitle": "崩坏3 · 国服",
+  "game": "崩坏3",
+  "kind": "官方网页",
+  "eventDate": "2020-11-18",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/bbs/event/bbs-supplybox/index.html?bbs_presentation_style=fullscreen&bbs_auth_required=true&act_id=e202011182104501&utm_source=mys&utm_medium=article&utm_campaign=4",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2020/11/18/73565533/8aa850a7bab4d8524e3fb43cae577b0c_563976608683603626.jpg",
+    "alt": "【4.4互动讨论】不灭星锚登舰，参与答题赢周边！",
+    "sourceUrl": "https://www.miyoushe.com/bh3/article/2722769",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 1,
+  "textureCount": 1,
+  "tags": [
+    "崩坏3",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/bh3/article/2722769",
+    "title": "【4.4互动讨论】不灭星锚登舰，参与答题赢周边！",
+    "publishedAt": "2020-11-18",
+    "source": "https://www.miyoushe.com/bh3/article/2722769"
+  },
+  "activityPeriod": "公告发布于 2020-11-18",
+  "activitySummary": "【4.4互动讨论】不灭星锚登舰，参与答题赢周边！",
+  "importAudit": {
+    "files": 8,
+    "skeletons": 1,
+    "atlases": 1
+  }
+}

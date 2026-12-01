@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "tot-web-257039ed9656",
+  "title": "【抽抽乐】夏彦生日专场抽抽乐 奖励一览",
+  "subtitle": "未定事件簿 · 国服",
+  "game": "未定事件簿",
+  "kind": "生日抽奖互动",
+  "eventDate": "2020-12-04",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/bbs/event/bbs-supplybox/index.html?act_id=e202012031400371",
+  "cover": {
+    "url": "https://webstatic.mihoyo.com/bbs/event/bbs-supplybox/images/open.8fd1f23e.png",
+    "alt": "【抽抽乐】夏彦生日专场抽抽乐 奖励一览",
+    "sourceUrl": "https://www.miyoushe.com/wd/article/2957473",
+    "kind": "preview"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 1,
+  "textureCount": 1,
+  "tags": [
+    "未定事件簿",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/wd/article/2957473",
+    "title": "【抽抽乐】夏彦生日专场抽抽乐 奖励一览",
+    "publishedAt": "2020-12-04",
+    "source": "https://www.miyoushe.com/wd/article/2957473"
+  },
+  "activityPeriod": "公告发布于 2020-12-04",
+  "activitySummary": "【抽抽乐】夏彦生日专场抽抽乐 奖励一览",
+  "importAudit": {
+    "files": 8,
+    "skeletons": 1,
+    "atlases": 1
+  }
+}

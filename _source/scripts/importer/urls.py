@@ -4,6 +4,8 @@ import re
 from pathlib import Path
 from urllib.parse import unquote, urljoin, urlsplit, urlunsplit
 
+from .public_data import strip_private_parameters
+
 IMAGE_EXTS = {".png", ".jpg", ".jpeg", ".webp", ".avif"}
 TEXT_EXTS = {".js", ".mjs", ".json", ".atlas", ".txt", ".css"}
 ASSET_EXTS = IMAGE_EXTS | TEXT_EXTS | {".skel", ".bin", ".bytes"}
@@ -19,7 +21,7 @@ def http_url(value: str, base: str = "") -> str | None:
     if not value or any(c in value for c in "\r\n\x00"):
         return None
     try:
-        result = urlsplit(urljoin(base, value))
+        result = urlsplit(strip_private_parameters(urljoin(base, value)))
         port = result.port
     except ValueError:
         return None

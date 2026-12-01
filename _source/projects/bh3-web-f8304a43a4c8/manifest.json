@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "bh3-web-f8304a43a4c8",
+  "title": "【活动】明日福音丨4.5联动版本内容前瞻",
+  "subtitle": "崩坏3 · 国服",
+  "game": "崩坏3",
+  "kind": "联动 / 联名",
+  "eventDate": "2020-12-21",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/bh3/event/e20201221etopic/index.html?lang=zh-cn&game_biz=bh3_cn",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2020/12/21/73565430/96793ca31ebdb0eaafbb398381b182f5_5471781307271653572.png",
+    "alt": "【活动】明日福音丨4.5联动版本内容前瞻",
+    "sourceUrl": "https://www.miyoushe.com/bh3/article/3237651",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 1,
+  "textureCount": 1,
+  "tags": [
+    "崩坏3",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/bh3/article/3237651",
+    "title": "【活动】明日福音丨4.5联动版本内容前瞻",
+    "publishedAt": "2020-12-21",
+    "source": "https://www.miyoushe.com/bh3/article/3237651"
+  },
+  "activityPeriod": "公告发布于 2020-12-21",
+  "activitySummary": "【活动】明日福音丨4.5联动版本内容前瞻",
+  "importAudit": {
+    "files": 10,
+    "skeletons": 2,
+    "atlases": 2,
+    "issues": [
+      "dragmodel.png：贴图地址尚未唯一确认"
+    ]
+  }
+}

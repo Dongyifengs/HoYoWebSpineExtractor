@@ -12,6 +12,7 @@ import httpx
 from importer.campaigns import article_text, campaign_type, posters
 from importer.hoyonews import gakuen_notices, supplement
 from importer.news import delta_blocks
+from importer.public_data import strip_private_parameters
 from importer.urls import http_url, partner_host
 from importer.year_sources import (
     GAMES,
@@ -84,7 +85,7 @@ URLS = re.compile(r'https?://[^\s<>"\\\x00-\x1f，。；！？、【】（）《
 
 
 def identity(url):
-    p = urlsplit(url)
+    p = urlsplit(strip_private_parameters(url))
     keys = [
         (k, v)
         for k, v in parse_qsl(p.query)
@@ -114,6 +115,7 @@ def identity(url):
 
 
 def page_url(raw):
+    raw = strip_private_parameters(raw)
     raw = html.unescape(raw).strip().rstrip("。,，）)>→")
     short = re.match(r"^(https?://mhyurl\.cn/[A-Za-z0-9]+)(?=[\u3400-\u9fff]|&(?:utm_|mhy_|mys_))", raw, re.I)
     if short:

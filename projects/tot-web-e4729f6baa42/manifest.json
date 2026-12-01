@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "tot-web-e4729f6baa42",
+  "title": "公测倒计时6天！开启米游币抽抽乐之旅，赢取丰富周边奖励",
+  "subtitle": "未定事件簿 · 国服",
+  "game": "未定事件簿",
+  "kind": "抽奖互动",
+  "eventDate": "2020-07-24",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/bbs/event/bbs-supplybox/index.html?bbs_presentation_style=fullscreen&bbs_auth_required=true&act_id=e202007211151291&utm_source=mys&utm_medium=article&utm_campaign=4",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2020/07/24/76089446/c9fec1b23f4391d0f336a76b24ce4f1b_2785220361247395502.jpg",
+    "alt": "公测倒计时6天！开启米游币抽抽乐之旅，赢取丰富周边奖励",
+    "sourceUrl": "https://www.miyoushe.com/wd/article/1499550",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 1,
+  "textureCount": 1,
+  "tags": [
+    "未定事件簿",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/wd/article/1499550",
+    "title": "公测倒计时6天！开启米游币抽抽乐之旅，赢取丰富周边奖励",
+    "publishedAt": "2020-07-24",
+    "source": "https://www.miyoushe.com/wd/article/1499550"
+  },
+  "activityPeriod": "公告发布于 2020-07-24",
+  "activitySummary": "公测倒计时6天！开启米游币抽抽乐之旅，赢取丰富周边奖励",
+  "importAudit": {
+    "files": 8,
+    "skeletons": 1,
+    "atlases": 1
+  }
+}

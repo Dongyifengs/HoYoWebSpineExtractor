@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-4ae69609cdde",
+  "title": "【已开奖】完成飞行挑战，晒出你的成绩！",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "官方网页",
+  "eventDate": "2020-05-01",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/ys/event/e20200501fly/index.html",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2020/05/01/75276550/92ddb173de084645413cc02f1724fc7a_1572303053345216130.png",
+    "alt": "【已开奖】完成飞行挑战，晒出你的成绩！",
+    "sourceUrl": "https://www.miyoushe.com/ys/article/1121248",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 11,
+  "textureCount": 11,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/ys/article/1121248",
+    "title": "【已开奖】完成飞行挑战，晒出你的成绩！",
+    "publishedAt": "2020-05-01",
+    "source": "https://www.miyoushe.com/ys/article/1121248"
+  },
+  "activityPeriod": "公告发布于 2020-05-01",
+  "activitySummary": "【已开奖】完成飞行挑战，晒出你的成绩！",
+  "importAudit": {
+    "files": 8,
+    "skeletons": 11,
+    "atlases": 11
+  }
+}

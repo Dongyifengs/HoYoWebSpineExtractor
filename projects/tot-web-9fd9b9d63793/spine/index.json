@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "projectId": "tot-web-9fd9b9d63793",
+  "items": [
+    {
+      "id": "open",
+      "name": "open",
+      "version": "3.8.95",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bbs/event/bbs-supplybox/vendors_ca80eac5c279d00bd11d.js",
+        "format": "embedded-json",
+        "sizeBytes": 7920,
+        "key": "@byte:1324022",
+        "sourceSha256": "c7a13d6afe8993c98a1f4e8e8af452d89039206d43e171be6b812ba2acde81b9"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bbs/event/bbs-supplybox/vendors_ca80eac5c279d00bd11d.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1642,
+        "key": "@byte:1322225",
+        "sourceSha256": "c7a13d6afe8993c98a1f4e8e8af452d89039206d43e171be6b812ba2acde81b9"
+      },
+      "textures": [
+        {
+          "page": "open.png",
+          "url": "https://webstatic.mihoyo.com/bbs/event/bbs-supplybox/images/open.8fd1f23e.png",
+          "sizeBytes": 264541
+        }
+      ]
+    }
+  ]
+}

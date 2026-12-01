@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "bh3-web-43592bd989a3",
+  "title": "【活动】本期米游币抽抽乐已上线！",
+  "subtitle": "崩坏3 · 国服",
+  "game": "崩坏3",
+  "kind": "抽奖互动",
+  "eventDate": "2020-07-10",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/bbs/event/bbs-supplybox/index.html?bbs_presentation_style=fullscreen&bbs_auth_required=true&act_id=e202007082227201&utm_source=mys&utm_medium=article&utm_campaign=4",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2020/07/10/73565533/11ad07afb9f7b72a505d3defc4da86c0_967704323933662876.jpg",
+    "alt": "【活动】本期米游币抽抽乐已上线！",
+    "sourceUrl": "https://www.miyoushe.com/bh3/article/1437468",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 1,
+  "textureCount": 1,
+  "tags": [
+    "崩坏3",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/bh3/article/1437468",
+    "title": "【活动】本期米游币抽抽乐已上线！",
+    "publishedAt": "2020-07-10",
+    "source": "https://www.miyoushe.com/bh3/article/1437468"
+  },
+  "activityPeriod": "公告发布于 2020-07-10",
+  "activitySummary": "【活动】本期米游币抽抽乐已上线！",
+  "importAudit": {
+    "files": 8,
+    "skeletons": 1,
+    "atlases": 1
+  }
+}

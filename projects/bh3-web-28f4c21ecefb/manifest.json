@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "bh3-web-28f4c21ecefb",
+  "title": "米游币增加新玩法 抽抽乐Beta抢鲜试",
+  "subtitle": "崩坏3 · 国服",
+  "game": "崩坏3",
+  "kind": "抽奖互动",
+  "eventDate": "2020-06-19",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/bbs/event/bbs-supplybox/index.html?bbs_presentation_style=fullscreen&bbs_auth_required=true&act_id=e202006181401171&utm_source=mys&utm_medium=article&utm_campaign=1",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2020/06/19/73565533/6d4706b634f774af6028f3836d4d3c0d_1041456114367797408.jpg",
+    "alt": "米游币增加新玩法 抽抽乐Beta抢鲜试",
+    "sourceUrl": "https://www.miyoushe.com/bh3/article/1348328",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 1,
+  "textureCount": 1,
+  "tags": [
+    "崩坏3",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/bh3/article/1348328",
+    "title": "米游币增加新玩法 抽抽乐Beta抢鲜试",
+    "publishedAt": "2020-06-19",
+    "source": "https://www.miyoushe.com/bh3/article/1348328"
+  },
+  "activityPeriod": "公告发布于 2020-06-19",
+  "activitySummary": "米游币增加新玩法 抽抽乐Beta抢鲜试",
+  "importAudit": {
+    "files": 8,
+    "skeletons": 1,
+    "atlases": 1
+  }
+}

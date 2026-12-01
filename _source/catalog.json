@@ -2243,6 +2243,62 @@
       "versionSource": "https://www.miyoushe.com/ys/article/3261335"
     },
     {
+      "id": "genshin-web-18069e1affc9",
+      "manifest": "projects/genshin-web-18069e1affc9/manifest.json",
+      "title": "1.2新版本「白垩与黑龙」先行展示页现已开启！",
+      "game": "原神",
+      "eventDate": "2020-12-20",
+      "gameVersion": "1.1",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/2586578"
+    },
+    {
+      "id": "genshin-web-9cce4c18ced6",
+      "manifest": "projects/genshin-web-9cce4c18ced6/manifest.json",
+      "title": "【抽抽乐】冬至专场抽抽乐，万份奖品已就位",
+      "game": "原神",
+      "eventDate": "2020-12-19",
+      "gameVersion": "1.1",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/2586578"
+    },
+    {
+      "id": "genshin-web-f726a2328d24",
+      "manifest": "projects/genshin-web-f726a2328d24/manifest.json",
+      "title": "原神公测狂欢，海量周边大放送！",
+      "game": "原神",
+      "eventDate": "2020-09-30",
+      "gameVersion": "",
+      "versionBasis": "未标明"
+    },
+    {
+      "id": "genshin-web-26fec4c9bf8b",
+      "manifest": "projects/genshin-web-26fec4c9bf8b/manifest.json",
+      "title": "【已开奖】可莉日常大揭秘！米游币抽抽乐现已上线！",
+      "game": "原神",
+      "eventDate": "2020-07-27",
+      "gameVersion": "",
+      "versionBasis": "未标明"
+    },
+    {
+      "id": "genshin-web-d29d152439d4",
+      "manifest": "projects/genshin-web-d29d152439d4/manifest.json",
+      "title": "【已开奖】弦上回音——为温迪庆生赢「启程测试」资格",
+      "game": "原神",
+      "eventDate": "2020-06-12",
+      "gameVersion": "",
+      "versionBasis": "未标明"
+    },
+    {
+      "id": "genshin-web-4ae69609cdde",
+      "manifest": "projects/genshin-web-4ae69609cdde/manifest.json",
+      "title": "【已开奖】完成飞行挑战，晒出你的成绩！",
+      "game": "原神",
+      "eventDate": "2020-05-01",
+      "gameVersion": "",
+      "versionBasis": "未标明"
+    },
+    {
       "id": "bh3-web-5b0bd83cca5a",
       "manifest": "projects/bh3-web-5b0bd83cca5a/manifest.json",
       "title": "【公告】忆旅的流彩叙映丨完成数据回顾获取水晶等奖励",
@@ -2923,6 +2979,96 @@
       "versionSource": "https://www.miyoushe.com/bh3/article/3301514"
     },
     {
+      "id": "bh3-web-9d277721ac2a",
+      "manifest": "projects/bh3-web-9d277721ac2a/manifest.json",
+      "title": "【活动】「崩坏3 x 新世纪福音战士」联动专场抽抽乐",
+      "game": "崩坏3",
+      "eventDate": "2020-12-25",
+      "gameVersion": "4.5",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/bh3/article/3301514"
+    },
+    {
+      "id": "bh3-web-06dc1c56408f",
+      "manifest": "projects/bh3-web-06dc1c56408f/manifest.json",
+      "title": "【活动】联动即将开启！分享领SP角色补给卡，还可参与抽奖！",
+      "game": "崩坏3",
+      "eventDate": "2020-12-22",
+      "gameVersion": "4.4",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://bh3.mihoyo.com/news/693/120797"
+    },
+    {
+      "id": "bh3-web-f8304a43a4c8",
+      "manifest": "projects/bh3-web-f8304a43a4c8/manifest.json",
+      "title": "【活动】明日福音丨4.5联动版本内容前瞻",
+      "game": "崩坏3",
+      "eventDate": "2020-12-21",
+      "gameVersion": "4.4",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://bh3.mihoyo.com/news/693/120797"
+    },
+    {
+      "id": "bh3-web-d4be378eb1ac",
+      "manifest": "projects/bh3-web-d4be378eb1ac/manifest.json",
+      "title": "【4.4互动讨论】不灭星锚登舰，参与答题赢周边！",
+      "game": "崩坏3",
+      "eventDate": "2020-11-18",
+      "gameVersion": "4.3",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://bh3.mihoyo.com/news/693/120787"
+    },
+    {
+      "id": "bh3-web-ecaa39f406dd",
+      "manifest": "projects/bh3-web-ecaa39f406dd/manifest.json",
+      "title": "【抽抽乐】深秋派对——崩坏3专场",
+      "game": "崩坏3",
+      "eventDate": "2020-10-18",
+      "gameVersion": "4.3",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://bh3.mihoyo.com/news/693/120787"
+    },
+    {
+      "id": "bh3-web-6fb4c40c7452",
+      "manifest": "projects/bh3-web-6fb4c40c7452/manifest.json",
+      "title": "【活动】抽抽乐周年专场开启，万份奖品等你来拿",
+      "game": "崩坏3",
+      "eventDate": "2020-09-27",
+      "gameVersion": "4.3",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://bh3.mihoyo.com/news/693/120787"
+    },
+    {
+      "id": "bh3-web-550bfe3210f5",
+      "manifest": "projects/bh3-web-550bfe3210f5/manifest.json",
+      "title": "【活动】本期米游币抽抽乐崩3专场已开启！ ",
+      "game": "崩坏3",
+      "eventDate": "2020-08-19",
+      "gameVersion": "4.1",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://bh3.mihoyo.com/news/693/120765"
+    },
+    {
+      "id": "bh3-web-43592bd989a3",
+      "manifest": "projects/bh3-web-43592bd989a3/manifest.json",
+      "title": "【活动】本期米游币抽抽乐已上线！",
+      "game": "崩坏3",
+      "eventDate": "2020-07-10",
+      "gameVersion": "4.1",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://bh3.mihoyo.com/news/693/120765"
+    },
+    {
+      "id": "bh3-web-28f4c21ecefb",
+      "manifest": "projects/bh3-web-28f4c21ecefb/manifest.json",
+      "title": "米游币增加新玩法 抽抽乐Beta抢鲜试",
+      "game": "崩坏3",
+      "eventDate": "2020-06-19",
+      "gameVersion": "4.0",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://bh3.mihoyo.com/news/693/120757"
+    },
+    {
       "id": "bh2-web-591a7fb2eebf",
       "title": "米游币抽抽乐-崩坏学园2专场现已开启！",
       "game": "崩坏学园2",
@@ -2991,6 +3137,33 @@
       "game": "崩坏学园2",
       "eventDate": "2021-03-19",
       "manifest": "projects/bh2-web-8622eb87f15d/manifest.json",
+      "gameVersion": "",
+      "versionBasis": "未标明"
+    },
+    {
+      "id": "bh2-web-da2f67e1d91e",
+      "manifest": "projects/bh2-web-da2f67e1d91e/manifest.json",
+      "title": "【活动】崩坏学园2「miHoYo CROSS」专场抽抽乐",
+      "game": "崩坏学园2",
+      "eventDate": "2020-11-27",
+      "gameVersion": "",
+      "versionBasis": "未标明"
+    },
+    {
+      "id": "bh2-web-226516e1700e",
+      "manifest": "projects/bh2-web-226516e1700e/manifest.json",
+      "title": "【活动】米游币抽抽乐-崩崩酷暑大作战！",
+      "game": "崩坏学园2",
+      "eventDate": "2020-08-07",
+      "gameVersion": "",
+      "versionBasis": "未标明"
+    },
+    {
+      "id": "bh2-web-c36f54376761",
+      "manifest": "projects/bh2-web-c36f54376761/manifest.json",
+      "title": "【活动】米游币抽抽乐-崩崩酷暑大作战！",
+      "game": "崩坏学园2",
+      "eventDate": "2020-08-07",
       "gameVersion": "",
       "versionBasis": "未标明"
     },
@@ -4121,6 +4294,35 @@
       "versionBasis": "未标明"
     },
     {
+      "id": "tot-web-257039ed9656",
+      "manifest": "projects/tot-web-257039ed9656/manifest.json",
+      "title": "【抽抽乐】夏彦生日专场抽抽乐 奖励一览",
+      "game": "未定事件簿",
+      "eventDate": "2020-12-04",
+      "gameVersion": "1.1",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://wd.mihoyo.com/information/detail/8464"
+    },
+    {
+      "id": "tot-web-9fd9b9d63793",
+      "manifest": "projects/tot-web-9fd9b9d63793/manifest.json",
+      "title": "【抽抽乐】莫弈生日专场奖励一览",
+      "game": "未定事件簿",
+      "eventDate": "2020-09-19",
+      "gameVersion": "1.1",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://wd.mihoyo.com/information/detail/8464"
+    },
+    {
+      "id": "tot-web-e4729f6baa42",
+      "manifest": "projects/tot-web-e4729f6baa42/manifest.json",
+      "title": "公测倒计时6天！开启米游币抽抽乐之旅，赢取丰富周边奖励",
+      "game": "未定事件簿",
+      "eventDate": "2020-07-24",
+      "gameVersion": "",
+      "versionBasis": "未标明"
+    },
+    {
       "id": "zzz-167393",
       "manifest": "projects/zzz-167393/manifest.json",
       "title": "决战于黎明之前",
@@ -4493,7 +4695,8 @@
     2024,
     2023,
     2022,
-    2021
+    2021,
+    2020
   ],
   "projectAliases": {
     "hsr-web-9d2999c6c192": {

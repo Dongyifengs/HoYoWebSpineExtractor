@@ -11,11 +11,16 @@ from datetime import date
 from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
 
-from importer.year_sources import read_json, write_json
+from importer.public_data import public_data, strip_private_parameters
+from importer.year_sources import read_json, write_json as save_json
 
 inv = importlib.import_module("audit-year")
 scan = importlib.import_module("scan-year")
 ROOT = inv.ROOT
+
+
+def write_json(path, data):
+    save_json(path, public_data(data))
 
 
 def version_for(gid, title, day, versions, article):
@@ -68,7 +73,7 @@ def project(row, data, ident, through):
     }
     portal = inv.identity(url) in {inv.identity(p) for p in inv.PORTALS.values()}
     permanent = portal or not row["date"]
-    title = game + "官网" if portal else row["title"]
+    title = strip_private_parameters(game + "官网" if portal else row["title"])
     cover["alt"] = title
     m = {
         "schemaVersion": 1,
@@ -286,6 +291,9 @@ def update_snapshot_report(report, catalog, sources, manifests, wishbox_views=No
                        if m["eventDate"][:4] == str(report["year"]))
     for row in report.get("hoyoNews", {}).get("coverage", []):
         row["projects"] = projects[row["game"]]
+    cleaned = public_data(report)
+    report.clear()
+    report.update(cleaned)
 
 
 def apply_display_source(manifest, seed):
@@ -325,7 +333,7 @@ def publish(through, checked_on=None, supplements=()):
     versions = read_json(cache / "versions.json")
     manifests = {r["id"]: read_json(ROOT / r["manifest"]) for r in catalog["projects"]}
     game_ids = {v: k for k, v in inv.PAGES.items()}
-    seeds = read_json(ROOT / "scripts/importer/confirmed-entries.json", [])
+    seeds = public_data(read_json(ROOT / "scripts/importer/confirmed-entries.json", []))
     editions = recurring_editions(seeds)
     display_sources = {(r["gid"], inv.identity(r["url"]), r["date"]): r
                        for r in seeds if r.get("display") and not r.get("noticeOnly")}
