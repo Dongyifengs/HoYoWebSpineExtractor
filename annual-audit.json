@@ -15,8 +15,9 @@
     "源初之结"
   ],
   "counts": {
-    "empty": 282,
-    "indexed": 68,
+    "empty": 281,
+    "indexed": 66,
+    "snapshotOnly": 3,
     "announcement": 118,
     "title": 95,
     "appOnly": 29,
@@ -1000,14 +1001,16 @@
       "region": "cn",
       "url": "https://sr.mihoyo.com/cloud/?utm_source=mys#/",
       "article": "https://www.miyoushe.com/sr/article/72074092",
-      "status": "empty",
+      "status": "snapshotOnly",
       "attempts": 2,
       "activityType": "其他公开入口",
       "postersRead": 0,
       "gameVersion": "3.8",
       "versionBasis": "按同期版本公告归类",
       "versionSource": "https://www.miyoushe.com/sr/article/71521565",
-      "note": "已扫描 37 个文件，未发现可收录的 Spine 素材"
+      "note": "核验时识别到的素材来自2026-11-30的常设页快照。原活动素材仍待找回。",
+      "snapshotId": "snapshot-c618e27729-1-f9b53e893ef5",
+      "snapshotUrl": "https://sr.mihoyo.com/character"
     },
     {
       "game": "原神",
@@ -2750,13 +2753,15 @@
       "region": "cn",
       "url": "https://yyjl.mihoyo.com/?utm_source=bbs_note",
       "article": "https://www.miyoushe.com/hna/article/73558158",
-      "status": "indexed",
+      "status": "snapshotOnly",
       "attempts": 1,
       "activityType": "小游戏 / 互动",
       "postersRead": 9,
       "gameVersion": "",
       "versionBasis": "未标明",
-      "projectId": "snapshot-48345bbb79-1-9caf94afd883"
+      "snapshotId": "snapshot-48345bbb79-1-9caf94afd883",
+      "snapshotUrl": "https://yyjl.mihoyo.com/",
+      "note": "核验时识别到的素材来自2026-11-30的常设页快照。原活动素材仍待找回。"
     },
     {
       "game": "崩坏：星穹铁道",
@@ -3310,13 +3315,15 @@
       "region": "cn",
       "url": "https://planet.mihoyo.com/?&utm_source=bbs&utm_medium=mys&utm_campaign=post_402",
       "article": "https://planet.mihoyo.com/news/detail/163388",
-      "status": "indexed",
+      "status": "snapshotOnly",
       "attempts": 1,
       "activityType": "其他公开入口",
       "postersRead": 0,
       "gameVersion": "",
       "versionBasis": "未标明",
-      "projectId": "snapshot-4802014095-1-0a7ec3227593"
+      "snapshotId": "snapshot-4802014095-1-0a7ec3227593",
+      "snapshotUrl": "https://planet.mihoyo.com/",
+      "note": "核验时识别到的素材来自2026-11-30的常设页快照。原活动素材仍待找回。"
     },
     {
       "game": "崩坏3",
@@ -8094,7 +8101,7 @@
       "gameVersion": "4.6",
       "versionBasis": "按同期版本公告归类",
       "versionSource": "https://sr.mihoyo.com/news/166489",
-      "note": "已扫描 14 个文件，未发现可收录的 Spine 素材"
+      "note": "翻页漫画使用 PNG 剪影，标题有 CSS 缩放和淡入，背景音乐为 MP3。逐张解码 85 张外链图片和 99 张内嵌图片，均为单帧。公开脚本和国服配置中未检出 Spine。匿名活动数据接口现返回 HTTP 404，活动期间另行下发的内容仍待核实。"
     },
     {
       "game": "崩坏：星穹铁道",
@@ -9782,7 +9789,7 @@
       "gameVersion": "3.0",
       "versionBasis": "公告标注",
       "versionSource": "https://zzz.mihoyo.com/news/164640",
-      "note": "已扫描 14 个文件，未发现可收录的 Spine 素材"
+      "note": "分享卡和奖品采用图片，页面使用 CSS 浮动与淡入。逐张解码 120 张外链图片和 74 张内嵌图片，均为单帧。公开脚本和国服配置中未检出 Spine。匿名活动数据接口现返回 HTTP 404，活动期间另行下发的内容仍待核实。"
     },
     {
       "game": "崩坏学园2",

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "zzz-web-d37b98a952d9",
+  "title": "「柏妮思的燃油坊」有奖网页活动现已开启！",
+  "subtitle": "绝区零 · 国服",
+  "game": "绝区零",
+  "kind": "网页活动",
+  "eventDate": "2024-10-15",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://act.mihoyo.com/zzz/event/e20241015lottery-9btk37/index.html",
+  "cover": {
+    "url": "https://act.mihoyo.com/act/zzz/event/e20241015lottery-9btk37/images/loading_character.599df2b0..png",
+    "alt": "「柏妮思的燃油坊」有奖网页活动现已开启！",
+    "sourceUrl": "https://zzz.mihoyo.com/news/126408",
+    "kind": "preview"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 10,
+  "textureCount": 11,
+  "tags": [
+    "绝区零",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://zzz.mihoyo.com/news/126408",
+    "title": "「柏妮思的燃油坊」有奖网页活动现已开启！",
+    "publishedAt": "2024-10-15",
+    "source": "https://zzz.mihoyo.com/news/126408"
+  },
+  "activityPeriod": "公告发布于 2024-10-15",
+  "activitySummary": "「柏妮思的燃油坊」有奖网页活动现已开启！",
+  "importAudit": {
+    "files": 13,
+    "skeletons": 10,
+    "atlases": 10
+  }
+}

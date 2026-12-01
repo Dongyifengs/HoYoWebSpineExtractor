@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "zzz-web-d719d5bb8c86",
+  "title": "1.4版本「星流霆击」预约活动现已上线！",
+  "subtitle": "绝区零 · 国服",
+  "game": "绝区零",
+  "kind": "网页活动",
+  "eventDate": "2024-12-06",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://act.mihoyo.com/zzz/event/e20241204collection-j5tizj/index.html",
+  "cover": {
+    "url": "https://act.mihoyo.com/zzz/event/e20241204collection-j5tizj/images/%E8%8B%8D%E8%A7%92.b02d7ff2..png",
+    "alt": "1.4版本「星流霆击」预约活动现已上线！",
+    "sourceUrl": "https://zzz.mihoyo.com/news/127282",
+    "kind": "preview"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 10,
+  "textureCount": 10,
+  "tags": [
+    "绝区零",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://zzz.mihoyo.com/news/127282",
+    "title": "1.4版本「星流霆击」预约活动现已上线！",
+    "publishedAt": "2024-12-06",
+    "source": "https://zzz.mihoyo.com/news/127282"
+  },
+  "activityPeriod": "公告发布于 2024-12-06",
+  "activitySummary": "1.4版本「星流霆击」预约活动现已上线！",
+  "importAudit": {
+    "files": 16,
+    "skeletons": 10,
+    "atlases": 16
+  }
+}

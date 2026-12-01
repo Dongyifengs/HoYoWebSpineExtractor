@@ -18,8 +18,9 @@
     "empty": 242,
     "unresolved": 23,
     "title": 107,
-    "indexed": 76,
+    "snapshotOnly": 3,
     "announcement": 108,
+    "indexed": 73,
     "external": 1,
     "appOnly": 19
   },
@@ -460,7 +461,7 @@
         "listed": 2129,
         "unread": 935,
         "channels": 7,
-        "projects": 21
+        "projects": 20
       },
       {
         "game": "绝区零",
@@ -951,14 +952,16 @@
       "region": "cn",
       "url": "https://sr.mihoyo.com/cloud/?utm_source=mys#/",
       "article": "https://www.miyoushe.com/sr/article/60661440",
-      "status": "indexed",
+      "status": "snapshotOnly",
       "attempts": 3,
       "activityType": "其他公开入口",
       "postersRead": 0,
       "gameVersion": "2.7",
       "versionBasis": "按同期版本公告归类",
       "versionSource": "https://www.miyoushe.com/sr/article/59606733",
-      "projectId": "hsr-web-9d2999c6c192"
+      "snapshotId": "snapshot-c618e27729-1-f9b53e893ef5",
+      "snapshotUrl": "https://sr.mihoyo.com/character",
+      "note": "核验时识别到的素材来自2026-11-30的常设页快照。原活动素材仍待找回。"
     },
     {
       "game": "崩坏：星穹铁道",
@@ -6930,13 +6933,15 @@
       "region": "cn",
       "url": "https://yyjl.mihoyo.com/?utm_source=bbs_note",
       "article": "https://www.miyoushe.com/hna/article/67965537",
-      "status": "indexed",
+      "status": "snapshotOnly",
       "attempts": 0,
       "activityType": "其他公开入口",
       "postersRead": 0,
       "gameVersion": "",
       "versionBasis": "未标明",
-      "projectId": "snapshot-48345bbb79-1-9caf94afd883"
+      "snapshotId": "snapshot-48345bbb79-1-9caf94afd883",
+      "snapshotUrl": "https://yyjl.mihoyo.com/",
+      "note": "核验时识别到的素材来自2026-11-30的常设页快照。原活动素材仍待找回。"
     },
     {
       "game": "原神",
@@ -7413,13 +7418,15 @@
       "region": "cn",
       "url": "https://planet.mihoyo.com/?&utm_source=bbs&utm_medium=mys&utm_campaign=post_925",
       "article": "https://www.miyoushe.com/planet/article/68905346",
-      "status": "indexed",
+      "status": "snapshotOnly",
       "attempts": 0,
       "activityType": "其他公开入口",
       "postersRead": 0,
       "gameVersion": "",
       "versionBasis": "未标明",
-      "projectId": "snapshot-4802014095-1-0a7ec3227593"
+      "snapshotId": "snapshot-4802014095-1-0a7ec3227593",
+      "snapshotUrl": "https://planet.mihoyo.com/",
+      "note": "核验时识别到的素材来自2026-11-30的常设页快照。原活动素材仍待找回。"
     },
     {
       "game": "星布谷地",

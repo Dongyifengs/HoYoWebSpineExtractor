@@ -1,0 +1,299 @@
+{
+  "checkedOn": "2026-12-01",
+  "games": [
+    "未定事件簿",
+    "崩坏学园2"
+  ],
+  "years": {
+    "2026": {
+      "articles": 1163,
+      "candidates": 2616,
+      "read": 2616,
+      "postersWithLinks": 0,
+      "unread": 0,
+      "examples": [
+        {
+          "title": "未定事件簿「岁悦同欢·夏彦篇」生日拼图",
+          "article": "https://www.miyoushe.com/wd/article/79711880",
+          "finding": "官方公告注明在游戏内完成拼图。"
+        }
+      ],
+      "failures": []
+    },
+    "2025": {
+      "articles": 1395,
+      "candidates": 2455,
+      "read": 2455,
+      "postersWithLinks": 2,
+      "unread": 0,
+      "examples": [
+        {
+          "title": "未定事件簿「陆景和生日场」抽抽乐",
+          "article": "https://www.miyoushe.com/wd/article/65574410",
+          "finding": "公告正文指向 2025 年生日场，海报二维码仍指向 2024 年场次。按照正文的活动 ID 归档。"
+        }
+      ],
+      "failures": []
+    },
+    "2024": {
+      "articles": 1682,
+      "candidates": 2999,
+      "read": 2999,
+      "postersWithLinks": 7,
+      "unread": 0,
+      "examples": [
+        {
+          "title": "崩坏学园2 × 上海交通卡十周年联动",
+          "article": "https://www.miyoushe.com/bh2/article/50602752",
+          "finding": "从海报找回合作方活动页，检查入口和卡面路由共 10 个网页资源，未识别到 Spine。"
+        }
+      ],
+      "failures": []
+    },
+    "2023": {
+      "articles": 2289,
+      "candidates": 4393,
+      "read": 4383,
+      "postersWithLinks": 22,
+      "unread": 10,
+      "examples": [
+        {
+          "title": "崩坏学园2 × 上海交通卡九周年联动",
+          "article": "https://www.miyoushe.com/bh2/article/36692259",
+          "finding": "从海报找回九周年纪念交通卡页面，检查入口和卡面路由共 10 个网页资源，未识别到 Spine。"
+        }
+      ],
+      "failures": [
+        {
+          "title": "——那边的家伙，就是你，要来挑战我桑拿之神的宝座吗？",
+          "date": "2023-04-07",
+          "article": "https://www.bilibili.com/opus/781690920028340245",
+          "url": "https://www.bilibili.com/opus/781690920028340245",
+          "httpStatus": 412
+        },
+        {
+          "title": "——长大吧，菲米莉丝。今后的路，就要自己走了。",
+          "date": "2023-04-29",
+          "article": "https://www.bilibili.com/opus/789854811088486729",
+          "url": "https://www.bilibili.com/opus/789854811088486729",
+          "httpStatus": 412
+        },
+        {
+          "title": "(<ゝω・)☆各位，接下来要为大家通报的是【10.1版本《永无岛剧场》的更新预告】~",
+          "date": "2023-05-16",
+          "article": "https://www.bilibili.com/opus/796256013172867141",
+          "url": "https://www.bilibili.com/opus/796256013172867141",
+          "httpStatus": 412
+        },
+        {
+          "title": "关于今天是假期第3天这件事……你有什么头绪吗？",
+          "date": "2023-10-01",
+          "article": "https://www.bilibili.com/opus/847372995705962629",
+          "url": "https://www.bilibili.com/opus/847372995705962629",
+          "httpStatus": 412
+        },
+        {
+          "title": "——带着自己的期望，还有所有的回忆，小小的身躯后展开了翅膀，带着她前往世界上的每一个地方。",
+          "date": "2023-10-02",
+          "article": "https://www.bilibili.com/opus/847836852171833369",
+          "url": "https://www.bilibili.com/opus/847836852171833369",
+          "httpStatus": 412
+        },
+        {
+          "title": "⏰ 崩坏学园2 ×   联动倒计时3天 ⏰",
+          "date": "2023-11-07",
+          "article": "https://www.bilibili.com/opus/861103164334538771",
+          "url": "https://www.bilibili.com/opus/861103164334538771",
+          "httpStatus": 412
+        },
+        {
+          "title": "【沉溺】",
+          "date": "2023-02-06",
+          "article": "https://www.bilibili.com/opus/759411657670656000",
+          "url": "https://www.bilibili.com/opus/759411657670656000",
+          "httpStatus": 412
+        },
+        {
+          "title": "【未定事件簿×Lavazza联动预告】",
+          "date": "2023-03-14",
+          "article": "https://www.bilibili.com/opus/772786134266675202",
+          "url": "https://www.bilibili.com/opus/772786134266675202",
+          "httpStatus": 412
+        },
+        {
+          "title": "【莫负秋华】",
+          "date": "2023-09-12",
+          "article": "https://www.bilibili.com/opus/840308204006014984",
+          "url": "https://www.bilibili.com/opus/840308204006014984",
+          "httpStatus": 412
+        },
+        {
+          "title": "【灼光】",
+          "date": "2023-11-17",
+          "article": "https://www.bilibili.com/opus/864807577908674562",
+          "url": "https://www.bilibili.com/opus/864807577908674562",
+          "httpStatus": 412
+        }
+      ]
+    },
+    "2022": {
+      "articles": 2207,
+      "candidates": 4122,
+      "read": 4117,
+      "postersWithLinks": 15,
+      "unread": 5,
+      "examples": [
+        {
+          "title": "未定事件簿联名手机交通卡",
+          "article": "https://www.miyoushe.com/wd/article/31703285",
+          "finding": "二维码保留了活动路径，合作方现行网站已移除这条路由，原卡面待核实。"
+        }
+      ],
+      "failures": [
+        {
+          "title": "​互动抽奖 呀吼~2022「崩坏学园2」新春会正式播出啦~小伙伴们快戳这里来一起围观吧→ https://www.bilibili.com/video/BV1b44y1s7G7/ ",
+          "date": "2022-02-02",
+          "article": "https://www.bilibili.com/opus/622603913841373317",
+          "url": "https://www.bilibili.com/opus/622603913841373317",
+          "httpStatus": 412
+        },
+        {
+          "title": "⭐呀吼~这里是刚刚逛完米游社的灵依娘~亲爱的小伙伴们，崩坏学园2版区【每日签到】功能已经正式上线啦！参与签到，即可获得水晶、群星次元袋、零时之种等丰富奖励。首次达成签到满三日，更可",
+          "date": "2022-04-02",
+          "article": "https://www.bilibili.com/opus/644497660040970242",
+          "url": "https://www.bilibili.com/opus/644497660040970242",
+          "httpStatus": 412
+        },
+        {
+          "title": "▰ ▰ ▰ ▰ 红色灾难警报 ▰ ▰ ▰ ▰  科技都市的末日，全世界陷入危机！强者之争，最后的赢家会是…… ⭐  大电影——「异龙大战铁血猫奴」剧照公开！",
+          "date": "2022-08-09",
+          "article": "https://www.bilibili.com/opus/692367643401781266",
+          "url": "https://www.bilibili.com/opus/692367643401781266",
+          "httpStatus": 412
+        },
+        {
+          "title": "【荣章主题服装】 盛装相约，共赴华章。  ✨「荣章主题」服装及背景 限时折扣上架外观商店 ▶活动时间：2022年2月10日11:00-2月20日04:00 活动期间，「夏彦·荣章」",
+          "date": "2022-02-07",
+          "article": "https://www.bilibili.com/opus/624352133030387869",
+          "url": "https://www.bilibili.com/opus/624352133030387869",
+          "httpStatus": 412
+        },
+        {
+          "title": "【甜宠萌心·下篇】  暖光撷影，萌趣相伴。  8月25日更新后，「甜宠萌心·下篇」正式上线！    ✨「甜宠萌心·下篇」  ▶活动开启时间：8月25日更新后  你将与左然一同喂养性",
+          "date": "2022-08-21",
+          "article": "https://www.bilibili.com/opus/696739421673750536",
+          "url": "https://www.bilibili.com/opus/696739421673750536",
+          "httpStatus": 412
+        }
+      ]
+    },
+    "2021": {
+      "articles": 2486,
+      "candidates": 4371,
+      "read": 4360,
+      "postersWithLinks": 22,
+      "unread": 11,
+      "examples": [
+        {
+          "title": "未定事件簿「十一月许愿池」",
+          "article": "https://www.miyoushe.com/wd/article/11485573",
+          "finding": "从海报找回许愿池活动页，读取到的网页资源中未识别出 Spine。"
+        }
+      ],
+      "failures": [
+        {
+          "title": "本周福利水晶兑换码来啦！使用【AD022NURRWK】即可获得100水晶，数量有限，先到先得哦~",
+          "date": "2021-01-09",
+          "article": "https://www.bilibili.com/opus/478143255774780008",
+          "url": "https://www.bilibili.com/opus/478143255774780008",
+          "httpStatus": 412
+        },
+        {
+          "title": "过小年迎大年，愿大家年年岁岁常相伴~灵依娘与崩坏娘一起祝各位小伙伴小年夜快乐！ ⭐同时崩崩还为大家准备了超豪华连登福利——内含“十连公主之星”与“新春特供摇奖球 ”等你来领取哦~快",
+          "date": "2021-02-04",
+          "article": "https://www.bilibili.com/opus/487899729252777455",
+          "url": "https://www.bilibili.com/opus/487899729252777455",
+          "httpStatus": 412
+        },
+        {
+          "title": "本周福利水晶兑换码来啦！使用【AD027KBFPFW】即可获得100水晶，数量有限，先到先得哦~",
+          "date": "2021-02-13",
+          "article": "https://www.bilibili.com/opus/491131266946874913",
+          "url": "https://www.bilibili.com/opus/491131266946874913",
+          "httpStatus": 412
+        },
+        {
+          "title": "⭐  专题贺图每日公开！今天登场的是九霄和琪亚娜——  “闇之力经过长久的沉眠终于在这一刻彻底苏醒，接下来就由伟大的救世主大人——” “接下来就由可爱又强大的本小姐来为大家献上祝福",
+          "date": "2021-03-25",
+          "article": "https://www.bilibili.com/opus/506070022195156302",
+          "url": "https://www.bilibili.com/opus/506070022195156302",
+          "httpStatus": 412
+        },
+        {
+          "title": "在故事中，罗蕾莱是害船只触礁的女妖，但她本人却是这段故事的受害者…… ⭐【7月9日 00:00 ~ 7月11日 24:00】全神器超绝祈愿——「罗蕾莱」降临！活动期间，公主祈愿神器",
+          "date": "2021-07-08",
+          "article": "https://www.bilibili.com/opus/545031388523827620",
+          "url": "https://www.bilibili.com/opus/545031388523827620",
+          "httpStatus": 412
+        },
+        {
+          "title": "夏日节特辑更新！换上新装，一起向盛大的晚会进发吧~ ⭐本期的主人公们分别是：  该回去喂小猫咪了——宁蒂·夏暮游鲤； 经商鬼才——杏·静谧一隅； “焰火”PTSD——可可利亚·还是",
+          "date": "2021-07-27",
+          "article": "https://www.bilibili.com/opus/552097442944140509",
+          "url": "https://www.bilibili.com/opus/552097442944140509",
+          "httpStatus": 412
+        },
+        {
+          "title": "相携漫游异国，心动旅行启程。「致斯卡提的情诗」版本主题活动现已正式开启，欢迎大家前往游戏内体验！以下活动内容现已开放：  ▌「致斯卡提的情诗」活动限时开放 ▶活动时间：2021年1",
+          "date": "2021-01-29",
+          "article": "https://www.bilibili.com/opus/485550777278287481",
+          "url": "https://www.bilibili.com/opus/485550777278287481",
+          "httpStatus": 412
+        },
+        {
+          "title": "【新品周边贩售预告】 《未定事件簿》多款新品周边即将上线！ 活动时间：2021年5月16日0:00-2021年5月29日23:59  ✨「异乡行歌」系列周边限时预售 -精致马口铁徽",
+          "date": "2021-05-14",
+          "article": "https://www.bilibili.com/opus/524530199653515271",
+          "url": "https://www.bilibili.com/opus/524530199653515271",
+          "httpStatus": 412
+        },
+        {
+          "title": "【迷涂炫彩】 “惊喜无限，奇迹出现。 怎么样，有没有变帅了一点？”  ✨2021年5月21日11:00-2021年6月11日04:00，「燃动潮流夜」活动第二阶段开放 -活动女神之",
+          "date": "2021-05-18",
+          "article": "https://www.bilibili.com/opus/526006830880032426",
+          "url": "https://www.bilibili.com/opus/526006830880032426",
+          "httpStatus": 412
+        },
+        {
+          "title": "【夏彦生日天猫商城活动预告】 时光灼灼，唯情永记。《未定事件簿》「灼年情记」系列周边即将开启限时预售！ ※活动时间：2021年12月6日0:00-12月19日23:59  ✨「灼年",
+          "date": "2021-12-05",
+          "article": "https://www.bilibili.com/opus/600602677583568181",
+          "url": "https://www.bilibili.com/opus/600602677583568181",
+          "httpStatus": 412
+        },
+        {
+          "title": "“机器怎么又失灵了？给我动起来动起来……呜噶！” ⭐全新「伊瑟琳·玩偶陷阱」全屏看板即将上线，快戳开动图预览一下吧~",
+          "date": "2021-01-13",
+          "article": "https://www.bilibili.com/opus/479628962277650866",
+          "url": "https://i0.hdslb.com/bfs/album/f33fac9f38f4a2de337eb17eec9fa99094a58b31.gif",
+          "httpStatus": 404
+        }
+      ]
+    },
+    "2020": {
+      "articles": 1854,
+      "candidates": 2984,
+      "read": 2984,
+      "postersWithLinks": 35,
+      "unread": 0,
+      "examples": [
+        {
+          "title": "未定事件簿「夏彦生日专场抽抽乐」",
+          "article": "https://www.miyoushe.com/wd/article/2957473",
+          "finding": "从生日公告海报找回专属活动 ID，1 组 Spine 的骨骼、图集和贴图通过校验。"
+        }
+      ],
+      "failures": []
+    }
+  }
+}

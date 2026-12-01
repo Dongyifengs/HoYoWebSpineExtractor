@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-web-4898b973f9ca",
+  "title": "米哈云游研发纪录片——开启无边界的游戏世界",
+  "subtitle": "崩坏：星穹铁道 · 国服",
+  "game": "崩坏：星穹铁道",
+  "kind": "官方网页",
+  "eventDate": "2024-02-07",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://sr.mihoyo.com/cloud/",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2024/02/07/288909600/d315e33c01b82d3fb238baee08be2cb2_5461289659243996040.jpg",
+    "alt": "米哈云游研发纪录片——开启无边界的游戏世界",
+    "sourceUrl": "https://www.miyoushe.com/sr/article/48936460",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 12,
+  "textureCount": 14,
+  "tags": [
+    "崩坏：星穹铁道",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/sr/article/48936460",
+    "title": "米哈云游研发纪录片——开启无边界的游戏世界",
+    "publishedAt": "2024-02-07",
+    "source": "https://www.miyoushe.com/sr/article/48936460"
+  },
+  "activityPeriod": "公告发布于 2024-02-07",
+  "activitySummary": "米哈云游研发纪录片——开启无边界的游戏世界",
+  "importAudit": {
+    "files": 59,
+    "skeletons": 12,
+    "atlases": 12
+  }
+}

@@ -14,6 +14,43 @@ publisher = importlib.import_module("publish-year")
 
 
 class AnnualTests(unittest.IsolatedAsyncioTestCase):
+    def test_legacy_alias_is_excluded_from_catalog_and_report(self):
+        url = "https://sr.mihoyo.com/ad"
+        article = "https://www.miyoushe.com/sr/article/42"
+        records = [{"id": "legacy", "snapshotId": "current", "url": url, "article": article}]
+        catalog = {"projects": [{"id": "legacy"}, {"id": "current"}, {"id": "game"}]}
+        sources = publisher.apply_snapshot_attributions(catalog, records)
+        self.assertEqual([r["id"] for r in catalog["projects"]], ["current", "game"])
+        manifests = {
+            "current": {"game": "星铁", "snapshot": {"sequence": 1}, "eventDate": "2026-01-01", "sourceUrl": url},
+            "game": {"game": "星铁", "eventDate": "2024-01-01", "sourceUrl": "https://act.mihoyo.com/shared-template"},
+        }
+        row = {"url": url, "article": article, "date": "2024-01-01", "status": "indexed"}
+        report = {"year": 2024, "events": [
+            {**row, "projectId": "legacy"}, {**row, "projectId": "current"},
+            {**row, "status": "empty"}, {**row, "projectId": "game", "url": manifests["game"]["sourceUrl"]},
+            {**row, "date": "", "article": url, "projectId": "current"},
+        ], "hoyoNews": {"coverage": [{"game": "星铁", "projects": 2}]}}
+        for _ in range(2):
+            publisher.update_snapshot_report(report, catalog, sources, manifests)
+            self.assertEqual(report["counts"], {"snapshotOnly": 2, "indexed": 2, "empty": 1})
+            self.assertEqual(report["hoyoNews"]["coverage"][0]["projects"], 1)
+            self.assertNotIn("projectId", report["events"][0])
+            self.assertEqual(report["events"][0]["snapshotId"], "current")
+            self.assertEqual(report["events"][0]["article"], article)
+
+    def test_catalog_corrections_match_every_archived_resource(self):
+        root = publisher.ROOT
+        records = inventory.read_json(root / "scripts/importer/snapshot-attributions.json")
+        self.assertGreater(len(records), 0)
+        for record in records:
+            with self.subTest(project=record["id"]):
+                def assets(ident):
+                    index = inventory.read_json(root / "projects" / ident / "spine/index.json")
+                    return publisher.snapshot_assets(index["items"])
+                self.assertEqual(assets(record["id"]), assets(record["snapshotId"]))
+                self.assertTrue((root / "projects" / record["id"] / "index.html").is_file())
+
     def test_short_link_next_to_chinese_prose(self):
         url = "https://mhyurl.cn/lBWmJKdxk"
         row = {"title": "小活动", "snippet": url + "，还有机会受邀参与哦！"}

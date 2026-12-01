@@ -13,6 +13,14 @@ watcher = importlib.import_module("watch-pages")
 
 
 class WatchPageTests(unittest.IsolatedAsyncioTestCase):
+    def test_asset_directory_does_not_lead_to_unrelated_site_fallback(self):
+        url = "https://sr.mihoyo.com/cloud/"
+        scanner = watcher.sync.Scanner(url)
+        scanner.reference("Node.js/", url)
+        scanner.reference("Node.js/?from=web", url)
+        scanner.reference("assets/animation.js?v=2", url)
+        self.assertEqual(scanner.refs, {url + "assets/animation.js?v=2"})
+
     async def test_broken_entry_script_keeps_last_snapshot(self):
         url = "https://sr.mihoyo.com/"
         source = b'<base href="/archive/"><script src="app.js"></script>'

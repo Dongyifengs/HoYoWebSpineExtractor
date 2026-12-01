@@ -68,5 +68,20 @@
     "gameId": 6,
     "title": "差分宇宙",
     "url": "https://act.miyoushe.com/sr/event/gt-aio/divergent-universe/index.html"
+  },
+  {
+    "gameId": 2,
+    "title": "云·原神官网",
+    "url": "https://ys.mihoyo.com/cloud/"
+  },
+  {
+    "gameId": 6,
+    "title": "云·星穹铁道官网",
+    "url": "https://sr.mihoyo.com/cloud/"
+  },
+  {
+    "gameId": 8,
+    "title": "云·绝区零官网",
+    "url": "https://zzz.mihoyo.com/cloud-feat/"
   }
 ]

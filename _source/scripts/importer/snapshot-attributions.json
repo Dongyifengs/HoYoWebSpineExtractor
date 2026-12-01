@@ -1,0 +1,74 @@
+[
+  {
+    "id": "hsr-web-9d2999c6c192",
+    "snapshotId": "snapshot-c618e27729-1-f9b53e893ef5",
+    "url": "https://sr.mihoyo.com/cloud/?utm_source=mys#/",
+    "article": "https://www.miyoushe.com/sr/article/60661440"
+  },
+  {
+    "id": "hsr-web-00a4309bc118",
+    "snapshotId": "snapshot-c618e27729-1-f9b53e893ef5",
+    "url": "https://sr.mihoyo.com/news/111208?nav=news&type=notice",
+    "article": "https://sr.mihoyo.com/news/111207"
+  },
+  {
+    "id": "hsr-web-5ecd6aff049e",
+    "snapshotId": "snapshot-b7bbf9be57-1-de9e359cac12",
+    "url": "https://sr.mihoyo.com/ad?game_biz=sr_cn&isBBS=1&game_version=JWGWUO&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_hide_status_bar=true&utm_source=bbs&utm_medium=mys&utm_campaign=tail",
+    "article": "https://www.miyoushe.com/sr/article/34726838"
+  },
+  {
+    "id": "hsr-web-db21313fc16a",
+    "snapshotId": "snapshot-c618e27729-1-f9b53e893ef5",
+    "url": "https://sr.mihoyo.com/news/105177?nav=news",
+    "article": "https://sr.mihoyo.com/news/105178"
+  },
+  {
+    "id": "hsr-web-9027a2cb8516",
+    "snapshotId": "snapshot-c618e27729-1-f9b53e893ef5",
+    "url": "https://sr.mihoyo.com/news/105179?nav=news",
+    "article": "https://sr.mihoyo.com/news/105178"
+  },
+  {
+    "id": "hsr-web-09f0aec3cc38",
+    "snapshotId": "snapshot-b7bbf9be57-1-de9e359cac12",
+    "url": "https://sr.mihoyo.com/ad?game_biz=sr_cn&isBBS=1&game_version=JWGWUO&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_hide_status_bar=true&utm_source=bbs&utm_medium=mys&utm_campaign=tail#/",
+    "article": "https://sr.mihoyo.com/news/105179"
+  },
+  {
+    "id": "hsr-web-28ff2a35a534",
+    "snapshotId": "snapshot-b7bbf9be57-1-de9e359cac12",
+    "url": "https://sr.mihoyo.com/ad?bbs_auth_required=true&bbs_landscape=false&utm_source=bbs&utm_medium=mys&utm_campaign=post#/",
+    "article": "https://www.miyoushe.com/sr/article/22430639",
+    "relatedProjectId": "hsr-web-92a71f56cf1a",
+    "relatedLabel": "预览原公告中的 AR 拍照活动",
+    "note": "这条预约链接显示星铁官网快照。原公告另附的三月七 AR 拍照活动已找回。"
+  },
+  {
+    "id": "hsr-web-38cbb1ec609e",
+    "snapshotId": "snapshot-b7bbf9be57-1-de9e359cac12",
+    "url": "https://sr.mihoyo.com/ad/",
+    "article": "https://sr.mihoyo.com/news/101958"
+  },
+  {
+    "id": "zzz-web-7a0f21d2cf55",
+    "snapshotId": "snapshot-9a4c5b3e01-1-2f91affa299c",
+    "url": "https://zzz.mihoyo.com/?game_biz=nap_cn&mhy_auth_required=true&channel=mys&utm_source=oomys1",
+    "article": "https://www.miyoushe.com/zzz/article/50400991",
+    "relatedProjectId": "zzz-web-52983cce3e99",
+    "relatedLabel": "查看同一公告中的「箱庭之内」",
+    "note": "原公告将此链接用于「新声频响」，该活动素材仍待找回。同一公告另有独立网页活动「箱庭之内」。"
+  },
+  {
+    "id": "zzz-web-b65228b8c6e9",
+    "snapshotId": "snapshot-9a4c5b3e01-1-2f91affa299c",
+    "url": "https://juequling.mihoyo.com/?utm_source=sns&utm_medium=mys&utm_campaign=0513faq",
+    "article": "https://www.miyoushe.com/zzz/article/22298176"
+  },
+  {
+    "id": "zzz-web-baa36d74e0ef",
+    "snapshotId": "snapshot-9a4c5b3e01-1-2f91affa299c",
+    "url": "https://juequling.mihoyo.com/countdown?bbs_presentation_style=fullscreen&utm_source=sns&utm_medium=mys&utm_campaign=concept",
+    "article": "https://www.miyoushe.com/zzz/article/21973936"
+  }
+]

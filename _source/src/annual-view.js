@@ -1,7 +1,58 @@
 import { archiveOrder, versionLabel } from './archive.js';
 import { node } from './ui.js';
 
-const labels = { indexed: '可预览', empty: '静态扫描未发现', unmatched: '素材待适配', unresolved: '入口待核实', appOnly: '需在应用内参与', announcement: '仅找到公告', excerpt: '仅找到检索摘要', title: '仅核实公告标题', external: '外部入口', pending: '待扫描' };
+async function showPosterAudit(anchor, year) {
+  const root = new URL(document.documentElement.dataset.root || './', document.baseURI);
+  const href = new URL('history/cn-poster-audit.json', root);
+  const details = node('details', 'audit-coverage');
+  const summary = node('summary', '', '未定事件簿与崩坏学园2海报核验');
+  const source = node('a', '', '查看七年海报核验明细（JSON）');
+  source.href = href.href;
+  details.append(summary, source);
+  anchor.after(details);
+  try {
+    const response = await fetch(href, { signal: AbortSignal.timeout(15000) });
+    if (!response.ok) throw new Error();
+    const audit = await response.json();
+    const result = audit.years[year];
+    if (!result) { details.remove(); return; }
+    summary.textContent += ` · 已读 ${result.read} 项，待核 ${result.unread} 项`;
+    const coverage = node('p', 'field-note', `${year} 年两款游戏的 ${result.articles} 篇国服公告提供了海报线索。按地址去重后有 ${result.candidates} 项，其中 ${result.read} 项已读取并扫描，${result.postersWithLinks} 张图片解出了网址或小程序链接。此处与全游戏统计有重叠。`);
+    source.before(coverage);
+    for (const example of result.examples) {
+      const line = node('p', 'field-note');
+      const link = node('a', '', example.title);
+      link.href = example.article;
+      line.append(link, document.createTextNode(`。 ${example.finding}`));
+      source.before(line);
+    }
+    if (result.unread) {
+      const failures = node('details');
+      failures.append(node('summary', '', `查看 ${result.unread} 条未读海报线索`));
+      const list = node('ul');
+      for (const failure of result.failures) {
+        const row = node('li');
+        const article = node('a', '', failure.title);
+        article.href = failure.article;
+        row.append(article, document.createTextNode(` · ${failure.date} · HTTP ${failure.httpStatus}`));
+        if (failure.url !== failure.article) {
+          const image = node('a', '', '原图');
+          image.href = failure.url;
+          row.append(document.createTextNode(' · '), image);
+        } else {
+          row.append(document.createTextNode(' · 来源仅提供了动态地址'));
+        }
+        list.append(row);
+      }
+      failures.append(list);
+      source.before(failures);
+    }
+  } catch {
+    source.before(node('p', 'field-note', '海报核验数据暂时未能读取。'));
+  }
+}
+
+const labels = { indexed: '可预览', snapshotOnly: '仅检测到常设页素材', empty: '静态扫描未发现', unmatched: '素材待适配', unresolved: '入口待核实', appOnly: '需在应用内参与', announcement: '仅找到公告', excerpt: '仅找到检索摘要', title: '仅核实公告标题', external: '外部入口', pending: '待扫描' };
 
 export function renderAudit(host, report, projectUrl) {
   const info = node('p', 'field-note', `截至 ${report.through}，米游社国服来源有 ${report.announcements} 篇当年公告，已对 ${report.posters || 0} 张活动图片扫描二维码。下方列出该年度的公开活动与入口。`);
@@ -42,6 +93,7 @@ export function renderAudit(host, report, projectUrl) {
     evidence.append(gaps);
     info.after(evidence);
   }
+  showPosterAudit(info, report.year);
   function render() {
     const rows = report.events.filter(item => (!filter.value || filter.value === item.status) && (!game.value || game.value === item.game) && (!kind.value || kind.value === item.activityType)).sort(archiveOrder);
     status.textContent = `${rows.length} 个入口`;
@@ -52,11 +104,20 @@ export function renderAudit(host, report, projectUrl) {
       const scan = item.attempts ? `扫描 ${item.attempts} 次` : item.projectId ? '已有索引' : '';
       const meta = node('p', 'field-note', [item.game, item.date || '常设页面', versionLabel(item), item.activityType, item.partial ? '部分素材可预览' : labels[item.status], scan].filter(Boolean).join(' · '));
       row.append(title, meta);
-      for (const [text, href] of [['原网页', item.url !== item.article && item.url], ['来源', item.article], ['预览', item.projectId && projectUrl(item.projectId)]]) {
+      const links = [
+        ['原网页', item.url !== item.article && item.url, true],
+        ['来源', item.article, true],
+        ['关联公告', item.referringArticle, true],
+        ['常设页原址', item.snapshotUrl && item.snapshotUrl !== item.url && item.snapshotUrl, true],
+        ['预览', item.projectId && projectUrl(item.projectId)],
+        ['预览常设页素材', item.snapshotId && projectUrl(item.snapshotId)],
+        [item.relatedLabel, item.relatedProjectId && projectUrl(item.relatedProjectId)],
+      ];
+      for (const [text, href, external] of links) {
         if (!href) continue;
         const link = node('a', '', text);
         link.href = href;
-        if (text !== '预览') { link.target = '_blank'; link.rel = 'noopener noreferrer'; }
+        if (external) { link.target = '_blank'; link.rel = 'noopener noreferrer'; }
         row.append(link, document.createTextNode('　'));
       }
       if (item.note && item.status !== 'indexed') row.append(node('p', 'field-note', item.note));

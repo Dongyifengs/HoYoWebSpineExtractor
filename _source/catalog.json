@@ -393,6 +393,136 @@
       "versionSource": "https://www.miyoushe.com/ys/article/60580836"
     },
     {
+      "id": "genshin-127652",
+      "manifest": "projects/genshin-127652/manifest.json",
+      "title": "《玛薇卡：训练之日》",
+      "game": "原神",
+      "eventDate": "2024-12-27",
+      "gameVersion": "5.2",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/59412748"
+    },
+    {
+      "id": "genshin-127543",
+      "manifest": "projects/genshin-127543/manifest.json",
+      "title": "「与玛薇卡同行」网页活动现已开启，参与得原石等奖励",
+      "game": "原神",
+      "eventDate": "2024-12-20",
+      "gameVersion": "5.2",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/59412748"
+    },
+    {
+      "id": "genshin-web-581b9d77ee84",
+      "manifest": "projects/genshin-web-581b9d77ee84/manifest.json",
+      "title": "米游币抽抽乐-原神专场现已开启！",
+      "game": "原神",
+      "eventDate": "2024-12-12",
+      "gameVersion": "5.2",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/59412748"
+    },
+    {
+      "id": "genshin-126958",
+      "manifest": "projects/genshin-126958/manifest.json",
+      "title": "「飞翔的意义」",
+      "game": "原神",
+      "eventDate": "2024-11-15",
+      "gameVersion": "5.1",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/58302034"
+    },
+    {
+      "id": "genshin-web-b4f2e2e18284",
+      "manifest": "projects/genshin-web-b4f2e2e18284/manifest.json",
+      "title": "米游币抽抽乐-原神专场现已开启！",
+      "game": "原神",
+      "eventDate": "2024-11-08",
+      "gameVersion": "5.1",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/58302034"
+    },
+    {
+      "id": "genshin-web-d4c6af76b8d1",
+      "manifest": "projects/genshin-web-d4c6af76b8d1/manifest.json",
+      "title": "米游币抽抽乐-原神专场现已开启！",
+      "game": "原神",
+      "eventDate": "2024-10-18",
+      "gameVersion": "5.1",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/58302034"
+    },
+    {
+      "id": "genshin-126256",
+      "manifest": "projects/genshin-126256/manifest.json",
+      "title": "「加急订单」",
+      "game": "原神",
+      "eventDate": "2024-10-04",
+      "gameVersion": "5.0",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/56930024"
+    },
+    {
+      "id": "genshin-126258",
+      "manifest": "projects/genshin-126258/manifest.json",
+      "title": "《原神》「星路拾忆」网页活动头像合集",
+      "game": "原神",
+      "eventDate": "2024-09-28",
+      "gameVersion": "5.0",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/56930024"
+    },
+    {
+      "id": "genshin-126154",
+      "manifest": "projects/genshin-126154/manifest.json",
+      "title": "《原神》四周年「提瓦特心意速递」网页活动已开启，参与得原石奖励！",
+      "game": "原神",
+      "eventDate": "2024-09-27",
+      "gameVersion": "5.0",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/56930024"
+    },
+    {
+      "id": "genshin-web-6923d7fc3540",
+      "manifest": "projects/genshin-web-6923d7fc3540/manifest.json",
+      "title": "米游币抽抽乐-原神专场现已开启！",
+      "game": "原神",
+      "eventDate": "2024-09-27",
+      "gameVersion": "5.0",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/56930024"
+    },
+    {
+      "id": "genshin-125829",
+      "manifest": "projects/genshin-125829/manifest.json",
+      "title": "「龙蛋历险记」",
+      "game": "原神",
+      "eventDate": "2024-09-12",
+      "gameVersion": "5.0",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/56930024"
+    },
+    {
+      "id": "genshin-125449",
+      "manifest": "projects/genshin-125449/manifest.json",
+      "title": "「伴游奇景」",
+      "game": "原神",
+      "eventDate": "2024-08-23",
+      "gameVersion": "4.8",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/55068660"
+    },
+    {
+      "id": "genshin-125431",
+      "manifest": "projects/genshin-125431/manifest.json",
+      "title": "出发！火之国",
+      "game": "原神",
+      "eventDate": "2024-08-22",
+      "gameVersion": "4.8",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/55068660"
+    },
+    {
       "id": "genshin-web-66ceff3a709a",
       "title": "5.0新版本「荣花与炎日之途」先行展示页现已开启！",
       "game": "原神",
@@ -401,6 +531,46 @@
       "gameVersion": "4.8",
       "versionBasis": "按同期版本公告归类",
       "versionSource": "https://www.miyoushe.com/ys/article/55068660"
+    },
+    {
+      "id": "genshin-web-469393ca437b",
+      "manifest": "projects/genshin-web-469393ca437b/manifest.json",
+      "title": "米游币抽抽乐-原神专场现已开启！",
+      "game": "原神",
+      "eventDate": "2024-08-09",
+      "gameVersion": "4.8",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/55068660"
+    },
+    {
+      "id": "genshin-125088",
+      "manifest": "projects/genshin-125088/manifest.json",
+      "title": "「选香入门」",
+      "game": "原神",
+      "eventDate": "2024-08-01",
+      "gameVersion": "4.8",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/55068660"
+    },
+    {
+      "id": "genshin-web-854db153cce0",
+      "manifest": "projects/genshin-web-854db153cce0/manifest.json",
+      "title": "米游币抽抽乐-原神专场现已开启！",
+      "game": "原神",
+      "eventDate": "2024-07-26",
+      "gameVersion": "4.8",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/55068660"
+    },
+    {
+      "id": "genshin-124712",
+      "manifest": "projects/genshin-124712/manifest.json",
+      "title": "馥郁幻想",
+      "game": "原神",
+      "eventDate": "2024-07-09",
+      "gameVersion": "4.7",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/53490107"
     },
     {
       "id": "genshin-web-500ba0534f4e",
@@ -423,6 +593,46 @@
       "versionSource": "https://www.miyoushe.com/ys/article/53490107"
     },
     {
+      "id": "genshin-web-cb7d2ebc8008",
+      "manifest": "projects/genshin-web-cb7d2ebc8008/manifest.json",
+      "title": "米游币抽抽乐-原神专场现已开启！",
+      "game": "原神",
+      "eventDate": "2024-06-28",
+      "gameVersion": "4.7",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/53490107"
+    },
+    {
+      "id": "genshin-124193",
+      "manifest": "projects/genshin-124193/manifest.json",
+      "title": "「心意涂鸦」",
+      "game": "原神",
+      "eventDate": "2024-06-20",
+      "gameVersion": "4.7",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/53490107"
+    },
+    {
+      "id": "genshin-123915",
+      "manifest": "projects/genshin-123915/manifest.json",
+      "title": "「不平静假期」",
+      "game": "原神",
+      "eventDate": "2024-05-31",
+      "gameVersion": "4.6",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/51915883"
+    },
+    {
+      "id": "genshin-123890",
+      "manifest": "projects/genshin-123890/manifest.json",
+      "title": "海底寻宝",
+      "game": "原神",
+      "eventDate": "2024-05-29",
+      "gameVersion": "4.6",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/51915883"
+    },
+    {
       "id": "genshin-web-b10ef92ab834",
       "title": "4.7新版本「纺坠终久之梦」先行展示页现已开启！",
       "game": "原神",
@@ -431,6 +641,36 @@
       "gameVersion": "4.6",
       "versionBasis": "按同期版本公告归类",
       "versionSource": "https://www.miyoushe.com/ys/article/51915883"
+    },
+    {
+      "id": "genshin-web-b4318d067b78",
+      "manifest": "projects/genshin-web-b4318d067b78/manifest.json",
+      "title": "米游币抽抽乐-原神专场现已开启！",
+      "game": "原神",
+      "eventDate": "2024-05-10",
+      "gameVersion": "4.6",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/51915883"
+    },
+    {
+      "id": "genshin-123535",
+      "manifest": "projects/genshin-123535/manifest.json",
+      "title": "微风饮游",
+      "game": "原神",
+      "eventDate": "2024-04-29",
+      "gameVersion": "4.6",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/51915883"
+    },
+    {
+      "id": "genshin-123320",
+      "manifest": "projects/genshin-123320/manifest.json",
+      "title": "午夜魅影",
+      "game": "原神",
+      "eventDate": "2024-04-19",
+      "gameVersion": "4.5",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/50117293"
     },
     {
       "id": "genshin-web-baffb6c2eec1",
@@ -443,11 +683,51 @@
       "versionSource": "https://www.miyoushe.com/ys/article/50117293"
     },
     {
+      "id": "genshin-web-74c672c7ac2e",
+      "manifest": "projects/genshin-web-74c672c7ac2e/manifest.json",
+      "title": "米游币抽抽乐-原神专场现已开启！",
+      "game": "原神",
+      "eventDate": "2024-04-05",
+      "gameVersion": "4.5",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/50117293"
+    },
+    {
+      "id": "genshin-122781",
+      "manifest": "projects/genshin-122781/manifest.json",
+      "title": "「奇思妙裁」",
+      "game": "原神",
+      "eventDate": "2024-03-08",
+      "gameVersion": "4.4",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/48394458"
+    },
+    {
+      "id": "genshin-web-1fce2a622806",
+      "manifest": "projects/genshin-web-1fce2a622806/manifest.json",
+      "title": "米游币抽抽乐-原神专场现已开启！",
+      "game": "原神",
+      "eventDate": "2024-03-08",
+      "gameVersion": "4.4",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/48394458"
+    },
+    {
       "id": "genshin-web-ab3cfdb70bf9",
       "title": "4.5新版本「铓锋锦间裁」先行展示页现已开启！",
       "game": "原神",
       "eventDate": "2024-03-02",
       "manifest": "projects/genshin-web-ab3cfdb70bf9/manifest.json",
+      "gameVersion": "4.4",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/48394458"
+    },
+    {
+      "id": "genshin-web-5a3f417617c1",
+      "manifest": "projects/genshin-web-5a3f417617c1/manifest.json",
+      "title": "米游币抽抽乐-原神专场现已开启！",
+      "game": "原神",
+      "eventDate": "2024-02-16",
       "gameVersion": "4.4",
       "versionBasis": "按同期版本公告归类",
       "versionSource": "https://www.miyoushe.com/ys/article/48394458"
@@ -463,11 +743,51 @@
       "versionSource": "https://www.miyoushe.com/ys/article/48394458"
     },
     {
+      "id": "genshin-web-b2c6fd1c9f30",
+      "manifest": "projects/genshin-web-b2c6fd1c9f30/manifest.json",
+      "title": "【网页活动上线】狮舞鸢飞——参与可得原石等游戏内奖励。",
+      "game": "原神",
+      "eventDate": "2024-02-08",
+      "gameVersion": "4.4",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/48394458"
+    },
+    {
+      "id": "genshin-122067",
+      "manifest": "projects/genshin-122067/manifest.json",
+      "title": "「仙人筑机巧」",
+      "game": "原神",
+      "eventDate": "2024-01-26",
+      "gameVersion": "4.3",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/46718586"
+    },
+    {
       "id": "genshin-web-413fa1ecce10",
       "title": "4.4新版本「彩鹞栉春风」先行展示页现已开启！",
       "game": "原神",
       "eventDate": "2024-01-20",
       "manifest": "projects/genshin-web-413fa1ecce10/manifest.json",
+      "gameVersion": "4.3",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/46718586"
+    },
+    {
+      "id": "genshin-web-e510eb7dd997",
+      "manifest": "projects/genshin-web-e510eb7dd997/manifest.json",
+      "title": "米游币抽抽乐-原神专场现已开启！",
+      "game": "原神",
+      "eventDate": "2024-01-19",
+      "gameVersion": "4.3",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/46718586"
+    },
+    {
+      "id": "genshin-119464",
+      "manifest": "projects/genshin-119464/manifest.json",
+      "title": "「星光来信」",
+      "game": "原神",
+      "eventDate": "2024-01-18",
       "gameVersion": "4.3",
       "versionBasis": "按同期版本公告归类",
       "versionSource": "https://www.miyoushe.com/ys/article/46718586"
@@ -483,6 +803,16 @@
       "versionSource": "https://www.miyoushe.com/ys/article/46718586"
     },
     {
+      "id": "genshin-119466",
+      "manifest": "projects/genshin-119466/manifest.json",
+      "title": "「清洁！大作战」网页活动现已开启",
+      "game": "原神",
+      "eventDate": "2024-01-18",
+      "gameVersion": "4.3",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/46718586"
+    },
+    {
       "id": "genshin-web-256aa392c026",
       "title": "《原神》「流光拾遗之旅」特别回顾页——参与可得原石等奖励",
       "game": "原神",
@@ -491,195 +821,6 @@
       "gameVersion": "4.3",
       "versionBasis": "按同期版本公告归类",
       "versionSource": "https://www.miyoushe.com/ys/article/46718586"
-    },
-    {
-      "id": "genshin-127652",
-      "manifest": "projects/genshin-127652/manifest.json",
-      "title": "《玛薇卡：训练之日》",
-      "game": "原神",
-      "eventDate": "2024-12-27",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "genshin-127543",
-      "manifest": "projects/genshin-127543/manifest.json",
-      "title": "「与玛薇卡同行」网页活动现已开启，参与得原石等奖励",
-      "game": "原神",
-      "eventDate": "2024-12-20",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "genshin-126958",
-      "manifest": "projects/genshin-126958/manifest.json",
-      "title": "「飞翔的意义」",
-      "game": "原神",
-      "eventDate": "2024-11-15",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "genshin-126256",
-      "manifest": "projects/genshin-126256/manifest.json",
-      "title": "「加急订单」",
-      "game": "原神",
-      "eventDate": "2024-10-04",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "genshin-126258",
-      "manifest": "projects/genshin-126258/manifest.json",
-      "title": "《原神》「星路拾忆」网页活动头像合集",
-      "game": "原神",
-      "eventDate": "2024-09-28",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "genshin-126154",
-      "manifest": "projects/genshin-126154/manifest.json",
-      "title": "《原神》四周年「提瓦特心意速递」网页活动已开启，参与得原石奖励！",
-      "game": "原神",
-      "eventDate": "2024-09-27",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "genshin-125829",
-      "manifest": "projects/genshin-125829/manifest.json",
-      "title": "「龙蛋历险记」",
-      "game": "原神",
-      "eventDate": "2024-09-12",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "genshin-125449",
-      "manifest": "projects/genshin-125449/manifest.json",
-      "title": "「伴游奇景」",
-      "game": "原神",
-      "eventDate": "2024-08-23",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "genshin-125431",
-      "manifest": "projects/genshin-125431/manifest.json",
-      "title": "出发！火之国",
-      "game": "原神",
-      "eventDate": "2024-08-22",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "genshin-125088",
-      "manifest": "projects/genshin-125088/manifest.json",
-      "title": "「选香入门」",
-      "game": "原神",
-      "eventDate": "2024-08-01",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "genshin-124712",
-      "manifest": "projects/genshin-124712/manifest.json",
-      "title": "馥郁幻想",
-      "game": "原神",
-      "eventDate": "2024-07-09",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "genshin-124193",
-      "manifest": "projects/genshin-124193/manifest.json",
-      "title": "「心意涂鸦」",
-      "game": "原神",
-      "eventDate": "2024-06-20",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "genshin-123915",
-      "manifest": "projects/genshin-123915/manifest.json",
-      "title": "「不平静假期」",
-      "game": "原神",
-      "eventDate": "2024-05-31",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "genshin-123890",
-      "manifest": "projects/genshin-123890/manifest.json",
-      "title": "海底寻宝",
-      "game": "原神",
-      "eventDate": "2024-05-29",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "genshin-123535",
-      "manifest": "projects/genshin-123535/manifest.json",
-      "title": "微风饮游",
-      "game": "原神",
-      "eventDate": "2024-04-29",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "genshin-123320",
-      "manifest": "projects/genshin-123320/manifest.json",
-      "title": "午夜魅影",
-      "game": "原神",
-      "eventDate": "2024-04-19",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "genshin-122781",
-      "manifest": "projects/genshin-122781/manifest.json",
-      "title": "「奇思妙裁」",
-      "game": "原神",
-      "eventDate": "2024-03-08",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "genshin-web-b2c6fd1c9f30",
-      "manifest": "projects/genshin-web-b2c6fd1c9f30/manifest.json",
-      "title": "【网页活动上线】狮舞鸢飞——参与可得原石等游戏内奖励。",
-      "game": "原神",
-      "eventDate": "2024-02-08",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "genshin-122067",
-      "manifest": "projects/genshin-122067/manifest.json",
-      "title": "「仙人筑机巧」",
-      "game": "原神",
-      "eventDate": "2024-01-26",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "genshin-119464",
-      "manifest": "projects/genshin-119464/manifest.json",
-      "title": "「星光来信」",
-      "game": "原神",
-      "eventDate": "2024-01-18",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "genshin-119466",
-      "manifest": "projects/genshin-119466/manifest.json",
-      "title": "「清洁！大作战」网页活动现已开启",
-      "game": "原神",
-      "eventDate": "2024-01-18",
-      "gameVersion": "",
-      "versionBasis": "未标明"
     },
     {
       "id": "genshin-web-e10d03454405",
@@ -2894,14 +3035,24 @@
       "versionSource": "https://sr.mihoyo.com/news/127984"
     },
     {
-      "id": "hsr-web-9d2999c6c192",
-      "manifest": "projects/hsr-web-9d2999c6c192/manifest.json",
-      "title": "「异器盈界」现已开启",
+      "id": "hsr-web-9af6185c41c7",
+      "manifest": "projects/hsr-web-9af6185c41c7/manifest.json",
+      "title": "米游币抽抽乐-星穹铁道专场现已开启！",
       "game": "崩坏：星穹铁道",
-      "eventDate": "2025-01-01",
+      "eventDate": "2024-12-20",
       "gameVersion": "2.7",
       "versionBasis": "按同期版本公告归类",
       "versionSource": "https://www.miyoushe.com/sr/article/59606733"
+    },
+    {
+      "id": "hsr-web-f5282021c725",
+      "manifest": "projects/hsr-web-f5282021c725/manifest.json",
+      "title": "米游币抽抽乐-星穹铁道专场现已开启！",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2024-11-15",
+      "gameVersion": "2.6",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://sr.mihoyo.com/news/126561"
     },
     {
       "id": "hsr-web-8846f642b1ea",
@@ -2914,11 +3065,51 @@
       "versionSource": "https://sr.mihoyo.com/news/125802"
     },
     {
+      "id": "hsr-web-c616a0634ebb",
+      "manifest": "projects/hsr-web-c616a0634ebb/manifest.json",
+      "title": "米游币抽抽乐-星穹铁道专场现已开启！",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2024-10-11",
+      "gameVersion": "2.5",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://sr.mihoyo.com/news/125802"
+    },
+    {
+      "id": "hsr-web-e8e438e1a4d0",
+      "manifest": "projects/hsr-web-e8e438e1a4d0/manifest.json",
+      "title": "米游币抽抽乐-星穹铁道专场现已开启！",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2024-09-13",
+      "gameVersion": "2.5",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://sr.mihoyo.com/news/125802"
+    },
+    {
+      "id": "hsr-web-a177435fac0e",
+      "manifest": "projects/hsr-web-a177435fac0e/manifest.json",
+      "title": "米游币抽抽乐-星穹铁道专场现已开启！",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2024-08-23",
+      "gameVersion": "2.4",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://sr.mihoyo.com/news/125033"
+    },
+    {
       "id": "hsr-web-8f7a25807c93",
       "title": "【已开奖】「星天演武百晓生」网页活动开启",
       "game": "崩坏：星穹铁道",
       "eventDate": "2024-07-27",
       "manifest": "projects/hsr-web-8f7a25807c93/manifest.json",
+      "gameVersion": "2.3",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://sr.mihoyo.com/news/124158"
+    },
+    {
+      "id": "hsr-web-b529fe804b3f",
+      "manifest": "projects/hsr-web-b529fe804b3f/manifest.json",
+      "title": "米游币抽抽乐-星穹铁道专场现已开启！",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2024-07-19",
       "gameVersion": "2.3",
       "versionBasis": "按同期版本公告归类",
       "versionSource": "https://sr.mihoyo.com/news/124158"
@@ -2934,6 +3125,16 @@
       "versionSource": "https://sr.mihoyo.com/news/124158"
     },
     {
+      "id": "hsr-web-b8f92d3e8d5c",
+      "manifest": "projects/hsr-web-b8f92d3e8d5c/manifest.json",
+      "title": "米游币抽抽乐-星穹铁道专场现已开启！",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2024-06-14",
+      "gameVersion": "2.2",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://sr.mihoyo.com/news/123643"
+    },
+    {
       "id": "hsr-web-15e60a43548f",
       "title": "【已开奖】「酷得走火—宇宙！咻！咻！大挑战！」网页活动开启",
       "game": "崩坏：星穹铁道",
@@ -2944,11 +3145,31 @@
       "versionSource": "https://sr.mihoyo.com/news/123643"
     },
     {
+      "id": "hsr-web-16aa12faa2ff",
+      "manifest": "projects/hsr-web-16aa12faa2ff/manifest.json",
+      "title": "米游币抽抽乐-星穹铁道专场现已开启！",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2024-05-24",
+      "gameVersion": "2.2",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://sr.mihoyo.com/news/123643"
+    },
+    {
       "id": "hsr-web-71d1a6bdbb9d",
       "title": "【已开奖】「《星穹列车年度开拓报告》」网页活动开启",
       "game": "崩坏：星穹铁道",
       "eventDate": "2024-04-26",
       "manifest": "projects/hsr-web-71d1a6bdbb9d/manifest.json",
+      "gameVersion": "2.1",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://sr.mihoyo.com/news/123030"
+    },
+    {
+      "id": "hsr-web-f1aeaad8b5fa",
+      "manifest": "projects/hsr-web-f1aeaad8b5fa/manifest.json",
+      "title": "米游币抽抽乐-星穹周年预热专场现已开启！",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2024-04-20",
       "gameVersion": "2.1",
       "versionBasis": "按同期版本公告归类",
       "versionSource": "https://sr.mihoyo.com/news/123030"
@@ -2982,6 +3203,46 @@
       "gameVersion": "2.1",
       "versionBasis": "按同期版本公告归类",
       "versionSource": "https://sr.mihoyo.com/news/123030"
+    },
+    {
+      "id": "hsr-web-3e67d23ccc16",
+      "manifest": "projects/hsr-web-3e67d23ccc16/manifest.json",
+      "title": "米游币抽抽乐-崩坏：星穹铁道专场现已开启！",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2024-03-15",
+      "gameVersion": "2.0",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://sr.mihoyo.com/news/122331"
+    },
+    {
+      "id": "hsr-web-a58127933c7d",
+      "manifest": "projects/hsr-web-a58127933c7d/manifest.json",
+      "title": "米游币抽抽乐-崩坏：星穹铁道专场现已开启！",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2024-02-23",
+      "gameVersion": "2.0",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://sr.mihoyo.com/news/122331"
+    },
+    {
+      "id": "hsr-web-4898b973f9ca",
+      "manifest": "projects/hsr-web-4898b973f9ca/manifest.json",
+      "title": "米哈云游研发纪录片——开启无边界的游戏世界",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2024-02-07",
+      "gameVersion": "2.0",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://sr.mihoyo.com/news/122331"
+    },
+    {
+      "id": "hsr-web-c6abfd779605",
+      "manifest": "projects/hsr-web-c6abfd779605/manifest.json",
+      "title": "米游币抽抽乐-崩坏：星穹铁道专场现已开启！",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2024-01-12",
+      "gameVersion": "1.6",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/sr/article/46983119"
     },
     {
       "id": "hsr-web-c68721224ab5",
@@ -3029,15 +3290,6 @@
       "versionBasis": "未标明"
     },
     {
-      "id": "hsr-web-00a4309bc118",
-      "title": "《崩坏：星穹铁道》多平台同步预下载现已开启！",
-      "game": "崩坏：星穹铁道",
-      "eventDate": "2023-04-23",
-      "manifest": "projects/hsr-web-00a4309bc118/manifest.json",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
       "id": "hsr-web-542312f70220",
       "manifest": "projects/hsr-web-542312f70220/manifest.json",
       "title": "「群星邀约」预抽卡网页活动现已开启",
@@ -3056,56 +3308,11 @@
       "versionBasis": "未标明"
     },
     {
-      "id": "hsr-web-5ecd6aff049e",
-      "title": "《崩坏：星穹铁道》「跃迁测试」招募开启！",
-      "game": "崩坏：星穹铁道",
-      "eventDate": "2023-01-24",
-      "manifest": "projects/hsr-web-5ecd6aff049e/manifest.json",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "hsr-web-db21313fc16a",
-      "title": "《崩坏：星穹铁道》「跃迁测试」招募开启！",
-      "game": "崩坏：星穹铁道",
-      "eventDate": "2023-01-24",
-      "manifest": "projects/hsr-web-db21313fc16a/manifest.json",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "hsr-web-9027a2cb8516",
-      "title": "《崩坏：星穹铁道》「跃迁测试」招募开启！",
-      "game": "崩坏：星穹铁道",
-      "eventDate": "2023-01-24",
-      "manifest": "projects/hsr-web-9027a2cb8516/manifest.json",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "hsr-web-09f0aec3cc38",
-      "title": "「跃迁测试」招募常见问题解答",
-      "game": "崩坏：星穹铁道",
-      "eventDate": "2023-01-24",
-      "manifest": "projects/hsr-web-09f0aec3cc38/manifest.json",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
       "id": "hsr-web-26902c85c9fa",
       "title": "【已开奖】「跃动星穹」网页活动开启！参与赢周边~",
       "game": "崩坏：星穹铁道",
       "eventDate": "2023-01-20",
       "manifest": "projects/hsr-web-26902c85c9fa/manifest.json",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "hsr-web-28ff2a35a534",
-      "title": "AR拍照H5征集活动即将结束",
-      "game": "崩坏：星穹铁道",
-      "eventDate": "2022-05-15",
-      "manifest": "projects/hsr-web-28ff2a35a534/manifest.json",
       "gameVersion": "",
       "versionBasis": "未标明"
     },
@@ -3124,15 +3331,6 @@
       "game": "崩坏：星穹铁道",
       "eventDate": "2022-04-28",
       "manifest": "projects/hsr-web-92a71f56cf1a/manifest.json",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "hsr-web-38cbb1ec609e",
-      "title": "测试招募常见问题解答",
-      "game": "崩坏：星穹铁道",
-      "eventDate": "2022-04-28",
-      "manifest": "projects/hsr-web-38cbb1ec609e/manifest.json",
       "gameVersion": "",
       "versionBasis": "未标明"
     },
@@ -3206,6 +3404,15 @@
       "game": "未定事件簿",
       "eventDate": "2024-04-26",
       "manifest": "projects/tot-web-63352dcb8efd/manifest.json",
+      "gameVersion": "",
+      "versionBasis": "未标明"
+    },
+    {
+      "id": "tot-web-4ff490e02c77",
+      "manifest": "projects/tot-web-4ff490e02c77/manifest.json",
+      "title": "【米游币祈愿盒】未定事件簿奖品上新！",
+      "game": "未定事件簿",
+      "eventDate": "2024-01-17",
       "gameVersion": "",
       "versionBasis": "未标明"
     },
@@ -3620,6 +3827,16 @@
       "versionSource": "https://www.miyoushe.com/zzz/article/60268151"
     },
     {
+      "id": "zzz-web-54c8bca6f3f4",
+      "manifest": "projects/zzz-web-54c8bca6f3f4/manifest.json",
+      "title": "米游币抽抽乐-绝区零专场现已开启！",
+      "game": "绝区零",
+      "eventDate": "2024-12-27",
+      "gameVersion": "1.4",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/zzz/article/60268151"
+    },
+    {
       "id": "zzz-web-fed41632babe",
       "title": "「心笺雅赠」有奖网页活动现已开启！制作分享贺卡必得游戏内头像",
       "game": "绝区零",
@@ -3630,20 +3847,79 @@
       "versionSource": "https://www.miyoushe.com/zzz/article/60268151"
     },
     {
-      "id": "zzz-web-52983cce3e99",
-      "title": "《绝区零》「喧响测试」招募开启",
+      "id": "zzz-web-d719d5bb8c86",
+      "manifest": "projects/zzz-web-d719d5bb8c86/manifest.json",
+      "title": "1.4版本「星流霆击」预约活动现已上线！",
       "game": "绝区零",
-      "eventDate": "2024-03-17",
-      "manifest": "projects/zzz-web-52983cce3e99/manifest.json",
+      "eventDate": "2024-12-06",
+      "gameVersion": "1.4",
+      "versionBasis": "公告标注",
+      "versionSource": "https://zzz.mihoyo.com/news/127282"
+    },
+    {
+      "id": "zzz-web-b274b0f752dd",
+      "manifest": "projects/zzz-web-b274b0f752dd/manifest.json",
+      "title": "米游币抽抽乐-绝区零专场现已开启！",
+      "game": "绝区零",
+      "eventDate": "2024-11-22",
+      "gameVersion": "1.3",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/zzz/article/59161745"
+    },
+    {
+      "id": "zzz-web-13d17d4620f4",
+      "manifest": "projects/zzz-web-13d17d4620f4/manifest.json",
+      "title": "米游币抽抽乐-绝区零专场现已开启！",
+      "game": "绝区零",
+      "eventDate": "2024-10-25",
+      "gameVersion": "1.2",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/zzz/article/57925100"
+    },
+    {
+      "id": "zzz-web-d37b98a952d9",
+      "manifest": "projects/zzz-web-d37b98a952d9/manifest.json",
+      "title": "「柏妮思的燃油坊」有奖网页活动现已开启！",
+      "game": "绝区零",
+      "eventDate": "2024-10-15",
+      "gameVersion": "1.2",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/zzz/article/57925100"
+    },
+    {
+      "id": "zzz-web-85dbe5bcfea8",
+      "manifest": "projects/zzz-web-85dbe5bcfea8/manifest.json",
+      "title": "米游币抽抽乐-绝区零专场现已开启！",
+      "game": "绝区零",
+      "eventDate": "2024-09-06",
+      "gameVersion": "1.1",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/zzz/article/56554609"
+    },
+    {
+      "id": "zzz-web-21f905cbbd98",
+      "manifest": "projects/zzz-web-21f905cbbd98/manifest.json",
+      "title": "米游币抽抽乐-绝区零专场现已开启！",
+      "game": "绝区零",
+      "eventDate": "2024-08-02",
       "gameVersion": "",
       "versionBasis": "未标明"
     },
     {
-      "id": "zzz-web-7a0f21d2cf55",
-      "title": "《绝区零》「喧响测试」招募开启",
+      "id": "zzz-web-fbf635e95082",
+      "manifest": "projects/zzz-web-fbf635e95082/manifest.json",
+      "title": "米游币抽抽乐-绝区零专场现已开启！",
+      "game": "绝区零",
+      "eventDate": "2024-07-12",
+      "gameVersion": "",
+      "versionBasis": "未标明"
+    },
+    {
+      "id": "zzz-web-52983cce3e99",
+      "title": "箱庭之内 | 参与限时活动，赢取测试资格！",
       "game": "绝区零",
       "eventDate": "2024-03-17",
-      "manifest": "projects/zzz-web-7a0f21d2cf55/manifest.json",
+      "manifest": "projects/zzz-web-52983cce3e99/manifest.json",
       "gameVersion": "",
       "versionBasis": "未标明"
     },
@@ -3655,29 +3931,75 @@
       "eventDate": "2023-11-04",
       "gameVersion": "",
       "versionBasis": "未标明"
-    },
-    {
-      "id": "zzz-web-b65228b8c6e9",
-      "title": "「调律测试」招募活动注意事项及常见问题解答",
-      "game": "绝区零",
-      "eventDate": "2022-05-13",
-      "manifest": "projects/zzz-web-b65228b8c6e9/manifest.json",
-      "gameVersion": "",
-      "versionBasis": "未标明"
-    },
-    {
-      "id": "zzz-web-baa36d74e0ef",
-      "title": "转发：紧急新闻速报",
-      "game": "绝区零",
-      "eventDate": "2022-05-08",
-      "manifest": "projects/zzz-web-baa36d74e0ef/manifest.json",
-      "gameVersion": "",
-      "versionBasis": "未标明"
     }
   ],
   "updatedAt": "2026-12-01",
   "auditYears": [
     2026,
-    2025
-  ]
+    2025,
+    2024
+  ],
+  "projectAliases": {
+    "hsr-web-9d2999c6c192": {
+      "snapshotId": "snapshot-c618e27729-1-f9b53e893ef5",
+      "url": "https://sr.mihoyo.com/cloud/?utm_source=mys#/",
+      "article": "https://www.miyoushe.com/sr/article/60661440"
+    },
+    "hsr-web-00a4309bc118": {
+      "snapshotId": "snapshot-c618e27729-1-f9b53e893ef5",
+      "url": "https://sr.mihoyo.com/news/111208?nav=news&type=notice",
+      "article": "https://sr.mihoyo.com/news/111207"
+    },
+    "hsr-web-5ecd6aff049e": {
+      "snapshotId": "snapshot-b7bbf9be57-1-de9e359cac12",
+      "url": "https://sr.mihoyo.com/ad?game_biz=sr_cn&isBBS=1&game_version=JWGWUO&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_hide_status_bar=true&utm_source=bbs&utm_medium=mys&utm_campaign=tail",
+      "article": "https://www.miyoushe.com/sr/article/34726838"
+    },
+    "hsr-web-db21313fc16a": {
+      "snapshotId": "snapshot-c618e27729-1-f9b53e893ef5",
+      "url": "https://sr.mihoyo.com/news/105177?nav=news",
+      "article": "https://sr.mihoyo.com/news/105178"
+    },
+    "hsr-web-9027a2cb8516": {
+      "snapshotId": "snapshot-c618e27729-1-f9b53e893ef5",
+      "url": "https://sr.mihoyo.com/news/105179?nav=news",
+      "article": "https://sr.mihoyo.com/news/105178"
+    },
+    "hsr-web-09f0aec3cc38": {
+      "snapshotId": "snapshot-b7bbf9be57-1-de9e359cac12",
+      "url": "https://sr.mihoyo.com/ad?game_biz=sr_cn&isBBS=1&game_version=JWGWUO&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_hide_status_bar=true&utm_source=bbs&utm_medium=mys&utm_campaign=tail#/",
+      "article": "https://sr.mihoyo.com/news/105179"
+    },
+    "hsr-web-28ff2a35a534": {
+      "snapshotId": "snapshot-b7bbf9be57-1-de9e359cac12",
+      "url": "https://sr.mihoyo.com/ad?bbs_auth_required=true&bbs_landscape=false&utm_source=bbs&utm_medium=mys&utm_campaign=post#/",
+      "article": "https://www.miyoushe.com/sr/article/22430639",
+      "relatedProjectId": "hsr-web-92a71f56cf1a",
+      "relatedLabel": "预览原公告中的 AR 拍照活动",
+      "note": "这条预约链接显示星铁官网快照。原公告另附的三月七 AR 拍照活动已找回。"
+    },
+    "hsr-web-38cbb1ec609e": {
+      "snapshotId": "snapshot-b7bbf9be57-1-de9e359cac12",
+      "url": "https://sr.mihoyo.com/ad/",
+      "article": "https://sr.mihoyo.com/news/101958"
+    },
+    "zzz-web-7a0f21d2cf55": {
+      "snapshotId": "snapshot-9a4c5b3e01-1-2f91affa299c",
+      "url": "https://zzz.mihoyo.com/?game_biz=nap_cn&mhy_auth_required=true&channel=mys&utm_source=oomys1",
+      "article": "https://www.miyoushe.com/zzz/article/50400991",
+      "relatedProjectId": "zzz-web-52983cce3e99",
+      "relatedLabel": "查看同一公告中的「箱庭之内」",
+      "note": "原公告将此链接用于「新声频响」，该活动素材仍待找回。同一公告另有独立网页活动「箱庭之内」。"
+    },
+    "zzz-web-b65228b8c6e9": {
+      "snapshotId": "snapshot-9a4c5b3e01-1-2f91affa299c",
+      "url": "https://juequling.mihoyo.com/?utm_source=sns&utm_medium=mys&utm_campaign=0513faq",
+      "article": "https://www.miyoushe.com/zzz/article/22298176"
+    },
+    "zzz-web-baa36d74e0ef": {
+      "snapshotId": "snapshot-9a4c5b3e01-1-2f91affa299c",
+      "url": "https://juequling.mihoyo.com/countdown?bbs_presentation_style=fullscreen&utm_source=sns&utm_medium=mys&utm_campaign=concept",
+      "article": "https://www.miyoushe.com/zzz/article/21973936"
+    }
+  }
 }

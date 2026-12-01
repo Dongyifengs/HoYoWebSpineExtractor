@@ -216,6 +216,21 @@ try {
   }
   projects.sort(archiveOrder);
   if (id) {
+    const attribution = catalog.projectAliases?.[id];
+    if (attribution) {
+      const snapshot = projects.find(p => p.id === attribution.snapshotId);
+      const legacy = await getJson(url(`projects/${encodeURIComponent(id)}/manifest.json`));
+      document.title = `${legacy.title} · 素材归属更正`;
+      const related = attribution.relatedProjectId && projects.some(p => p.id === attribution.relatedProjectId)
+        ? `<p><a href="${projectUrl(attribution.relatedProjectId)}">${escape(attribution.relatedLabel)}</a></p>` : '';
+      app.innerHTML = shell('素材归属更正', `<section class="panel"><h2>${escape(legacy.title)}</h2>
+        <p>这条历史入口识别到的素材已归入「${escape(snapshot.title)}」。</p>
+        <p>${escape(attribution.note || '原活动素材仍待找回。')}</p>
+        <p><a href="${projectUrl(snapshot.id)}">预览常设页素材</a></p>${related}
+        <p><a href="${escape(remoteUrl(attribution.article))}" target="_blank" rel="noopener noreferrer">官方公告</a> · <a href="${escape(remoteUrl(attribution.url))}" target="_blank" rel="noopener noreferrer">原网页</a></p>
+        </section>`, '');
+      return;
+    }
     const project = projects.find((p) => p.id === id);
     if (!project) throw new Error('项目未收录，请返回素材库');
     await renderProject(project.manifestUrl ? project : await loadProject(project));

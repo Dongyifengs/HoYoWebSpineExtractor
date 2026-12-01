@@ -6,6 +6,7 @@ import html
 import importlib
 import re
 from collections import Counter
+from copy import deepcopy
 from datetime import date
 from pathlib import Path
 
@@ -162,15 +163,106 @@ def archive_key(ref):
     return (ref["game"], -int(day[:4]), -major, -minor, -int(day), ref["title"])
 
 
+def apply_snapshot_attributions(catalog, records):
+    aliases = {r["id"]: {k: v for k, v in r.items() if k != "id"} for r in records}
+    published = {r["id"] for r in catalog["projects"]}
+    missing = {r["snapshotId"] for r in records} - published
+    if missing:
+        raise ValueError(f"归属更正的目标快照不在目录中：{sorted(missing)}")
+    catalog["projectAliases"] = aliases
+    catalog["projects"] = [r for r in catalog["projects"] if r["id"] not in aliases]
+    return {inv.identity(r["url"]): r for r in records}
+
+
+def snapshot_assets(items):
+    def resource(ref):
+        return tuple(ref.get(key) for key in ("url", "key", "format", "sourceSha256", "sizeBytes"))
+
+    return Counter(
+        (resource(item["skeleton"]), resource(item["atlas"]),
+         tuple((texture["page"], resource(texture))
+               for texture in sorted(item["textures"], key=lambda ref: ref["page"])))
+        for item in items
+    )
+
+
+def correct_snapshot_event(event, aliases, sources, manifests):
+    ident = event.get("projectId")
+    correction = aliases.get(ident)
+    matched = sources.get(inv.identity(event["url"]))
+    if not correction and matched and event["status"] == "snapshotOnly":
+        correction = matched
+    target = correction["snapshotId"] if correction else event.get("snapshotId")
+    if not target and ident in manifests and manifests[ident].get("snapshot"):
+        source = inv.identity(manifests[ident]["sourceUrl"])
+        if (event["date"] and inv.identity(event["url"]) == source
+                and inv.identity(event["article"]) != source):
+            target = ident
+    if not target:
+        return
+    snapshot = manifests[target]
+    event.pop("projectId", None)
+    event.pop("partial", None)
+    event.update(
+        status="snapshotOnly", snapshotId=target, snapshotUrl=snapshot["sourceUrl"],
+        note=f"核验时识别到的素材来自{snapshot['eventDate']}的常设页快照。原活动素材仍待找回。",
+    )
+    if correction and correction["article"] == event["article"] and correction.get("relatedProjectId") in manifests:
+        for key in ("relatedProjectId", "relatedLabel", "note"):
+            event[key] = correction[key]
+
+
+def update_snapshot_report(report, catalog, sources, manifests):
+    for event in report["events"]:
+        correct_snapshot_event(event, catalog["projectAliases"], sources, manifests)
+    report["counts"] = dict(Counter(e["status"] for e in report["events"]))
+    projects = Counter(m["game"] for m in manifests.values()
+                       if m["eventDate"][:4] == str(report["year"]))
+    for row in report.get("hoyoNews", {}).get("coverage", []):
+        row["projects"] = projects[row["game"]]
+
+
+def apply_display_source(manifest, seed):
+    directory = ROOT / "projects" / manifest["id"]
+    cover = {**manifest["cover"], "alt": seed["title"]}
+    article = {"url": seed["article"], "title": seed["title"],
+               "publishedAt": seed["date"], "source": seed["article"]}
+    fields = {"title": seed["title"], "kind": seed["activityType"], "sourceUrl": seed["url"],
+              "officialArticle": article, "cover": cover, **seed["display"]}
+    if any(manifest.get(key) != value for key, value in fields.items()):
+        manifest.update(fields)
+        write_json(directory / "manifest.json", manifest)
+    if read_json(directory / "cover.json", {}) != cover:
+        write_json(directory / "cover.json", cover)
+    page = directory / "index.html"
+    title = "<title>" + html.escape(seed["title"]) + " · Spine 素材工作台</title>"
+    previous = page.read_text("utf8")
+    updated = re.sub(r"<title>.*?</title>", lambda _: title, previous, count=1)
+    if updated != previous:
+        page.write_bytes(updated.encode())
+
+
+def label_display_event(event, seed):
+    if event["article"] != seed["article"]:
+        event["referringArticle"] = event["article"]
+    event.update(title=seed["title"], article=seed["article"], activityType=seed["activityType"])
+
+
 def publish(through, checked_on=None, supplements=()):
     year = int(through[:4])
     checked_on = checked_on or date.today().isoformat()
     cache = ROOT / ".cache" / f"annual-{through[:4]}"
     catalog = read_json(ROOT / "catalog.json")
+    sources = apply_snapshot_attributions(
+        catalog, read_json(ROOT / "scripts/importer/snapshot-attributions.json")
+    )
     versions = read_json(cache / "versions.json")
     manifests = {r["id"]: read_json(ROOT / r["manifest"]) for r in catalog["projects"]}
     game_ids = {v: k for k, v in inv.PAGES.items()}
-    editions = recurring_editions(read_json(ROOT / "scripts/importer/confirmed-entries.json", []))
+    seeds = read_json(ROOT / "scripts/importer/confirmed-entries.json", [])
+    editions = recurring_editions(seeds)
+    display_sources = {(r["gid"], inv.identity(r["url"]), r["date"]): r
+                       for r in seeds if r.get("display") and not r.get("noticeOnly")}
     known = {}
     for ident, manifest in manifests.items():
         gid = game_ids.get(manifest["game"])
@@ -187,12 +279,15 @@ def publish(through, checked_on=None, supplements=()):
             ident = available[-1]
             known[(game_ids.get(manifests[ident]["game"]), inv.identity(url), "")] = ident
     source_groups = {}
+    snapshot_groups = {}
     permanent_urls = {
         inv.identity(p["url"]) for p in read_json(ROOT / "watch-pages.json", [])
     }
     events = []
     for ident, m in manifests.items():
         index = read_json(ROOT / "projects" / ident / m["spineIndex"])
+        if m.get("snapshot"):
+            snapshot_groups[ident] = snapshot_assets(index["items"])
         gid = game_ids.get(m["game"])
         edition = edition_for(editions, gid, m["sourceUrl"], m["eventDate"])
         source_groups[(group_signature(gid, m["sourceUrl"], index["items"]), edition)] = ident
@@ -236,12 +331,22 @@ def publish(through, checked_on=None, supplements=()):
         edition = edition_for(editions, row["gid"], url, row["date"])
         project_key = (row["gid"], identity, edition)
         ident = known.get(project_key)
+        confirmed_snapshot = sources.get(identity) or sources.get(inv.identity(row["url"]))
+        if confirmed_snapshot:
+            if data.get("status") == "detected" and rank[0]:
+                if (proof.get("rejected") or proof["accepted"] != len(data["items"])
+                        or snapshot_assets(data["items"]) != snapshot_groups[confirmed_snapshot["snapshotId"]]):
+                    confirmed_snapshot = None
+            elif row["article"] != confirmed_snapshot["article"]:
+                confirmed_snapshot = None
         retired = (
             row["url"].startswith("https://mhyurl.cn/")
             and url != row["url"]
             and (identity in permanent_urls or identity == "https://ys.mihoyo.com")
         )
-        if retired:
+        if confirmed_snapshot:
+            status, ident = "snapshotOnly", confirmed_snapshot["snapshotId"]
+        elif retired:
             status, ident = "unresolved", None
         if status == "detected" and (
             not ident or ("-web-" in ident and identity not in permanent_urls)
@@ -249,6 +354,9 @@ def publish(through, checked_on=None, supplements=()):
             slug = inv.GAMES[row["gid"]][0] if row["gid"] in inv.GAMES else "nodusfall"
             project_source = identity + ("|" + edition if edition else "")
             new_id = slug + "-web-" + hashlib.sha256(project_source.encode()).hexdigest()[:12]
+            if new_id in catalog["projectAliases"]:
+                project_source += "|" + row["date"]
+                new_id = slug + "-web-" + hashlib.sha256(project_source.encode()).hexdigest()[:12]
             verified = rank[0]
             rejected = set(proof.get("rejected", []))
             items = [
@@ -300,13 +408,21 @@ def publish(through, checked_on=None, supplements=()):
             event["status"] = "unmatched"
         if ident:
             event["projectId"] = ident
+            if event["status"] == "indexed" and not confirmed_snapshot:
+                seed = display_sources.get((row["gid"], identity, row["date"]))
+                if seed:
+                    label_display_event(event, seed)
         if data.get("audit", {}).get("issues"):
             event["partial"] = True
         if row.get("evidence"):
             event["note"] = row["evidence"][:270]
         if data.get("message"):
             event["note"] = data["message"][:270]
-        if retired:
+        if confirmed_snapshot:
+            event["url"] = row["url"]
+            event["status"] = "snapshotOnly"
+            event["snapshotId"] = confirmed_snapshot["snapshotId"]
+        elif retired:
             event.update(
                 status="unresolved",
                 url=row["url"],
@@ -320,6 +436,12 @@ def publish(through, checked_on=None, supplements=()):
         events.append(event)
     for ref in catalog["projects"]:
         m = manifests[ref["id"]]
+        seed = display_sources.get((game_ids.get(m["game"]), inv.identity(m["sourceUrl"]), m["eventDate"]))
+        if seed and m["eventDate"].startswith(through[:4]):
+            apply_display_source(m, seed)
+            for key in ("kind", "cover"):
+                if key in ref:
+                    ref[key] = m[key]
         ref.update({key: m[key] for key in ("title", "game", "eventDate")})
         if not m["eventDate"].startswith(through[:4]):
             continue
@@ -406,6 +528,16 @@ def publish(through, checked_on=None, supplements=()):
         ),
         "events": events,
     }
+    update_snapshot_report(report, catalog, sources, manifests)
+    current_path = folder / ("annual-audit.json" if year == 2026 else f"history/{year}.json")
+    for prior_path in (folder / "annual-audit.json", *sorted((folder / "history").glob("????.json"))):
+        if prior_path == current_path or not prior_path.exists():
+            continue
+        previous = read_json(prior_path)
+        before = deepcopy(previous)
+        update_snapshot_report(previous, catalog, sources, manifests)
+        if before != previous:
+            write_json(prior_path, previous)
     write_json(
         folder / ("annual-audit.json" if year == 2026 else f"history/{year}.json"),
         report,
@@ -416,7 +548,7 @@ def publish(through, checked_on=None, supplements=()):
     catalog["updatedAt"] = max(catalog.get("updatedAt", ""), checked_on)
     catalog["projects"].sort(key=archive_key)
     write_json(ROOT / "catalog.json", catalog)
-    print(len(catalog["projects"]), counts)
+    print(len(catalog["projects"]), report["counts"])
 
 
 if __name__ == "__main__":

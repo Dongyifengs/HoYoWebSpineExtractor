@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "zzz-web-b274b0f752dd",
+  "title": "米游币抽抽乐-绝区零专场现已开启！",
+  "subtitle": "绝区零 · 国服",
+  "game": "绝区零",
+  "kind": "抽奖互动",
+  "eventDate": "2024-11-22",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/bbs/event/bbs-event-ccl/index.html?bbs_presentation_style=fullscreen&bbs_auth_required=true&id=e202411211819581&game_biz=nap&utm_source=bbs&utm_medium=zzz&utm_campaign=arti",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2024/11/21/152039072/40e4e99f548a51158176b6726a667d7a_4535654590400913096.png",
+    "alt": "米游币抽抽乐-绝区零专场现已开启！",
+    "sourceUrl": "https://www.miyoushe.com/zzz/article/59571051",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 2,
+  "textureCount": 2,
+  "tags": [
+    "绝区零",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/zzz/article/59571051",
+    "title": "米游币抽抽乐-绝区零专场现已开启！",
+    "publishedAt": "2024-11-22",
+    "source": "https://www.miyoushe.com/zzz/article/59571051"
+  },
+  "activityPeriod": "公告发布于 2024-11-22",
+  "activitySummary": "米游币抽抽乐-绝区零专场现已开启！",
+  "importAudit": {
+    "files": 19,
+    "skeletons": 2,
+    "atlases": 2
+  }
+}

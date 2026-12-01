@@ -1,0 +1,374 @@
+{
+  "schemaVersion": 1,
+  "projectId": "zzz-web-d37b98a952d9",
+  "items": [
+    {
+      "id": "loading_character",
+      "name": "loading_character",
+      "version": "4.2.33",
+      "animations": [
+        "0_in",
+        "1_stay",
+        "2_out"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/zzz/event/e20241015lottery-9btk37/vendors_007d1aa2425d87b571b8.js",
+        "format": "embedded-json",
+        "sizeBytes": 64689,
+        "key": "@byte:1226715",
+        "sourceSha256": "8f3c5e580d734724af91466918d029bdf71a60c0ac4bd8c002abe84bf04f203a"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/zzz/event/e20241015lottery-9btk37/vendors_007d1aa2425d87b571b8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1239,
+        "key": "@byte:1225359",
+        "sourceSha256": "8f3c5e580d734724af91466918d029bdf71a60c0ac4bd8c002abe84bf04f203a"
+      },
+      "textures": [
+        {
+          "page": "loading_character.png",
+          "url": "https://act.mihoyo.com/act/zzz/event/e20241015lottery-9btk37/images/loading_character.599df2b0..png",
+          "sizeBytes": 384694
+        }
+      ]
+    },
+    {
+      "id": "loading_fire",
+      "name": "loading_fire",
+      "version": "4.2.33",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/zzz/event/e20241015lottery-9btk37/vendors_007d1aa2425d87b571b8.js",
+        "format": "embedded-json",
+        "sizeBytes": 8410,
+        "key": "@byte:1291622",
+        "sourceSha256": "8f3c5e580d734724af91466918d029bdf71a60c0ac4bd8c002abe84bf04f203a"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/zzz/event/e20241015lottery-9btk37/vendors_007d1aa2425d87b571b8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 130,
+        "key": "@byte:1291445",
+        "sourceSha256": "8f3c5e580d734724af91466918d029bdf71a60c0ac4bd8c002abe84bf04f203a"
+      },
+      "textures": [
+        {
+          "page": "loading_fire.png",
+          "url": "https://act.mihoyo.com/act/zzz/event/e20241015lottery-9btk37/vendors_007d1aa2425d87b571b8.js",
+          "format": "embedded-image",
+          "sizeBytes": 1650,
+          "key": "@byte:3615090",
+          "sourceSha256": "8f3c5e580d734724af91466918d029bdf71a60c0ac4bd8c002abe84bf04f203a"
+        }
+      ]
+    },
+    {
+      "id": "loading_ground",
+      "name": "loading_ground",
+      "version": "4.2.33",
+      "animations": [
+        "back",
+        "front"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/zzz/event/e20241015lottery-9btk37/vendors_007d1aa2425d87b571b8.js",
+        "format": "embedded-json",
+        "sizeBytes": 34205,
+        "key": "@byte:1302097",
+        "sourceSha256": "8f3c5e580d734724af91466918d029bdf71a60c0ac4bd8c002abe84bf04f203a"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/zzz/event/e20241015lottery-9btk37/vendors_007d1aa2425d87b571b8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1882,
+        "key": "@byte:1300067",
+        "sourceSha256": "8f3c5e580d734724af91466918d029bdf71a60c0ac4bd8c002abe84bf04f203a"
+      },
+      "textures": [
+        {
+          "page": "loading_ground.png",
+          "url": "https://act.mihoyo.com/act/zzz/event/e20241015lottery-9btk37/images/loading_ground.a0cc11bb..png",
+          "sizeBytes": 137619
+        }
+      ]
+    },
+    {
+      "id": "p1_bonisi",
+      "name": "p1_bonisi",
+      "version": "4.2.36",
+      "animations": [
+        "loop"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/zzz/event/e20241015lottery-9btk37/vendors_007d1aa2425d87b571b8.js",
+        "format": "embedded-json",
+        "sizeBytes": 53874,
+        "key": "@byte:1337438",
+        "sourceSha256": "8f3c5e580d734724af91466918d029bdf71a60c0ac4bd8c002abe84bf04f203a"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/zzz/event/e20241015lottery-9btk37/vendors_007d1aa2425d87b571b8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 998,
+        "key": "@byte:1336337",
+        "sourceSha256": "8f3c5e580d734724af91466918d029bdf71a60c0ac4bd8c002abe84bf04f203a"
+      },
+      "textures": [
+        {
+          "page": "p1_bonisi.png",
+          "url": "https://act.mihoyo.com/act/zzz/event/e20241015lottery-9btk37/images/p1_bonisi.d7140498..png",
+          "sizeBytes": 596492
+        }
+      ]
+    },
+    {
+      "id": "p1_fenggunca",
+      "name": "p1_fenggunca",
+      "version": "4.2.36",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/zzz/event/e20241015lottery-9btk37/vendors_007d1aa2425d87b571b8.js",
+        "format": "embedded-json",
+        "sizeBytes": 4175,
+        "key": "@byte:1391493",
+        "sourceSha256": "8f3c5e580d734724af91466918d029bdf71a60c0ac4bd8c002abe84bf04f203a"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/zzz/event/e20241015lottery-9btk37/vendors_007d1aa2425d87b571b8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 84,
+        "key": "@byte:1391367",
+        "sourceSha256": "8f3c5e580d734724af91466918d029bdf71a60c0ac4bd8c002abe84bf04f203a"
+      },
+      "textures": [
+        {
+          "page": "p1_fenggunca.png",
+          "url": "https://act.mihoyo.com/act/zzz/event/e20241015lottery-9btk37/images/p1_fenggunca.ec2b2195..png",
+          "sizeBytes": 38115
+        }
+      ]
+    },
+    {
+      "id": "p1_paizi",
+      "name": "p1_paizi",
+      "version": "4.2.36",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/zzz/event/e20241015lottery-9btk37/vendors_007d1aa2425d87b571b8.js",
+        "format": "embedded-json",
+        "sizeBytes": 10346,
+        "key": "@byte:1396021",
+        "sourceSha256": "8f3c5e580d734724af91466918d029bdf71a60c0ac4bd8c002abe84bf04f203a"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/zzz/event/e20241015lottery-9btk37/vendors_007d1aa2425d87b571b8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 270,
+        "key": "@byte:1395697",
+        "sourceSha256": "8f3c5e580d734724af91466918d029bdf71a60c0ac4bd8c002abe84bf04f203a"
+      },
+      "textures": [
+        {
+          "page": "p1_paizi.png",
+          "url": "https://act.mihoyo.com/act/zzz/event/e20241015lottery-9btk37/images/p1_paizi.403c966f..png",
+          "sizeBytes": 268377
+        }
+      ]
+    },
+    {
+      "id": "p2_bonisi",
+      "name": "p2_bonisi",
+      "version": "4.2.36",
+      "animations": [
+        "eomji_0",
+        "eomji_1",
+        "eomji_2",
+        "eomji_3",
+        "eomji_4",
+        "in",
+        "loop"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/zzz/event/e20241015lottery-9btk37/vendors_007d1aa2425d87b571b8.js",
+        "format": "embedded-json",
+        "sizeBytes": 77441,
+        "key": "@byte:1408619",
+        "sourceSha256": "8f3c5e580d734724af91466918d029bdf71a60c0ac4bd8c002abe84bf04f203a"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/zzz/event/e20241015lottery-9btk37/vendors_007d1aa2425d87b571b8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2013,
+        "key": "@byte:1406436",
+        "sourceSha256": "8f3c5e580d734724af91466918d029bdf71a60c0ac4bd8c002abe84bf04f203a"
+      },
+      "textures": [
+        {
+          "page": "p2_bonisi.png",
+          "url": "https://act.mihoyo.com/act/zzz/event/e20241015lottery-9btk37/images/p2_bonisi.99d2af47..png",
+          "sizeBytes": 698912
+        }
+      ]
+    },
+    {
+      "id": "p2_button",
+      "name": "p2_button",
+      "version": "4.2.36",
+      "animations": [
+        "1_stay",
+        "2_push"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/zzz/event/e20241015lottery-9btk37/vendors_007d1aa2425d87b571b8.js",
+        "format": "embedded-json",
+        "sizeBytes": 2739,
+        "key": "@byte:1486413",
+        "sourceSha256": "8f3c5e580d734724af91466918d029bdf71a60c0ac4bd8c002abe84bf04f203a"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/zzz/event/e20241015lottery-9btk37/vendors_007d1aa2425d87b571b8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 226,
+        "key": "@byte:1486133",
+        "sourceSha256": "8f3c5e580d734724af91466918d029bdf71a60c0ac4bd8c002abe84bf04f203a"
+      },
+      "textures": [
+        {
+          "page": "p2_button.png",
+          "url": "https://act.mihoyo.com/act/zzz/event/e20241015lottery-9btk37/vendors_007d1aa2425d87b571b8.js",
+          "format": "embedded-image",
+          "sizeBytes": 14515,
+          "key": "@byte:3617779",
+          "sourceSha256": "8f3c5e580d734724af91466918d029bdf71a60c0ac4bd8c002abe84bf04f203a"
+        }
+      ]
+    },
+    {
+      "id": "p2_hand",
+      "name": "p2_hand",
+      "version": "4.2.36",
+      "animations": [
+        "1_stay",
+        "2_push_loop"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/zzz/event/e20241015lottery-9btk37/vendors_007d1aa2425d87b571b8.js",
+        "format": "embedded-json",
+        "sizeBytes": 2036,
+        "key": "@byte:1489292",
+        "sourceSha256": "8f3c5e580d734724af91466918d029bdf71a60c0ac4bd8c002abe84bf04f203a"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/zzz/event/e20241015lottery-9btk37/vendors_007d1aa2425d87b571b8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 69,
+        "key": "@byte:1489181",
+        "sourceSha256": "8f3c5e580d734724af91466918d029bdf71a60c0ac4bd8c002abe84bf04f203a"
+      },
+      "textures": [
+        {
+          "page": "p2_hand.png",
+          "url": "https://act.mihoyo.com/act/zzz/event/e20241015lottery-9btk37/vendors_007d1aa2425d87b571b8.js",
+          "format": "embedded-image",
+          "sizeBytes": 2273,
+          "key": "@byte:3637202",
+          "sourceSha256": "8f3c5e580d734724af91466918d029bdf71a60c0ac4bd8c002abe84bf04f203a"
+        }
+      ]
+    },
+    {
+      "id": "p2_tiger_machine",
+      "name": "p2_tiger_machine",
+      "version": "4.2.36",
+      "animations": [
+        "1_stay",
+        "2_play_loop",
+        "3_end",
+        "3_end_win"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/zzz/event/e20241015lottery-9btk37/vendors_007d1aa2425d87b571b8.js",
+        "format": "embedded-json",
+        "sizeBytes": 105393,
+        "key": "@byte:1496245",
+        "sourceSha256": "8f3c5e580d734724af91466918d029bdf71a60c0ac4bd8c002abe84bf04f203a"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/zzz/event/e20241015lottery-9btk37/vendors_007d1aa2425d87b571b8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 4560,
+        "key": "@byte:1491359",
+        "sourceSha256": "8f3c5e580d734724af91466918d029bdf71a60c0ac4bd8c002abe84bf04f203a"
+      },
+      "textures": [
+        {
+          "page": "p2_tiger_machine.png",
+          "url": "https://act.mihoyo.com/act/zzz/event/e20241015lottery-9btk37/images/p2_tiger_machine.74eb9688..png",
+          "sizeBytes": 844299
+        },
+        {
+          "page": "p2_tiger_machine_2.png",
+          "url": "https://act.mihoyo.com/act/zzz/event/e20241015lottery-9btk37/images/p2_tiger_machine_2.a7ab1052..png",
+          "sizeBytes": 308789
+        }
+      ]
+    }
+  ]
+}

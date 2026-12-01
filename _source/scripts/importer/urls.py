@@ -35,7 +35,8 @@ def http_url(value: str, base: str = "") -> str | None:
 
 def suffix(url: str) -> str:
     try:
-        return Path(urlsplit(url).path).suffix.lower()
+        path = urlsplit(url).path
+        return "" if path.endswith("/") else Path(path).suffix.lower()
     except ValueError:
         return ''
 
