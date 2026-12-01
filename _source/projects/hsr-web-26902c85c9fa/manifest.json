@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-web-26902c85c9fa",
+  "title": "【已开奖】「跃动星穹」网页活动开启！参与赢周边~",
+  "subtitle": "崩坏：星穹铁道 · 国服",
+  "game": "崩坏：星穹铁道",
+  "kind": "网页活动",
+  "eventDate": "2023-01-20",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/sr/event/e20220908jump-4odj/index.html?game_biz=hkrpg_cn&bbs_presentation_style=fullscreen&bbs_auth_required=true&utm_source=op&web=bbs¬e",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2023/01/19/288909600/14c45c9b5e1d0453936bdacde1c4f64c_5621007098060469174.png",
+    "alt": "【已开奖】「跃动星穹」网页活动开启！参与赢周边~",
+    "sourceUrl": "https://www.miyoushe.com/sr/article/34536532",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 1,
+  "textureCount": 1,
+  "tags": [
+    "崩坏：星穹铁道",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/sr/article/34536532",
+    "title": "【已开奖】「跃动星穹」网页活动开启！参与赢周边~",
+    "publishedAt": "2023-01-20",
+    "source": "https://www.miyoushe.com/sr/article/34536532"
+  },
+  "activityPeriod": "公告发布于 2023-01-20",
+  "activitySummary": "【已开奖】「跃动星穹」网页活动开启！参与赢周边~",
+  "importAudit": {
+    "files": 12,
+    "skeletons": 9,
+    "atlases": 9,
+    "issues": [
+      "boy.png：贴图地址尚未唯一确认",
+      "gril.png：贴图地址尚未唯一确认",
+      "index_boy.png：贴图地址尚未唯一确认",
+      "index_gril.png：贴图地址尚未唯一确认",
+      "pig.png：贴图地址尚未唯一确认",
+      "pingzi.png：贴图地址尚未唯一确认",
+      "zhongzi_1.png：贴图地址尚未唯一确认",
+      "zhongzi_2.png：贴图地址尚未唯一确认"
+    ]
+  }
+}

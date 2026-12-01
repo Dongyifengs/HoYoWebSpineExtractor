@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "projectId": "genshin-web-346d6f603654",
+  "items": [
+    {
+      "id": "loading_qiuqiuren",
+      "name": "loading_qiuqiuren",
+      "version": "4.1.17",
+      "animations": [
+        "falling",
+        "fallloop",
+        "runningloop"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/blue-post/commons_92ec773ad567efc9a29f.js",
+        "format": "embedded-json",
+        "sizeBytes": 88077,
+        "key": "@byte:1858703",
+        "sourceSha256": "22bc8d159969dcd45da7489da4bbbf69d57eeaa13bc35cd0b1c475ed9bfda4c7"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/blue-post/commons_92ec773ad567efc9a29f.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 908,
+        "key": "@byte:122593",
+        "sourceSha256": "22bc8d159969dcd45da7489da4bbbf69d57eeaa13bc35cd0b1c475ed9bfda4c7"
+      },
+      "textures": [
+        {
+          "page": "loading_qiuqiuren.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/blue-post/images/loading_qiuqiuren.fde4f1ac..png",
+          "sizeBytes": 18985
+        }
+      ]
+    },
+    {
+      "id": "loading_slime",
+      "name": "loading_slime",
+      "version": "4.1.17",
+      "animations": [
+        "running",
+        "stop"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/blue-post/commons_92ec773ad567efc9a29f.js",
+        "format": "embedded-json",
+        "sizeBytes": 35300,
+        "key": "@byte:1946975",
+        "sourceSha256": "22bc8d159969dcd45da7489da4bbbf69d57eeaa13bc35cd0b1c475ed9bfda4c7"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/blue-post/commons_92ec773ad567efc9a29f.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 373,
+        "key": "@byte:123588",
+        "sourceSha256": "22bc8d159969dcd45da7489da4bbbf69d57eeaa13bc35cd0b1c475ed9bfda4c7"
+      },
+      "textures": [
+        {
+          "page": "loading_slime.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/blue-post/commons_92ec773ad567efc9a29f.js",
+          "format": "embedded-image",
+          "sizeBytes": 3568,
+          "key": "@byte:421391",
+          "sourceSha256": "22bc8d159969dcd45da7489da4bbbf69d57eeaa13bc35cd0b1c475ed9bfda4c7"
+        }
+      ]
+    }
+  ]
+}

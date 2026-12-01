@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "projectId": "hsr-web-26902c85c9fa",
+  "items": [
+    {
+      "id": "jump",
+      "name": "jump",
+      "version": "4.0.33",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/sr/event/e20220908jump-4odj/index_e7f878ed7e81bb0e7161.js",
+        "format": "embedded-json",
+        "sizeBytes": 1890,
+        "key": "@byte:1087899",
+        "sourceSha256": "a6adf0aea7b164ee352defc797a6156853e1a13dd99baccbf685e59c5e710e0c"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/sr/event/e20220908jump-4odj/vendors_c455d7c9e6eb32b3eb52.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 174,
+        "key": "@byte:2169335",
+        "sourceSha256": "da0b146ce86cde3e92c5b2aefcdab3e7a12426af64a02b27dd98578fab1ea25c"
+      },
+      "textures": [
+        {
+          "page": "jump.png",
+          "url": "https://webstatic.mihoyo.com/sr/event/e20220908jump-4odj/index_e7f878ed7e81bb0e7161.js",
+          "format": "embedded-image",
+          "sizeBytes": 6844,
+          "key": "@byte:488422",
+          "sourceSha256": "a6adf0aea7b164ee352defc797a6156853e1a13dd99baccbf685e59c5e710e0c"
+        }
+      ]
+    }
+  ]
+}

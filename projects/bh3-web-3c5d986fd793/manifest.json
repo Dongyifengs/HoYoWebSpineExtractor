@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "bh3-web-3c5d986fd793",
+  "title": "【有奖活动】「商界双星：偶像百货」开启，参与讨论赢水晶&周边",
+  "subtitle": "崩坏3 · 国服",
+  "game": "崩坏3",
+  "kind": "官方网页",
+  "eventDate": "2023-05-18",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/bh3/event/e20230518shop-rfw8z9/index.html?game_biz=bh3_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2023/05/16/73565533/83daf472191ef84cf63605e425327348_6153680370676689789.png",
+    "alt": "【有奖活动】「商界双星：偶像百货」开启，参与讨论赢水晶&周边",
+    "sourceUrl": "https://www.miyoushe.com/bh3/article/39462799",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 4,
+  "textureCount": 4,
+  "tags": [
+    "崩坏3",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/bh3/article/39462799",
+    "title": "【有奖活动】「商界双星：偶像百货」开启，参与讨论赢水晶&周边",
+    "publishedAt": "2023-05-18",
+    "source": "https://www.miyoushe.com/bh3/article/39462799"
+  },
+  "activityPeriod": "公告发布于 2023-05-18",
+  "activitySummary": "【有奖活动】「商界双星：偶像百货」开启，参与讨论赢水晶&周边",
+  "importAudit": {
+    "files": 12,
+    "skeletons": 8,
+    "atlases": 8,
+    "issues": [
+      "bird.png：贴图地址尚未唯一确认",
+      "hand_hint.png：贴图地址尚未唯一确认",
+      "paopao.png：贴图地址尚未唯一确认",
+      "poapao_2.png：贴图地址尚未唯一确认"
+    ]
+  }
+}

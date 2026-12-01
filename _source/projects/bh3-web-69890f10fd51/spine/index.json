@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 1,
+  "projectId": "bh3-web-69890f10fd51",
+  "items": [
+    {
+      "id": "black_xier",
+      "name": "black_xier",
+      "version": "4.1.21",
+      "animations": [
+        "act_akimbo",
+        "act_angray",
+        "act_chongai",
+        "act_cook",
+        "act_diary",
+        "act_embarrass",
+        "act_happy",
+        "act_hate",
+        "act_normal",
+        "act_shy",
+        "act_sit_1up",
+        "act_sit_2loop",
+        "act_sit_3down",
+        "act_tanshou",
+        "act_thinking",
+        "emo_angray",
+        "emo_chongai",
+        "emo_diary",
+        "emo_embarrass",
+        "emo_happy",
+        "emo_hate",
+        "emo_normal",
+        "emo_shy",
+        "emo_smile",
+        "emo_thinking",
+        "speak",
+        "walk"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230626preheating-cc1dq5/vendors_8c5f015bd6c17f838d2d.js",
+        "format": "embedded-json",
+        "sizeBytes": 139765,
+        "key": "@byte:1187334",
+        "sourceSha256": "1547aa90e86efcfb196d46bfe39b20ef46d107c6a2ce35247073bee7fa9174c2"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230626preheating-cc1dq5/vendors_8c5f015bd6c17f838d2d.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3895,
+        "key": "@byte:1183062",
+        "sourceSha256": "1547aa90e86efcfb196d46bfe39b20ef46d107c6a2ce35247073bee7fa9174c2"
+      },
+      "textures": [
+        {
+          "page": "black_xier.png",
+          "url": "https://act.mihoyo.com/act/bh3/event/e20230626preheating-cc1dq5/images/black_xier.9f475b5e..png",
+          "sizeBytes": 92232
+        }
+      ]
+    },
+    {
+      "id": "cg",
+      "name": "cg",
+      "version": "4.1.23",
+      "animations": [
+        "in",
+        "in2",
+        "loop"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230626preheating-cc1dq5/vendors_8c5f015bd6c17f838d2d.js",
+        "format": "embedded-json",
+        "sizeBytes": 350505,
+        "key": "@byte:1336531",
+        "sourceSha256": "1547aa90e86efcfb196d46bfe39b20ef46d107c6a2ce35247073bee7fa9174c2"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230626preheating-cc1dq5/vendors_8c5f015bd6c17f838d2d.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 8570,
+        "key": "@byte:1327162",
+        "sourceSha256": "1547aa90e86efcfb196d46bfe39b20ef46d107c6a2ce35247073bee7fa9174c2"
+      },
+      "textures": [
+        {
+          "page": "cg.png",
+          "url": "https://act.mihoyo.com/act/bh3/event/e20230626preheating-cc1dq5/images/cg.3451817b..png",
+          "sizeBytes": 1336821
+        },
+        {
+          "page": "cg_2.png",
+          "url": "https://act.mihoyo.com/act/bh3/event/e20230626preheating-cc1dq5/images/cg_2.26c33ffc..png",
+          "sizeBytes": 1749599
+        },
+        {
+          "page": "cg_3.png",
+          "url": "https://act.mihoyo.com/act/bh3/event/e20230626preheating-cc1dq5/images/cg_3.f2c3d58e..png",
+          "sizeBytes": 1101976
+        },
+        {
+          "page": "cg_4.png",
+          "url": "https://act.mihoyo.com/act/bh3/event/e20230626preheating-cc1dq5/images/cg_4.273baa1c..png",
+          "sizeBytes": 1144398
+        },
+        {
+          "page": "cg_5.png",
+          "url": "https://act.mihoyo.com/act/bh3/event/e20230626preheating-cc1dq5/images/cg_5.ca209417..png",
+          "sizeBytes": 982053
+        },
+        {
+          "page": "cg_6.png",
+          "url": "https://act.mihoyo.com/act/bh3/event/e20230626preheating-cc1dq5/images/cg_6.c94d231a..png",
+          "sizeBytes": 604005
+        }
+      ]
+    },
+    {
+      "id": "white_xier",
+      "name": "white_xier",
+      "version": "4.1.21",
+      "animations": [
+        "act_akimbo",
+        "act_cook",
+        "act_happy",
+        "act_hate",
+        "act_normal",
+        "act_shy",
+        "act_sit_1up",
+        "act_sit_2loop",
+        "act_sit_3down",
+        "act_tanshou",
+        "act_thinking",
+        "emo_chongai",
+        "emo_happy",
+        "emo_hate",
+        "emo_normal",
+        "emo_shy",
+        "emo_smile",
+        "emo_thinking",
+        "emo_worry",
+        "speak",
+        "walk"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230626preheating-cc1dq5/vendors_8c5f015bd6c17f838d2d.js",
+        "format": "embedded-json",
+        "sizeBytes": 117893,
+        "key": "@byte:1703709",
+        "sourceSha256": "1547aa90e86efcfb196d46bfe39b20ef46d107c6a2ce35247073bee7fa9174c2"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230626preheating-cc1dq5/vendors_8c5f015bd6c17f838d2d.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3808,
+        "key": "@byte:1699533",
+        "sourceSha256": "1547aa90e86efcfb196d46bfe39b20ef46d107c6a2ce35247073bee7fa9174c2"
+      },
+      "textures": [
+        {
+          "page": "white_xier.png",
+          "url": "https://act.mihoyo.com/act/bh3/event/e20230626preheating-cc1dq5/images/white_xier.9ccd1de5..png",
+          "sizeBytes": 104107
+        }
+      ]
+    }
+  ]
+}

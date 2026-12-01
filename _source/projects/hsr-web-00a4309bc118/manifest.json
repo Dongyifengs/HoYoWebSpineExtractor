@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-web-00a4309bc118",
+  "title": "《崩坏：星穹铁道》多平台同步预下载现已开启！",
+  "subtitle": "崩坏：星穹铁道 · 国服",
+  "game": "崩坏：星穹铁道",
+  "kind": "官方网页",
+  "eventDate": "2023-04-23",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://sr.mihoyo.com/news/111208?nav=news&type=notice",
+  "cover": {
+    "url": "https://webstatic.mihoyo.com/upload/op-public/2023/04/23/71c7e20919180d8e2352cac0ae8b4f39_574749511635714306.png",
+    "alt": "《崩坏：星穹铁道》多平台同步预下载现已开启！",
+    "sourceUrl": "https://sr.mihoyo.com/news/111207",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 12,
+  "textureCount": 14,
+  "tags": [
+    "崩坏：星穹铁道",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://sr.mihoyo.com/news/111207",
+    "title": "《崩坏：星穹铁道》多平台同步预下载现已开启！",
+    "publishedAt": "2023-04-23",
+    "source": "https://sr.mihoyo.com/news/111207"
+  },
+  "activityPeriod": "公告发布于 2023-04-23",
+  "activitySummary": "《崩坏：星穹铁道》多平台同步预下载现已开启！",
+  "importAudit": {
+    "files": 12,
+    "skeletons": 12,
+    "atlases": 12
+  }
+}

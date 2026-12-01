@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "bh3-web-4b3cb037f44c",
+  "title": "【资讯】昔时追想丨原画集Vol.2网页活动正式开启！",
+  "subtitle": "崩坏3 · 国服",
+  "game": "崩坏3",
+  "kind": "网页活动",
+  "eventDate": "2023-07-06",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://act.mihoyo.com/bh3/event/e20230706painting/index.html?game_biz=bh3_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2023/07/06/73565430/fd7a68119c550198deeef36faabc0ed1_8517660465408956796.png",
+    "alt": "【资讯】昔时追想丨原画集Vol.2网页活动正式开启！",
+    "sourceUrl": "https://www.miyoushe.com/bh3/article/40990957",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 2,
+  "textureCount": 2,
+  "tags": [
+    "崩坏3",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/bh3/article/40990957",
+    "title": "【资讯】昔时追想丨原画集Vol.2网页活动正式开启！",
+    "publishedAt": "2023-07-06",
+    "source": "https://www.miyoushe.com/bh3/article/40990957"
+  },
+  "activityPeriod": "公告发布于 2023-07-06",
+  "activitySummary": "【资讯】昔时追想丨原画集Vol.2网页活动正式开启！",
+  "importAudit": {
+    "files": 12,
+    "skeletons": 2,
+    "atlases": 2
+  }
+}

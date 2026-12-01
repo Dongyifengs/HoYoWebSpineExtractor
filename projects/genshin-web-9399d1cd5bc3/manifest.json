@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-9399d1cd5bc3",
+  "title": "「智慧的六面」——《原神》新角色：艾尔海森分享H5正式上线。",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "网页活动",
+  "eventDate": "2023-01-13",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/ys/event/e20230113alhaitham-mayqbr/index.html?game_biz=hk4e_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true&plat=mys",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2023/01/12/75276539/f30d2ded1945ea2945d8eec101f54797_5056031891462642107.png",
+    "alt": "「智慧的六面」——《原神》新角色：艾尔海森分享H5正式上线。",
+    "sourceUrl": "https://www.miyoushe.com/ys/article/34168874",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 12,
+  "textureCount": 13,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/ys/article/34168874",
+    "title": "「智慧的六面」——《原神》新角色：艾尔海森分享H5正式上线。",
+    "publishedAt": "2023-01-13",
+    "source": "https://www.miyoushe.com/ys/article/34168874"
+  },
+  "activityPeriod": "公告发布于 2023-01-13",
+  "activitySummary": "「智慧的六面」——《原神》新角色：艾尔海森分享H5正式上线。",
+  "importAudit": {
+    "files": 13,
+    "skeletons": 12,
+    "atlases": 12
+  }
+}

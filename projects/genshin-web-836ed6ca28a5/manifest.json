@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-836ed6ca28a5",
+  "title": "「星彩漫天」——《原神》烟花卡片集换H5正式上线",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "网页活动",
+  "eventDate": "2023-02-05",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/ys/event/e20230205-firework-xm7wly/index.html?game_biz=hk4e_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_hide_status_bar=true&channel=common&0205",
+  "cover": {
+    "url": "https://webstatic.mihoyo.com/upload/contentweb/2023/02/03/42b572141d63762642378d733e42e723_4851677574951838761.png",
+    "alt": "「星彩漫天」——《原神》烟花卡片集换H5正式上线",
+    "sourceUrl": "https://ys.mihoyo.com/main/news/detail/118021",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 30,
+  "textureCount": 30,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://ys.mihoyo.com/main/news/detail/118021",
+    "title": "「星彩漫天」——《原神》烟花卡片集换H5正式上线",
+    "publishedAt": "2023-02-05",
+    "source": "https://ys.mihoyo.com/main/news/detail/118021"
+  },
+  "activityPeriod": "公告发布于 2023-02-05",
+  "activitySummary": "「星彩漫天」——《原神》烟花卡片集换H5正式上线",
+  "importAudit": {
+    "files": 13,
+    "skeletons": 30,
+    "atlases": 30
+  }
+}

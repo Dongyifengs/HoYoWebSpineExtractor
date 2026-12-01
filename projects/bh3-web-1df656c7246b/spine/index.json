@@ -1,0 +1,1012 @@
+{
+  "schemaVersion": 1,
+  "projectId": "bh3-web-1df656c7246b",
+  "items": [
+    {
+      "id": "er_baixi",
+      "name": "er_baixi",
+      "version": "4.0-from-4.1.23",
+      "animations": [
+        "0绑定",
+        "动作_吓一跳",
+        "动作_吓一跳loop",
+        "动作_待机",
+        "动作_打招呼",
+        "动作_走",
+        "动作_跑",
+        "表情_委屈",
+        "表情_笑",
+        "表情_闭眼",
+        "表情_默认"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/vendors_8e02389f42101691e9b8.js",
+        "format": "embedded-json",
+        "sizeBytes": 114564,
+        "key": "@byte:1112026",
+        "sourceSha256": "74db133d49c21136401b68ead9bf4acb2d624990ebcb2dc0d39c4612df8a36a8"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/vendors_8e02389f42101691e9b8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2430,
+        "key": "@byte:1109395",
+        "sourceSha256": "74db133d49c21136401b68ead9bf4acb2d624990ebcb2dc0d39c4612df8a36a8"
+      },
+      "textures": [
+        {
+          "page": "er_baixi.png",
+          "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/images/er_baixi.f16ce34d..png",
+          "sizeBytes": 166763
+        }
+      ]
+    },
+    {
+      "id": "er_banya",
+      "name": "er_banya",
+      "version": "4.0-from-4.1.23",
+      "animations": [
+        "0",
+        "动作_传送",
+        "动作_待机",
+        "动作_走",
+        "动作_跑",
+        "表情_失败",
+        "表情_胜利",
+        "表情_闭眼",
+        "表情_默认"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/vendors_8e02389f42101691e9b8.js",
+        "format": "embedded-json",
+        "sizeBytes": 118877,
+        "key": "@byte:1229951",
+        "sourceSha256": "74db133d49c21136401b68ead9bf4acb2d624990ebcb2dc0d39c4612df8a36a8"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/vendors_8e02389f42101691e9b8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3015,
+        "key": "@byte:1226703",
+        "sourceSha256": "74db133d49c21136401b68ead9bf4acb2d624990ebcb2dc0d39c4612df8a36a8"
+      },
+      "textures": [
+        {
+          "page": "er_banya.png",
+          "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/images/er_banya.33ee4c82..png",
+          "sizeBytes": 208454
+        }
+      ]
+    },
+    {
+      "id": "er_banya_b",
+      "name": "er_banya_b",
+      "version": "4.0-from-4.1.23",
+      "animations": [
+        "0绑定",
+        "动作_待机",
+        "动作_走",
+        "动作_跑",
+        "表情_失败",
+        "表情_胜利",
+        "表情_闭眼",
+        "表情_默认"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/vendors_8e02389f42101691e9b8.js",
+        "format": "embedded-json",
+        "sizeBytes": 108396,
+        "key": "@byte:1352484",
+        "sourceSha256": "74db133d49c21136401b68ead9bf4acb2d624990ebcb2dc0d39c4612df8a36a8"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/vendors_8e02389f42101691e9b8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3320,
+        "key": "@byte:1348915",
+        "sourceSha256": "74db133d49c21136401b68ead9bf4acb2d624990ebcb2dc0d39c4612df8a36a8"
+      },
+      "textures": [
+        {
+          "page": "er_banya_b.png",
+          "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/images/er_banya_b.0bd73220..png",
+          "sizeBytes": 508263
+        }
+      ]
+    },
+    {
+      "id": "er_heixi",
+      "name": "er_heixi",
+      "version": "4.0-from-4.1.23",
+      "animations": [
+        "0绑定",
+        "动作_后退",
+        "动作_待机",
+        "动作_看看",
+        "动作_走",
+        "动作_跑",
+        "动作_踩",
+        "表情_生气",
+        "表情_笑_傲娇",
+        "表情_闭眼",
+        "表情_默认"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/vendors_8e02389f42101691e9b8.js",
+        "format": "embedded-json",
+        "sizeBytes": 134597,
+        "key": "@byte:1463921",
+        "sourceSha256": "74db133d49c21136401b68ead9bf4acb2d624990ebcb2dc0d39c4612df8a36a8"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/vendors_8e02389f42101691e9b8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2732,
+        "key": "@byte:1460967",
+        "sourceSha256": "74db133d49c21136401b68ead9bf4acb2d624990ebcb2dc0d39c4612df8a36a8"
+      },
+      "textures": [
+        {
+          "page": "er_heixi.png",
+          "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/images/er_heixi.50247612..png",
+          "sizeBytes": 168312
+        }
+      ]
+    },
+    {
+      "id": "er_qiyana",
+      "name": "er_qiyana",
+      "version": "4.0-from-4.1.23",
+      "animations": [
+        "0",
+        "动作_帐篷",
+        "动作_待机",
+        "动作_排球",
+        "动作_走",
+        "动作_跑",
+        "绑定",
+        "表情_失落",
+        "表情_微笑",
+        "表情_闭眼",
+        "表情_默认"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/vendors_8e02389f42101691e9b8.js",
+        "format": "embedded-json",
+        "sizeBytes": 145256,
+        "key": "@byte:1601659",
+        "sourceSha256": "74db133d49c21136401b68ead9bf4acb2d624990ebcb2dc0d39c4612df8a36a8"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/vendors_8e02389f42101691e9b8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2828,
+        "key": "@byte:1598607",
+        "sourceSha256": "74db133d49c21136401b68ead9bf4acb2d624990ebcb2dc0d39c4612df8a36a8"
+      },
+      "textures": [
+        {
+          "page": "er_qiyana.png",
+          "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/images/er_qiyana.ee77336d..png",
+          "sizeBytes": 172552
+        }
+      ]
+    },
+    {
+      "id": "er_qiyana_b",
+      "name": "er_qiyana_b",
+      "version": "4.0-from-4.1.23",
+      "animations": [
+        "0",
+        "动作_帐篷",
+        "动作_待机",
+        "动作_排球",
+        "动作_走",
+        "动作_跑",
+        "绑定",
+        "表情_失落",
+        "表情_微笑",
+        "表情_闭眼",
+        "表情_默认"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/vendors_8e02389f42101691e9b8.js",
+        "format": "embedded-json",
+        "sizeBytes": 145143,
+        "key": "@byte:1750270",
+        "sourceSha256": "74db133d49c21136401b68ead9bf4acb2d624990ebcb2dc0d39c4612df8a36a8"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/vendors_8e02389f42101691e9b8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3048,
+        "key": "@byte:1746994",
+        "sourceSha256": "74db133d49c21136401b68ead9bf4acb2d624990ebcb2dc0d39c4612df8a36a8"
+      },
+      "textures": [
+        {
+          "page": "er_qiyana_b.png",
+          "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/images/er_qiyana_b.58ca46c7..png",
+          "sizeBytes": 537066
+        }
+      ]
+    },
+    {
+      "id": "er_shilv",
+      "name": "er_shilv",
+      "version": "4.0-from-4.1.23",
+      "animations": [
+        "0绑定",
+        "动作_待机",
+        "动作_架子鼓",
+        "动作_走",
+        "动作_跑",
+        "表情_微笑",
+        "表情_有病",
+        "表情_闭眼",
+        "表情_默认"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/vendors_8e02389f42101691e9b8.js",
+        "format": "embedded-json",
+        "sizeBytes": 122459,
+        "key": "@byte:1898064",
+        "sourceSha256": "74db133d49c21136401b68ead9bf4acb2d624990ebcb2dc0d39c4612df8a36a8"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/vendors_8e02389f42101691e9b8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2373,
+        "key": "@byte:1895492",
+        "sourceSha256": "74db133d49c21136401b68ead9bf4acb2d624990ebcb2dc0d39c4612df8a36a8"
+      },
+      "textures": [
+        {
+          "page": "er_shilv.png",
+          "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/images/er_shilv.26795e7e..png",
+          "sizeBytes": 138151
+        }
+      ]
+    },
+    {
+      "id": "er_shilv_b",
+      "name": "er_shilv_b",
+      "version": "4.0-from-4.1.23",
+      "animations": [
+        "0绑定",
+        "动作_待机",
+        "动作_架子鼓",
+        "动作_走",
+        "动作_跑",
+        "表情_微笑",
+        "表情_有病",
+        "表情_闭眼",
+        "表情_默认"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/vendors_8e02389f42101691e9b8.js",
+        "format": "embedded-json",
+        "sizeBytes": 122920,
+        "key": "@byte:2023514",
+        "sourceSha256": "74db133d49c21136401b68ead9bf4acb2d624990ebcb2dc0d39c4612df8a36a8"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/vendors_8e02389f42101691e9b8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2722,
+        "key": "@byte:2020582",
+        "sourceSha256": "74db133d49c21136401b68ead9bf4acb2d624990ebcb2dc0d39c4612df8a36a8"
+      },
+      "textures": [
+        {
+          "page": "er_shilv_b.png",
+          "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/images/er_shilv_b.95e02e03..png",
+          "sizeBytes": 440564
+        }
+      ]
+    },
+    {
+      "id": "er_yayi",
+      "name": "er_yayi",
+      "version": "4.0-from-4.1.23",
+      "animations": [
+        "0",
+        "0绑定",
+        "动作_待机",
+        "动作_排球",
+        "动作_烧烤",
+        "动作_走",
+        "动作_跑",
+        "表情_安慰",
+        "表情_微笑",
+        "表情_闭眼",
+        "表情_默认"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/vendors_8e02389f42101691e9b8.js",
+        "format": "embedded-json",
+        "sizeBytes": 115253,
+        "key": "@byte:2148666",
+        "sourceSha256": "74db133d49c21136401b68ead9bf4acb2d624990ebcb2dc0d39c4612df8a36a8"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/vendors_8e02389f42101691e9b8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2002,
+        "key": "@byte:2146493",
+        "sourceSha256": "74db133d49c21136401b68ead9bf4acb2d624990ebcb2dc0d39c4612df8a36a8"
+      },
+      "textures": [
+        {
+          "page": "er_yayi.png",
+          "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/images/er_yayi.a5053c41..png",
+          "sizeBytes": 151112
+        }
+      ]
+    },
+    {
+      "id": "er_yayi_b",
+      "name": "er_yayi_b",
+      "version": "4.0-from-4.1.23",
+      "animations": [
+        "0",
+        "0绑定",
+        "动作_待机",
+        "动作_排球",
+        "动作_烧烤",
+        "动作_走",
+        "动作_跑",
+        "表情_安慰",
+        "表情_微笑",
+        "表情_闭眼",
+        "表情_默认"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/vendors_8e02389f42101691e9b8.js",
+        "format": "embedded-json",
+        "sizeBytes": 115197,
+        "key": "@byte:2266619",
+        "sourceSha256": "74db133d49c21136401b68ead9bf4acb2d624990ebcb2dc0d39c4612df8a36a8"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/vendors_8e02389f42101691e9b8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2414,
+        "key": "@byte:2264016",
+        "sourceSha256": "74db133d49c21136401b68ead9bf4acb2d624990ebcb2dc0d39c4612df8a36a8"
+      },
+      "textures": [
+        {
+          "page": "er_yayi_b.png",
+          "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/images/er_yayi_b.5c7a0375..png",
+          "sizeBytes": 462804
+        }
+      ]
+    },
+    {
+      "id": "ge_jiazhi",
+      "name": "ge_jiazhi",
+      "version": "4.0-from-4.1.23",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/vendors_8e02389f42101691e9b8.js",
+        "format": "embedded-json",
+        "sizeBytes": 17547,
+        "key": "@byte:2383109",
+        "sourceSha256": "74db133d49c21136401b68ead9bf4acb2d624990ebcb2dc0d39c4612df8a36a8"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/vendors_8e02389f42101691e9b8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1087,
+        "key": "@byte:2381913",
+        "sourceSha256": "74db133d49c21136401b68ead9bf4acb2d624990ebcb2dc0d39c4612df8a36a8"
+      },
+      "textures": [
+        {
+          "page": "ge_jiazhi.png",
+          "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/images/ge_jiazhi.9da1da54..png",
+          "sizeBytes": 369637
+        }
+      ]
+    },
+    {
+      "id": "ge_teng_l",
+      "name": "ge_teng_l",
+      "version": "4.0-from-4.1.23",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/vendors_8e02389f42101691e9b8.js",
+        "format": "embedded-json",
+        "sizeBytes": 2871,
+        "key": "@byte:2400814",
+        "sourceSha256": "74db133d49c21136401b68ead9bf4acb2d624990ebcb2dc0d39c4612df8a36a8"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/vendors_8e02389f42101691e9b8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 79,
+        "key": "@byte:2400693",
+        "sourceSha256": "74db133d49c21136401b68ead9bf4acb2d624990ebcb2dc0d39c4612df8a36a8"
+      },
+      "textures": [
+        {
+          "page": "ge_teng_l.png",
+          "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/images/ge_teng_l.1f41edf6..png",
+          "sizeBytes": 254101
+        }
+      ]
+    },
+    {
+      "id": "ge_teng_r",
+      "name": "ge_teng_r",
+      "version": "4.0-from-4.1.23",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/vendors_8e02389f42101691e9b8.js",
+        "format": "embedded-json",
+        "sizeBytes": 4441,
+        "key": "@byte:2403889",
+        "sourceSha256": "74db133d49c21136401b68ead9bf4acb2d624990ebcb2dc0d39c4612df8a36a8"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/vendors_8e02389f42101691e9b8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 127,
+        "key": "@byte:2403716",
+        "sourceSha256": "74db133d49c21136401b68ead9bf4acb2d624990ebcb2dc0d39c4612df8a36a8"
+      },
+      "textures": [
+        {
+          "page": "ge_teng_r.png",
+          "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/images/ge_teng_r.a1dae465..png",
+          "sizeBytes": 166492
+        }
+      ]
+    },
+    {
+      "id": "ge_xingxing",
+      "name": "ge_xingxing",
+      "version": "4.0-from-4.1.23",
+      "animations": [
+        "0",
+        "a",
+        "b",
+        "c"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/vendors_8e02389f42101691e9b8.js",
+        "format": "embedded-json",
+        "sizeBytes": 11642,
+        "key": "@byte:2408739",
+        "sourceSha256": "74db133d49c21136401b68ead9bf4acb2d624990ebcb2dc0d39c4612df8a36a8"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/vendors_8e02389f42101691e9b8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 319,
+        "key": "@byte:2408359",
+        "sourceSha256": "74db133d49c21136401b68ead9bf4acb2d624990ebcb2dc0d39c4612df8a36a8"
+      },
+      "textures": [
+        {
+          "page": "ge_xingxing.png",
+          "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/images/ge_xingxing.59d8fcd1..png",
+          "sizeBytes": 117723
+        }
+      ]
+    },
+    {
+      "id": "ge_zhiwu",
+      "name": "ge_zhiwu",
+      "version": "4.0-from-4.1.23",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/vendors_8e02389f42101691e9b8.js",
+        "format": "embedded-json",
+        "sizeBytes": 10175,
+        "key": "@byte:2420555",
+        "sourceSha256": "74db133d49c21136401b68ead9bf4acb2d624990ebcb2dc0d39c4612df8a36a8"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/vendors_8e02389f42101691e9b8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 98,
+        "key": "@byte:2420414",
+        "sourceSha256": "74db133d49c21136401b68ead9bf4acb2d624990ebcb2dc0d39c4612df8a36a8"
+      },
+      "textures": [
+        {
+          "page": "ge_zhiwu.png",
+          "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/images/ge_zhiwu.12a83164..png",
+          "sizeBytes": 168726
+        }
+      ]
+    },
+    {
+      "id": "ge_zhiwu_qian",
+      "name": "ge_zhiwu_qian",
+      "version": "4.0-from-4.1.23",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/vendors_8e02389f42101691e9b8.js",
+        "format": "embedded-json",
+        "sizeBytes": 31068,
+        "key": "@byte:2431395",
+        "sourceSha256": "74db133d49c21136401b68ead9bf4acb2d624990ebcb2dc0d39c4612df8a36a8"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/vendors_8e02389f42101691e9b8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 552,
+        "key": "@byte:2430767",
+        "sourceSha256": "74db133d49c21136401b68ead9bf4acb2d624990ebcb2dc0d39c4612df8a36a8"
+      },
+      "textures": [
+        {
+          "page": "ge_zhiwu_qian.png",
+          "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/images/ge_zhiwu_qian.705ba479..png",
+          "sizeBytes": 865075
+        }
+      ]
+    },
+    {
+      "id": "guo",
+      "name": "guo",
+      "version": "4.0-from-4.1.23",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/vendors_8e02389f42101691e9b8.js",
+        "format": "embedded-json",
+        "sizeBytes": 69316,
+        "key": "@byte:2463359",
+        "sourceSha256": "74db133d49c21136401b68ead9bf4acb2d624990ebcb2dc0d39c4612df8a36a8"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/vendors_8e02389f42101691e9b8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 743,
+        "key": "@byte:2462522",
+        "sourceSha256": "74db133d49c21136401b68ead9bf4acb2d624990ebcb2dc0d39c4612df8a36a8"
+      },
+      "textures": [
+        {
+          "page": "guo.png",
+          "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/images/guo.3cfc1603..png",
+          "sizeBytes": 97211
+        }
+      ]
+    },
+    {
+      "id": "loading_hd",
+      "name": "loading_hd",
+      "version": "4.0-from-4.1.23",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/vendors_8e02389f42101691e9b8.js",
+        "format": "embedded-json",
+        "sizeBytes": 16438,
+        "key": "@byte:2533444",
+        "sourceSha256": "74db133d49c21136401b68ead9bf4acb2d624990ebcb2dc0d39c4612df8a36a8"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/vendors_8e02389f42101691e9b8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 630,
+        "key": "@byte:2532730",
+        "sourceSha256": "74db133d49c21136401b68ead9bf4acb2d624990ebcb2dc0d39c4612df8a36a8"
+      },
+      "textures": [
+        {
+          "page": "loading_hd.png",
+          "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/images/loading_hd.bbaa17e6..png",
+          "sizeBytes": 77039
+        }
+      ]
+    },
+    {
+      "id": "loading_lan",
+      "name": "loading_lan",
+      "version": "4.0-from-4.1.23",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/vendors_8e02389f42101691e9b8.js",
+        "format": "embedded-json",
+        "sizeBytes": 15478,
+        "key": "@byte:2550766",
+        "sourceSha256": "74db133d49c21136401b68ead9bf4acb2d624990ebcb2dc0d39c4612df8a36a8"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/vendors_8e02389f42101691e9b8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 760,
+        "key": "@byte:2549915",
+        "sourceSha256": "74db133d49c21136401b68ead9bf4acb2d624990ebcb2dc0d39c4612df8a36a8"
+      },
+      "textures": [
+        {
+          "page": "loading_lan.png",
+          "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/images/loading_lan.40032d83..png",
+          "sizeBytes": 57948
+        }
+      ]
+    },
+    {
+      "id": "loading_pass",
+      "name": "loading_pass",
+      "version": "4.0-from-4.1.23",
+      "animations": [
+        "animation",
+        "boom"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/vendors_8e02389f42101691e9b8.js",
+        "format": "embedded-json",
+        "sizeBytes": 7201,
+        "key": "@byte:2566635",
+        "sourceSha256": "74db133d49c21136401b68ead9bf4acb2d624990ebcb2dc0d39c4612df8a36a8"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/vendors_8e02389f42101691e9b8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 307,
+        "key": "@byte:2566273",
+        "sourceSha256": "74db133d49c21136401b68ead9bf4acb2d624990ebcb2dc0d39c4612df8a36a8"
+      },
+      "textures": [
+        {
+          "page": "loading_pass.png",
+          "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/images/loading_pass.c6e6600b..png",
+          "sizeBytes": 49336
+        }
+      ]
+    },
+    {
+      "id": "loading_shuimu",
+      "name": "loading_shuimu",
+      "version": "4.0-from-4.1.23",
+      "animations": [
+        "0绑定",
+        "动作_乘骑",
+        "动作_传送",
+        "动作_待机",
+        "动作_泡泡",
+        "波纹",
+        "波纹_快",
+        "表情_失败",
+        "表情_胜利",
+        "表情_闭眼",
+        "表情_默认"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/vendors_8e02389f42101691e9b8.js",
+        "format": "embedded-json",
+        "sizeBytes": 173059,
+        "key": "@byte:2578127",
+        "sourceSha256": "74db133d49c21136401b68ead9bf4acb2d624990ebcb2dc0d39c4612df8a36a8"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/vendors_8e02389f42101691e9b8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3964,
+        "key": "@byte:2573865",
+        "sourceSha256": "74db133d49c21136401b68ead9bf4acb2d624990ebcb2dc0d39c4612df8a36a8"
+      },
+      "textures": [
+        {
+          "page": "loading_shuimu.png",
+          "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/images/loading_shuimu.340b0cb7..png",
+          "sizeBytes": 508351
+        }
+      ]
+    },
+    {
+      "id": "map_shaokao",
+      "name": "map_shaokao",
+      "version": "4.0-from-4.1.23",
+      "animations": [
+        "0",
+        "烟雾",
+        "烧烤"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/vendors_8e02389f42101691e9b8.js",
+        "format": "embedded-json",
+        "sizeBytes": 20704,
+        "key": "@byte:2751668",
+        "sourceSha256": "74db133d49c21136401b68ead9bf4acb2d624990ebcb2dc0d39c4612df8a36a8"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/vendors_8e02389f42101691e9b8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 325,
+        "key": "@byte:2751283",
+        "sourceSha256": "74db133d49c21136401b68ead9bf4acb2d624990ebcb2dc0d39c4612df8a36a8"
+      },
+      "textures": [
+        {
+          "page": "map_shaokao.png",
+          "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/images/map_shaokao.5265ce89..png",
+          "sizeBytes": 92283
+        }
+      ]
+    },
+    {
+      "id": "mogu",
+      "name": "mogu",
+      "version": "4.0-from-4.1.23",
+      "animations": [
+        "in",
+        "loop",
+        "初始",
+        "动作_架子鼓"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/vendors_8e02389f42101691e9b8.js",
+        "format": "embedded-json",
+        "sizeBytes": 25191,
+        "key": "@byte:2773455",
+        "sourceSha256": "74db133d49c21136401b68ead9bf4acb2d624990ebcb2dc0d39c4612df8a36a8"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/vendors_8e02389f42101691e9b8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 929,
+        "key": "@byte:2772421",
+        "sourceSha256": "74db133d49c21136401b68ead9bf4acb2d624990ebcb2dc0d39c4612df8a36a8"
+      },
+      "textures": [
+        {
+          "page": "mogu.png",
+          "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/images/mogu.13e24949..png",
+          "sizeBytes": 128069
+        }
+      ]
+    },
+    {
+      "id": "paopao",
+      "name": "paopao",
+      "version": "4.1.20",
+      "animations": [
+        "in",
+        "loop"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/vendors_8e02389f42101691e9b8.js",
+        "format": "embedded-json",
+        "sizeBytes": 6179,
+        "key": "@byte:2799124",
+        "sourceSha256": "74db133d49c21136401b68ead9bf4acb2d624990ebcb2dc0d39c4612df8a36a8"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/vendors_8e02389f42101691e9b8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 377,
+        "key": "@byte:2798675",
+        "sourceSha256": "74db133d49c21136401b68ead9bf4acb2d624990ebcb2dc0d39c4612df8a36a8"
+      },
+      "textures": [
+        {
+          "page": "paopao.png",
+          "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/vendors_8e02389f42101691e9b8.js",
+          "format": "embedded-image",
+          "sizeBytes": 6714,
+          "key": "@byte:5393613",
+          "sourceSha256": "74db133d49c21136401b68ead9bf4acb2d624990ebcb2dc0d39c4612df8a36a8"
+        }
+      ]
+    },
+    {
+      "id": "qg_hua",
+      "name": "qg_hua",
+      "version": "4.0-from-4.1.23",
+      "animations": [
+        "待机",
+        "攻击",
+        "死亡",
+        "死亡loop"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/vendors_8e02389f42101691e9b8.js",
+        "format": "embedded-json",
+        "sizeBytes": 35270,
+        "key": "@byte:2805956",
+        "sourceSha256": "74db133d49c21136401b68ead9bf4acb2d624990ebcb2dc0d39c4612df8a36a8"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/vendors_8e02389f42101691e9b8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 543,
+        "key": "@byte:2805332",
+        "sourceSha256": "74db133d49c21136401b68ead9bf4acb2d624990ebcb2dc0d39c4612df8a36a8"
+      },
+      "textures": [
+        {
+          "page": "qg_hua.png",
+          "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/images/qg_hua.2109fafb..png",
+          "sizeBytes": 44859
+        }
+      ]
+    },
+    {
+      "id": "qiuqian",
+      "name": "qiuqian",
+      "version": "4.0-from-4.1.23",
+      "animations": [
+        "0绑定",
+        "秋千",
+        "秋千_in",
+        "秋千_无人",
+        "表情_笑",
+        "表情_默认"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/vendors_8e02389f42101691e9b8.js",
+        "format": "embedded-json",
+        "sizeBytes": 211977,
+        "key": "@byte:2847338",
+        "sourceSha256": "74db133d49c21136401b68ead9bf4acb2d624990ebcb2dc0d39c4612df8a36a8"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/vendors_8e02389f42101691e9b8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 5676,
+        "key": "@byte:2841255",
+        "sourceSha256": "74db133d49c21136401b68ead9bf4acb2d624990ebcb2dc0d39c4612df8a36a8"
+      },
+      "textures": [
+        {
+          "page": "qiuqian.png",
+          "url": "https://act.mihoyo.com/act/bh3/event/e20230724music/images/qiuqian.6a5c54c5..png",
+          "sizeBytes": 394997
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "bh3-web-1df656c7246b",
+  "title": "【资讯】希儿的夏夜音乐会丨玩法说明",
+  "subtitle": "崩坏3 · 国服",
+  "game": "崩坏3",
+  "kind": "官方网页",
+  "eventDate": "2023-07-26",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://act.mihoyo.com/bh3/event/e20230724music/index.html?game_biz=bh3_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true&win_mode=fullscreen",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2023/07/26/73565430/139ac32d055e6a5cc486aa99f8859a10_8105476993469661846.png",
+    "alt": "【资讯】希儿的夏夜音乐会丨玩法说明",
+    "sourceUrl": "https://www.miyoushe.com/bh3/article/41698267",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 26,
+  "textureCount": 26,
+  "tags": [
+    "崩坏3",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/bh3/article/41698267",
+    "title": "【资讯】希儿的夏夜音乐会丨玩法说明",
+    "publishedAt": "2023-07-26",
+    "source": "https://www.miyoushe.com/bh3/article/41698267"
+  },
+  "activityPeriod": "公告发布于 2023-07-26",
+  "activitySummary": "【资讯】希儿的夏夜音乐会丨玩法说明",
+  "importAudit": {
+    "files": 12,
+    "skeletons": 26,
+    "atlases": 26
+  }
+}

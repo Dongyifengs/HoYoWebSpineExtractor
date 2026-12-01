@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-346d6f603654",
+  "title": "「感谢选择『狛荷屋』！」——「檐宇猫游」·绮良良",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "官方网页",
+  "eventDate": "2023-05-19",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/ys/event/blue-post/index.html?page_sn=a39cb228e2284723&bbs_presentation_style=fullscreen&utm_source=bbs&utm_medium=ys&utm_campaign=post#/index",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2023/05/18/75276545/a01e3579cc600cc396647996cf71ceac_3579842974050489193.jpg",
+    "alt": "「感谢选择『狛荷屋』！」——「檐宇猫游」·绮良良",
+    "sourceUrl": "https://www.miyoushe.com/ys/article/39497564",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 2,
+  "textureCount": 2,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/ys/article/39497564",
+    "title": "「感谢选择『狛荷屋』！」——「檐宇猫游」·绮良良",
+    "publishedAt": "2023-05-19",
+    "source": "https://www.miyoushe.com/ys/article/39497564"
+  },
+  "activityPeriod": "公告发布于 2023-05-19",
+  "activitySummary": "「感谢选择『狛荷屋』！」——「檐宇猫游」·绮良良",
+  "importAudit": {
+    "files": 26,
+    "skeletons": 2,
+    "atlases": 2
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-web-8c26a45f06c8",
+  "title": "「无尽的三月七」网页活动开启！",
+  "subtitle": "崩坏：星穹铁道 · 国服",
+  "game": "崩坏：星穹铁道",
+  "kind": "网页活动",
+  "eventDate": "2023-04-28",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/sr/event/e20230428ai-0x2qd1/index.html?game_biz=hkrpg_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true&utm_source=bbs&utm_medium=mys&utm_campaign=post",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2023/04/27/288909600/910b93fd1abc3e44620e35242655498d_6760730097305160778.png",
+    "alt": "「无尽的三月七」网页活动开启！",
+    "sourceUrl": "https://www.miyoushe.com/sr/article/38585536",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 6,
+  "textureCount": 6,
+  "tags": [
+    "崩坏：星穹铁道",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/sr/article/38585536",
+    "title": "「无尽的三月七」网页活动开启！",
+    "publishedAt": "2023-04-28",
+    "source": "https://www.miyoushe.com/sr/article/38585536"
+  },
+  "activityPeriod": "公告发布于 2023-04-28",
+  "activitySummary": "「无尽的三月七」网页活动开启！",
+  "importAudit": {
+    "files": 12,
+    "skeletons": 6,
+    "atlases": 6
+  }
+}

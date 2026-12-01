@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "tot-web-ae5e28705421",
+  "title": "【米游币抽抽乐】陆景和生日专场开启！",
+  "subtitle": "未定事件簿 · 国服",
+  "game": "未定事件簿",
+  "kind": "官方网页",
+  "eventDate": "2023-06-20",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/bbs/event/bbs-supplybox/index.html?bbs_presentation_style=fullscreen&bbs_auth_required=true&act_id=e202306142024301&utm_source=mys&utm_medium=mys&utm_campaign=arti",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2023/06/16/76089446/36a2bb09ea6fff864fdcfa93c6f365e4_5158855126226194284.png",
+    "alt": "【米游币抽抽乐】陆景和生日专场开启！",
+    "sourceUrl": "https://www.miyoushe.com/wd/article/40508632",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 1,
+  "textureCount": 1,
+  "tags": [
+    "未定事件簿",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/wd/article/40508632",
+    "title": "【米游币抽抽乐】陆景和生日专场开启！",
+    "publishedAt": "2023-06-20",
+    "source": "https://www.miyoushe.com/wd/article/40508632"
+  },
+  "activityPeriod": "公告发布于 2023-06-20",
+  "activitySummary": "【米游币抽抽乐】陆景和生日专场开启！",
+  "importAudit": {
+    "files": 8,
+    "skeletons": 1,
+    "atlases": 1
+  }
+}

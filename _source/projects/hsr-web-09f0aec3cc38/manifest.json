@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-web-09f0aec3cc38",
+  "title": "「跃迁测试」招募常见问题解答",
+  "subtitle": "崩坏：星穹铁道 · 国服",
+  "game": "崩坏：星穹铁道",
+  "kind": "官方网页",
+  "eventDate": "2023-01-24",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://sr.mihoyo.com/ad?game_biz=sr_cn&isBBS=1&game_version=JWGWUO&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_hide_status_bar=true&utm_source=bbs&utm_medium=mys&utm_campaign=tail#/",
+  "cover": {
+    "url": "https://webstatic.mihoyo.com/upload/op-public/2023/01/24/97fde2ea8b582f0264132f155ec49311_3357967289569731697.png",
+    "alt": "「跃迁测试」招募常见问题解答",
+    "sourceUrl": "https://sr.mihoyo.com/news/105179",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 11,
+  "textureCount": 26,
+  "tags": [
+    "崩坏：星穹铁道",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://sr.mihoyo.com/news/105179",
+    "title": "「跃迁测试」招募常见问题解答",
+    "publishedAt": "2023-01-24",
+    "source": "https://sr.mihoyo.com/news/105179"
+  },
+  "activityPeriod": "公告发布于 2023-01-24",
+  "activitySummary": "「跃迁测试」招募常见问题解答",
+  "importAudit": {
+    "files": 44,
+    "skeletons": 11,
+    "atlases": 10
+  }
+}

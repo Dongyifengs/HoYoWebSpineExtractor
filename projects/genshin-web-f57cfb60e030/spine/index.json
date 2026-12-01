@@ -1,0 +1,293 @@
+{
+  "schemaVersion": 1,
+  "projectId": "genshin-web-f57cfb60e030",
+  "items": [
+    {
+      "id": "xc_slogan",
+      "name": "xc_slogan",
+      "version": "4.1.17",
+      "animations": [
+        "in",
+        "in_yd",
+        "loop",
+        "loop_yd"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/ys/event/e20230623fes-land-ud46if/vendors_0d008c581d23b1b09a82.js",
+        "format": "embedded-json",
+        "sizeBytes": 40236,
+        "key": "@byte:2001902",
+        "sourceSha256": "cd8317a5d6feb7ce92c17b163bb8b8dbe2433ac20dae168a13f6136a495a2704"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/ys/event/e20230623fes-land-ud46if/vendors_0d008c581d23b1b09a82.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 808,
+        "key": "@byte:2001006",
+        "sourceSha256": "cd8317a5d6feb7ce92c17b163bb8b8dbe2433ac20dae168a13f6136a495a2704"
+      },
+      "textures": [
+        {
+          "page": "xc_slogan.png",
+          "url": "https://act.mihoyo.com/act/ys/event/e20230623fes-land-ud46if/images/xc_slogan.4f981a1e..png",
+          "sizeBytes": 393142
+        }
+      ]
+    },
+    {
+      "id": "h5_paimeng",
+      "name": "h5_paimeng",
+      "version": "4.1.17",
+      "animations": [
+        "daiji_xc",
+        "zyt"
+      ],
+      "skins": [
+        "default",
+        "left",
+        "right"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/ys/event/e20230623fes-land-ud46if/vendors_0d008c581d23b1b09a82.js",
+        "format": "embedded-json",
+        "sizeBytes": 117008,
+        "key": "@byte:3124069",
+        "sourceSha256": "cd8317a5d6feb7ce92c17b163bb8b8dbe2433ac20dae168a13f6136a495a2704"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/ys/event/e20230623fes-land-ud46if/vendors_0d008c581d23b1b09a82.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 4403,
+        "key": "@byte:3119368",
+        "sourceSha256": "cd8317a5d6feb7ce92c17b163bb8b8dbe2433ac20dae168a13f6136a495a2704"
+      },
+      "textures": [
+        {
+          "page": "h5_paimeng.png",
+          "url": "https://act.mihoyo.com/act/ys/event/e20230623fes-land-ud46if/images/h5_paimeng.5406732c..png",
+          "sizeBytes": 959610
+        }
+      ]
+    },
+    {
+      "id": "h5_user_boy",
+      "name": "h5_user_boy",
+      "version": "4.1.17",
+      "animations": [
+        "daiji",
+        "daiji2",
+        "walking_h5",
+        "walking_xc"
+      ],
+      "skins": [
+        "default",
+        "boy_l",
+        "boy_r"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/ys/event/e20230623fes-land-ud46if/vendors_0d008c581d23b1b09a82.js",
+        "format": "embedded-json",
+        "sizeBytes": 119376,
+        "key": "@byte:3243729",
+        "sourceSha256": "cd8317a5d6feb7ce92c17b163bb8b8dbe2433ac20dae168a13f6136a495a2704"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/ys/event/e20230623fes-land-ud46if/vendors_0d008c581d23b1b09a82.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2265,
+        "key": "@byte:3241282",
+        "sourceSha256": "cd8317a5d6feb7ce92c17b163bb8b8dbe2433ac20dae168a13f6136a495a2704"
+      },
+      "textures": [
+        {
+          "page": "h5_user_boy.png",
+          "url": "https://act.mihoyo.com/act/ys/event/e20230623fes-land-ud46if/images/h5_user_boy.8b170c91..png",
+          "sizeBytes": 1148238
+        }
+      ]
+    },
+    {
+      "id": "h5_user_girl",
+      "name": "h5_user_girl",
+      "version": "4.1.17",
+      "animations": [
+        "daiji",
+        "walking_h5",
+        "walking_xc"
+      ],
+      "skins": [
+        "default",
+        "girl_l",
+        "girl_r"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/ys/event/e20230623fes-land-ud46if/vendors_0d008c581d23b1b09a82.js",
+        "format": "embedded-json",
+        "sizeBytes": 98643,
+        "key": "@byte:3365096",
+        "sourceSha256": "cd8317a5d6feb7ce92c17b163bb8b8dbe2433ac20dae168a13f6136a495a2704"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/ys/event/e20230623fes-land-ud46if/vendors_0d008c581d23b1b09a82.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1700,
+        "key": "@byte:3363248",
+        "sourceSha256": "cd8317a5d6feb7ce92c17b163bb8b8dbe2433ac20dae168a13f6136a495a2704"
+      },
+      "textures": [
+        {
+          "page": "h5_user_girl.png",
+          "url": "https://act.mihoyo.com/act/ys/event/e20230623fes-land-ud46if/images/h5_user_girl.09fb6430..png",
+          "sizeBytes": 815938
+        }
+      ]
+    },
+    {
+      "id": "kv_a_rainbow",
+      "name": "kv_a_rainbow",
+      "version": "4.1.17",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/ys/event/e20230623fes-land-ud46if/vendors_0d008c581d23b1b09a82.js",
+        "format": "embedded-json",
+        "sizeBytes": 957,
+        "key": "@byte:3464007",
+        "sourceSha256": "cd8317a5d6feb7ce92c17b163bb8b8dbe2433ac20dae168a13f6136a495a2704"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/ys/event/e20230623fes-land-ud46if/vendors_0d008c581d23b1b09a82.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 108,
+        "key": "@byte:3463856",
+        "sourceSha256": "cd8317a5d6feb7ce92c17b163bb8b8dbe2433ac20dae168a13f6136a495a2704"
+      },
+      "textures": [
+        {
+          "page": "kv_a_rainbow.png",
+          "url": "https://act.mihoyo.com/act/ys/event/e20230623fes-land-ud46if/images/kv_a_rainbow.61424f3e..png",
+          "sizeBytes": 755029
+        }
+      ]
+    },
+    {
+      "id": "kv_a_rainbow_s",
+      "name": "kv_a_rainbow_s",
+      "version": "4.1.17",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/ys/event/e20230623fes-land-ud46if/vendors_0d008c581d23b1b09a82.js",
+        "format": "embedded-json",
+        "sizeBytes": 404,
+        "key": "@byte:3465149",
+        "sourceSha256": "cd8317a5d6feb7ce92c17b163bb8b8dbe2433ac20dae168a13f6136a495a2704"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/ys/event/e20230623fes-land-ud46if/vendors_0d008c581d23b1b09a82.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 113,
+        "key": "@byte:3464993",
+        "sourceSha256": "cd8317a5d6feb7ce92c17b163bb8b8dbe2433ac20dae168a13f6136a495a2704"
+      },
+      "textures": [
+        {
+          "page": "kv_a_rainbow_s.png",
+          "url": "https://act.mihoyo.com/act/ys/event/e20230623fes-land-ud46if/images/kv_a_rainbow_s.c61382b3..png",
+          "sizeBytes": 1128951
+        }
+      ]
+    },
+    {
+      "id": "xc_qiqiu",
+      "name": "xc_qiqiu",
+      "version": "4.1.17",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/ys/event/e20230623fes-land-ud46if/vendors_0d008c581d23b1b09a82.js",
+        "format": "embedded-json",
+        "sizeBytes": 11292,
+        "key": "@byte:4412013",
+        "sourceSha256": "cd8317a5d6feb7ce92c17b163bb8b8dbe2433ac20dae168a13f6136a495a2704"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/ys/event/e20230623fes-land-ud46if/vendors_0d008c581d23b1b09a82.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 274,
+        "key": "@byte:4411683",
+        "sourceSha256": "cd8317a5d6feb7ce92c17b163bb8b8dbe2433ac20dae168a13f6136a495a2704"
+      },
+      "textures": [
+        {
+          "page": "xc_qiqiu.png",
+          "url": "https://act.mihoyo.com/act/ys/event/e20230623fes-land-ud46if/images/xc_qiqiu.a255f7c3..png",
+          "sizeBytes": 117258
+        }
+      ]
+    },
+    {
+      "id": "ym1_bj",
+      "name": "ym1_bj",
+      "version": "4.1.17",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/ys/event/e20230623fes-land-ud46if/vendors_0d008c581d23b1b09a82.js",
+        "format": "embedded-json",
+        "sizeBytes": 745,
+        "key": "@byte:4464758",
+        "sourceSha256": "cd8317a5d6feb7ce92c17b163bb8b8dbe2433ac20dae168a13f6136a495a2704"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/ys/event/e20230623fes-land-ud46if/vendors_0d008c581d23b1b09a82.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 194,
+        "key": "@byte:4464515",
+        "sourceSha256": "cd8317a5d6feb7ce92c17b163bb8b8dbe2433ac20dae168a13f6136a495a2704"
+      },
+      "textures": [
+        {
+          "page": "ym1_bj.png",
+          "url": "https://act.mihoyo.com/act/ys/event/e20230623fes-land-ud46if/images/ym1_bj.112cf0ac..png",
+          "sizeBytes": 59712
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-49ad555a6cf8",
+  "title": "3.7新版本「决斗！召唤之巅！」先行展示页现已开启！",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "官方网页",
+  "eventDate": "2023-05-14",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/ys/event/e20230514preview-a9v8et/index.html?game_biz=hk4e_cn&mhy_presentation_style=fullscreen&mhy_hide_status_bar=true&mhy_landscape=true&utm_source=bbs&utm_medium=mys&utm_campaign=arti",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2023/05/12/75276539/2a21950ee1007bf06940620bb8b761e6_3883366413998502781.jpg",
+    "alt": "3.7新版本「决斗！召唤之巅！」先行展示页现已开启！",
+    "sourceUrl": "https://www.miyoushe.com/ys/article/39326976",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 48,
+  "textureCount": 50,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/ys/article/39326976",
+    "title": "3.7新版本「决斗！召唤之巅！」先行展示页现已开启！",
+    "publishedAt": "2023-05-14",
+    "source": "https://www.miyoushe.com/ys/article/39326976"
+  },
+  "activityPeriod": "公告发布于 2023-05-14",
+  "activitySummary": "3.7新版本「决斗！召唤之巅！」先行展示页现已开启！",
+  "importAudit": {
+    "files": 10,
+    "skeletons": 50,
+    "atlases": 50,
+    "issues": [
+      "event_deng.png：贴图地址尚未唯一确认",
+      "houdong_deng.png：贴图地址尚未唯一确认"
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-f57cfb60e030",
+  "title": "原神☆FES 活动PV",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "官方网页",
+  "eventDate": "2023-07-11",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://act.mihoyo.com/ys/event/e20230623fes-land-ud46if/index.html?game_biz=hk4e_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_hide_status_bar=true",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2023/07/11/75276539/33b112529b9fb80af84371e25afca40b_4376474574299145933.png",
+    "alt": "原神☆FES 活动PV",
+    "sourceUrl": "https://www.miyoushe.com/ys/article/41159964",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 8,
+  "textureCount": 8,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/ys/article/41159964",
+    "title": "原神☆FES 活动PV",
+    "publishedAt": "2023-07-11",
+    "source": "https://www.miyoushe.com/ys/article/41159964"
+  },
+  "activityPeriod": "公告发布于 2023-07-11",
+  "activitySummary": "原神☆FES 活动PV",
+  "importAudit": {
+    "files": 11,
+    "skeletons": 15,
+    "atlases": 15,
+    "issues": [
+      "kv_boy.png：贴图地址尚未唯一确认",
+      "kv_boy_guang.png：贴图地址尚未唯一确认",
+      "kv_girl.png：贴图地址尚未唯一确认",
+      "kv_girl_guang.png：贴图地址尚未唯一确认",
+      "kv_paimeng.png：贴图地址尚未唯一确认",
+      "kv_paimeng_guang.png：贴图地址尚未唯一确认",
+      "water.png：贴图地址尚未唯一确认"
+    ]
+  }
+}

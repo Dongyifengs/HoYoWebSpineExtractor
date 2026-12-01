@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "projectId": "bh3-web-4b3cb037f44c",
+  "items": [
+    {
+      "id": "loading_shuqian",
+      "name": "loading_shuqian",
+      "version": "4.1.23",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230706painting/vendors_c567684e2044a7720e96.js",
+        "format": "embedded-json",
+        "sizeBytes": 6973,
+        "key": "@byte:1082933",
+        "sourceSha256": "615d6b722243bb83e2863bb335845d76ea98a83911e35104ace1983b51182c75"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230706painting/vendors_c567684e2044a7720e96.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 168,
+        "key": "@byte:1082712",
+        "sourceSha256": "615d6b722243bb83e2863bb335845d76ea98a83911e35104ace1983b51182c75"
+      },
+      "textures": [
+        {
+          "page": "loading_shuqian.png",
+          "url": "https://act.mihoyo.com/act/bh3/event/e20230706painting/images/loading_shuqian.93eebeeb..png",
+          "sizeBytes": 23457
+        }
+      ]
+    },
+    {
+      "id": "num",
+      "name": "num",
+      "version": "4.1.23",
+      "animations": [
+        "go",
+        "out"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230706painting/vendors_c567684e2044a7720e96.js",
+        "format": "embedded-json",
+        "sizeBytes": 3219,
+        "key": "@byte:1090256",
+        "sourceSha256": "615d6b722243bb83e2863bb335845d76ea98a83911e35104ace1983b51182c75"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20230706painting/vendors_c567684e2044a7720e96.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 259,
+        "key": "@byte:1089937",
+        "sourceSha256": "615d6b722243bb83e2863bb335845d76ea98a83911e35104ace1983b51182c75"
+      },
+      "textures": [
+        {
+          "page": "num.png",
+          "url": "https://act.mihoyo.com/act/bh3/event/e20230706painting/images/num.99b14a74..png",
+          "sizeBytes": 255624
+        }
+      ]
+    }
+  ]
+}

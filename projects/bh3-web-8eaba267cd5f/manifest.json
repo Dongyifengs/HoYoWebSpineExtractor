@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "bh3-web-8eaba267cd5f",
+  "title": "【公告】明月的眷语 | 参与可得水晶奖励",
+  "subtitle": "崩坏3 · 国服",
+  "game": "崩坏3",
+  "kind": "官方网页",
+  "eventDate": "2023-03-03",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/bh3/event/e20230303spread/index.html?game_biz=bh3_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2023/03/03/73565430/efa4367973f0b6d067e314048f83cc2d_1002115837395675700.png",
+    "alt": "【公告】明月的眷语 | 参与可得水晶奖励",
+    "sourceUrl": "https://www.miyoushe.com/bh3/article/36432271",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 30,
+  "textureCount": 30,
+  "tags": [
+    "崩坏3",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/bh3/article/36432271",
+    "title": "【公告】明月的眷语 | 参与可得水晶奖励",
+    "publishedAt": "2023-03-03",
+    "source": "https://www.miyoushe.com/bh3/article/36432271"
+  },
+  "activityPeriod": "公告发布于 2023-03-03",
+  "activitySummary": "【公告】明月的眷语 | 参与可得水晶奖励",
+  "importAudit": {
+    "files": 12,
+    "skeletons": 32,
+    "atlases": 32,
+    "issues": [
+      "sy_R_cloud.png：贴图地址尚未唯一确认",
+      "sy_star.png：贴图地址尚未唯一确认"
+    ]
+  }
+}
