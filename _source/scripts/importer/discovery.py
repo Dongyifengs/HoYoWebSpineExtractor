@@ -1,7 +1,7 @@
 import base64
 import json
 import re
-from urllib.parse import unquote_to_bytes
+from urllib.parse import unquote_to_bytes, urljoin, urlsplit
 
 from bs4 import BeautifulSoup
 
@@ -78,6 +78,12 @@ class Scanner:
     def reference(self, value: str, base: str, public: bool = False):
         value = value.strip()
         if len(value) > 4096 or re.search(r"[\s<>\"'{}|]", value):
+            return
+        # Some games split the landing page and the playable scene into sibling HTML files.
+        if re.fullmatch(r"(?:\./)?[\w-]+\.html?(?:[?#][^\s]*)?", value, re.I):
+            folder = urljoin(self.page_url, "./")
+            if "/event/" in urlsplit(folder).path and base.startswith(folder):
+                self.refs.add(urljoin(folder, value.split("#", 1)[0]))
             return
         if suffix(value) not in ASSET_EXTS or value.startswith(("data:", "blob:")):
             return
@@ -156,6 +162,9 @@ class Scanner:
                     self.scan_js(str(script.string), base)
         for link in soup.find_all("link", href=True):
             self.reference(link["href"], base)
+        for link in soup.select('a[href]'):
+            if suffix(link['href']) in {'.htm', '.html'}:
+                self.reference(link['href'], base)
         for frame in soup.find_all("iframe", src=True):
             url = http_url(frame["src"], base)
             if url:
@@ -186,7 +195,8 @@ class Scanner:
         for skeleton, atlas in parsed.pairs:
             self.pairs.setdefault(f'{source}#js-{skeleton}', set()).add(f'{source}#js-{atlas}')
         for path in parsed.public_paths:
-            url = http_url(path or "./", source)
+            # Relative webpack public paths are loaded by the document (the script may be under js/).
+            url = http_url(path or "./", self.page_url)
             if url:
                 self.public_paths.add(url)
         for value, hint, offset in parsed.skeletons:

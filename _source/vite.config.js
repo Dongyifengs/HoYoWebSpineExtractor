@@ -6,9 +6,17 @@ export default defineConfig({
   plugins: [{
     name: 'project-catalog',
     generateBundle() {
-      const files = ['catalog.json', ...readdirSync('projects', { recursive: true })
+      const catalog = JSON.parse(readFileSync('catalog.json', 'utf8'));
+      for (const entry of catalog.projects) {
+        const manifest = JSON.parse(readFileSync(entry.manifest, 'utf8'));
+        for (const key of ['title', 'game', 'eventDate', 'kind', 'cover', 'subtitle', 'tags', 'spineCount', 'textureCount']) {
+          entry[key] = manifest[key];
+        }
+      }
+      this.emitFile({ type: 'asset', fileName: 'catalog.json', source: JSON.stringify(catalog) });
+      const files = readdirSync('projects', { recursive: true })
         .filter((name) => name.endsWith('.json') || /[\\/]captures[\\/][^\\/]+\.webp$/.test(name))
-        .map((name) => `projects/${name.replaceAll('\\', '/')}`)];
+        .map((name) => `projects/${name.replaceAll('\\', '/')}`);
       for (const fileName of files) this.emitFile({ type: 'asset', fileName, source: readFileSync(fileName) });
     },
   }],

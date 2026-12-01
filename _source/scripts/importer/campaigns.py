@@ -3,13 +3,13 @@
 import asyncio
 import hashlib
 import io
-import json
 import re
 
 import httpx
 import zxingcpp
 from PIL import Image
 
+from .news import delta_blocks
 from .urls import http_url
 from .year_sources import read_json, write_json
 
@@ -20,21 +20,12 @@ PLAY = re.compile(
 
 
 def article_text(row):
-    try:
-        blocks = json.loads(row.get("structured") or "[]")
-        if isinstance(blocks, list):
-            return (
-                row.get("snippet", "")
-                + " "
-                + "".join(
-                    b["insert"]
-                    for b in blocks
-                    if isinstance(b, dict) and isinstance(b.get("insert"), str)
-                )
-            )
-    except ValueError:
-        pass
-    return row.get("snippet", "")
+    text = [row.get("snippet", "")]
+    for block in delta_blocks(row.get("structured")):
+        insert = block.get("insert")
+        if isinstance(insert, str):
+            text.append(insert)
+    return " ".join(text)
 
 
 def campaign_type(row):
@@ -42,24 +33,32 @@ def campaign_type(row):
     body = article_text(row)
     if COLLAB.search(title):
         return "联动 / 联名"
+    if "抽抽乐" in title:
+        return "抽奖互动"
+    if re.search(r"生日(?:分享|贺卡|寄语|祝福网页)|分享生日", title):
+        return "生日互动"
     if PLAY.search(title + " " + body):
         return "小游戏 / 互动"
-    if "网页活动" in title or "H5" in title.upper():
+    if re.search(
+        r"网页活动|分享H5|H5活动|活动H5|前往活动网页|点击进入网页",
+        title + " " + body,
+        re.I,
+    ):
         return "网页活动"
     return ""
 
 
 def poster_urls(row):
-    try:
-        blocks = json.loads(row.get("structured") or "[]")
-    except ValueError:
-        return []
     result = set()
-    for block in blocks if isinstance(blocks, list) else ():
+    for block in delta_blocks(row.get("structured")):
         insert = block.get("insert") if isinstance(block, dict) else None
         url = insert.get("image") if isinstance(insert, dict) else None
-        if isinstance(url, str) and http_url(url):
-            result.add(url)
+        if not isinstance(url, str):
+            continue
+        if normalized := http_url(url):
+            result.add(normalized)
+        elif re.fullmatch(r"https?://i[0-9]+\.hdslb\.com/bfs/[^\s]+", url):
+            result.add("https://" + url.split("://", 1)[1])
     return sorted(result)
 
 

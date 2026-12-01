@@ -1,7 +1,11 @@
 import importlib
+import json
 import sys
 import unittest
 from pathlib import Path
+from unittest.mock import patch
+
+import httpx
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 inventory = importlib.import_module("audit-year")
@@ -10,6 +14,53 @@ publisher = importlib.import_module("publish-year")
 
 
 class AnnualTests(unittest.IsolatedAsyncioTestCase):
+    def test_short_link_next_to_chinese_prose(self):
+        url = "https://mhyurl.cn/lBWmJKdxk"
+        row = {"title": "小活动", "snippet": url + "，还有机会受邀参与哦！"}
+        self.assertEqual(inventory.linked(row), {url})
+        self.assertEqual(inventory.page_url(url + "&utm_source=sns"), url)
+        self.assertEqual(inventory.page_url(url + "点击参与"), url)
+
+    async def test_expired_official_shortlink_is_unresolved(self):
+        def redirect(request):
+            self.assertEqual(request.url.host, "mhyurl.cn")
+            return httpx.Response(
+                302,
+                headers={
+                    "location": "https://webstatic.mihoyo.com/short_link/404.html"
+                },
+            )
+
+        client = httpx.AsyncClient(transport=httpx.MockTransport(redirect))
+        with patch.object(scanner.httpx, "AsyncClient", return_value=client):
+            data = await scanner.recognize({"url": "https://mhyurl.cn/example"})
+        self.assertEqual(data["status"], "unresolved")
+
+    def test_folded_link_card_and_poster_are_preserved(self):
+        from importer.campaigns import campaign_type, poster_urls
+        from importer.news import miyoushe_body
+
+        entry = "https://act.mihoyo.com/zzz/event/demo"
+        poster = "https://upload-bbs.miyoushe.com/poster.png"
+        inner = [
+            {"insert": {"link_card": {"origin_url": entry, "title": "活动入口"}}},
+            {"insert": {"image": poster}},
+            {"insert": "前往活动网页"},
+        ]
+        delta = json.dumps([{"insert": {"fold": {"content": json.dumps(inner)}}}])
+        row = {"title": "分享你的生日贺卡", "structured": delta}
+        self.assertEqual(poster_urls(row), [poster])
+        self.assertEqual(campaign_type(row), "生日互动")
+        self.assertIn(entry, miyoushe_body({"structured_content": delta}))
+        self.assertEqual(campaign_type({"title": "米游币抽抽乐－角色专场"}), "抽奖互动")
+        self.assertEqual(campaign_type({**row, "title": "消息"}), "网页活动")
+
+    def test_same_skeleton_can_belong_to_different_event_periods(self):
+        base = "https://act.mihoyo.com/bbs/event/ccl/index.html?id="
+        key = lambda url: publisher.group_signature(6, url, [])
+        self.assertEqual(key(base + "first"), key(base + "first&mys_medium=sr"))
+        self.assertNotEqual(key(base + "first"), key(base + "second"))
+
     def test_overseas_business_on_shared_domains_is_excluded(self):
         base = "https://act.mihoyo.com/sr/event/demo/index.html"
         self.assertIsNone(inventory.page_url(base + "?game_biz=hkrpg_os"))

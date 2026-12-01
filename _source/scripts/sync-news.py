@@ -239,7 +239,8 @@ async def extract(url, *, allow_partial=False, snapshot=False):
             raise AssetValidationError(issues, {'eventUrl': url, 'scannedFiles': len(scanner.scanned), 'skeletonCount': len(scanner.skeletons),
                                                'atlasCount': len(scanner.atlases), 'failedRequests': fetcher.failures})
         if not items:
-            raise EmptyActivity(f'已扫描 {len(scanner.scanned)} 个文件，未发现可收录的 Spine 素材')
+            missing = f'，另有 {len(fetcher.failures)} 个资源请求失败' if fetcher.failures else ''
+            raise EmptyActivity(f'已扫描 {len(scanner.scanned)} 个文件{missing}，已读取的内容中未发现可收录的 Spine 素材')
         return items, {'files': len(scanner.scanned), 'skeletons': len(scanner.skeletons), 'atlases': len(scanner.atlases)}
 
 

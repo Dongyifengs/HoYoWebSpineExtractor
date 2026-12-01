@@ -11,7 +11,7 @@ PARTNERS = ('meituan.com', 'dianping.com', 'alipay.com', 'taobao.com', 'tmall.co
 
 
 def partner_host(host):
-    return bool(host and any(host == d or host.endswith('.' + d) for d in PARTNERS))
+    return bool(host and (host in {'mihoyogift.com', 'www.mihoyogift.com', 'wdsjb.biligame.com', 'bhxy2.biligame.com'} or any(host == d or host.endswith('.' + d) for d in PARTNERS)))
 
 
 def http_url(value: str, base: str = "") -> str | None:

@@ -4,7 +4,7 @@ import { node } from './ui.js';
 const labels = { indexed: '可预览', empty: '静态扫描未发现', unmatched: '素材待适配', unresolved: '入口待核实', appOnly: '需在应用内参与', announcement: '仅找到公告', excerpt: '仅找到检索摘要', title: '仅核实公告标题', external: '外部入口', pending: '待扫描' };
 
 export function renderAudit(host, report, projectUrl) {
-  const info = node('p', 'field-note', `截至 ${report.through}，米游社国服来源有 ${report.announcements} 篇当年公告，已对 ${report.posters || 0} 张活动图片扫描二维码。下方列出活动、官网、工具及补查的历史入口。`);
+  const info = node('p', 'field-note', `截至 ${report.through}，米游社国服来源有 ${report.announcements} 篇当年公告，已对 ${report.posters || 0} 张活动图片扫描二维码。下方列出该年度的公开活动与入口。`);
   const filter = node('select');
   filter.setAttribute('aria-label', '识别结果');
   filter.append(new Option('全部结果', ''));
@@ -20,7 +20,7 @@ export function renderAudit(host, report, projectUrl) {
   const list = node('div', 'audit-list');
   const status = node('p', 'field-note');
   status.setAttribute('role', 'status');
-  const sourceNote = node('p', 'field-note', `来源为国服官网、米游社公开栏目及官方账号。详情接口读取失败 ${report.detailFailures} 篇。已下线、仅在客户端加载或未出现在公开渠道的活动可能遗漏。`);
+  const sourceNote = node('p', 'field-note', `来源为国服官网、米游社公开栏目及官方账号。米游社详情接口读取失败 ${report.detailFailures} 篇。已下线、仅在客户端加载或未出现在公开渠道的活动可能遗漏。`);
   host.replaceChildren(info, game, kind, filter, status, list, sourceNote);
   if (report.hoyoNews) {
     const evidence = node('details', 'audit-coverage');
@@ -38,7 +38,7 @@ export function renderAudit(host, report, projectUrl) {
     evidence.append(table);
     if (data.search) evidence.append(node('p', 'field-note', `对未读原文进行了 ${data.search.queries} 次关键词检索，其中 ${data.search.successful} 次返回结果，找到 ${data.search.matched} 篇相关摘要。单次检索最多返回 50 条；摘要和标题线索仍计入正文未核实。`));
     const gaps = node('a', '', `查看 ${data.unread} 条待核原文（JSON）`);
-    gaps.href = new URL('annual-source-gaps.json', document.baseURI).href;
+    gaps.href = new URL(report.year === 2026 ? 'annual-source-gaps.json' : `history/${report.year}-gaps.json`, document.baseURI).href;
     evidence.append(gaps);
     info.after(evidence);
   }

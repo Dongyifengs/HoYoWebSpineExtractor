@@ -46,7 +46,9 @@ async def public_json(client, url, params, headers=None):
             response.raise_for_status()
             payload = response.json()
             if payload.get("retcode") != 0:
-                raise ValueError(str(payload.get("message", "接口没有返回数据")))
+                raise ValueError(
+                    f"接口返回 {payload.get('retcode')}：{payload.get('message') or '无错误说明'}"
+                )
             return payload["data"]
         except (httpx.HTTPError, ValueError) as error:
             if (
@@ -123,6 +125,8 @@ async def collect_feed(client, region, gid, category, year, through, dest, uid=N
             if not row or (uid and row["uid"] != str(uid)):
                 continue
             dates.append(row["date"])
+            if uid and str(entry["post"].get("game_id") or gid) != str(gid):
+                continue
             if lower <= row["date"] <= through:
                 articles[row["postId"]] = row
         if data.get("is_last") or not data["list"] or (dates and max(dates) < lower):

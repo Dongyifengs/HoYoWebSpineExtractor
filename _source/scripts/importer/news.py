@@ -28,16 +28,26 @@ def article_url(row):
     return 'https://ys.mihoyo.com/main/news/detail/' + match[1]
 
 
-def miyoushe_body(post):
-    # The plain content preview is truncated. Links and the full body are in the Delta.
+def delta_blocks(raw):
     try:
-        operations = json.loads(post.get('structured_content') or '[]')
+        operations = json.loads(raw or '[]')
     except (ValueError, TypeError):
-        return ''
-    parts = []
+        return
     for op in operations if isinstance(operations, list) else ():
         if not isinstance(op, dict):
             continue
+        yield op
+        insert = op.get('insert')
+        fold = insert.get('fold') if isinstance(insert, dict) else None
+        if isinstance(fold, dict):
+            for field in ('title', 'content'):
+                yield from delta_blocks(fold.get(field))
+
+
+def miyoushe_body(post):
+    # The publisher embeds additional rich-text documents inside expandable blocks.
+    parts = []
+    for op in delta_blocks(post.get('structured_content')):
         value = op.get('insert')
         if isinstance(value, str):
             text = html.escape(value).replace('\n', '<br>')
@@ -45,6 +55,12 @@ def miyoushe_body(post):
             link = attrs.get('link') if isinstance(attrs, dict) else None
             url = http_url(link) if isinstance(link, str) else None
             parts.append(f'<a href="{html.escape(url, quote=True)}">{text}</a>' if url else text)
+        elif isinstance(value, dict) and isinstance(value.get('link_card'), dict):
+            card = value['link_card']
+            for field in ('origin_url', 'landing_url'):
+                link = card.get(field)
+                if isinstance(link, str) and (url := http_url(link)):
+                    parts.append(f'<a href="{html.escape(url, quote=True)}">{html.escape(card.get("title") or "")}</a>')
         elif isinstance(value, dict) and isinstance(value.get('image'), str):
             url = http_url(value['image'])
             if url:

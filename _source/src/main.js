@@ -26,7 +26,7 @@ async function getJson(href) {
 }
 
 function siteLinks() {
-  return `<a href="${url('?view=annual')}">2026 年素材核查 →</a><a href="${url('?view=sync')}">收录进度 →</a><a href="${url('SPINE-RUNTIMES-LICENSE.txt')}" target="_blank" rel="noopener">Spine 运行时许可 ↗</a>
+  return `<a href="${url('?view=annual')}">历年素材核查 →</a><a href="${url('?view=sync')}">收录进度 →</a><a href="${url('SPINE-RUNTIMES-LICENSE.txt')}" target="_blank" rel="noopener">Spine 运行时许可 ↗</a>
     <a href="https://github.com/Dongyifengs/mihoyo-web-spine-extractor" target="_blank" rel="noopener noreferrer">Github 源码仓库 ↗</a>
     <a href="https://github.com/Dongyifengs/" target="_blank" rel="noopener noreferrer">作者 Github ↗</a>
     <a href="https://space.bilibili.com/454717281" target="_blank" rel="noopener noreferrer">作者 Bilibili ↗</a>
@@ -106,18 +106,18 @@ function projectInformation(project, items) {
 function renderLibrary(onlyFavorites = false) {
   document.title = `${onlyFavorites ? '我的收藏' : '素材库'} · Spine 素材工作台`;
   app.innerHTML = shell(onlyFavorites ? '我的收藏' : '素材库', `<div class="section-heading"><p class="muted">${onlyFavorites ? '收藏的活动保存在当前浏览器。' : '浏览已手动解析的活动；骨骼、图集和贴图从官方在线来源读取。'}</p><div class="section-actions"><span class="badge">${projects.length} 个活动 · ${projects.reduce((n, p) => n + p.spineCount, 0)} 组素材</span><button id="refresh-library" class="button small">刷新</button></div></div>
-    <div class="library-toolbar"><label class="sr-only" for="library-search">搜索活动名称、游戏或标签</label><input id="library-search" type="search" placeholder="搜索活动名称、游戏、标签" autocomplete="off"><label class="sr-only" for="library-game">游戏筛选</label><select id="library-game"><option value="all">全部游戏</option>${[...new Set(projects.map((p) => p.game))].map((game) => `<option>${escape(game)}</option>`).join('')}</select><label class="sr-only" for="library-sort">项目排序</label><select id="library-sort"><option value="archive">游戏 → 年份 → 版本</option><option value="new">活动日期：从新到旧</option><option value="old">活动日期：从旧到新</option><option value="name">活动名称</option></select><span class="muted library-results" role="status"></span></div><div id="library-grid" class="library-grid"></div>`, onlyFavorites ? 'favorites' : 'library');
+    <div class="library-toolbar"><label class="sr-only" for="library-search">搜索活动名称、游戏或标签</label><input id="library-search" type="search" placeholder="搜索活动名称、游戏、标签" autocomplete="off"><label class="sr-only" for="library-game">游戏筛选</label><select id="library-game"><option value="all">全部游戏</option>${[...new Set(projects.map((p) => p.game))].map((game) => `<option>${escape(game)}</option>`).join('')}</select><label class="sr-only" for="library-sort">项目排序</label><select id="library-sort"><option value="new">活动日期：从新到旧</option><option value="old">活动日期：从旧到新</option><option value="name">活动名称</option></select><span class="muted library-results" role="status"></span></div><div id="library-grid" class="library-grid"></div>`, onlyFavorites ? 'favorites' : 'library');
   const update = () => {
     const query = document.querySelector('#library-search').value.trim().toLowerCase();
     const game = document.querySelector('#library-game').value;
     const sort = document.querySelector('#library-sort').value;
     const visible = projects.filter((p) => (!onlyFavorites || favorites.has(p.id)) && (game === 'all' || p.game === game)
       && `${p.title} ${p.game} ${p.eventDate} ${versionLabel(p)} ${p.tags.join(' ')}`.toLowerCase().includes(query))
-      .sort((a, b) => sort === 'archive' ? archiveOrder(a, b) : sort === 'name' ? a.title.localeCompare(b.title, 'zh-CN') : (sort === 'new' ? -1 : 1) * a.eventDate.localeCompare(b.eventDate));
+      .sort((a, b) => sort === 'name' ? a.title.localeCompare(b.title, 'zh-CN') : (sort === 'new' ? -1 : 1) * a.eventDate.localeCompare(b.eventDate) || a.title.localeCompare(b.title, 'zh-CN'));
     document.querySelector('.library-results').textContent = `${visible.length} 个活动`;
     document.querySelector('#library-grid').innerHTML = visible.length ? visible.map((p, i) => {
-        const group = item => [item.game, item.eventDate.slice(0, 4), versionLabel(item)].join(' · ');
-        const heading = sort === 'archive' && (!i || group(p) !== group(visible[i - 1])) ? `<h2 class="archive-heading">${escape(group(p))}</h2>` : '';
+        const year = p.eventDate.slice(0, 4);
+        const heading = sort !== 'name' && (!i || year !== visible[i - 1].eventDate.slice(0, 4)) ? `<h2 class="archive-heading">${escape(year)} 年</h2>` : '';
         return `${heading}<article class="activity-tile"><a class="activity-cover" href="${projectUrl(p.id)}" tabindex="-1" aria-hidden="true">${cover(p)}</a><a class="activity-info" href="${projectUrl(p.id)}"><h2>${escape(p.title)}</h2><p class="activity-description">${escape(p.subtitle)}</p><div class="tile-stat"><span><strong>${p.spineCount}</strong>组素材</span><span><strong>${p.textureCount}</strong>张贴图</span><span>${escape(p.game)}</span></div><span class="muted">${p.kind === '常设网页' ? '核验日期' : '活动日期'} ${p.eventDate}</span></a><div class="tile-footer"><span>${escape(p.kind)}</span><button data-favorite="${escape(p.id)}" aria-label="${favorites.has(p.id) ? '取消收藏' : '收藏'}${escape(p.title)}" aria-pressed="${favorites.has(p.id)}">${favorites.has(p.id) ? '♥ 已收藏' : '♡ 收藏'}</button></div></article>`; }).join('')
       : `<div class="empty-state"><h2>${onlyFavorites && !favorites.size ? '还没有收藏活动' : '没有匹配的活动'}</h2><p>${onlyFavorites && !favorites.size ? '在素材库点击收藏，将活动添加到这里。' : '尝试其他关键词，或清空筛选条件。'}</p><a class="button" href="${root.href}">查看全部活动</a></div>`;
     document.querySelectorAll('[data-favorite]').forEach((button) => button.onclick = () => {
@@ -206,7 +206,7 @@ try {
     const manifestUrl = url(ref.manifest);
     return { ...await getJson(manifestUrl), ...ref, manifestUrl };
   };
-  if ((id || ['annual', 'sync', 'about'].includes(view)) && catalog.projects.every(ref => ref.title && ref.game && ref.eventDate)) {
+  if ((id || ['annual', 'sync', 'about'].includes(view) || catalog.projects.every(p => p.cover && p.tags && Number.isInteger(p.spineCount))) && catalog.projects.every(ref => ref.title && ref.game && ref.eventDate)) {
     projects = [...catalog.projects];
   } else {
     projects = [];
@@ -221,10 +221,14 @@ try {
     await renderProject(project.manifestUrl ? project : await loadProject(project));
   } else {
     if (view === 'annual') {
-      document.title = '2026 年素材核查 · Spine 素材工作台';
-      const report = await getJson(url('annual-audit.json'));
+      const years = catalog.auditYears || [2026];
+      const requestedYear = Number(new URLSearchParams(location.search).get('year'));
+      const year = years.includes(requestedYear) ? requestedYear : years[0];
+      document.title = `${year} 年素材核查 · Spine 素材工作台`;
+      const report = await getJson(url(year === 2026 ? 'annual-audit.json' : `history/${year}.json`));
       const { renderAudit } = await import('./annual-view.js');
-      app.innerHTML = shell('2026 年素材核查', '<section id="annual-report"></section>', '');
+      const links = years.map(y => `<a href="${url(`?view=annual&year=${y}`)}" ${y === year ? 'aria-current="page"' : ''}>${y}</a>`).join(' · ');
+      app.innerHTML = shell(`${year} 年素材核查`, `<nav aria-label="核查年份">${links}</nav><section id="annual-report"></section>`, '');
       renderAudit(document.querySelector('#annual-report'), report, projectUrl);
     } else if (view === 'sync') {
       document.title = '收录进度 · Spine 素材工作台';

@@ -31,6 +31,8 @@ async def recognize(row):
                     break
                 destination = urljoin(url, response.headers["location"])
                 parsed = urlsplit(destination)
+                if parsed.hostname == "webstatic.mihoyo.com" and parsed.path == "/short_link/404.html":
+                    return {"status": "unresolved", "message": "官方短链已失效，活动原页待找回"}
                 target = inventory.page_url(destination)
                 if not target:
                     return {
@@ -97,6 +99,8 @@ def main(args):
         ):
             if r.get("noticeOnly") or not inventory.page_url(r["url"]):
                 continue
+            if args.dated_only and r["date"][:4] != str(args.year):
+                continue
             path = result_path(cache, r)
             data = read_json(path, {})
             partial = bool(data.get("audit", {}).get("issues"))
@@ -110,8 +114,13 @@ def main(args):
                 and urlsplit(r["url"]).hostname == "minas.mihoyo.com"
                 and not data.get("shareChecked")
             )
+            target = urlsplit(data.get("url", r["url"]))
+            recheck = args.recheck_pages and r["date"][:4] == str(args.year) and (
+                data.get("status") in {"empty", "unmatched", "unresolved"} or partial
+            ) and ("/event/" in target.path or "/puzzle/" in target.path or target.hostname == "mhyurl.cn")
             if (
                 data
+                and not recheck
                 and not upgrade_share
                 and (
                     not args.retry
@@ -141,4 +150,6 @@ if __name__ == "__main__":
     p.add_argument("--year", type=int, required=True)
     p.add_argument("--workers", type=int, default=4)
     p.add_argument("--retry", action="store_true")
+    p.add_argument("--dated-only", action="store_true", help="只处理归属于该年的入口")
+    p.add_argument("--recheck-pages", action="store_true", help="使用当前识别器重查当年未完整识别的活动入口")
     main(p.parse_args())

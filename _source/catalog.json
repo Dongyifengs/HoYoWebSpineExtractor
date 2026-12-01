@@ -3,6 +3,16 @@
   "featuredProject": "nicoles-tea-party",
   "projects": [
     {
+      "id": "genshin-web-6fc6ee85640e",
+      "manifest": "projects/genshin-web-6fc6ee85640e/manifest.json",
+      "title": "米游币抽抽乐-原神专场现已开启！",
+      "game": "原神",
+      "eventDate": "2026-11-06",
+      "gameVersion": "7.2",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.bilibili.com/opus/1266621941950709817"
+    },
+    {
       "id": "genshin-mys-78607067",
       "manifest": "projects/genshin-mys-78607067/manifest.json",
       "title": "「绮星盛会」",
@@ -21,6 +31,26 @@
       "gameVersion": "7.1",
       "versionBasis": "按同期版本公告归类",
       "versionSource": "https://www.bilibili.com/opus/1251036364630130726"
+    },
+    {
+      "id": "genshin-web-b783e69dddff",
+      "manifest": "projects/genshin-web-b783e69dddff/manifest.json",
+      "title": "米游币抽抽乐-原神专场现已开启！",
+      "game": "原神",
+      "eventDate": "2026-09-25",
+      "gameVersion": "7.1",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.bilibili.com/opus/1251036364630130726"
+    },
+    {
+      "id": "genshin-web-cb72991368f9",
+      "manifest": "projects/genshin-web-cb72991368f9/manifest.json",
+      "title": "米游币抽抽乐-原神专场现已开启！",
+      "game": "原神",
+      "eventDate": "2026-08-14",
+      "gameVersion": "7.0",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.bilibili.com/opus/1235450778673479705"
     },
     {
       "id": "snezhnaya-travel-guide",
@@ -43,6 +73,26 @@
       "versionSource": "https://www.bilibili.com/opus/1219865205666742291"
     },
     {
+      "id": "genshin-web-e1f126167d5b",
+      "manifest": "projects/genshin-web-e1f126167d5b/manifest.json",
+      "title": "米游币抽抽乐-原神专场现已开启！",
+      "game": "原神",
+      "eventDate": "2026-07-03",
+      "gameVersion": "月之八",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.bilibili.com/opus/1219865205666742291"
+    },
+    {
+      "id": "genshin-web-d87d6d7843b0",
+      "manifest": "projects/genshin-web-d87d6d7843b0/manifest.json",
+      "title": "米游币抽抽乐-原神专场现已开启！",
+      "game": "原神",
+      "eventDate": "2026-05-22",
+      "gameVersion": "月之七",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.bilibili.com/opus/1204279628353503233"
+    },
+    {
       "id": "nicoles-tea-party",
       "manifest": "projects/nicoles-tea-party/manifest.json",
       "title": "魔女尼可的茶会",
@@ -53,6 +103,16 @@
       "versionSource": "https://www.bilibili.com/opus/1204279628353503233"
     },
     {
+      "id": "genshin-web-dacee1b47083",
+      "manifest": "projects/genshin-web-dacee1b47083/manifest.json",
+      "title": "米游币抽抽乐-原神专场现已开启！",
+      "game": "原神",
+      "eventDate": "2026-04-10",
+      "gameVersion": "月之六",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.bilibili.com/opus/1188694055313211412"
+    },
+    {
       "id": "genshin-163482",
       "manifest": "projects/genshin-163482/manifest.json",
       "title": "履迹寻路",
@@ -61,6 +121,16 @@
       "gameVersion": "月之六",
       "versionBasis": "按同期版本公告归类",
       "versionSource": "https://www.bilibili.com/opus/1188694055313211412"
+    },
+    {
+      "id": "genshin-web-b65b73889438",
+      "manifest": "projects/genshin-web-b65b73889438/manifest.json",
+      "title": "米游币抽抽乐-原神专场现已开启！",
+      "game": "原神",
+      "eventDate": "2026-02-27",
+      "gameVersion": "月之五",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.bilibili.com/opus/1173108469415280645"
     },
     {
       "id": "genshin-web-3bb359d07cdb",
@@ -2259,6 +2329,16 @@
       "versionBasis": "未标明"
     },
     {
+      "id": "hsr-web-55febe6773dc",
+      "manifest": "projects/hsr-web-55febe6773dc/manifest.json",
+      "title": "米游币抽抽乐-星穹铁道专场现已开启！",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2026-11-20",
+      "gameVersion": "4.7",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://sr.mihoyo.com/news/167300"
+    },
+    {
       "id": "hsr-mys-79489219",
       "manifest": "projects/hsr-mys-79489219/manifest.json",
       "title": "重返群星之旅",
@@ -2289,6 +2369,16 @@
       "versionSource": "https://www.miyoushe.com/sr/article/78287230"
     },
     {
+      "id": "hsr-web-4c732ea6788b",
+      "manifest": "projects/hsr-web-4c732ea6788b/manifest.json",
+      "title": "米游币抽抽乐-星穹铁道专场现已开启！",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2026-09-04",
+      "gameVersion": "4.5",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://sr.mihoyo.com/news/165896"
+    },
+    {
       "id": "hsr-web-89d84652f845",
       "manifest": "projects/hsr-web-89d84652f845/manifest.json",
       "title": "4.5版本「挥掷千星的筹码」专题展示页",
@@ -2309,6 +2399,16 @@
       "versionSource": "https://www.miyoushe.com/sr/article/76423556"
     },
     {
+      "id": "hsr-web-d9b48d0ee77b",
+      "manifest": "projects/hsr-web-d9b48d0ee77b/manifest.json",
+      "title": "米游币抽抽乐-星穹铁道专场现已开启！",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2026-06-12",
+      "gameVersion": "4.3",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://sr.mihoyo.com/news/164426"
+    },
+    {
       "id": "hsr-web-448729784c44",
       "manifest": "projects/hsr-web-448729784c44/manifest.json",
       "title": "4.3版本「沉于生者的忘川」专题展示页",
@@ -2317,6 +2417,16 @@
       "gameVersion": "4.3",
       "versionBasis": "公告标注",
       "versionSource": "https://www.miyoushe.com/sr/article/75525302"
+    },
+    {
+      "id": "hsr-web-1855c9bfc844",
+      "manifest": "projects/hsr-web-1855c9bfc844/manifest.json",
+      "title": "米游币抽抽乐-星穹铁道专场现已开启！",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2026-05-01",
+      "gameVersion": "4.2",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://sr.mihoyo.com/news/163533"
     },
     {
       "id": "hsr-web-d75b249299e7",
@@ -2379,6 +2489,26 @@
       "versionSource": "https://sr.mihoyo.com/news/163276"
     },
     {
+      "id": "hsr-web-f9d64db2999d",
+      "manifest": "projects/hsr-web-f9d64db2999d/manifest.json",
+      "title": "米游币抽抽乐-星穹铁道专场现已开启！",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2026-04-03",
+      "gameVersion": "4.1",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://sr.mihoyo.com/news/163276"
+    },
+    {
+      "id": "hsr-web-05d917c2f50f",
+      "manifest": "projects/hsr-web-05d917c2f50f/manifest.json",
+      "title": "【已开奖】差分宇宙 丨4.1版本阵容征集活动",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2026-03-26",
+      "gameVersion": "4.1",
+      "versionBasis": "公告标注",
+      "versionSource": "https://www.miyoushe.com/sr/article/74178434"
+    },
+    {
       "id": "hsr-web-3158b7726249",
       "manifest": "projects/hsr-web-3158b7726249/manifest.json",
       "title": "4.1版本「献给破晓的失控」专题展示页",
@@ -2387,6 +2517,16 @@
       "gameVersion": "4.1",
       "versionBasis": "公告标注",
       "versionSource": "https://www.miyoushe.com/sr/article/73908875"
+    },
+    {
+      "id": "hsr-web-a874f8385a87",
+      "manifest": "projects/hsr-web-a874f8385a87/manifest.json",
+      "title": "米游币抽抽乐-星穹铁道专场现已开启！",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2026-02-20",
+      "gameVersion": "4.0",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://sr.mihoyo.com/news/162636"
     },
     {
       "id": "hsr-web-0f6c942af43c",
@@ -3043,6 +3183,16 @@
       "versionSource": "https://zzz.mihoyo.com/news/167393"
     },
     {
+      "id": "zzz-web-7d58e273be84",
+      "manifest": "projects/zzz-web-7d58e273be84/manifest.json",
+      "title": "米游币抽抽乐-绝区零专场现已开启！",
+      "game": "绝区零",
+      "eventDate": "2026-08-07",
+      "gameVersion": "3.1",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/zzz/article/77014071"
+    },
+    {
       "id": "zzz-web-fc774a1c9419",
       "manifest": "projects/zzz-web-fc774a1c9419/manifest.json",
       "title": "「法厄同年度大揭秘」活动说明",
@@ -3063,6 +3213,16 @@
       "versionSource": "https://www.miyoushe.com/zzz/article/76052772"
     },
     {
+      "id": "zzz-web-d88995c32279",
+      "manifest": "projects/zzz-web-d88995c32279/manifest.json",
+      "title": "米游币抽抽乐-绝区零专场现已开启！",
+      "game": "绝区零",
+      "eventDate": "2026-06-26",
+      "gameVersion": "3.0",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/zzz/article/76052772"
+    },
+    {
       "id": "zzz-web-67d7bbec0ecc",
       "manifest": "projects/zzz-web-67d7bbec0ecc/manifest.json",
       "title": "「早安，罗斯凯利法」活动说明",
@@ -3073,11 +3233,51 @@
       "versionSource": "https://www.miyoushe.com/zzz/article/75164958"
     },
     {
+      "id": "zzz-web-749df7e32d65",
+      "manifest": "projects/zzz-web-749df7e32d65/manifest.json",
+      "title": "米游币抽抽乐-绝区零专场现已开启！",
+      "game": "绝区零",
+      "eventDate": "2026-05-08",
+      "gameVersion": "2.8",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/zzz/article/75164958"
+    },
+    {
+      "id": "zzz-web-f216e1a94829",
+      "manifest": "projects/zzz-web-f216e1a94829/manifest.json",
+      "title": "米游币抽抽乐-绝区零专场现已开启！",
+      "game": "绝区零",
+      "eventDate": "2026-03-27",
+      "gameVersion": "2.7",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/zzz/article/74132055"
+    },
+    {
+      "id": "zzz-web-5de1df789a4d",
+      "manifest": "projects/zzz-web-5de1df789a4d/manifest.json",
+      "title": "米游币抽抽乐-绝区零专场现已开启！",
+      "game": "绝区零",
+      "eventDate": "2026-02-06",
+      "gameVersion": "2.6",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/zzz/article/72980898"
+    },
+    {
       "id": "zzz-web-959f06210149",
       "manifest": "projects/zzz-web-959f06210149/manifest.json",
       "title": "「妄想天使训练中」活动说明",
       "game": "绝区零",
       "eventDate": "2026-01-30",
+      "gameVersion": "2.5",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/zzz/article/71887051"
+    },
+    {
+      "id": "zzz-web-d022d764f833",
+      "manifest": "projects/zzz-web-d022d764f833/manifest.json",
+      "title": "米游币抽抽乐-绝区零专场现已开启！",
+      "game": "绝区零",
+      "eventDate": "2026-01-02",
       "gameVersion": "2.5",
       "versionBasis": "按同期版本公告归类",
       "versionSource": "https://www.miyoushe.com/zzz/article/71887051"
@@ -3187,5 +3387,8 @@
       "versionBasis": "未标明"
     }
   ],
-  "updatedAt": "2026-12-01"
+  "updatedAt": "2026-12-01",
+  "auditYears": [
+    2026
+  ]
 }

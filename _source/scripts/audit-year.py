@@ -25,14 +25,26 @@ from importer.year_sources import (
 
 ROOT = Path(__file__).resolve().parents[1]
 ACCOUNTS = {
-    1: [73565430, 73565533],
-    2: [75276539, 75276545, 76387920],
-    3: [80823516, 75638713],
-    4: [76089447, 76089446],
-    6: [288909600, 288909601],
-    8: [152039148, 152039149],
+    1: [73565430, 73565533, 50111872],
+    2: [
+        75276539,
+        75276545,
+        76387920,
+        75276550,
+        378227958,
+        378235014,
+        218080295,
+        152039070,
+        384454482,
+        75276557,
+        80823443,
+    ],
+    3: [80823516, 75638713, 75638714],
+    4: [76089447, 76089446, 374715372, 103083110],
+    6: [288909600, 288909601, 80823548, 378227948, 288909603, 378227966],
+    8: [152039148, 152039149, 152039072, 378227983, 378227984],
     9: [448340772, 456245282],
-    10: [378227988, 378227989],
+    10: [378227988, 378227989, 378227970],
 }
 PORTALS = {
     1: "https://www.bh3.com/",
@@ -68,7 +80,7 @@ SKIP_HOST = {
     "account.hoyoverse.com",
     "launcher.mihoyo.com",
 }
-URLS = re.compile(r'https?://[^\s<>"\\\x00-\x1f]+', re.I)
+URLS = re.compile(r'https?://[^\s<>"\\\x00-\x1f，。；！？、【】（）《》「」『』“”\u200b]+', re.I)
 
 
 def identity(url):
@@ -87,7 +99,7 @@ def identity(url):
             "share_from",
             "auth_appid",
         )
-        and not k.startswith(("utm_", "mhy_", "bbs_", "hyl_"))
+        and not k.startswith(("utm_", "mhy_", "mys_", "bbs_", "hyl_"))
     ]
     path = p.path.removesuffix("/index.html").rstrip("/")
     return urlunsplit(
@@ -103,6 +115,9 @@ def identity(url):
 
 def page_url(raw):
     raw = html.unescape(raw).strip().rstrip("。,，）)>→")
+    short = re.match(r"^(https?://mhyurl\.cn/[A-Za-z0-9]+)(?=[\u3400-\u9fff]|&(?:utm_|mhy_|mys_))", raw, re.I)
+    if short:
+        raw = short[1]
     url = http_url(raw)
     if not url:
         return None
@@ -219,7 +234,7 @@ async def details(cache, rows):
                 return
             path = cache / "details" / f"{region}-{pid}.json"
             saved = read_json(path)
-            if saved and not saved.get("error"):
+            if saved and "error" not in saved:
                 row.update(saved)
                 return
             host = (
@@ -288,7 +303,18 @@ def build_list(cache, rows, through):
             if resolved := page_url(value):
                 links.add(resolved)
         if category and not links:
-            key = f"{g}|announcement/{row['postId']}"
+            key = f"{g}|announcement/{row['article']}"
+            limited = (
+                row.get("excerptOnly")
+                or row.get("titleOnly")
+                or not article_text(row).strip()
+            )
+            if (
+                limited
+                and key in urls
+                and urls[key].get("noticeOnly") not in {"title", "excerpt"}
+            ):
+                continue
             urls[key] = {
                 k: row[k]
                 for k in ("gid", "region", "title", "date", "cover", "article")
@@ -307,6 +333,8 @@ def build_list(cache, rows, through):
                 url=row["article"],
                 noticeOnly="title"
                 if row.get("titleOnly")
+                or not article_text(row).strip()
+                and not row.get("excerptOnly")
                 else "excerpt"
                 if row.get("excerptOnly")
                 else "appOnly"
@@ -470,7 +498,7 @@ async def main(args):
         for row in rows.values():
             path = cache / "details" / f"{row['region']}-{row['postId']}.json"
             detail = read_json(path, {})
-            if not row["structured"] and not detail.get("error"):
+            if not row["structured"] and "error" not in detail:
                 row.update(detail)
     else:
         await details(cache, rows)

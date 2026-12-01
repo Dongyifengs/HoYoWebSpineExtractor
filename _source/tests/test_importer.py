@@ -6,6 +6,7 @@ import json
 import tempfile
 import os
 from datetime import date
+from urllib.parse import urljoin
 from types import SimpleNamespace
 from unittest.mock import patch, AsyncMock
 
@@ -21,6 +22,20 @@ from importer.jobs import failed_jobs, select_jobs, failure_record, summarize
 
 
 class ImporterTests(unittest.TestCase):
+    def test_relative_webpack_public_path_uses_document_directory(self):
+        page = 'https://webstatic.mihoyo.com/bh3/event/example/home.html'
+        scanner = Scanner(page)
+        scanner.scan_js('r.p="";r(1);var png="images/mine.abcd1234.png";', urljoin(page, 'js/game.js'))
+        self.assertIn(urljoin(page, 'images/mine.abcd1234.png'), scanner.images)
+
+    def test_activity_script_links_to_sibling_playable_page(self):
+        page = 'https://webstatic.mihoyo.com/bh3/event/example/home.html'
+        scanner = Scanner(page)
+        scanner.scan_js('location.href="game.html";', urljoin(page, 'js/home.js'))
+        scanner.scan_js('location.href="other.html";', 'https://webstatic.mihoyo.com/sdk/helper.js')
+        self.assertIn(urljoin(page, 'game.html'), scanner.refs)
+        self.assertNotIn(urljoin(page, 'other.html'), scanner.refs)
+
     def test_manifest_with_hashed_files_preserves_texture_identity(self):
         source = 'https://act.mihoyo.com/puzzle/config.js'
         scanner = Scanner(source)

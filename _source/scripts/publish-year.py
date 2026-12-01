@@ -6,6 +6,8 @@ import html
 import importlib
 import re
 from collections import Counter
+from datetime import date
+from pathlib import Path
 
 from importer.year_sources import read_json, write_json
 
@@ -120,7 +122,7 @@ def group_signature(gid, url, items):
 
     return (
         gid,
-        inv.identity(url).split("?")[0].split("#")[0],
+        inv.identity(url),
         tuple(
             sorted(
                 (
@@ -146,7 +148,9 @@ def archive_key(ref):
     return (ref["game"], -int(day[:4]), -major, -minor, -int(day), ref["title"])
 
 
-def publish(through):
+def publish(through, checked_on=None, supplements=()):
+    year = int(through[:4])
+    checked_on = checked_on or date.today().isoformat()
     cache = ROOT / ".cache" / f"annual-{through[:4]}"
     catalog = read_json(ROOT / "catalog.json")
     versions = read_json(cache / "versions.json")
@@ -171,12 +175,46 @@ def publish(through):
         source_groups[
             group_signature(game_ids.get(m["game"]), m["sourceUrl"], index["items"])
         ] = ident
-    for row in read_json(cache / "entries.json"):
-        data = read_json(scan.result_path(cache, row), {})
+    candidates = {}
+    for directory in (cache, *supplements):
+        rows = read_json(directory / "entries.json", [])
+        rows += read_json(directory / "supplemental-notices.json", [])
+        for row in rows:
+            if row.get("region") != "cn" or (
+                row["date"] and row["date"][:4] != through[:4]
+            ):
+                continue
+            if not row["date"] and checked_on[:4] != through[:4]:
+                continue
+            path = scan.result_path(directory, row)
+            data = read_json(path, {})
+            proof = read_json(directory / "verified" / path.name, {})
+            verified = bool(
+                data.get("items")
+                and proof.get("accepted")
+                and proof.get("signature")
+                == hashlib.sha256(path.read_bytes()).hexdigest()
+            )
+            rank = (
+                verified,
+                proof.get("accepted", 0) if verified else 0,
+                bool(data),
+                bool(row.get("evidence")),
+            )
+            key = (
+                (row["gid"], row["article"], "notice")
+                if row.get("noticeOnly")
+                else row["key"]
+            )
+            if key not in candidates or rank > candidates[key][0]:
+                candidates[key] = (rank, row, data, proof)
+    for rank, row, data, proof in candidates.values():
         url = data.get("url", row["url"])
         identity = inv.identity(url)
         status = row.get("noticeOnly") or data.get("status", "pending")
         ident = known.get(identity)
+        if ident and manifests[ident]["game"] != inv.PAGES[row["gid"]]:
+            ident = None
         retired = (
             row["url"].startswith("https://mhyurl.cn/")
             and url != row["url"]
@@ -189,11 +227,7 @@ def publish(through):
         ):
             slug = inv.GAMES[row["gid"]][0] if row["gid"] in inv.GAMES else "nodusfall"
             new_id = slug + "-web-" + hashlib.sha256(identity.encode()).hexdigest()[:12]
-            path = scan.result_path(cache, row)
-            proof = read_json(cache / "verified" / path.name, {})
-            verified = (
-                proof.get("signature") == hashlib.sha256(path.read_bytes()).hexdigest()
-            )
+            verified = rank[0]
             rejected = set(proof.get("rejected", []))
             items = [
                 item
@@ -203,10 +237,19 @@ def publish(through):
             if items:
                 signature = group_signature(row["gid"], url, items)
                 ident = source_groups.get(signature) or ident or new_id
-                if ident not in manifests or (
-                    ident == new_id and signature not in source_groups
+                update = ident not in manifests
+                if (
+                    not update
+                    and ident == new_id
+                    and signature not in source_groups
+                    and manifests[ident]["eventDate"] == row["date"]
                 ):
-                    m = project(row, {**data, "items": items}, ident, through)
+                    old_items = read_json(
+                        ROOT / "projects" / ident / manifests[ident]["spineIndex"]
+                    )["items"]
+                    update = {i["id"] for i in old_items} <= {i["id"] for i in items}
+                if update:
+                    m = project(row, {**data, "items": items}, ident, checked_on)
                     if ident not in manifests:
                         catalog["projects"].append(
                             {"id": ident, "manifest": f"projects/{ident}/manifest.json"}
@@ -231,10 +274,14 @@ def publish(through):
                 row["gid"], row["title"], row["date"], versions, row["article"]
             ),
         }
+        if status == "detected" and not ident:
+            event["status"] = "unmatched"
         if ident:
             event["projectId"] = ident
         if data.get("audit", {}).get("issues"):
             event["partial"] = True
+        if row.get("evidence"):
+            event["note"] = row["evidence"][:270]
         if data.get("message"):
             event["note"] = data["message"][:270]
         if retired:
@@ -252,6 +299,8 @@ def publish(through):
     for ref in catalog["projects"]:
         m = manifests[ref["id"]]
         ref.update({key: m[key] for key in ("title", "game", "eventDate")})
+        if not m["eventDate"].startswith(through[:4]):
+            continue
         info = version_for(
             game_ids.get(m["game"]),
             m["title"] + " " + m.get("subtitle", ""),
@@ -295,9 +344,14 @@ def publish(through):
                 ),
             }
         )
-    write_json(ROOT / "public/annual-source-gaps.json", channel_coverage["unread"])
+    folder = ROOT / "public"
+    gaps_path = folder / (
+        "annual-source-gaps.json" if year == 2026 else f"history/{year}-gaps.json"
+    )
+    write_json(gaps_path, channel_coverage["unread"])
     report = {
-        "year": int(through[:4]),
+        "year": year,
+        "checkedOn": checked_on,
         "through": through,
         "announcements": len(checked),
         "games": list(inv.PAGES.values()),
@@ -326,13 +380,18 @@ def publish(through):
             for f in feeds
         ],
         "detailFailures": sum(
-            bool(read_json(p).get("error"))
-            for p in (cache / "details").glob("cn-*.json")
+            "error" in read_json(p) for p in (cache / "details").glob("cn-*.json")
         ),
         "events": events,
     }
-    write_json(ROOT / "public/annual-audit.json", report)
-    catalog["updatedAt"] = through
+    write_json(
+        folder / ("annual-audit.json" if year == 2026 else f"history/{year}.json"),
+        report,
+    )
+    catalog["auditYears"] = sorted(
+        {*catalog.get("auditYears", [2026]), year}, reverse=True
+    )
+    catalog["updatedAt"] = max(catalog.get("updatedAt", ""), checked_on)
     catalog["projects"].sort(key=archive_key)
     write_json(ROOT / "catalog.json", catalog)
     print(len(catalog["projects"]), counts)
@@ -341,4 +400,7 @@ def publish(through):
 if __name__ == "__main__":
     p = argparse.ArgumentParser()
     p.add_argument("--through", required=True)
-    publish(p.parse_args().through)
+    p.add_argument("--checked-on", default=date.today().isoformat())
+    p.add_argument("--supplement", type=Path, action="append", default=[])
+    args = p.parse_args()
+    publish(args.through, args.checked_on, args.supplement)
