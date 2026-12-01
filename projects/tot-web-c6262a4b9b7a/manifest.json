@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "tot-web-c6262a4b9b7a",
+  "title": "米游币抽抽乐-莫弈生日场现已开启！",
+  "subtitle": "未定事件簿 · 国服",
+  "game": "未定事件簿",
+  "kind": "官方网页",
+  "eventDate": "2024-09-27",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/bbs/event/bbs-supplybox/index.html?bbs_presentation_style=fullscreen&bbs_auth_required=true&act_id=e202409231403571&game_biz=nxx&utm_source=mys&utm_medium=mys&utm_campaign=arti",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2024/09/24/76089446/5187f91e844523e655e75cfb2bc32646_1628577962289334452.png",
+    "alt": "米游币抽抽乐-莫弈生日场现已开启！",
+    "sourceUrl": "https://www.miyoushe.com/wd/article/57979187",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 1,
+  "textureCount": 1,
+  "tags": [
+    "未定事件簿",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/wd/article/57979187",
+    "title": "米游币抽抽乐-莫弈生日场现已开启！",
+    "publishedAt": "2024-09-27",
+    "source": "https://www.miyoushe.com/wd/article/57979187"
+  },
+  "activityPeriod": "公告发布于 2024-09-27",
+  "activitySummary": "米游币抽抽乐-莫弈生日场现已开启！",
+  "importAudit": {
+    "files": 8,
+    "skeletons": 1,
+    "atlases": 1
+  }
+}

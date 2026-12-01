@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "projectId": "bh3-web-c9dbd42bea1d",
+  "items": [
+    {
+      "id": "a_songque",
+      "name": "a_songque",
+      "version": "4.2.29",
+      "animations": [
+        "0_待机站立呼吸_循环",
+        "0_待机站立呼吸_循环_不眨眼",
+        "1_表情卖萌_单次停",
+        "1_表情吃惊_单次停",
+        "1_表情呲牙笑_单次停",
+        "1_表情正常_单次停",
+        "1_表情疑惑_单次停",
+        "1_表情疑惑向右_单次停",
+        "1_表情苦笑_单次停",
+        "1_表情苦笑_循环",
+        "1_表情闭眼_单次停",
+        "2_动作_双手合十_单次停",
+        "2_动作_左右看_循环",
+        "2_动作_惊醒_单次停",
+        "2_动作_托腮_单次停",
+        "2_动作_挠头_循环",
+        "2_动作_掐胳膊_单次停",
+        "2_动作_摆放物品",
+        "2_动作_正常_单次停",
+        "2_动作_睡觉_单次停",
+        "3_说话单嘴动"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20240617songque-7vyeoo/vendors_0bfbb74b11016bbb9bb1.js",
+        "format": "embedded-json",
+        "sizeBytes": 171801,
+        "key": "@byte:1124218",
+        "sourceSha256": "3660d4de3d50b849cc26d9f22b21408003a92d2b9435946ee75d6c4d9cf63ae3"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20240617songque-7vyeoo/vendors_0bfbb74b11016bbb9bb1.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3075,
+        "key": "@byte:1120834",
+        "sourceSha256": "3660d4de3d50b849cc26d9f22b21408003a92d2b9435946ee75d6c4d9cf63ae3"
+      },
+      "textures": [
+        {
+          "page": "A_songque.png",
+          "url": "https://act.mihoyo.com/act/bh3/event/e20240617songque-7vyeoo/images/A_songque.09c9912b..png",
+          "sizeBytes": 268797
+        }
+      ]
+    },
+    {
+      "id": "b_songque",
+      "name": "b_songque",
+      "version": "4.2.29",
+      "animations": [
+        "0_待机站立呼吸_循环",
+        "0_待机站立呼吸_循环_不眨眼",
+        "1_表情卖萌_单次停",
+        "1_表情吃惊_单次停",
+        "1_表情呲牙笑_单次停",
+        "1_表情正常_单次停",
+        "1_表情疑惑_单次停",
+        "1_表情疑惑向右_单次停",
+        "1_表情苦笑_单次停",
+        "1_表情苦笑_循环",
+        "1_表情闭眼_单次停",
+        "2_动作_双手合十_单次停",
+        "2_动作_左右看_循环",
+        "2_动作_惊醒_单次停",
+        "2_动作_托腮_单次停",
+        "2_动作_挠头_循环",
+        "2_动作_掐胳膊_单次停",
+        "2_动作_摆放物品",
+        "2_动作_正常_单次停",
+        "2_动作_睡觉_单次停",
+        "3_说话单嘴动",
+        "ss"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20240617songque-7vyeoo/vendors_0bfbb74b11016bbb9bb1.js",
+        "format": "embedded-json",
+        "sizeBytes": 184443,
+        "key": "@byte:1299725",
+        "sourceSha256": "3660d4de3d50b849cc26d9f22b21408003a92d2b9435946ee75d6c4d9cf63ae3"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20240617songque-7vyeoo/vendors_0bfbb74b11016bbb9bb1.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3260,
+        "key": "@byte:1296140",
+        "sourceSha256": "3660d4de3d50b849cc26d9f22b21408003a92d2b9435946ee75d6c4d9cf63ae3"
+      },
+      "textures": [
+        {
+          "page": "B_songque.png",
+          "url": "https://act.mihoyo.com/act/bh3/event/e20240617songque-7vyeoo/images/B_songque.f799d754..png",
+          "sizeBytes": 311532
+        }
+      ]
+    },
+    {
+      "id": "c_songque",
+      "name": "c_songque",
+      "version": "4.2.29",
+      "animations": [
+        "0_待机站立呼吸_循环",
+        "0_待机站立呼吸_循环_不眨眼",
+        "1_表情卖萌_单次停",
+        "1_表情吃惊_单次停",
+        "1_表情呲牙笑_单次停",
+        "1_表情正常_单次停",
+        "1_表情疑惑_单次停",
+        "1_表情疑惑向右_单次停",
+        "1_表情苦笑_单次停",
+        "1_表情苦笑_循环",
+        "1_表情闭眼_单次停",
+        "2_动作_双手合十_单次停",
+        "2_动作_左右看_循环",
+        "2_动作_惊醒_单次停",
+        "2_动作_托腮_单次停",
+        "2_动作_挠头_循环",
+        "2_动作_掐胳膊_单次停",
+        "2_动作_摆放物品",
+        "2_动作_正常_单次停",
+        "2_动作_睡觉_单次停",
+        "3_说话单嘴动"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20240617songque-7vyeoo/vendors_0bfbb74b11016bbb9bb1.js",
+        "format": "embedded-json",
+        "sizeBytes": 210120,
+        "key": "@byte:1488332",
+        "sourceSha256": "3660d4de3d50b849cc26d9f22b21408003a92d2b9435946ee75d6c4d9cf63ae3"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20240617songque-7vyeoo/vendors_0bfbb74b11016bbb9bb1.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3663,
+        "key": "@byte:1484291",
+        "sourceSha256": "3660d4de3d50b849cc26d9f22b21408003a92d2b9435946ee75d6c4d9cf63ae3"
+      },
+      "textures": [
+        {
+          "page": "C_songque.png",
+          "url": "https://act.mihoyo.com/act/bh3/event/e20240617songque-7vyeoo/images/C_songque.cffc2a12..png",
+          "sizeBytes": 384877
+        }
+      ]
+    },
+    {
+      "id": "loading_bg",
+      "name": "loading_bg",
+      "version": "4.2.22",
+      "animations": [
+        "loading",
+        "title"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20240617songque-7vyeoo/vendors_0bfbb74b11016bbb9bb1.js",
+        "format": "embedded-json",
+        "sizeBytes": 15552,
+        "key": "@byte:1698996",
+        "sourceSha256": "3660d4de3d50b849cc26d9f22b21408003a92d2b9435946ee75d6c4d9cf63ae3"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20240617songque-7vyeoo/vendors_0bfbb74b11016bbb9bb1.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 345,
+        "key": "@byte:1698581",
+        "sourceSha256": "3660d4de3d50b849cc26d9f22b21408003a92d2b9435946ee75d6c4d9cf63ae3"
+      },
+      "textures": [
+        {
+          "page": "loading_bg.png",
+          "url": "https://act.mihoyo.com/act/bh3/event/e20240617songque-7vyeoo/images/loading_bg.2e7d4b44..png",
+          "sizeBytes": 102257
+        }
+      ]
+    },
+    {
+      "id": "paopao",
+      "name": "paopao",
+      "version": "4.2.22",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20240617songque-7vyeoo/vendors_0bfbb74b11016bbb9bb1.js",
+        "format": "embedded-json",
+        "sizeBytes": 5097,
+        "key": "@byte:1714865",
+        "sourceSha256": "3660d4de3d50b849cc26d9f22b21408003a92d2b9435946ee75d6c4d9cf63ae3"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20240617songque-7vyeoo/vendors_0bfbb74b11016bbb9bb1.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 220,
+        "key": "@byte:1714585",
+        "sourceSha256": "3660d4de3d50b849cc26d9f22b21408003a92d2b9435946ee75d6c4d9cf63ae3"
+      },
+      "textures": [
+        {
+          "page": "paopao.png",
+          "url": "https://act.mihoyo.com/act/bh3/event/e20240617songque-7vyeoo/vendors_0bfbb74b11016bbb9bb1.js",
+          "format": "embedded-image",
+          "sizeBytes": 10608,
+          "key": "@byte:4737442",
+          "sourceSha256": "3660d4de3d50b849cc26d9f22b21408003a92d2b9435946ee75d6c4d9cf63ae3"
+        }
+      ]
+    },
+    {
+      "id": "scene_2_sky",
+      "name": "scene_2_sky",
+      "version": "4.2.22",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20240617songque-7vyeoo/vendors_0bfbb74b11016bbb9bb1.js",
+        "format": "embedded-json",
+        "sizeBytes": 7698,
+        "key": "@byte:1720230",
+        "sourceSha256": "3660d4de3d50b849cc26d9f22b21408003a92d2b9435946ee75d6c4d9cf63ae3"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20240617songque-7vyeoo/vendors_0bfbb74b11016bbb9bb1.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 180,
+        "key": "@byte:1719997",
+        "sourceSha256": "3660d4de3d50b849cc26d9f22b21408003a92d2b9435946ee75d6c4d9cf63ae3"
+      },
+      "textures": [
+        {
+          "page": "scene_2_sky.png",
+          "url": "https://act.mihoyo.com/act/bh3/event/e20240617songque-7vyeoo/images/scene_2_sky.db642838..png",
+          "sizeBytes": 55885
+        }
+      ]
+    },
+    {
+      "id": "smoke",
+      "name": "smoke",
+      "version": "4.2.22",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20240617songque-7vyeoo/vendors_0bfbb74b11016bbb9bb1.js",
+        "format": "embedded-json",
+        "sizeBytes": 6254,
+        "key": "@byte:1728233",
+        "sourceSha256": "3660d4de3d50b849cc26d9f22b21408003a92d2b9435946ee75d6c4d9cf63ae3"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20240617songque-7vyeoo/vendors_0bfbb74b11016bbb9bb1.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 209,
+        "key": "@byte:1727967",
+        "sourceSha256": "3660d4de3d50b849cc26d9f22b21408003a92d2b9435946ee75d6c4d9cf63ae3"
+      },
+      "textures": [
+        {
+          "page": "smoke.png",
+          "url": "https://act.mihoyo.com/act/bh3/event/e20240617songque-7vyeoo/images/smoke.47a6f24a..png",
+          "sizeBytes": 258589
+        }
+      ]
+    }
+  ]
+}

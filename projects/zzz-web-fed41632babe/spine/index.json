@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "projectId": "zzz-web-fed41632babe",
+  "items": [
+    {
+      "id": "ren",
+      "name": "ren",
+      "version": "4.2.37",
+      "animations": [
+        "All_idle",
+        "All_in",
+        "All_pre"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/zzz/event/e20241220card-paavoo/vendors_843157350521be615d44.js",
+        "format": "embedded-json",
+        "sizeBytes": 323630,
+        "key": "@byte:1130028",
+        "sourceSha256": "1bdce53b8c48e51b482a576f2ad257f24310cf4913f5d14dd29e9c5aba20ad1a"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/zzz/event/e20241220card-paavoo/vendors_843157350521be615d44.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 5792,
+        "key": "@byte:1096558",
+        "sourceSha256": "1bdce53b8c48e51b482a576f2ad257f24310cf4913f5d14dd29e9c5aba20ad1a"
+      },
+      "textures": [
+        {
+          "page": "ren.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20241220card-paavoo/images/ren.9b6edf23..png",
+          "sizeBytes": 808646
+        },
+        {
+          "page": "ren_2.png",
+          "url": "https://act.mihoyo.com/zzz/event/e20241220card-paavoo/images/ren_2.33f32c48..png",
+          "sizeBytes": 458262
+        }
+      ]
+    }
+  ]
+}

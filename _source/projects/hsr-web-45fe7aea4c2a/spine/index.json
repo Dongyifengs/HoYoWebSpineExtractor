@@ -1,0 +1,319 @@
+{
+  "schemaVersion": 1,
+  "projectId": "hsr-web-45fe7aea4c2a",
+  "items": [
+    {
+      "id": "_bg",
+      "name": "演唱会_bg",
+      "version": "4.1.24",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": true,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/pz_stKK3ccUXV/147.015552ec.js",
+        "format": "embedded-json",
+        "sizeBytes": 19390,
+        "key": "@byte:985453",
+        "sourceSha256": "55781e858ada5d74ef4fb691675a0bf714646a094fa4e286827750c1917f05ff"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/pz_stKK3ccUXV/147.015552ec.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 542,
+        "key": "@byte:984841",
+        "sourceSha256": "55781e858ada5d74ef4fb691675a0bf714646a094fa4e286827750c1917f05ff"
+      },
+      "textures": [
+        {
+          "page": "演唱会_bg.png",
+          "url": "https://act.mihoyo.com/puzzle/hkrpg/pz_stKK3ccUXV/assets/images/%E6%BC%94%E5%94%B1%E4%BC%9A_bg.c29aea70.png",
+          "sizeBytes": 181966
+        }
+      ]
+    },
+    {
+      "id": "ren1",
+      "name": "ren1",
+      "version": "4.0-from-4.1.24",
+      "animations": [
+        "ren1"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/pz_stKK3ccUXV/147.015552ec.js",
+        "format": "embedded-json",
+        "sizeBytes": 345668,
+        "key": "@byte:1008336",
+        "sourceSha256": "55781e858ada5d74ef4fb691675a0bf714646a094fa4e286827750c1917f05ff"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/pz_stKK3ccUXV/147.015552ec.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3239,
+        "key": "@byte:1004872",
+        "sourceSha256": "55781e858ada5d74ef4fb691675a0bf714646a094fa4e286827750c1917f05ff"
+      },
+      "textures": [
+        {
+          "page": "ren1.png",
+          "url": "https://act.mihoyo.com/puzzle/hkrpg/pz_stKK3ccUXV/assets/images/ren1.81ce853c.png",
+          "sizeBytes": 546615
+        }
+      ]
+    },
+    {
+      "id": "ren2",
+      "name": "ren2",
+      "version": "4.0-from-4.1.24",
+      "animations": [
+        "idle"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/pz_stKK3ccUXV/147.015552ec.js",
+        "format": "embedded-json",
+        "sizeBytes": 338733,
+        "key": "@byte:1358862",
+        "sourceSha256": "55781e858ada5d74ef4fb691675a0bf714646a094fa4e286827750c1917f05ff"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/pz_stKK3ccUXV/147.015552ec.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 4235,
+        "key": "@byte:1354327",
+        "sourceSha256": "55781e858ada5d74ef4fb691675a0bf714646a094fa4e286827750c1917f05ff"
+      },
+      "textures": [
+        {
+          "page": "ren2.png",
+          "url": "https://act.mihoyo.com/puzzle/hkrpg/pz_stKK3ccUXV/assets/images/ren2.28f872f5.png",
+          "sizeBytes": 1771931
+        }
+      ]
+    },
+    {
+      "id": "ren3",
+      "name": "ren3",
+      "version": "4.0-from-4.1.24",
+      "animations": [
+        "animation6"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/pz_stKK3ccUXV/147.015552ec.js",
+        "format": "embedded-json",
+        "sizeBytes": 297332,
+        "key": "@byte:1701721",
+        "sourceSha256": "55781e858ada5d74ef4fb691675a0bf714646a094fa4e286827750c1917f05ff"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/pz_stKK3ccUXV/147.015552ec.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3571,
+        "key": "@byte:1697912",
+        "sourceSha256": "55781e858ada5d74ef4fb691675a0bf714646a094fa4e286827750c1917f05ff"
+      },
+      "textures": [
+        {
+          "page": "ren3.png",
+          "url": "https://act.mihoyo.com/puzzle/hkrpg/pz_stKK3ccUXV/assets/images/ren3.e1d31508.png",
+          "sizeBytes": 773333
+        }
+      ]
+    },
+    {
+      "id": "ren4",
+      "name": "ren4",
+      "version": "4.0-from-4.1.24",
+      "animations": [
+        "animation",
+        "animation2",
+        "animation3",
+        "animation4",
+        "animation5",
+        "animation6"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/pz_stKK3ccUXV/147.015552ec.js",
+        "format": "embedded-json",
+        "sizeBytes": 379788,
+        "key": "@byte:2002465",
+        "sourceSha256": "55781e858ada5d74ef4fb691675a0bf714646a094fa4e286827750c1917f05ff"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/pz_stKK3ccUXV/147.015552ec.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2845,
+        "key": "@byte:1999438",
+        "sourceSha256": "55781e858ada5d74ef4fb691675a0bf714646a094fa4e286827750c1917f05ff"
+      },
+      "textures": [
+        {
+          "page": "ren4.png",
+          "url": "https://act.mihoyo.com/puzzle/hkrpg/pz_stKK3ccUXV/assets/images/ren4.58ea2119.png",
+          "sizeBytes": 901441
+        }
+      ]
+    },
+    {
+      "id": "ren5",
+      "name": "ren5",
+      "version": "4.0-from-4.1.24",
+      "animations": [
+        "idle修改后",
+        "idle头发版本1",
+        "idle头发版本2"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/pz_stKK3ccUXV/147.015552ec.js",
+        "format": "embedded-json",
+        "sizeBytes": 596546,
+        "key": "@byte:2385812",
+        "sourceSha256": "55781e858ada5d74ef4fb691675a0bf714646a094fa4e286827750c1917f05ff"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/pz_stKK3ccUXV/147.015552ec.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2429,
+        "key": "@byte:2383206",
+        "sourceSha256": "55781e858ada5d74ef4fb691675a0bf714646a094fa4e286827750c1917f05ff"
+      },
+      "textures": [
+        {
+          "page": "ren5.png",
+          "url": "https://act.mihoyo.com/puzzle/hkrpg/pz_stKK3ccUXV/assets/images/ren5.736151b9.png",
+          "sizeBytes": 978982
+        }
+      ]
+    },
+    {
+      "id": "ren6",
+      "name": "ren6",
+      "version": "4.0-from-4.1.24",
+      "animations": [
+        "idle"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/pz_stKK3ccUXV/147.015552ec.js",
+        "format": "embedded-json",
+        "sizeBytes": 316465,
+        "key": "@byte:2985010",
+        "sourceSha256": "55781e858ada5d74ef4fb691675a0bf714646a094fa4e286827750c1917f05ff"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/pz_stKK3ccUXV/147.015552ec.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2244,
+        "key": "@byte:2982581",
+        "sourceSha256": "55781e858ada5d74ef4fb691675a0bf714646a094fa4e286827750c1917f05ff"
+      },
+      "textures": [
+        {
+          "page": "ren6.png",
+          "url": "https://act.mihoyo.com/puzzle/hkrpg/pz_stKK3ccUXV/assets/images/ren6.034a7193.png",
+          "sizeBytes": 1274282
+        }
+      ]
+    },
+    {
+      "id": "ren7",
+      "name": "ren7",
+      "version": "4.0-from-4.1.24",
+      "animations": [
+        "idle"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/pz_stKK3ccUXV/147.015552ec.js",
+        "format": "embedded-json",
+        "sizeBytes": 180892,
+        "key": "@byte:3302786",
+        "sourceSha256": "55781e858ada5d74ef4fb691675a0bf714646a094fa4e286827750c1917f05ff"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/pz_stKK3ccUXV/147.015552ec.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 864,
+        "key": "@byte:3301834",
+        "sourceSha256": "55781e858ada5d74ef4fb691675a0bf714646a094fa4e286827750c1917f05ff"
+      },
+      "textures": [
+        {
+          "page": "ren7.png",
+          "url": "https://act.mihoyo.com/puzzle/hkrpg/pz_stKK3ccUXV/assets/images/ren7.ee52a9af.png",
+          "sizeBytes": 375152
+        }
+      ]
+    },
+    {
+      "id": "ren8",
+      "name": "ren8",
+      "version": "4.0-from-4.1.24",
+      "animations": [
+        "idle"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/pz_stKK3ccUXV/147.015552ec.js",
+        "format": "embedded-json",
+        "sizeBytes": 109402,
+        "key": "@byte:3484300",
+        "sourceSha256": "55781e858ada5d74ef4fb691675a0bf714646a094fa4e286827750c1917f05ff"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/pz_stKK3ccUXV/147.015552ec.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 489,
+        "key": "@byte:3483741",
+        "sourceSha256": "55781e858ada5d74ef4fb691675a0bf714646a094fa4e286827750c1917f05ff"
+      },
+      "textures": [
+        {
+          "page": "ren8.png",
+          "url": "https://act.mihoyo.com/puzzle/hkrpg/pz_stKK3ccUXV/assets/images/ren8.26dad827.png",
+          "sizeBytes": 147990
+        }
+      ]
+    }
+  ]
+}

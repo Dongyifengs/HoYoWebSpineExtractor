@@ -1,0 +1,424 @@
+{
+  "schemaVersion": 1,
+  "projectId": "genshin-web-500ba0534f4e",
+  "items": [
+    {
+      "id": "balloon",
+      "name": "balloon",
+      "version": "4.2.29",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/puzzle/hk4e/pz_bOmveFHC1z/212.dc9e4168.js",
+        "format": "embedded-json",
+        "sizeBytes": 74399,
+        "key": "@byte:1038879",
+        "sourceSha256": "4fb62aa2b99ceb8a8888a90c3a098a4117d3d04f2d4e9fa9f0030cc7b4865f4c"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/puzzle/hk4e/pz_bOmveFHC1z/212.dc9e4168.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1435,
+        "key": "@byte:1037324",
+        "sourceSha256": "4fb62aa2b99ceb8a8888a90c3a098a4117d3d04f2d4e9fa9f0030cc7b4865f4c"
+      },
+      "textures": [
+        {
+          "page": "Balloon.png",
+          "url": "https://act.mihoyo.com/puzzle/hk4e/pz_bOmveFHC1z/assets/images/Balloon.8e0b11da.png",
+          "sizeBytes": 972828
+        }
+      ]
+    },
+    {
+      "id": "character_gongzi",
+      "name": "character_gongzi",
+      "version": "4.2.29",
+      "animations": [
+        "0",
+        "in",
+        "loop"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/puzzle/hk4e/pz_bOmveFHC1z/212.dc9e4168.js",
+        "format": "embedded-json",
+        "sizeBytes": 379775,
+        "key": "@byte:1118282",
+        "sourceSha256": "4fb62aa2b99ceb8a8888a90c3a098a4117d3d04f2d4e9fa9f0030cc7b4865f4c"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/puzzle/hk4e/pz_bOmveFHC1z/212.dc9e4168.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 4661,
+        "key": "@byte:1113313",
+        "sourceSha256": "4fb62aa2b99ceb8a8888a90c3a098a4117d3d04f2d4e9fa9f0030cc7b4865f4c"
+      },
+      "textures": [
+        {
+          "page": "character_gongzi.png",
+          "url": "https://act.mihoyo.com/puzzle/hk4e/pz_bOmveFHC1z/assets/images/character_gongzi.53560fc9.png",
+          "sizeBytes": 2096897
+        }
+      ]
+    },
+    {
+      "id": "character_sz",
+      "name": "character_sz",
+      "version": "4.2.29",
+      "animations": [
+        "0",
+        "in",
+        "loop"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/puzzle/hk4e/pz_bOmveFHC1z/212.dc9e4168.js",
+        "format": "embedded-json",
+        "sizeBytes": 416479,
+        "key": "@byte:1502314",
+        "sourceSha256": "4fb62aa2b99ceb8a8888a90c3a098a4117d3d04f2d4e9fa9f0030cc7b4865f4c"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/puzzle/hk4e/pz_bOmveFHC1z/212.dc9e4168.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3676,
+        "key": "@byte:1498380",
+        "sourceSha256": "4fb62aa2b99ceb8a8888a90c3a098a4117d3d04f2d4e9fa9f0030cc7b4865f4c"
+      },
+      "textures": [
+        {
+          "page": "character_sz.png",
+          "url": "https://act.mihoyo.com/puzzle/hk4e/pz_bOmveFHC1z/assets/images/character_sz.4bd21aaa.png",
+          "sizeBytes": 659011
+        }
+      ]
+    },
+    {
+      "id": "character_talk",
+      "name": "character_talk",
+      "version": "4.2.29",
+      "animations": [
+        "0",
+        "in",
+        "loop"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/puzzle/hk4e/pz_bOmveFHC1z/212.dc9e4168.js",
+        "format": "embedded-json",
+        "sizeBytes": 353035,
+        "key": "@byte:1923283",
+        "sourceSha256": "4fb62aa2b99ceb8a8888a90c3a098a4117d3d04f2d4e9fa9f0030cc7b4865f4c"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/puzzle/hk4e/pz_bOmveFHC1z/212.dc9e4168.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3809,
+        "key": "@byte:1919190",
+        "sourceSha256": "4fb62aa2b99ceb8a8888a90c3a098a4117d3d04f2d4e9fa9f0030cc7b4865f4c"
+      },
+      "textures": [
+        {
+          "page": "character_talk.png",
+          "url": "https://act.mihoyo.com/puzzle/hk4e/pz_bOmveFHC1z/assets/images/character_talk.42dc9876.png",
+          "sizeBytes": 179654
+        }
+      ]
+    },
+    {
+      "id": "character_xlw",
+      "name": "character_xlw",
+      "version": "4.2.29",
+      "animations": [
+        "0",
+        "in",
+        "loop"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/puzzle/hk4e/pz_bOmveFHC1z/212.dc9e4168.js",
+        "format": "embedded-json",
+        "sizeBytes": 349317,
+        "key": "@byte:2282315",
+        "sourceSha256": "4fb62aa2b99ceb8a8888a90c3a098a4117d3d04f2d4e9fa9f0030cc7b4865f4c"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/puzzle/hk4e/pz_bOmveFHC1z/212.dc9e4168.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 5305,
+        "key": "@byte:2276651",
+        "sourceSha256": "4fb62aa2b99ceb8a8888a90c3a098a4117d3d04f2d4e9fa9f0030cc7b4865f4c"
+      },
+      "textures": [
+        {
+          "page": "character_xlw.png",
+          "url": "https://act.mihoyo.com/puzzle/hk4e/pz_bOmveFHC1z/assets/images/character_xlw.7e74e6f5.png",
+          "sizeBytes": 701477
+        }
+      ]
+    },
+    {
+      "id": "ck",
+      "name": "ck",
+      "version": "4.2.29",
+      "animations": [
+        "loop"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/puzzle/hk4e/pz_bOmveFHC1z/212.dc9e4168.js",
+        "format": "embedded-json",
+        "sizeBytes": 174661,
+        "key": "@byte:2634168",
+        "sourceSha256": "4fb62aa2b99ceb8a8888a90c3a098a4117d3d04f2d4e9fa9f0030cc7b4865f4c"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/puzzle/hk4e/pz_bOmveFHC1z/212.dc9e4168.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1999,
+        "key": "@byte:2632009",
+        "sourceSha256": "4fb62aa2b99ceb8a8888a90c3a098a4117d3d04f2d4e9fa9f0030cc7b4865f4c"
+      },
+      "textures": [
+        {
+          "page": "ck.png",
+          "url": "https://act.mihoyo.com/puzzle/hk4e/pz_bOmveFHC1z/assets/images/ck.830de67b.png",
+          "sizeBytes": 663018
+        }
+      ]
+    },
+    {
+      "id": "m_caidai",
+      "name": "m_caidai",
+      "version": "4.2.29",
+      "animations": [
+        "0",
+        "animation",
+        "in"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/puzzle/hk4e/pz_bOmveFHC1z/212.dc9e4168.js",
+        "format": "embedded-json",
+        "sizeBytes": 20104,
+        "key": "@byte:2809216",
+        "sourceSha256": "4fb62aa2b99ceb8a8888a90c3a098a4117d3d04f2d4e9fa9f0030cc7b4865f4c"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/puzzle/hk4e/pz_bOmveFHC1z/212.dc9e4168.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 212,
+        "key": "@byte:2808954",
+        "sourceSha256": "4fb62aa2b99ceb8a8888a90c3a098a4117d3d04f2d4e9fa9f0030cc7b4865f4c"
+      },
+      "textures": [
+        {
+          "page": "m_caidai.png",
+          "url": "https://act.mihoyo.com/puzzle/hk4e/pz_bOmveFHC1z/assets/images/m_caidai.13b8d7c4.png",
+          "sizeBytes": 75566
+        }
+      ]
+    },
+    {
+      "id": "caidai",
+      "name": "caidai",
+      "version": "4.2.29",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/puzzle/hk4e/pz_bOmveFHC1z/212.dc9e4168.js",
+        "format": "embedded-json",
+        "sizeBytes": 23093,
+        "key": "@byte:4704506",
+        "sourceSha256": "4fb62aa2b99ceb8a8888a90c3a098a4117d3d04f2d4e9fa9f0030cc7b4865f4c"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/puzzle/hk4e/pz_bOmveFHC1z/212.dc9e4168.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 426,
+        "key": "@byte:4704018",
+        "sourceSha256": "4fb62aa2b99ceb8a8888a90c3a098a4117d3d04f2d4e9fa9f0030cc7b4865f4c"
+      },
+      "textures": [
+        {
+          "page": "caidai.png",
+          "url": "https://act.mihoyo.com/puzzle/hk4e/pz_bOmveFHC1z/assets/images/caidai.ee94f041.png",
+          "sizeBytes": 86557
+        }
+      ]
+    },
+    {
+      "id": "loading_penguin",
+      "name": "loading_penguin",
+      "version": "4.2.32",
+      "animations": [
+        "animation2"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/puzzle/hk4e/pz_bOmveFHC1z/212.dc9e4168.js",
+        "format": "embedded-json",
+        "sizeBytes": 99773,
+        "key": "@byte:6424573",
+        "sourceSha256": "4fb62aa2b99ceb8a8888a90c3a098a4117d3d04f2d4e9fa9f0030cc7b4865f4c"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/puzzle/hk4e/pz_bOmveFHC1z/212.dc9e4168.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1170,
+        "key": "@byte:6423275",
+        "sourceSha256": "4fb62aa2b99ceb8a8888a90c3a098a4117d3d04f2d4e9fa9f0030cc7b4865f4c"
+      },
+      "textures": [
+        {
+          "page": "loading_penguin.png",
+          "url": "https://act.mihoyo.com/puzzle/hk4e/pz_bOmveFHC1z/assets/images/loading_penguin.6bdceb50.png",
+          "sizeBytes": 223858
+        }
+      ]
+    },
+    {
+      "id": "loading_penguin_bg",
+      "name": "loading_penguin_bg",
+      "version": "4.2.32",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/puzzle/hk4e/pz_bOmveFHC1z/212.dc9e4168.js",
+        "format": "embedded-json",
+        "sizeBytes": 10542,
+        "key": "@byte:6524738",
+        "sourceSha256": "4fb62aa2b99ceb8a8888a90c3a098a4117d3d04f2d4e9fa9f0030cc7b4865f4c"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/puzzle/hk4e/pz_bOmveFHC1z/212.dc9e4168.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 254,
+        "key": "@byte:6524431",
+        "sourceSha256": "4fb62aa2b99ceb8a8888a90c3a098a4117d3d04f2d4e9fa9f0030cc7b4865f4c"
+      },
+      "textures": [
+        {
+          "page": "loading_penguin_bg.png",
+          "url": "https://act.mihoyo.com/puzzle/hk4e/pz_bOmveFHC1z/assets/images/loading_penguin_bg.89168eaf.png",
+          "sizeBytes": 45098
+        }
+      ]
+    },
+    {
+      "id": "steam_a",
+      "name": "steam_a",
+      "version": "4.2.29",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/puzzle/hk4e/pz_bOmveFHC1z/212.dc9e4168.js",
+        "format": "embedded-json",
+        "sizeBytes": 2130,
+        "key": "@byte:6535437",
+        "sourceSha256": "4fb62aa2b99ceb8a8888a90c3a098a4117d3d04f2d4e9fa9f0030cc7b4865f4c"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/puzzle/hk4e/pz_bOmveFHC1z/212.dc9e4168.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 85,
+        "key": "@byte:6535309",
+        "sourceSha256": "4fb62aa2b99ceb8a8888a90c3a098a4117d3d04f2d4e9fa9f0030cc7b4865f4c"
+      },
+      "textures": [
+        {
+          "page": "steam_a.png",
+          "url": "https://act.mihoyo.com/puzzle/hk4e/pz_bOmveFHC1z/assets/images/steam_a.e12c60ac.png",
+          "sizeBytes": 166923
+        }
+      ]
+    },
+    {
+      "id": "steam_b",
+      "name": "steam_b",
+      "version": "4.2.29",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/puzzle/hk4e/pz_bOmveFHC1z/212.dc9e4168.js",
+        "format": "embedded-json",
+        "sizeBytes": 17105,
+        "key": "@byte:6537724",
+        "sourceSha256": "4fb62aa2b99ceb8a8888a90c3a098a4117d3d04f2d4e9fa9f0030cc7b4865f4c"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/puzzle/hk4e/pz_bOmveFHC1z/212.dc9e4168.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 85,
+        "key": "@byte:6537596",
+        "sourceSha256": "4fb62aa2b99ceb8a8888a90c3a098a4117d3d04f2d4e9fa9f0030cc7b4865f4c"
+      },
+      "textures": [
+        {
+          "page": "steam_b.png",
+          "url": "https://act.mihoyo.com/puzzle/hk4e/pz_bOmveFHC1z/assets/images/steam_b.957ab105.png",
+          "sizeBytes": 153225
+        }
+      ]
+    }
+  ]
+}

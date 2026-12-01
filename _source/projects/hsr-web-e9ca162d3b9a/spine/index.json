@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "projectId": "hsr-web-e9ca162d3b9a",
+  "items": [
+    {
+      "id": "back",
+      "name": "back",
+      "version": "4.1.24",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/pz_IGTUvZSn2l/968.f8034ff9.js",
+        "format": "embedded-json",
+        "sizeBytes": 578492,
+        "key": "@byte:984515",
+        "sourceSha256": "645a99649fff64c214692ef3f477fc496efe2e6a53a0e8a2750a98d3d3c1d5c5"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/pz_IGTUvZSn2l/968.f8034ff9.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1953,
+        "key": "@byte:982401",
+        "sourceSha256": "645a99649fff64c214692ef3f477fc496efe2e6a53a0e8a2750a98d3d3c1d5c5"
+      },
+      "textures": [
+        {
+          "page": "Back.png",
+          "url": "https://act.mihoyo.com/puzzle/hkrpg/pz_IGTUvZSn2l/assets/images/Back.fe641535.png",
+          "sizeBytes": 865410
+        }
+      ]
+    },
+    {
+      "id": "front",
+      "name": "front",
+      "version": "4.1.24",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/pz_IGTUvZSn2l/968.f8034ff9.js",
+        "format": "embedded-json",
+        "sizeBytes": 980638,
+        "key": "@byte:1576653",
+        "sourceSha256": "645a99649fff64c214692ef3f477fc496efe2e6a53a0e8a2750a98d3d3c1d5c5"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/puzzle/hkrpg/pz_IGTUvZSn2l/968.f8034ff9.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 12616,
+        "key": "@byte:1563122",
+        "sourceSha256": "645a99649fff64c214692ef3f477fc496efe2e6a53a0e8a2750a98d3d3c1d5c5"
+      },
+      "textures": [
+        {
+          "page": "Front.png",
+          "url": "https://act.mihoyo.com/puzzle/hkrpg/pz_IGTUvZSn2l/assets/images/Front.b2230d60.png",
+          "sizeBytes": 3188286
+        },
+        {
+          "page": "Front_2.png",
+          "url": "https://act.mihoyo.com/puzzle/hkrpg/pz_IGTUvZSn2l/assets/images/Front_2.77282c63.png",
+          "sizeBytes": 2455292
+        },
+        {
+          "page": "Front_3.png",
+          "url": "https://act.mihoyo.com/puzzle/hkrpg/pz_IGTUvZSn2l/assets/images/Front_3.68a0aa4b.png",
+          "sizeBytes": 59602
+        }
+      ]
+    }
+  ]
+}

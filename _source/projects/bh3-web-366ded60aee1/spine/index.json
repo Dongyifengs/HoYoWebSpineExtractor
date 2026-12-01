@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "projectId": "bh3-web-366ded60aee1",
+  "items": [
+    {
+      "id": "_",
+      "name": "薇塔_解谜",
+      "version": "4.2.36",
+      "animations": [
+        "叹气",
+        "叹气待机",
+        "待机",
+        "得意",
+        "得意待机",
+        "悲伤",
+        "悲伤待机",
+        "疑惑",
+        "疑惑L",
+        "疑惑待机",
+        "疑惑待机L",
+        "笑",
+        "笑待机",
+        "说话",
+        "走路",
+        "跑步",
+        "钻",
+        "钻待机"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20240923anniversary-i0hopm/spines/%E8%96%87%E5%A1%94_%E8%A7%A3%E8%B0%9C.json",
+        "format": "json",
+        "sizeBytes": 426165
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20240923anniversary-i0hopm/spines/%E8%96%87%E5%A1%94_%E8%A7%A3%E8%B0%9C.atlas",
+        "format": "atlas",
+        "sizeBytes": 2425
+      },
+      "textures": [
+        {
+          "page": "薇塔_解谜.png",
+          "url": "https://act.mihoyo.com/act/bh3/event/e20240923anniversary-i0hopm/spines/%E8%96%87%E5%A1%94_%E8%A7%A3%E8%B0%9C.png",
+          "sizeBytes": 496863
+        }
+      ]
+    }
+  ]
+}

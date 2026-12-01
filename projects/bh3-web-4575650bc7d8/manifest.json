@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "bh3-web-4575650bc7d8",
+  "title": "【有奖活动】「欢宴诡闻」活动开启，参与讨论赢水晶！",
+  "subtitle": "崩坏3 · 国服",
+  "game": "崩坏3",
+  "kind": "官方网页",
+  "eventDate": "2024-04-26",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://act.mihoyo.com/bh3/event/e20240426play-i2k5ue/index.html?game_biz=bh3_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2024/04/25/73565533/73800135d55de7f1840c9108576210fd_8613086349381468075.jpg",
+    "alt": "【有奖活动】「欢宴诡闻」活动开启，参与讨论赢水晶！",
+    "sourceUrl": "https://www.miyoushe.com/bh3/article/52007793",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 7,
+  "textureCount": 7,
+  "tags": [
+    "崩坏3",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/bh3/article/52007793",
+    "title": "【有奖活动】「欢宴诡闻」活动开启，参与讨论赢水晶！",
+    "publishedAt": "2024-04-26",
+    "source": "https://www.miyoushe.com/bh3/article/52007793"
+  },
+  "activityPeriod": "公告发布于 2024-04-26",
+  "activitySummary": "【有奖活动】「欢宴诡闻」活动开启，参与讨论赢水晶！",
+  "importAudit": {
+    "files": 13,
+    "skeletons": 7,
+    "atlases": 7
+  }
+}

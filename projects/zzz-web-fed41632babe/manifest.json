@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "zzz-web-fed41632babe",
+  "title": "「心笺雅赠」有奖网页活动现已开启！制作分享贺卡必得游戏内头像",
+  "subtitle": "绝区零 · 国服",
+  "game": "绝区零",
+  "kind": "网页活动",
+  "eventDate": "2024-12-20",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://act.mihoyo.com/zzz/event/e20241220card-paavoo/index.html?game_biz=nap_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_hide_status_bar=true&utm_source=media&utm_medium=mys&utm_campaign=arti",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2024/12/20/152039148/bf7f9e6686a531fecc725c1ed5d48c16_6774896418068050491.jpg",
+    "alt": "「心笺雅赠」有奖网页活动现已开启！制作分享贺卡必得游戏内头像",
+    "sourceUrl": "https://www.miyoushe.com/zzz/article/60346341",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 1,
+  "textureCount": 2,
+  "tags": [
+    "绝区零",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/zzz/article/60346341",
+    "title": "「心笺雅赠」有奖网页活动现已开启！制作分享贺卡必得游戏内头像",
+    "publishedAt": "2024-12-20",
+    "source": "https://www.miyoushe.com/zzz/article/60346341"
+  },
+  "activityPeriod": "公告发布于 2024-12-20",
+  "activitySummary": "「心笺雅赠」有奖网页活动现已开启！制作分享贺卡必得游戏内头像",
+  "importAudit": {
+    "files": 15,
+    "skeletons": 1,
+    "atlases": 1
+  }
+}

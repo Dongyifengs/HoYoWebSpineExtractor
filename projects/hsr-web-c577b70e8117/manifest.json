@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-web-c577b70e8117",
+  "title": "「航『星』一载」周年福利活动正式开启",
+  "subtitle": "崩坏：星穹铁道 · 国服",
+  "game": "崩坏：星穹铁道",
+  "kind": "官方网页",
+  "eventDate": "2024-04-19",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://act.mihoyo.com/sr/event/e20240419myp-rg53yq/index.html?game_biz=hkrpg_cn&mhy_auth_required=true&utm_source=mkt&utm_medium=gw",
+  "cover": {
+    "url": "https://fastcdn.mihoyo.com/content-v2/hkrpg/123292/e5035b366622b4c04823b30102eafb19_8487798453187314510.jpg",
+    "alt": "「航『星』一载」周年福利活动正式开启",
+    "sourceUrl": "https://sr.mihoyo.com/news/123292",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 1,
+  "textureCount": 1,
+  "tags": [
+    "崩坏：星穹铁道",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://sr.mihoyo.com/news/123292",
+    "title": "「航『星』一载」周年福利活动正式开启",
+    "publishedAt": "2024-04-19",
+    "source": "https://sr.mihoyo.com/news/123292"
+  },
+  "activityPeriod": "公告发布于 2024-04-19",
+  "activitySummary": "「航『星』一载」周年福利活动正式开启",
+  "importAudit": {
+    "files": 13,
+    "skeletons": 1,
+    "atlases": 1
+  }
+}

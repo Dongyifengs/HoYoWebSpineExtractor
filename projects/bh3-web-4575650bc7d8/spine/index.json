@@ -1,0 +1,282 @@
+{
+  "schemaVersion": 1,
+  "projectId": "bh3-web-4575650bc7d8",
+  "items": [
+    {
+      "id": "deng",
+      "name": "deng",
+      "version": "4.1.24",
+      "animations": [
+        "动作_坐姿待机loop",
+        "动作_坐姿摇头loop",
+        "动作_站立待机loop",
+        "动作_走路",
+        "动作_靠墙loop",
+        "动作_靠墙_别开头",
+        "动作_靠墙_别开头hou_loop",
+        "表情_smile",
+        "表情_smile说话",
+        "表情_无奈",
+        "表情_无奈_别开头",
+        "表情_无奈_别开头hou",
+        "表情_无奈说话",
+        "表情_正常",
+        "表情_正常说话",
+        "表情_眯眼笑",
+        "表情_空"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20240426play-i2k5ue/vendors_aeeca9260ef1d0f93a85.js",
+        "format": "embedded-json",
+        "sizeBytes": 212483,
+        "key": "@byte:1075812",
+        "sourceSha256": "805d468a67565c6b130c9cb98437c157ccf5470d7be13dcb5c51dd8b5ef0f775"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20240426play-i2k5ue/vendors_aeeca9260ef1d0f93a85.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2072,
+        "key": "@byte:1073569",
+        "sourceSha256": "805d468a67565c6b130c9cb98437c157ccf5470d7be13dcb5c51dd8b5ef0f775"
+      },
+      "textures": [
+        {
+          "page": "deng.png",
+          "url": "https://act.mihoyo.com/act/bh3/event/e20240426play-i2k5ue/images/deng.689ac341..png",
+          "sizeBytes": 258422
+        }
+      ]
+    },
+    {
+      "id": "dog",
+      "name": "dog",
+      "version": "4.1.24",
+      "animations": [
+        "动作_sleep_loop",
+        "动作_点击抬头",
+        "动作_点击抬头后loop"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20240426play-i2k5ue/vendors_aeeca9260ef1d0f93a85.js",
+        "format": "embedded-json",
+        "sizeBytes": 141857,
+        "key": "@byte:1289450",
+        "sourceSha256": "805d468a67565c6b130c9cb98437c157ccf5470d7be13dcb5c51dd8b5ef0f775"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20240426play-i2k5ue/vendors_aeeca9260ef1d0f93a85.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 927,
+        "key": "@byte:1288418",
+        "sourceSha256": "805d468a67565c6b130c9cb98437c157ccf5470d7be13dcb5c51dd8b5ef0f775"
+      },
+      "textures": [
+        {
+          "page": "dog.png",
+          "url": "https://act.mihoyo.com/act/bh3/event/e20240426play-i2k5ue/images/dog.fd3817a5..png",
+          "sizeBytes": 49617
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "name": "food",
+      "version": "4.0-from-4.1.24",
+      "animations": [
+        "card",
+        "output/in",
+        "output/Stay"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20240426play-i2k5ue/vendors_aeeca9260ef1d0f93a85.js",
+        "format": "embedded-json",
+        "sizeBytes": 78208,
+        "key": "@byte:1435930",
+        "sourceSha256": "805d468a67565c6b130c9cb98437c157ccf5470d7be13dcb5c51dd8b5ef0f775"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20240426play-i2k5ue/vendors_aeeca9260ef1d0f93a85.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 4241,
+        "key": "@byte:1431382",
+        "sourceSha256": "805d468a67565c6b130c9cb98437c157ccf5470d7be13dcb5c51dd8b5ef0f775"
+      },
+      "textures": [
+        {
+          "page": "food.png",
+          "url": "https://act.mihoyo.com/act/bh3/event/e20240426play-i2k5ue/images/food.ffc184ec..png",
+          "sizeBytes": 334460
+        }
+      ]
+    },
+    {
+      "id": "jue",
+      "name": "jue",
+      "version": "4.0-from-4.1.24",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20240426play-i2k5ue/vendors_aeeca9260ef1d0f93a85.js",
+        "format": "embedded-json",
+        "sizeBytes": 41170,
+        "key": "@byte:1514845",
+        "sourceSha256": "805d468a67565c6b130c9cb98437c157ccf5470d7be13dcb5c51dd8b5ef0f775"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20240426play-i2k5ue/vendors_aeeca9260ef1d0f93a85.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 575,
+        "key": "@byte:1514175",
+        "sourceSha256": "805d468a67565c6b130c9cb98437c157ccf5470d7be13dcb5c51dd8b5ef0f775"
+      },
+      "textures": [
+        {
+          "page": "Jue.png",
+          "url": "https://act.mihoyo.com/act/bh3/event/e20240426play-i2k5ue/images/Jue.d827e914..png",
+          "sizeBytes": 78335
+        }
+      ]
+    },
+    {
+      "id": "loading_selimu",
+      "name": "loading_selimu",
+      "version": "4.1.24",
+      "animations": [
+        "Cheers",
+        "Drink",
+        "Hold",
+        "Light",
+        "Stand",
+        "Walk"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20240426play-i2k5ue/vendors_aeeca9260ef1d0f93a85.js",
+        "format": "embedded-json",
+        "sizeBytes": 200765,
+        "key": "@byte:1562310",
+        "sourceSha256": "805d468a67565c6b130c9cb98437c157ccf5470d7be13dcb5c51dd8b5ef0f775"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20240426play-i2k5ue/vendors_aeeca9260ef1d0f93a85.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 5879,
+        "key": "@byte:1556046",
+        "sourceSha256": "805d468a67565c6b130c9cb98437c157ccf5470d7be13dcb5c51dd8b5ef0f775"
+      },
+      "textures": [
+        {
+          "page": "loading_Selimu.png",
+          "url": "https://act.mihoyo.com/act/bh3/event/e20240426play-i2k5ue/images/loading_Selimu.c3170b92..png",
+          "sizeBytes": 355958
+        }
+      ]
+    },
+    {
+      "id": "selapeimu",
+      "name": "selapeimu",
+      "version": "4.0-from-4.1.24",
+      "animations": [
+        "Awake",
+        "Sleep",
+        "Sleep2",
+        "Walk"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20240426play-i2k5ue/vendors_aeeca9260ef1d0f93a85.js",
+        "format": "embedded-json",
+        "sizeBytes": 145016,
+        "key": "@byte:1765373",
+        "sourceSha256": "805d468a67565c6b130c9cb98437c157ccf5470d7be13dcb5c51dd8b5ef0f775"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20240426play-i2k5ue/vendors_aeeca9260ef1d0f93a85.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1992,
+        "key": "@byte:1763210",
+        "sourceSha256": "805d468a67565c6b130c9cb98437c157ccf5470d7be13dcb5c51dd8b5ef0f775"
+      },
+      "textures": [
+        {
+          "page": "Selapeimu.png",
+          "url": "https://act.mihoyo.com/act/bh3/event/e20240426play-i2k5ue/images/Selapeimu.9b5576e0..png",
+          "sizeBytes": 220979
+        }
+      ]
+    },
+    {
+      "id": "songque",
+      "name": "songque",
+      "version": "4.1.24",
+      "animations": [
+        "动作_坐姿chat",
+        "动作_坐姿待机loop",
+        "动作_坐姿摇头loop",
+        "动作_站立待机loop",
+        "动作_走路",
+        "表情_卖萌",
+        "表情_卖萌说话",
+        "表情_正常",
+        "表情_正常说话",
+        "表情_正常说话_和觉聊天_有文字气泡",
+        "表情_空"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20240426play-i2k5ue/vendors_aeeca9260ef1d0f93a85.js",
+        "format": "embedded-json",
+        "sizeBytes": 240286,
+        "key": "@byte:1919387",
+        "sourceSha256": "805d468a67565c6b130c9cb98437c157ccf5470d7be13dcb5c51dd8b5ef0f775"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/bh3/event/e20240426play-i2k5ue/vendors_aeeca9260ef1d0f93a85.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 8317,
+        "key": "@byte:1910516",
+        "sourceSha256": "805d468a67565c6b130c9cb98437c157ccf5470d7be13dcb5c51dd8b5ef0f775"
+      },
+      "textures": [
+        {
+          "page": "songque.png",
+          "url": "https://act.mihoyo.com/act/bh3/event/e20240426play-i2k5ue/images/songque.d06135d9..png",
+          "sizeBytes": 308836
+        }
+      ]
+    }
+  ]
+}

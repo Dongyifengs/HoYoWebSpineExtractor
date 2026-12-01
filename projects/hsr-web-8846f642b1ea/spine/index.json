@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "projectId": "hsr-web-8846f642b1ea",
+  "items": [
+    {
+      "id": "ui_spine_roguemagic_avatar",
+      "name": "ui_spine_roguemagic_avatar",
+      "version": "4.2.36",
+      "animations": [
+        "UI_Spine_RogueMagic_Loop"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/sr/event/e20241012dlc-xqgvp8/vendors_ee80d81c43635d266e53.js",
+        "format": "embedded-json",
+        "sizeBytes": 247680,
+        "key": "@byte:1753507",
+        "sourceSha256": "e3d8349da80f4204881cdc20b603ce9f6e25c5dc760716b0003331def34d424d"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/sr/event/e20241012dlc-xqgvp8/vendors_ee80d81c43635d266e53.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1541,
+        "key": "@byte:2886859",
+        "sourceSha256": "e3d8349da80f4204881cdc20b603ce9f6e25c5dc760716b0003331def34d424d"
+      },
+      "textures": [
+        {
+          "page": "UI_Spine_RogueMagic_Avatar.png",
+          "url": "https://act.mihoyo.com/act/sr/event/e20241012dlc-xqgvp8/images/UI_Spine_RogueMagic_Avatar.59fff83f..png",
+          "sizeBytes": 1700876
+        }
+      ]
+    },
+    {
+      "id": "loading_tiao",
+      "name": "loading_tiao",
+      "version": "4.2.36",
+      "animations": [
+        "1-100",
+        "loop"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/sr/event/e20241012dlc-xqgvp8/vendors_ee80d81c43635d266e53.js",
+        "format": "embedded-json",
+        "sizeBytes": 20196,
+        "key": "@byte:3328297",
+        "sourceSha256": "e3d8349da80f4204881cdc20b603ce9f6e25c5dc760716b0003331def34d424d"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/sr/event/e20241012dlc-xqgvp8/vendors_ee80d81c43635d266e53.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 149,
+        "key": "@byte:2886673",
+        "sourceSha256": "e3d8349da80f4204881cdc20b603ce9f6e25c5dc760716b0003331def34d424d"
+      },
+      "textures": [
+        {
+          "page": "loading_tiao.png",
+          "url": "https://act.mihoyo.com/act/sr/event/e20241012dlc-xqgvp8/images/loading_tiao.bbe7980a..png",
+          "sizeBytes": 36225
+        }
+      ]
+    }
+  ]
+}

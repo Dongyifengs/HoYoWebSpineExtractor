@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "tot-web-448017deb43d",
+  "title": "米游币抽抽乐-夏彦生日场现已开启！",
+  "subtitle": "未定事件簿 · 国服",
+  "game": "未定事件簿",
+  "kind": "官方网页",
+  "eventDate": "2024-12-05",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/bbs/event/bbs-supplybox/index.html?bbs_presentation_style=fullscreen&bbs_auth_required=true&act_id=e202412042019501&game_biz=nxx&utm_source=mys&utm_medium=mys&utm_campaign=arti#/",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2024/12/05/76089446/ea530138d246bec8a5b512c4c170795a_2105458992788945246.png",
+    "alt": "米游币抽抽乐-夏彦生日场现已开启！",
+    "sourceUrl": "https://www.miyoushe.com/wd/article/59922399",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 1,
+  "textureCount": 1,
+  "tags": [
+    "未定事件簿",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/wd/article/59922399",
+    "title": "米游币抽抽乐-夏彦生日场现已开启！",
+    "publishedAt": "2024-12-05",
+    "source": "https://www.miyoushe.com/wd/article/59922399"
+  },
+  "activityPeriod": "公告发布于 2024-12-05",
+  "activitySummary": "米游币抽抽乐-夏彦生日场现已开启！",
+  "importAudit": {
+    "files": 8,
+    "skeletons": 1,
+    "atlases": 1
+  }
+}

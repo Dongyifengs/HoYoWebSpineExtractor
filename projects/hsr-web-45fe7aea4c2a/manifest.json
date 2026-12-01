@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-web-45fe7aea4c2a",
+  "title": "「星铁LIVE」2024星穹铁道演唱会活动情报",
+  "subtitle": "崩坏：星穹铁道 · 国服",
+  "game": "崩坏：星穹铁道",
+  "kind": "官方网页",
+  "eventDate": "2024-04-15",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://act.mihoyo.com/puzzle/hkrpg/pz_stKK3ccUXV/index.html?mhy_presentation_style=fullscreen&utm_source=bbs&utm_medium=news",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2024/04/15/288909600/099385cc6fcb6c1999ad823cf2766f83_2926916163935731903.jpg",
+    "alt": "「星铁LIVE」2024星穹铁道演唱会活动情报",
+    "sourceUrl": "https://www.miyoushe.com/sr/article/51533712",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 9,
+  "textureCount": 9,
+  "tags": [
+    "崩坏：星穹铁道",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/sr/article/51533712",
+    "title": "「星铁LIVE」2024星穹铁道演唱会活动情报",
+    "publishedAt": "2024-04-15",
+    "source": "https://www.miyoushe.com/sr/article/51533712"
+  },
+  "activityPeriod": "公告发布于 2024-04-15",
+  "activitySummary": "「星铁LIVE」2024星穹铁道演唱会活动情报",
+  "importAudit": {
+    "files": 16,
+    "skeletons": 9,
+    "atlases": 9
+  }
+}

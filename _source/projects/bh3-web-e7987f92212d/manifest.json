@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "bh3-web-e7987f92212d",
+  "title": "【资讯】商界双星2：偶像再起 | 网页活动现已正式上线",
+  "subtitle": "崩坏3 · 国服",
+  "game": "崩坏3",
+  "kind": "网页活动",
+  "eventDate": "2024-04-05",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://act.mihoyo.com/bh3/event/e20240405shop-k3g7zq/index.html?game_biz=bh3_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2024/04/03/73565430/8fabe86c2b80f48efa42668ad22289e4_7607082042603539987.png",
+    "alt": "【资讯】商界双星2：偶像再起 | 网页活动现已正式上线",
+    "sourceUrl": "https://www.miyoushe.com/bh3/article/51161193",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 4,
+  "textureCount": 4,
+  "tags": [
+    "崩坏3",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/bh3/article/51161193",
+    "title": "【资讯】商界双星2：偶像再起 | 网页活动现已正式上线",
+    "publishedAt": "2024-04-05",
+    "source": "https://www.miyoushe.com/bh3/article/51161193"
+  },
+  "activityPeriod": "公告发布于 2024-04-05",
+  "activitySummary": "【资讯】商界双星2：偶像再起 | 网页活动现已正式上线",
+  "importAudit": {
+    "files": 12,
+    "skeletons": 8,
+    "atlases": 8,
+    "issues": [
+      "bird.png：贴图地址尚未唯一确认",
+      "hand_hint.png：贴图地址尚未唯一确认",
+      "paopao.png：贴图地址尚未唯一确认",
+      "poapao_2.png：贴图地址尚未唯一确认"
+    ]
+  }
+}

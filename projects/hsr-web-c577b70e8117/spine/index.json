@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "projectId": "hsr-web-c577b70e8117",
+  "items": [
+    {
+      "id": "gift",
+      "name": "gift",
+      "version": "4.1.24",
+      "animations": [
+        "in",
+        "loop",
+        "out",
+        "stay"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/sr/event/e20240419myp-rg53yq/index_8204010ecefa9cb51beb.js",
+        "format": "embedded-json",
+        "sizeBytes": 164414,
+        "key": "@byte:198746",
+        "sourceSha256": "56760465522acb18717d19d0482f574c8ad148d9841f953e4f211c8e0577e7c9"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/sr/event/e20240419myp-rg53yq/index_8204010ecefa9cb51beb.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1582,
+        "key": "@byte:91513",
+        "sourceSha256": "56760465522acb18717d19d0482f574c8ad148d9841f953e4f211c8e0577e7c9"
+      },
+      "textures": [
+        {
+          "page": "gift.png",
+          "url": "https://act.mihoyo.com/act/sr/event/e20240419myp-rg53yq/images/gift.69063525..png",
+          "sizeBytes": 574943
+        }
+      ]
+    }
+  ]
+}

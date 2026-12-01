@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-web-8846f642b1ea",
+  "title": "「模拟宇宙：不可知域」专题展示页现已上线",
+  "subtitle": "崩坏：星穹铁道 · 国服",
+  "game": "崩坏：星穹铁道",
+  "kind": "官方网页",
+  "eventDate": "2024-10-12",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://act.mihoyo.com/sr/event/e20241012dlc-xqgvp8/index.html?game_biz=hkrpg_cn&mhy_presentation_style=fullscreen&mhy_hide_status_bar=true&mode=fullscreen&win_mode=fullscreen&utm_source=mkt&utm_medium=gw",
+  "cover": {
+    "url": "https://fastcdn.mihoyo.com/content-v2/hkrpg/126366/55e83306c1a088382ed1e4380c4b5c2d_667639117113398512.jpg",
+    "alt": "「模拟宇宙：不可知域」专题展示页现已上线",
+    "sourceUrl": "https://sr.mihoyo.com/news/126366",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 2,
+  "textureCount": 2,
+  "tags": [
+    "崩坏：星穹铁道",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://sr.mihoyo.com/news/126366",
+    "title": "「模拟宇宙：不可知域」专题展示页现已上线",
+    "publishedAt": "2024-10-12",
+    "source": "https://sr.mihoyo.com/news/126366"
+  },
+  "activityPeriod": "公告发布于 2024-10-12",
+  "activitySummary": "「模拟宇宙：不可知域」专题展示页现已上线",
+  "importAudit": {
+    "files": 16,
+    "skeletons": 2,
+    "atlases": 3
+  }
+}

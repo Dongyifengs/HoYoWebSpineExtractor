@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "bh3-web-0473ce07eece",
+  "title": "【生日活动】幽兰黛尔生日活动开启，参与活动赢周边&水晶！",
+  "subtitle": "崩坏3 · 国服",
+  "game": "崩坏3",
+  "kind": "官方网页",
+  "eventDate": "2023-12-31",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/bh3/event/birthday/index.html?game_biz=bh3_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_hide_status_bar=true&act_id=e202210127066",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2023/12/29/73565533/d470bec052df4135dd2153c8c13b78ad_7258541611522484159.png",
+    "alt": "【生日活动】幽兰黛尔生日活动开启，参与活动赢周边&水晶！",
+    "sourceUrl": "https://www.miyoushe.com/bh3/article/47323246",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 7,
+  "textureCount": 7,
+  "tags": [
+    "崩坏3",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/bh3/article/47323246",
+    "title": "【生日活动】幽兰黛尔生日活动开启，参与活动赢周边&水晶！",
+    "publishedAt": "2023-12-31",
+    "source": "https://www.miyoushe.com/bh3/article/47323246"
+  },
+  "activityPeriod": "公告发布于 2023-12-31",
+  "activitySummary": "【生日活动】幽兰黛尔生日活动开启，参与活动赢周边&水晶！",
+  "importAudit": {
+    "files": 10,
+    "skeletons": 7,
+    "atlases": 7
+  }
+}

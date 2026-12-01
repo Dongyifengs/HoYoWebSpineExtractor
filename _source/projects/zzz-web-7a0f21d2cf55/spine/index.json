@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "projectId": "zzz-web-7a0f21d2cf55",
+  "items": [
+    {
+      "id": "skeleton",
+      "name": "skeleton",
+      "version": "4.2.40",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_ZYBGoSIMEV/resource/puzzle/2025/03/12/4cd73ac25ce47587af0fa28c88a52b98_4243657790380016147.json",
+        "format": "json",
+        "sizeBytes": 453
+      },
+      "atlas": {
+        "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_ZYBGoSIMEV/resource/puzzle/2025/03/12/dd855d39c03fb0f6d956370b5e254fd1_2984616274720188486.atlas",
+        "format": "atlas",
+        "sizeBytes": 74
+      },
+      "textures": [
+        {
+          "page": "skeleton.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_ZYBGoSIMEV/resource/puzzle/2025/03/12/722b209b60d90db52d7255eee1eb42f6_7429123773295642796.png",
+          "sizeBytes": 117
+        }
+      ]
+    },
+    {
+      "id": "UISpine_Severian",
+      "name": "UISpine_Severian",
+      "version": "4.1-from-4.2-from-4.3.26",
+      "animations": [
+        "idle2"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_ZYBGoSIMEV/resource/puzzle/2026/10/15/2e3c89e2c95fabb964430182e0264c95_1877786146101744632.json",
+        "format": "json",
+        "sizeBytes": 1507767
+      },
+      "atlas": {
+        "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_ZYBGoSIMEV/resource/puzzle/2026/10/15/53e7c175cf4c2347deb47674954238e4_2821917082834745551.atlas",
+        "format": "atlas",
+        "sizeBytes": 8388
+      },
+      "textures": [
+        {
+          "page": "UISpine_Severian.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_ZYBGoSIMEV/resource/puzzle/2026/10/15/95e9e948eea848455b5bb9a7060d6e93_2013497350565613800.png",
+          "sizeBytes": 346251
+        },
+        {
+          "page": "UISpine_Severian_2.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_ZYBGoSIMEV/resource/puzzle/2026/10/15/c27413f176e4bb4430005d612202a85c_8559468321938671137.png",
+          "sizeBytes": 1764443
+        },
+        {
+          "page": "UISpine_Severian_3.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_ZYBGoSIMEV/resource/puzzle/2026/10/15/7cf63d2615df4c8b07a1e62345c9292d_2037725432992460648.png",
+          "sizeBytes": 57396
+        }
+      ]
+    },
+    {
+      "id": "spine",
+      "name": "菲欧妮",
+      "version": "4.1-from-4.2-from-4.3.26",
+      "animations": [
+        "idle"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_ZYBGoSIMEV/resource/puzzle/2026/10/15/a60e5ca49b178b48a9f47f7bbb7ea712_8243100883464375384.json",
+        "format": "json",
+        "sizeBytes": 798713
+      },
+      "atlas": {
+        "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_ZYBGoSIMEV/resource/puzzle/2026/10/15/518264eee1aaaa1eb93f4ad11e407662_3351709121077229280.atlas",
+        "format": "atlas",
+        "sizeBytes": 8831
+      },
+      "textures": [
+        {
+          "page": "菲欧妮.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_ZYBGoSIMEV/resource/puzzle/2026/10/15/4bdd2cbfe73b5459a213227657e7f351_3162780127391004132.png",
+          "sizeBytes": 2113356
+        },
+        {
+          "page": "菲欧妮_2.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_ZYBGoSIMEV/resource/puzzle/2026/10/15/6a808c55dce11414714346ac0da29100_616273843803732501.png",
+          "sizeBytes": 1903477
+        },
+        {
+          "page": "菲欧妮_3.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_ZYBGoSIMEV/resource/puzzle/2026/10/15/0e405e694c4006d37a31e9a0bd1263d2_5704982291756183177.png",
+          "sizeBytes": 20904
+        }
+      ]
+    }
+  ]
+}

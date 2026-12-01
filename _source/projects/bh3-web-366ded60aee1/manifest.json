@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "bh3-web-366ded60aee1",
+  "title": "【公告】星际旅情记事簿丨完成数据回顾获取水晶等奖励",
+  "subtitle": "崩坏3 · 国服",
+  "game": "崩坏3",
+  "kind": "官方网页",
+  "eventDate": "2024-09-23",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://act.mihoyo.com/bh3/event/e20240923anniversary-i0hopm/index.html?game_biz=bh3_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2024/09/21/73565430/f77c61676e971ebae8505189c6745165_1595212986291023058.png",
+    "alt": "【公告】星际旅情记事簿丨完成数据回顾获取水晶等奖励",
+    "sourceUrl": "https://www.miyoushe.com/bh3/article/57872108",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 1,
+  "textureCount": 1,
+  "tags": [
+    "崩坏3",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/bh3/article/57872108",
+    "title": "【公告】星际旅情记事簿丨完成数据回顾获取水晶等奖励",
+    "publishedAt": "2024-09-23",
+    "source": "https://www.miyoushe.com/bh3/article/57872108"
+  },
+  "activityPeriod": "公告发布于 2024-09-23",
+  "activitySummary": "【公告】星际旅情记事簿丨完成数据回顾获取水晶等奖励",
+  "importAudit": {
+    "files": 16,
+    "skeletons": 1,
+    "atlases": 1
+  }
+}

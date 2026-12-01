@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-256aa392c026",
+  "title": "《原神》「流光拾遗之旅」特别回顾页——参与可得原石等奖励",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "官方网页",
+  "eventDate": "2024-01-12",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://act.mihoyo.com/ys/event/e20231115ich-852iqo/index.html?game_biz=hk4e_cn&mhy_presentation_style=fullscreen&mhy_landscape=true&mhy_hide_status_bar=true&mhy_auth_required=true",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2024/01/11/75276539/e6fb618cfbe35bb7cf3eb942b10248ef_8689740714710661802.jpg",
+    "alt": "《原神》「流光拾遗之旅」特别回顾页——参与可得原石等奖励",
+    "sourceUrl": "https://www.miyoushe.com/ys/article/47871916",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 18,
+  "textureCount": 25,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/ys/article/47871916",
+    "title": "《原神》「流光拾遗之旅」特别回顾页——参与可得原石等奖励",
+    "publishedAt": "2024-01-12",
+    "source": "https://www.miyoushe.com/ys/article/47871916"
+  },
+  "activityPeriod": "公告发布于 2024-01-12",
+  "activitySummary": "《原神》「流光拾遗之旅」特别回顾页——参与可得原石等奖励",
+  "importAudit": {
+    "files": 31,
+    "skeletons": 18,
+    "atlases": 18
+  }
+}

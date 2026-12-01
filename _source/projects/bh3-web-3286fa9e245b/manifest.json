@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "bh3-web-3286fa9e245b",
+  "title": "【公告】古堡魅影之夜 | 参与可得3★圣痕等奖励",
+  "subtitle": "崩坏3 · 国服",
+  "game": "崩坏3",
+  "kind": "官方网页",
+  "eventDate": "2024-10-28",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://act.mihoyo.com/bh3/event/e20241028play-pzkvki/index.html?game_biz=bh3_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2024/10/25/73565430/a9dac077808d1ac433bf8e4597bab845_7499986118522587096.png",
+    "alt": "【公告】古堡魅影之夜 | 参与可得3★圣痕等奖励",
+    "sourceUrl": "https://www.miyoushe.com/bh3/article/58935915",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 8,
+  "textureCount": 10,
+  "tags": [
+    "崩坏3",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/bh3/article/58935915",
+    "title": "【公告】古堡魅影之夜 | 参与可得3★圣痕等奖励",
+    "publishedAt": "2024-10-28",
+    "source": "https://www.miyoushe.com/bh3/article/58935915"
+  },
+  "activityPeriod": "公告发布于 2024-10-28",
+  "activitySummary": "【公告】古堡魅影之夜 | 参与可得3★圣痕等奖励",
+  "importAudit": {
+    "files": 13,
+    "skeletons": 13,
+    "atlases": 13,
+    "issues": [
+      "DE.png：贴图地址尚未唯一确认",
+      "FR.png：贴图地址尚未唯一确认",
+      "ID.png：贴图地址尚未唯一确认",
+      "TH.png：贴图地址尚未唯一确认",
+      "VI.png：贴图地址尚未唯一确认"
+    ]
+  }
+}

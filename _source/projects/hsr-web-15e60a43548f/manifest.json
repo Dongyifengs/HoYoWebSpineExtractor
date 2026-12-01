@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-web-15e60a43548f",
+  "title": "【已开奖】「酷得走火—宇宙！咻！咻！大挑战！」网页活动开启",
+  "subtitle": "崩坏：星穹铁道 · 国服",
+  "game": "崩坏：星穹铁道",
+  "kind": "小游戏 / 互动",
+  "eventDate": "2024-05-31",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://act.mihoyo.com/sr/event/e20240531shoot-8j34gx/index.html?game_biz=hkrpg_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_hide_status_bar=true",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2024/05/30/288909600/d89fe42e9b2523d58ceeda3be0211c35_5542188290455566067.png",
+    "alt": "【已开奖】「酷得走火—宇宙！咻！咻！大挑战！」网页活动开启",
+    "sourceUrl": "https://www.miyoushe.com/sr/article/53349636",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 12,
+  "textureCount": 12,
+  "tags": [
+    "崩坏：星穹铁道",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/sr/article/53349636",
+    "title": "【已开奖】「酷得走火—宇宙！咻！咻！大挑战！」网页活动开启",
+    "publishedAt": "2024-05-31",
+    "source": "https://www.miyoushe.com/sr/article/53349636"
+  },
+  "activityPeriod": "公告发布于 2024-05-31",
+  "activitySummary": "【已开奖】「酷得走火—宇宙！咻！咻！大挑战！」网页活动开启",
+  "importAudit": {
+    "files": 13,
+    "skeletons": 12,
+    "atlases": 12
+  }
+}

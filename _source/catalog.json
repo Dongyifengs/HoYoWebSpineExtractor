@@ -205,6 +205,106 @@
       "versionBasis": "未标明"
     },
     {
+      "id": "genshin-web-66ceff3a709a",
+      "title": "5.0新版本「荣花与炎日之途」先行展示页现已开启！",
+      "game": "原神",
+      "eventDate": "2024-08-17",
+      "manifest": "projects/genshin-web-66ceff3a709a/manifest.json",
+      "gameVersion": "4.8",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/55068660"
+    },
+    {
+      "id": "genshin-web-500ba0534f4e",
+      "title": "原神☆FES 2024 活动PV",
+      "game": "原神",
+      "eventDate": "2024-07-08",
+      "manifest": "projects/genshin-web-500ba0534f4e/manifest.json",
+      "gameVersion": "4.7",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/53490107"
+    },
+    {
+      "id": "genshin-web-f854fdc46ac3",
+      "title": "4.8新版本「欢夏！邪龙？童话国！」先行展示页现已开启！",
+      "game": "原神",
+      "eventDate": "2024-07-06",
+      "manifest": "projects/genshin-web-f854fdc46ac3/manifest.json",
+      "gameVersion": "4.7",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/53490107"
+    },
+    {
+      "id": "genshin-web-b10ef92ab834",
+      "title": "4.7新版本「纺坠终久之梦」先行展示页现已开启！",
+      "game": "原神",
+      "eventDate": "2024-05-25",
+      "manifest": "projects/genshin-web-b10ef92ab834/manifest.json",
+      "gameVersion": "4.6",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/51915883"
+    },
+    {
+      "id": "genshin-web-baffb6c2eec1",
+      "title": "4.6新版本「两界为火，赤夜将熄」先行展示页现已开启！",
+      "game": "原神",
+      "eventDate": "2024-04-13",
+      "manifest": "projects/genshin-web-baffb6c2eec1/manifest.json",
+      "gameVersion": "4.5",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/50117293"
+    },
+    {
+      "id": "genshin-web-ab3cfdb70bf9",
+      "title": "4.5新版本「铓锋锦间裁」先行展示页现已开启！",
+      "game": "原神",
+      "eventDate": "2024-03-02",
+      "manifest": "projects/genshin-web-ab3cfdb70bf9/manifest.json",
+      "gameVersion": "4.4",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/48394458"
+    },
+    {
+      "id": "genshin-web-d763b3cace3d",
+      "title": "《原神》「狮舞鸢飞」网页活动壁纸展示",
+      "game": "原神",
+      "eventDate": "2024-02-10",
+      "manifest": "projects/genshin-web-d763b3cace3d/manifest.json",
+      "gameVersion": "4.4",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/48394458"
+    },
+    {
+      "id": "genshin-web-413fa1ecce10",
+      "title": "4.4新版本「彩鹞栉春风」先行展示页现已开启！",
+      "game": "原神",
+      "eventDate": "2024-01-20",
+      "manifest": "projects/genshin-web-413fa1ecce10/manifest.json",
+      "gameVersion": "4.3",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/46718586"
+    },
+    {
+      "id": "genshin-web-27109c3585ca",
+      "title": "「星光来信」——《原神》第四张角色主题OST宣传H5正式上线",
+      "game": "原神",
+      "eventDate": "2024-01-18",
+      "manifest": "projects/genshin-web-27109c3585ca/manifest.json",
+      "gameVersion": "4.3",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/46718586"
+    },
+    {
+      "id": "genshin-web-256aa392c026",
+      "title": "《原神》「流光拾遗之旅」特别回顾页——参与可得原石等奖励",
+      "game": "原神",
+      "eventDate": "2024-01-12",
+      "manifest": "projects/genshin-web-256aa392c026/manifest.json",
+      "gameVersion": "4.3",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/46718586"
+    },
+    {
       "id": "genshin-127652",
       "manifest": "projects/genshin-127652/manifest.json",
       "title": "《玛薇卡：训练之日》",
@@ -392,6 +492,16 @@
       "eventDate": "2024-01-18",
       "gameVersion": "",
       "versionBasis": "未标明"
+    },
+    {
+      "id": "genshin-web-e10d03454405",
+      "title": "【转发抽奖】钟离生日活动开启！",
+      "game": "原神",
+      "eventDate": "2023-12-31",
+      "manifest": "projects/genshin-web-e10d03454405/manifest.json",
+      "gameVersion": "4.3",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/46718586"
     },
     {
       "id": "genshin-118725",
@@ -895,6 +1005,155 @@
       "versionSource": "https://www.miyoushe.com/bh3/article/60123932"
     },
     {
+      "id": "bh3-web-ec7d6a907a39",
+      "title": "米游币抽抽乐-崩坏3专场现已开启！",
+      "game": "崩坏3",
+      "eventDate": "2024-11-01",
+      "manifest": "projects/bh3-web-ec7d6a907a39/manifest.json",
+      "gameVersion": "7.9",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://bh3.mihoyo.com/news/693/126680"
+    },
+    {
+      "id": "bh3-web-3286fa9e245b",
+      "title": "【公告】古堡魅影之夜 | 参与可得3★圣痕等奖励",
+      "game": "崩坏3",
+      "eventDate": "2024-10-28",
+      "manifest": "projects/bh3-web-3286fa9e245b/manifest.json",
+      "gameVersion": "7.8",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://bh3.mihoyo.com/news/693/126005"
+    },
+    {
+      "id": "bh3-web-366ded60aee1",
+      "title": "【公告】星际旅情记事簿丨完成数据回顾获取水晶等奖励",
+      "game": "崩坏3",
+      "eventDate": "2024-09-23",
+      "manifest": "projects/bh3-web-366ded60aee1/manifest.json",
+      "gameVersion": "7.8",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://bh3.mihoyo.com/news/693/126005"
+    },
+    {
+      "id": "bh3-web-49d146e8d139",
+      "title": "米游币抽抽乐-崩坏3专场现已开启！",
+      "game": "崩坏3",
+      "eventDate": "2024-09-20",
+      "manifest": "projects/bh3-web-49d146e8d139/manifest.json",
+      "gameVersion": "7.8",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://bh3.mihoyo.com/news/693/126005"
+    },
+    {
+      "id": "bh3-web-574e396afb70",
+      "title": "【有奖活动】「星际荣誉对决！」活动开启，参与讨论赢水晶",
+      "game": "崩坏3",
+      "eventDate": "2024-07-18",
+      "manifest": "projects/bh3-web-574e396afb70/manifest.json",
+      "gameVersion": "7.6",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://bh3.mihoyo.com/news/693/124317"
+    },
+    {
+      "id": "bh3-web-4211ec516e79",
+      "title": "米游币抽抽乐-崩坏3专场现已开启！",
+      "game": "崩坏3",
+      "eventDate": "2024-07-05",
+      "manifest": "projects/bh3-web-4211ec516e79/manifest.json",
+      "gameVersion": "7.6",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://bh3.mihoyo.com/news/693/124317"
+    },
+    {
+      "id": "bh3-web-c9dbd42bea1d",
+      "title": "【有奖活动】「忆境幻旅」活动开启，参与讨论赢水晶",
+      "game": "崩坏3",
+      "eventDate": "2024-06-17",
+      "manifest": "projects/bh3-web-c9dbd42bea1d/manifest.json",
+      "gameVersion": "7.5",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://bh3.mihoyo.com/news/693/123661"
+    },
+    {
+      "id": "bh3-web-a39b8aea1490",
+      "title": "米游币抽抽乐-崩坏3专场现已开启！",
+      "game": "崩坏3",
+      "eventDate": "2024-05-17",
+      "manifest": "projects/bh3-web-a39b8aea1490/manifest.json",
+      "gameVersion": "7.5",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://bh3.mihoyo.com/news/693/123661"
+    },
+    {
+      "id": "bh3-web-4575650bc7d8",
+      "title": "【有奖活动】「欢宴诡闻」活动开启，参与讨论赢水晶！",
+      "game": "崩坏3",
+      "eventDate": "2024-04-26",
+      "manifest": "projects/bh3-web-4575650bc7d8/manifest.json",
+      "gameVersion": "7.4",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://bh3.mihoyo.com/news/693/123052"
+    },
+    {
+      "id": "bh3-web-e7987f92212d",
+      "title": "【资讯】商界双星2：偶像再起 | 网页活动现已正式上线",
+      "game": "崩坏3",
+      "eventDate": "2024-04-05",
+      "manifest": "projects/bh3-web-e7987f92212d/manifest.json",
+      "gameVersion": "7.4",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://bh3.mihoyo.com/news/693/123052"
+    },
+    {
+      "id": "bh3-web-5f902f9b0178",
+      "title": "米游币抽抽乐-崩坏3专场现已开启！",
+      "game": "崩坏3",
+      "eventDate": "2024-03-29",
+      "manifest": "projects/bh3-web-5f902f9b0178/manifest.json",
+      "gameVersion": "7.4",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://bh3.mihoyo.com/news/693/123052"
+    },
+    {
+      "id": "bh3-web-f664b049bc13",
+      "title": "米游币抽抽乐-崩坏3专场现已开启！",
+      "game": "崩坏3",
+      "eventDate": "2024-01-26",
+      "manifest": "projects/bh3-web-f664b049bc13/manifest.json",
+      "gameVersion": "7.2",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/bh3/article/46769321"
+    },
+    {
+      "id": "bh3-web-0473ce07eece",
+      "title": "【生日活动】幽兰黛尔生日活动开启，参与活动赢周边&水晶！",
+      "game": "崩坏3",
+      "eventDate": "2023-12-31",
+      "manifest": "projects/bh3-web-0473ce07eece/manifest.json",
+      "gameVersion": "7.2",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/bh3/article/46769321"
+    },
+    {
+      "id": "bh3-web-9f52a2bcf4b0",
+      "title": "【有奖活动】「识相卜卦！鸿运人生」活动开启，参与讨论赢水晶",
+      "game": "崩坏3",
+      "eventDate": "2023-12-25",
+      "manifest": "projects/bh3-web-9f52a2bcf4b0/manifest.json",
+      "gameVersion": "7.2",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/bh3/article/46769321"
+    },
+    {
+      "id": "bh2-web-591a7fb2eebf",
+      "title": "米游币抽抽乐-崩坏学园2专场现已开启！",
+      "game": "崩坏学园2",
+      "eventDate": "2024-03-29",
+      "manifest": "projects/bh2-web-591a7fb2eebf/manifest.json",
+      "gameVersion": "",
+      "versionBasis": "未标明"
+    },
+    {
       "id": "snapshot-48345bbb79-1-9caf94afd883",
       "manifest": "projects/snapshot-48345bbb79-1-9caf94afd883/manifest.json",
       "game": "崩坏：因缘精灵",
@@ -1221,6 +1480,86 @@
       "versionSource": "https://sr.mihoyo.com/news/127984"
     },
     {
+      "id": "hsr-web-8846f642b1ea",
+      "title": "「模拟宇宙：不可知域」专题展示页现已上线",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2024-10-12",
+      "manifest": "projects/hsr-web-8846f642b1ea/manifest.json",
+      "gameVersion": "2.5",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://sr.mihoyo.com/news/125802"
+    },
+    {
+      "id": "hsr-web-8f7a25807c93",
+      "title": "【已开奖】「星天演武百晓生」网页活动开启",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2024-07-27",
+      "manifest": "projects/hsr-web-8f7a25807c93/manifest.json",
+      "gameVersion": "2.3",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://sr.mihoyo.com/news/124158"
+    },
+    {
+      "id": "hsr-web-781d525c468b",
+      "title": "【已开奖】「Lady Jade 慈玉手册」 网页活动开启",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2024-07-09",
+      "manifest": "projects/hsr-web-781d525c468b/manifest.json",
+      "gameVersion": "2.3",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://sr.mihoyo.com/news/124158"
+    },
+    {
+      "id": "hsr-web-15e60a43548f",
+      "title": "【已开奖】「酷得走火—宇宙！咻！咻！大挑战！」网页活动开启",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2024-05-31",
+      "manifest": "projects/hsr-web-15e60a43548f/manifest.json",
+      "gameVersion": "2.2",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://sr.mihoyo.com/news/123643"
+    },
+    {
+      "id": "hsr-web-71d1a6bdbb9d",
+      "title": "【已开奖】「《星穹列车年度开拓报告》」网页活动开启",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2024-04-26",
+      "manifest": "projects/hsr-web-71d1a6bdbb9d/manifest.json",
+      "gameVersion": "2.1",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://sr.mihoyo.com/news/123030"
+    },
+    {
+      "id": "hsr-web-c577b70e8117",
+      "title": "「航『星』一载」周年福利活动正式开启",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2024-04-19",
+      "manifest": "projects/hsr-web-c577b70e8117/manifest.json",
+      "gameVersion": "2.1",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://sr.mihoyo.com/news/123030"
+    },
+    {
+      "id": "hsr-web-e9ca162d3b9a",
+      "title": "「星铁LAND」2024星穹铁道嘉年华活动情报",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2024-04-15",
+      "manifest": "projects/hsr-web-e9ca162d3b9a/manifest.json",
+      "gameVersion": "2.1",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://sr.mihoyo.com/news/123030"
+    },
+    {
+      "id": "hsr-web-45fe7aea4c2a",
+      "title": "「星铁LIVE」2024星穹铁道演唱会活动情报",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2024-04-15",
+      "manifest": "projects/hsr-web-45fe7aea4c2a/manifest.json",
+      "gameVersion": "2.1",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://sr.mihoyo.com/news/123030"
+    },
+    {
       "id": "hsr-web-c68721224ab5",
       "manifest": "projects/hsr-web-c68721224ab5/manifest.json",
       "title": "「群星的寓言」网页活动上线，集启示代码，抽锦鲤奖池！",
@@ -1308,6 +1647,42 @@
       "game": "未定事件簿",
       "eventDate": "2025-04-26",
       "manifest": "projects/tot-web-cc9e4bfb4ce1/manifest.json",
+      "gameVersion": "",
+      "versionBasis": "未标明"
+    },
+    {
+      "id": "tot-web-448017deb43d",
+      "title": "米游币抽抽乐-夏彦生日场现已开启！",
+      "game": "未定事件簿",
+      "eventDate": "2024-12-05",
+      "manifest": "projects/tot-web-448017deb43d/manifest.json",
+      "gameVersion": "",
+      "versionBasis": "未标明"
+    },
+    {
+      "id": "tot-web-c6262a4b9b7a",
+      "title": "米游币抽抽乐-莫弈生日场现已开启！",
+      "game": "未定事件簿",
+      "eventDate": "2024-09-27",
+      "manifest": "projects/tot-web-c6262a4b9b7a/manifest.json",
+      "gameVersion": "",
+      "versionBasis": "未标明"
+    },
+    {
+      "id": "tot-web-71642aa7087e",
+      "title": "米游币抽抽乐-陆景和生日场现已开启！",
+      "game": "未定事件簿",
+      "eventDate": "2024-06-21",
+      "manifest": "projects/tot-web-71642aa7087e/manifest.json",
+      "gameVersion": "",
+      "versionBasis": "未标明"
+    },
+    {
+      "id": "tot-web-63352dcb8efd",
+      "title": "米游币抽抽乐-左然生日场现已开启！",
+      "game": "未定事件簿",
+      "eventDate": "2024-04-26",
+      "manifest": "projects/tot-web-63352dcb8efd/manifest.json",
       "gameVersion": "",
       "versionBasis": "未标明"
     },
@@ -1418,6 +1793,34 @@
       "gameVersion": "1.4",
       "versionBasis": "按同期版本公告归类",
       "versionSource": "https://www.miyoushe.com/zzz/article/60268151"
+    },
+    {
+      "id": "zzz-web-fed41632babe",
+      "title": "「心笺雅赠」有奖网页活动现已开启！制作分享贺卡必得游戏内头像",
+      "game": "绝区零",
+      "eventDate": "2024-12-20",
+      "manifest": "projects/zzz-web-fed41632babe/manifest.json",
+      "gameVersion": "1.4",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/zzz/article/60268151"
+    },
+    {
+      "id": "zzz-web-52983cce3e99",
+      "title": "《绝区零》「喧响测试」招募开启",
+      "game": "绝区零",
+      "eventDate": "2024-03-17",
+      "manifest": "projects/zzz-web-52983cce3e99/manifest.json",
+      "gameVersion": "",
+      "versionBasis": "未标明"
+    },
+    {
+      "id": "zzz-web-7a0f21d2cf55",
+      "title": "《绝区零》「喧响测试」招募开启",
+      "game": "绝区零",
+      "eventDate": "2024-03-17",
+      "manifest": "projects/zzz-web-7a0f21d2cf55/manifest.json",
+      "gameVersion": "",
+      "versionBasis": "未标明"
     },
     {
       "id": "zzz-web-2be980ca0446",

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-e10d03454405",
+  "title": "【转发抽奖】钟离生日活动开启！",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "官方网页",
+  "eventDate": "2023-12-31",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/ys/event/e20220303-birthday/index.html?game_biz=hk4e_cn&bbs_presentation_style=fullscreen&bbs_auth_required=true&bbs_landscape=true&activity_id=20220301153521&mhy_hide_status_bar=true&utm_source=bbs&utm_medium=mys&utm_campaign=arti",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2023/12/29/76387920/bd6ff447ccacd3d698277184337e00ae_3391856992350265678.png",
+    "alt": "【转发抽奖】钟离生日活动开启！",
+    "sourceUrl": "https://www.miyoushe.com/ys/article/47323245",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 21,
+  "textureCount": 21,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/ys/article/47323245",
+    "title": "【转发抽奖】钟离生日活动开启！",
+    "publishedAt": "2023-12-31",
+    "source": "https://www.miyoushe.com/ys/article/47323245"
+  },
+  "activityPeriod": "公告发布于 2023-12-31",
+  "activitySummary": "【转发抽奖】钟离生日活动开启！",
+  "importAudit": {
+    "files": 12,
+    "skeletons": 21,
+    "atlases": 21
+  }
+}

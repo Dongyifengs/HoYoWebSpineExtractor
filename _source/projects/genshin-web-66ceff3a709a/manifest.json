@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-66ceff3a709a",
+  "title": "5.0新版本「荣花与炎日之途」先行展示页现已开启！",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "官方网页",
+  "eventDate": "2024-08-17",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://act.mihoyo.com/ys/event/e20240817preview-6y2ic4/index.html?game_biz=hk4e_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2024/08/16/75276539/06ad55830c059c6c591551168ba9161f_8378238980700198652.jpg",
+    "alt": "5.0新版本「荣花与炎日之途」先行展示页现已开启！",
+    "sourceUrl": "https://www.miyoushe.com/ys/article/56689008",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 57,
+  "textureCount": 57,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/ys/article/56689008",
+    "title": "5.0新版本「荣花与炎日之途」先行展示页现已开启！",
+    "publishedAt": "2024-08-17",
+    "source": "https://www.miyoushe.com/ys/article/56689008"
+  },
+  "activityPeriod": "公告发布于 2024-08-17",
+  "activitySummary": "5.0新版本「荣花与炎日之途」先行展示页现已开启！",
+  "importAudit": {
+    "files": 10,
+    "skeletons": 57,
+    "atlases": 57
+  }
+}

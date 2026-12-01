@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-27109c3585ca",
+  "title": "「星光来信」——《原神》第四张角色主题OST宣传H5正式上线",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "网页活动",
+  "eventDate": "2024-01-18",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://act.mihoyo.com/ys/event/e20240118ost-10646b17/index.html?game_biz=hk4e_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_hide_status_bar=true&source_mode=1",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2024/01/17/75276539/c2762c9fab00417d04d2a2801cfd404f_9008268290231800486.jpg",
+    "alt": "「星光来信」——《原神》第四张角色主题OST宣传H5正式上线",
+    "sourceUrl": "https://www.miyoushe.com/ys/article/48077136",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 122,
+  "textureCount": 123,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/ys/article/48077136",
+    "title": "「星光来信」——《原神》第四张角色主题OST宣传H5正式上线",
+    "publishedAt": "2024-01-18",
+    "source": "https://www.miyoushe.com/ys/article/48077136"
+  },
+  "activityPeriod": "公告发布于 2024-01-18",
+  "activitySummary": "「星光来信」——《原神》第四张角色主题OST宣传H5正式上线",
+  "importAudit": {
+    "files": 135,
+    "skeletons": 122,
+    "atlases": 122
+  }
+}

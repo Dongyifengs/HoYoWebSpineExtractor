@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-web-781d525c468b",
+  "title": "【已开奖】「Lady Jade 慈玉手册」 网页活动开启",
+  "subtitle": "崩坏：星穹铁道 · 国服",
+  "game": "崩坏：星穹铁道",
+  "kind": "网页活动",
+  "eventDate": "2024-07-09",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://act.mihoyo.com/sr/event/e20240709jade/index.html?game_biz=hkrpg_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true&mode=fullscreen&win_mode=fullscreen&utm_source=bbs&utm_medium=mys&utm_campaign=post",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2024/07/09/288909600/b66d20d97ed803dee62dd32aa32cf708_457051824006255458.jpg",
+    "alt": "【已开奖】「Lady Jade 慈玉手册」 网页活动开启",
+    "sourceUrl": "https://www.miyoushe.com/sr/article/54894255",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 11,
+  "textureCount": 11,
+  "tags": [
+    "崩坏：星穹铁道",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/sr/article/54894255",
+    "title": "【已开奖】「Lady Jade 慈玉手册」 网页活动开启",
+    "publishedAt": "2024-07-09",
+    "source": "https://www.miyoushe.com/sr/article/54894255"
+  },
+  "activityPeriod": "公告发布于 2024-07-09",
+  "activitySummary": "【已开奖】「Lady Jade 慈玉手册」 网页活动开启",
+  "importAudit": {
+    "files": 13,
+    "skeletons": 11,
+    "atlases": 11
+  }
+}

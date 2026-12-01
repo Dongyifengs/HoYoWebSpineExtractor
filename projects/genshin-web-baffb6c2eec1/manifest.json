@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-baffb6c2eec1",
+  "title": "4.6新版本「两界为火，赤夜将熄」先行展示页现已开启！",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "官方网页",
+  "eventDate": "2024-04-13",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://act.mihoyo.com/ys/event/e20240413preview-pvtga2/index.html?game_biz=hk4e_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_hide_status_bar=true&mhy_landscape=true",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2024/04/12/75276539/b423de50bdd769e385de46dc01584e30_172641419445250178.jpg",
+    "alt": "4.6新版本「两界为火，赤夜将熄」先行展示页现已开启！",
+    "sourceUrl": "https://www.miyoushe.com/ys/article/51447260",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 38,
+  "textureCount": 41,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/ys/article/51447260",
+    "title": "4.6新版本「两界为火，赤夜将熄」先行展示页现已开启！",
+    "publishedAt": "2024-04-13",
+    "source": "https://www.miyoushe.com/ys/article/51447260"
+  },
+  "activityPeriod": "公告发布于 2024-04-13",
+  "activitySummary": "4.6新版本「两界为火，赤夜将熄」先行展示页现已开启！",
+  "importAudit": {
+    "files": 10,
+    "skeletons": 38,
+    "atlases": 38
+  }
+}

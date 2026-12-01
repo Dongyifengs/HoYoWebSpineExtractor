@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-d763b3cace3d",
+  "title": "《原神》「狮舞鸢飞」网页活动壁纸展示",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "网页活动",
+  "eventDate": "2024-02-10",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/index.html?game_biz=hk4e_cn&sign_type=2&auth_appid=e20240208lantern&authkey_ver=1&utm_source=game&utm_medium=ys&utm_campaign=tedian",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2024/02/04/75276539/331d2293eb080e6722c2822c36b5347a_6096202028225878332.jpg",
+    "alt": "《原神》「狮舞鸢飞」网页活动壁纸展示",
+    "sourceUrl": "https://www.miyoushe.com/ys/article/49094369",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 132,
+  "textureCount": 137,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/ys/article/49094369",
+    "title": "《原神》「狮舞鸢飞」网页活动壁纸展示",
+    "publishedAt": "2024-02-10",
+    "source": "https://www.miyoushe.com/ys/article/49094369"
+  },
+  "activityPeriod": "公告发布于 2024-02-10",
+  "activitySummary": "《原神》「狮舞鸢飞」网页活动壁纸展示",
+  "importAudit": {
+    "files": 13,
+    "skeletons": 141,
+    "atlases": 143,
+    "issues": [
+      "g_kv_Dyun_b.png：贴图地址尚未唯一确认",
+      "g_kv_machine.png：贴图地址尚未唯一确认",
+      "loading_A_cloud_b.png：贴图地址尚未唯一确认",
+      "loading_A_cloud_c.png：贴图地址尚未唯一确认",
+      "loading_B_cloud_d.png：贴图地址尚未唯一确认",
+      "loading_B_cloud_e.png：贴图地址尚未唯一确认",
+      "loading_DL_b.png：贴图地址尚未唯一确认",
+      "loading_DL_f.png：贴图地址尚未唯一确认",
+      "loading_light_a.png：贴图地址尚未唯一确认"
+    ]
+  }
+}

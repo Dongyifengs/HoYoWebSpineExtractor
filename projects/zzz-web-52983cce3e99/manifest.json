@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "zzz-web-52983cce3e99",
+  "title": "《绝区零》「喧响测试」招募开启",
+  "subtitle": "绝区零 · 国服",
+  "game": "绝区零",
+  "kind": "官方网页",
+  "eventDate": "2024-03-17",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://act.mihoyo.com/zzz/event/e20240301cb3test-yenmdu/index.html?game_biz=nap_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_hide_status_bar=true&utm_source=miyoushe&utm_medium=tiezi",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2024/03/18/152039149/87ffe4bb365a73b1647cb54eb5c6db09_4647665175508396160.jpg",
+    "alt": "《绝区零》「喧响测试」招募开启",
+    "sourceUrl": "https://www.miyoushe.com/zzz/article/50400991",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 55,
+  "textureCount": 55,
+  "tags": [
+    "绝区零",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/zzz/article/50400991",
+    "title": "《绝区零》「喧响测试」招募开启",
+    "publishedAt": "2024-03-17",
+    "source": "https://www.miyoushe.com/zzz/article/50400991"
+  },
+  "activityPeriod": "公告发布于 2024-03-17",
+  "activitySummary": "《绝区零》「喧响测试」招募开启",
+  "importAudit": {
+    "files": 11,
+    "skeletons": 55,
+    "atlases": 55
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "projectId": "bh3-web-e7987f92212d",
+  "items": [
+    {
+      "id": "blue",
+      "name": "blue",
+      "version": "4.1.21",
+      "animations": [
+        "1_stand",
+        "2_walk",
+        "3_sleep",
+        "4_get_box",
+        "5_drop_box",
+        "5_move_box",
+        "6_speak",
+        "9_tanshou",
+        "10_yuantiao",
+        "11_singing",
+        "12_zhangdan_in",
+        "12_zhangdan_loop",
+        "emoji_close_mouth",
+        "emoji_dai",
+        "emoji_maimeng",
+        "emoji_open_mouth",
+        "emoji_wunai"
+      ],
+      "skins": [
+        "default",
+        "left",
+        "right"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20240405shop-k3g7zq/vendors_e98d0a9d0c527fa8e9d2.js",
+        "format": "embedded-json",
+        "sizeBytes": 177829,
+        "key": "@byte:1195217",
+        "sourceSha256": "ebdb62e8338ee0dfed162c7bd1be3340d8217efeaf74f7427522052f20d3448d"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20240405shop-k3g7zq/vendors_e98d0a9d0c527fa8e9d2.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3256,
+        "key": "@byte:1191618",
+        "sourceSha256": "ebdb62e8338ee0dfed162c7bd1be3340d8217efeaf74f7427522052f20d3448d"
+      },
+      "textures": [
+        {
+          "page": "blue.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20240405shop-k3g7zq/images/blue.72431e62..png",
+          "sizeBytes": 295733
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "red",
+      "version": "4.1.21",
+      "animations": [
+        "1_stand",
+        "2_walk",
+        "3_sleep",
+        "4_get_box",
+        "5_drop_box",
+        "5_move_box",
+        "6_speak",
+        "7_get_wallet_A",
+        "8_get_wallet_B",
+        "9_tanshou",
+        "10_yuantiao",
+        "11_singing",
+        "12_zhangdan_in",
+        "12_zhangdan_loop",
+        "emoji_close_mouth",
+        "emoji_dai",
+        "emoji_maimeng",
+        "emoji_open_mouth",
+        "emoji_wunai"
+      ],
+      "skins": [
+        "default",
+        "left",
+        "right"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20240405shop-k3g7zq/vendors_e98d0a9d0c527fa8e9d2.js",
+        "format": "embedded-json",
+        "sizeBytes": 197955,
+        "key": "@byte:1394203",
+        "sourceSha256": "ebdb62e8338ee0dfed162c7bd1be3340d8217efeaf74f7427522052f20d3448d"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20240405shop-k3g7zq/vendors_e98d0a9d0c527fa8e9d2.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3174,
+        "key": "@byte:1390699",
+        "sourceSha256": "ebdb62e8338ee0dfed162c7bd1be3340d8217efeaf74f7427522052f20d3448d"
+      },
+      "textures": [
+        {
+          "page": "red.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20240405shop-k3g7zq/images/red.8a263e13..png",
+          "sizeBytes": 322976
+        }
+      ]
+    },
+    {
+      "id": "scene_1",
+      "name": "scene_1",
+      "version": "4.1.20",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20240405shop-k3g7zq/vendors_e98d0a9d0c527fa8e9d2.js",
+        "format": "embedded-json",
+        "sizeBytes": 47087,
+        "key": "@byte:1593898",
+        "sourceSha256": "ebdb62e8338ee0dfed162c7bd1be3340d8217efeaf74f7427522052f20d3448d"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20240405shop-k3g7zq/vendors_e98d0a9d0c527fa8e9d2.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1453,
+        "key": "@byte:1592273",
+        "sourceSha256": "ebdb62e8338ee0dfed162c7bd1be3340d8217efeaf74f7427522052f20d3448d"
+      },
+      "textures": [
+        {
+          "page": "scene_1.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20240405shop-k3g7zq/images/scene_1.370ff672..png",
+          "sizeBytes": 512069
+        }
+      ]
+    },
+    {
+      "id": "smoke",
+      "name": "smoke",
+      "version": "4.1.21",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/bh3/event/e20240405shop-k3g7zq/vendors_e98d0a9d0c527fa8e9d2.js",
+        "format": "embedded-json",
+        "sizeBytes": 8110,
+        "key": "@byte:1642539",
+        "sourceSha256": "ebdb62e8338ee0dfed162c7bd1be3340d8217efeaf74f7427522052f20d3448d"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/bh3/event/e20240405shop-k3g7zq/vendors_e98d0a9d0c527fa8e9d2.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1384,
+        "key": "@byte:1641036",
+        "sourceSha256": "ebdb62e8338ee0dfed162c7bd1be3340d8217efeaf74f7427522052f20d3448d"
+      },
+      "textures": [
+        {
+          "page": "smoke.png",
+          "url": "https://act.mihoyo.com/bh3/event/e20240405shop-k3g7zq/images/smoke.8454c456..png",
+          "sizeBytes": 216307
+        }
+      ]
+    }
+  ]
+}

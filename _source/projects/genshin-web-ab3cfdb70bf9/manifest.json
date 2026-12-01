@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-ab3cfdb70bf9",
+  "title": "4.5新版本「铓锋锦间裁」先行展示页现已开启！",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "官方网页",
+  "eventDate": "2024-03-02",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://act.mihoyo.com/ys/event/e20230302preview-2hu94k/index.html?game_biz=hk4e_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2024/02/29/75276539/8cdd6a01ce18a595c0b1e6b230746324_6796915222962041946.jpg",
+    "alt": "4.5新版本「铓锋锦间裁」先行展示页现已开启！",
+    "sourceUrl": "https://www.miyoushe.com/ys/article/49891776",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 29,
+  "textureCount": 32,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/ys/article/49891776",
+    "title": "4.5新版本「铓锋锦间裁」先行展示页现已开启！",
+    "publishedAt": "2024-03-02",
+    "source": "https://www.miyoushe.com/ys/article/49891776"
+  },
+  "activityPeriod": "公告发布于 2024-03-02",
+  "activitySummary": "4.5新版本「铓锋锦间裁」先行展示页现已开启！",
+  "importAudit": {
+    "files": 10,
+    "skeletons": 29,
+    "atlases": 29
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-f854fdc46ac3",
+  "title": "4.8新版本「欢夏！邪龙？童话国！」先行展示页现已开启！",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "官方网页",
+  "eventDate": "2024-07-06",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://act.mihoyo.com/ys/event/e20240706preview-5y4ic7/index.html?game_biz=hk4e_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2024/07/05/75276539/3be50be069abc6419b14b94de41e3907_4107605208195398398.jpg",
+    "alt": "4.8新版本「欢夏！邪龙？童话国！」先行展示页现已开启！",
+    "sourceUrl": "https://www.miyoushe.com/ys/article/54754395",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 64,
+  "textureCount": 65,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/ys/article/54754395",
+    "title": "4.8新版本「欢夏！邪龙？童话国！」先行展示页现已开启！",
+    "publishedAt": "2024-07-06",
+    "source": "https://www.miyoushe.com/ys/article/54754395"
+  },
+  "activityPeriod": "公告发布于 2024-07-06",
+  "activitySummary": "4.8新版本「欢夏！邪龙？童话国！」先行展示页现已开启！",
+  "importAudit": {
+    "files": 10,
+    "skeletons": 64,
+    "atlases": 64
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-413fa1ecce10",
+  "title": "4.4新版本「彩鹞栉春风」先行展示页现已开启！",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "官方网页",
+  "eventDate": "2024-01-20",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://act.mihoyo.com/ys/event/e20240120preview/index.html?game_biz=hk4e_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2024/01/19/75276539/381271169a030d8402f3b52153e3f4f4_1819178079001337975.jpg",
+    "alt": "4.4新版本「彩鹞栉春风」先行展示页现已开启！",
+    "sourceUrl": "https://www.miyoushe.com/ys/article/48151764",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 26,
+  "textureCount": 37,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/ys/article/48151764",
+    "title": "4.4新版本「彩鹞栉春风」先行展示页现已开启！",
+    "publishedAt": "2024-01-20",
+    "source": "https://www.miyoushe.com/ys/article/48151764"
+  },
+  "activityPeriod": "公告发布于 2024-01-20",
+  "activitySummary": "4.4新版本「彩鹞栉春风」先行展示页现已开启！",
+  "importAudit": {
+    "files": 10,
+    "skeletons": 28,
+    "atlases": 28,
+    "issues": [
+      "yinhua_b.png：贴图地址尚未唯一确认",
+      "yinhua_r.png：贴图地址尚未唯一确认"
+    ]
+  }
+}

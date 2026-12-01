@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-500ba0534f4e",
+  "title": "原神☆FES 2024 活动PV",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "官方网页",
+  "eventDate": "2024-07-08",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://act.mihoyo.com/puzzle/hk4e/pz_bOmveFHC1z/index.html?mhy_auth_required=true",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2024/07/09/75276539/592d5875863870e501f650f31db8f1db_8550547952081802348.png",
+    "alt": "原神☆FES 2024 活动PV",
+    "sourceUrl": "https://www.miyoushe.com/ys/article/54859756",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 12,
+  "textureCount": 12,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/ys/article/54859756",
+    "title": "原神☆FES 2024 活动PV",
+    "publishedAt": "2024-07-08",
+    "source": "https://www.miyoushe.com/ys/article/54859756"
+  },
+  "activityPeriod": "公告发布于 2024-07-08",
+  "activitySummary": "原神☆FES 2024 活动PV",
+  "importAudit": {
+    "files": 19,
+    "skeletons": 12,
+    "atlases": 12
+  }
+}
