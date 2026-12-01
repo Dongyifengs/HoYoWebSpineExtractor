@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "zzz-web-b65228b8c6e9",
+  "title": "「调律测试」招募活动注意事项及常见问题解答",
+  "subtitle": "绝区零 · 国服",
+  "game": "绝区零",
+  "kind": "官方网页",
+  "eventDate": "2022-05-13",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://juequling.mihoyo.com/?utm_source=sns&utm_medium=mys&utm_campaign=0513faq",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2022/05/13/152039149/a0734746dfbc93f4d8f9eb712b762acb_5826408156239252762.png",
+    "alt": "「调律测试」招募活动注意事项及常见问题解答",
+    "sourceUrl": "https://www.miyoushe.com/zzz/article/22298176",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 3,
+  "textureCount": 7,
+  "tags": [
+    "绝区零",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/zzz/article/22298176",
+    "title": "「调律测试」招募活动注意事项及常见问题解答",
+    "publishedAt": "2022-05-13",
+    "source": "https://www.miyoushe.com/zzz/article/22298176"
+  },
+  "activityPeriod": "公告发布于 2022-05-13",
+  "activitySummary": "「调律测试」招募活动注意事项及常见问题解答",
+  "importAudit": {
+    "files": 32,
+    "skeletons": 3,
+    "atlases": 3
+  }
+}

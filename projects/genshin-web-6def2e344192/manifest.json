@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-6def2e344192",
+  "title": "「炽沙的考验」——《原神》新角色：赛诺分享H5正式上线",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "网页活动",
+  "eventDate": "2022-09-23",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/ys/event/e20220923cyno/index.html?game_biz=hk4e_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true&plat=mys",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2022/09/22/75276539/b4e83f642f462212371b55f93625f2a4_7720242757805345667.jpg",
+    "alt": "「炽沙的考验」——《原神》新角色：赛诺分享H5正式上线",
+    "sourceUrl": "https://www.miyoushe.com/ys/article/29280861",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 10,
+  "textureCount": 14,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/ys/article/29280861",
+    "title": "「炽沙的考验」——《原神》新角色：赛诺分享H5正式上线",
+    "publishedAt": "2022-09-23",
+    "source": "https://www.miyoushe.com/ys/article/29280861"
+  },
+  "activityPeriod": "公告发布于 2022-09-23",
+  "activitySummary": "「炽沙的考验」——《原神》新角色：赛诺分享H5正式上线",
+  "importAudit": {
+    "files": 13,
+    "skeletons": 10,
+    "atlases": 10
+  }
+}

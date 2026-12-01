@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "zzz-web-baa36d74e0ef",
+  "title": "转发：紧急新闻速报",
+  "subtitle": "绝区零 · 国服",
+  "game": "绝区零",
+  "kind": "官方网页",
+  "eventDate": "2022-05-08",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://juequling.mihoyo.com/countdown?bbs_presentation_style=fullscreen&utm_source=sns&utm_medium=mys&utm_campaign=concept",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2022/05/08/152039148/5a7428b66fda37d9f75925197843cbf0_1398649558905683255.png",
+    "alt": "转发：紧急新闻速报",
+    "sourceUrl": "https://www.miyoushe.com/zzz/article/21973936",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 3,
+  "textureCount": 7,
+  "tags": [
+    "绝区零",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/zzz/article/21973936",
+    "title": "转发：紧急新闻速报",
+    "publishedAt": "2022-05-08",
+    "source": "https://www.miyoushe.com/zzz/article/21973936"
+  },
+  "activityPeriod": "公告发布于 2022-05-08",
+  "activitySummary": "转发：紧急新闻速报",
+  "importAudit": {
+    "files": 32,
+    "skeletons": 3,
+    "atlases": 3
+  }
+}

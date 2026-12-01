@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "bh3-web-3579dfd5b0bc",
+  "title": "【公告】网页活动 |「英桀出行计划」开启，要一起出去走走吗？",
+  "subtitle": "崩坏3 · 国服",
+  "game": "崩坏3",
+  "kind": "网页活动",
+  "eventDate": "2022-04-27",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/bh3/event/e20220429hero/index.html?game_biz=bh3_cn&utm_source=bh3gf&bbs_presentation_style=fullscreen&bbs_auth_required=true",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2022/04/27/73565430/1c984af2a5cc1e3b59c12ce74a640fe8_240942264512600091.png",
+    "alt": "【公告】网页活动 |「英桀出行计划」开启，要一起出去走走吗？",
+    "sourceUrl": "https://www.miyoushe.com/bh3/article/21124056",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 20,
+  "textureCount": 20,
+  "tags": [
+    "崩坏3",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/bh3/article/21124056",
+    "title": "【公告】网页活动 |「英桀出行计划」开启，要一起出去走走吗？",
+    "publishedAt": "2022-04-27",
+    "source": "https://www.miyoushe.com/bh3/article/21124056"
+  },
+  "activityPeriod": "公告发布于 2022-04-27",
+  "activitySummary": "【公告】网页活动 |「英桀出行计划」开启，要一起出去走走吗？",
+  "importAudit": {
+    "files": 12,
+    "skeletons": 23,
+    "atlases": 20,
+    "issues": [
+      "https://webstatic.mihoyo.com/bh3/event/e20220429hero/vendors.cb3f0bc9c0.js#js-2762554：图集匹配待适配",
+      "https://webstatic.mihoyo.com/bh3/event/e20220429hero/vendors.cb3f0bc9c0.js#js-2769842：图集匹配待适配",
+      "https://webstatic.mihoyo.com/bh3/event/e20220429hero/vendors.cb3f0bc9c0.js#js-2777060：图集匹配待适配"
+    ]
+  }
+}

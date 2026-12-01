@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "bh3-web-9986ba2d8689",
+  "title": "【活动】米游币抽抽乐-崩坏3专场开启！",
+  "subtitle": "崩坏3 · 国服",
+  "game": "崩坏3",
+  "kind": "官方网页",
+  "eventDate": "2022-06-17",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/bbs/event/bbs-supplybox/index.html?bbs_presentation_style=fullscreen&bbs_auth_required=true&act_id=e202206150122461&utm_source=mys&utm_medium=article&utm_campaign=4",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2022/06/17/73565533/229498d60f2cd179bfcc89a78e4e485a_6648760201149293057.jpeg",
+    "alt": "【活动】米游币抽抽乐-崩坏3专场开启！",
+    "sourceUrl": "https://www.miyoushe.com/bh3/article/24236761",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 1,
+  "textureCount": 1,
+  "tags": [
+    "崩坏3",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/bh3/article/24236761",
+    "title": "【活动】米游币抽抽乐-崩坏3专场开启！",
+    "publishedAt": "2022-06-17",
+    "source": "https://www.miyoushe.com/bh3/article/24236761"
+  },
+  "activityPeriod": "公告发布于 2022-06-17",
+  "activitySummary": "【活动】米游币抽抽乐-崩坏3专场开启！",
+  "importAudit": {
+    "files": 8,
+    "skeletons": 1,
+    "atlases": 1
+  }
+}

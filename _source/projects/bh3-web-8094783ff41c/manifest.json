@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "bh3-web-8094783ff41c",
+  "title": "【公告】纯真梦歌 | 音乐会主题活动开放！",
+  "subtitle": "崩坏3 · 国服",
+  "game": "崩坏3",
+  "kind": "官方网页",
+  "eventDate": "2022-08-20",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/bh3/event/e20220820concert/index.html?game_biz=bh3_cn&bbs_presentation_style=fullscreen&bbs_landscape=true&mhy_hide_status_bar=true&accessToken=eyJhbGciOiJIUzI1NiIsImtpZCI6ImRlZmF1bHQiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE2NjA5MzA5NjQsImZpbGVHVUlEIjoiMWxxN01WMWxEeXNCb21BZSIsImlhdCI6MTY2MDkzMDY2NCwiaXNzIjoidXBsb2FkZXJfYWNjZXNzX3Jlc291cmNlIiwidXNlcklkIjo2NzM4MjA5N30._GjYUOA5YAKLhT7EWqv9d-PSc8zYgr6aTocTSWJ3maA",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2022/08/26/73565430/62818d39061374784cdf2b71326b76a0_7297279755011392462.png",
+    "alt": "【公告】纯真梦歌 | 音乐会主题活动开放！",
+    "sourceUrl": "https://www.miyoushe.com/bh3/article/27621451",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 1,
+  "textureCount": 1,
+  "tags": [
+    "崩坏3",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/bh3/article/27621451",
+    "title": "【公告】纯真梦歌 | 音乐会主题活动开放！",
+    "publishedAt": "2022-08-20",
+    "source": "https://www.miyoushe.com/bh3/article/27621451"
+  },
+  "activityPeriod": "公告发布于 2022-08-20",
+  "activitySummary": "【公告】纯真梦歌 | 音乐会主题活动开放！",
+  "importAudit": {
+    "files": 13,
+    "skeletons": 1,
+    "atlases": 1
+  }
+}

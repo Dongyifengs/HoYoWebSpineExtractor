@@ -1,0 +1,703 @@
+{
+  "schemaVersion": 1,
+  "projectId": "bh3-web-7eee26450da1",
+  "items": [
+    {
+      "id": "abny",
+      "name": "abny",
+      "version": "4.0.33",
+      "animations": [
+        "动作_待机",
+        "动作_说话"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20220818twisted/vendors_7336d005d7842cda49b2.js",
+        "format": "embedded-json",
+        "sizeBytes": 82570,
+        "key": "@byte:1135616",
+        "sourceSha256": "4ca5985a387f4dab8d4dfbeba5ccd3999d4129b538a5738e793c4d71ce0ad6c0"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20220818twisted/vendors_7336d005d7842cda49b2.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1699,
+        "key": "@byte:1133783",
+        "sourceSha256": "4ca5985a387f4dab8d4dfbeba5ccd3999d4129b538a5738e793c4d71ce0ad6c0"
+      },
+      "textures": [
+        {
+          "page": "abny.png",
+          "url": "https://webstatic.mihoyo.com/bh3/event/e20220818twisted/images/abny.2ed7ac6f..png",
+          "sizeBytes": 229203
+        }
+      ]
+    },
+    {
+      "id": "deng",
+      "name": "deng",
+      "version": "4.0.33",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20220818twisted/vendors_7336d005d7842cda49b2.js",
+        "format": "embedded-json",
+        "sizeBytes": 1235,
+        "key": "@byte:1218525",
+        "sourceSha256": "4ca5985a387f4dab8d4dfbeba5ccd3999d4129b538a5738e793c4d71ce0ad6c0"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20220818twisted/vendors_7336d005d7842cda49b2.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 195,
+        "key": "@byte:1218281",
+        "sourceSha256": "4ca5985a387f4dab8d4dfbeba5ccd3999d4129b538a5738e793c4d71ce0ad6c0"
+      },
+      "textures": [
+        {
+          "page": "deng.png",
+          "url": "https://webstatic.mihoyo.com/bh3/event/e20220818twisted/images/deng.d9fb8f5b..png",
+          "sizeBytes": 102559
+        }
+      ]
+    },
+    {
+      "id": "elvisa",
+      "name": "elvisa",
+      "version": "4.0.33",
+      "animations": [
+        "动作_传送",
+        "动作_传送in",
+        "动作_传送out",
+        "动作_叉腰",
+        "动作_待机",
+        "动作_扭蛋",
+        "动作_抓裙",
+        "动作_挠头",
+        "动作_摆手",
+        "动作_昏睡",
+        "动作_走路",
+        "动作_跑步",
+        "动作_跳跃",
+        "表情_wink",
+        "表情_卖萌",
+        "表情_卖萌_说话",
+        "表情_呆滞",
+        "表情_微笑",
+        "表情_微笑_说话",
+        "表情_正常",
+        "表情_正常_说话",
+        "表情_闭眼",
+        "表情_鼓气",
+        "表情_鼓气_说话"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20220818twisted/vendors_7336d005d7842cda49b2.js",
+        "format": "embedded-json",
+        "sizeBytes": 175704,
+        "key": "@byte:1221959",
+        "sourceSha256": "4ca5985a387f4dab8d4dfbeba5ccd3999d4129b538a5738e793c4d71ce0ad6c0"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20220818twisted/vendors_7336d005d7842cda49b2.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2005,
+        "key": "@byte:1219789",
+        "sourceSha256": "4ca5985a387f4dab8d4dfbeba5ccd3999d4129b538a5738e793c4d71ce0ad6c0"
+      },
+      "textures": [
+        {
+          "page": "elvisa.png",
+          "url": "https://webstatic.mihoyo.com/bh3/event/e20220818twisted/images/elvisa.a6469a37..png",
+          "sizeBytes": 233997
+        }
+      ]
+    },
+    {
+      "id": "griseo",
+      "name": "griseo",
+      "version": "4.0.33",
+      "animations": [
+        "动作_待机",
+        "动作_说话"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20220818twisted/vendors_7336d005d7842cda49b2.js",
+        "format": "embedded-json",
+        "sizeBytes": 88510,
+        "key": "@byte:1399836",
+        "sourceSha256": "4ca5985a387f4dab8d4dfbeba5ccd3999d4129b538a5738e793c4d71ce0ad6c0"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20220818twisted/vendors_7336d005d7842cda49b2.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1947,
+        "key": "@byte:1397718",
+        "sourceSha256": "4ca5985a387f4dab8d4dfbeba5ccd3999d4129b538a5738e793c4d71ce0ad6c0"
+      },
+      "textures": [
+        {
+          "page": "griseo.png",
+          "url": "https://webstatic.mihoyo.com/bh3/event/e20220818twisted/images/griseo.268d90d0..png",
+          "sizeBytes": 188258
+        }
+      ]
+    },
+    {
+      "id": "index_elvisa",
+      "name": "index_elvisa",
+      "version": "4.0.33",
+      "animations": [
+        "动作_传送",
+        "动作_传送in",
+        "动作_传送out",
+        "动作_叉腰",
+        "动作_待机",
+        "动作_扭蛋",
+        "动作_抓裙",
+        "动作_挠头",
+        "动作_摆手",
+        "动作_昏睡",
+        "动作_走路",
+        "动作_跑步",
+        "动作_跳跃",
+        "表情_wink",
+        "表情_卖萌",
+        "表情_卖萌_说话",
+        "表情_呆滞",
+        "表情_微笑",
+        "表情_微笑_说话",
+        "表情_正常",
+        "表情_正常_说话",
+        "表情_闭眼",
+        "表情_鼓气",
+        "表情_鼓气_说话"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20220818twisted/vendors_7336d005d7842cda49b2.js",
+        "format": "embedded-json",
+        "sizeBytes": 175729,
+        "key": "@byte:1490597",
+        "sourceSha256": "4ca5985a387f4dab8d4dfbeba5ccd3999d4129b538a5738e793c4d71ce0ad6c0"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20220818twisted/vendors_7336d005d7842cda49b2.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2020,
+        "key": "@byte:1488413",
+        "sourceSha256": "4ca5985a387f4dab8d4dfbeba5ccd3999d4129b538a5738e793c4d71ce0ad6c0"
+      },
+      "textures": [
+        {
+          "page": "index_elvisa.png",
+          "url": "https://webstatic.mihoyo.com/bh3/event/e20220818twisted/images/index_elvisa.fe026cde..png",
+          "sizeBytes": 309129
+        }
+      ]
+    },
+    {
+      "id": "index_img",
+      "name": "index_img",
+      "version": "4.0.33",
+      "animations": [
+        "in",
+        "loop"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20220818twisted/vendors_7336d005d7842cda49b2.js",
+        "format": "embedded-json",
+        "sizeBytes": 24365,
+        "key": "@byte:1667898",
+        "sourceSha256": "4ca5985a387f4dab8d4dfbeba5ccd3999d4129b538a5738e793c4d71ce0ad6c0"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20220818twisted/vendors_7336d005d7842cda49b2.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1394,
+        "key": "@byte:1666381",
+        "sourceSha256": "4ca5985a387f4dab8d4dfbeba5ccd3999d4129b538a5738e793c4d71ce0ad6c0"
+      },
+      "textures": [
+        {
+          "page": "index_img.png",
+          "url": "https://webstatic.mihoyo.com/bh3/event/e20220818twisted/images/index_img.f8603c7b..png",
+          "sizeBytes": 412667
+        },
+        {
+          "page": "index_img_2.png",
+          "url": "https://webstatic.mihoyo.com/bh3/event/e20220818twisted/images/index_img_2.b5c57871..png",
+          "sizeBytes": 15730
+        }
+      ]
+    },
+    {
+      "id": "index_ndj",
+      "name": "index_ndj",
+      "version": "4.0.33",
+      "animations": [
+        "daiji",
+        "动作_扭蛋"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20220818twisted/vendors_7336d005d7842cda49b2.js",
+        "format": "embedded-json",
+        "sizeBytes": 56373,
+        "key": "@byte:1693251",
+        "sourceSha256": "4ca5985a387f4dab8d4dfbeba5ccd3999d4129b538a5738e793c4d71ce0ad6c0"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20220818twisted/vendors_7336d005d7842cda49b2.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 864,
+        "key": "@byte:1692292",
+        "sourceSha256": "4ca5985a387f4dab8d4dfbeba5ccd3999d4129b538a5738e793c4d71ce0ad6c0"
+      },
+      "textures": [
+        {
+          "page": "index_ndj.png",
+          "url": "https://webstatic.mihoyo.com/bh3/event/e20220818twisted/images/index_ndj.f8762849..png",
+          "sizeBytes": 372093
+        }
+      ]
+    },
+    {
+      "id": "index_title",
+      "name": "index_title",
+      "version": "4.0.33",
+      "animations": [
+        "in",
+        "loop"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20220818twisted/vendors_7336d005d7842cda49b2.js",
+        "format": "embedded-json",
+        "sizeBytes": 2136,
+        "key": "@byte:1749846",
+        "sourceSha256": "4ca5985a387f4dab8d4dfbeba5ccd3999d4129b538a5738e793c4d71ce0ad6c0"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20220818twisted/vendors_7336d005d7842cda49b2.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 145,
+        "key": "@byte:1749655",
+        "sourceSha256": "4ca5985a387f4dab8d4dfbeba5ccd3999d4129b538a5738e793c4d71ce0ad6c0"
+      },
+      "textures": [
+        {
+          "page": "index_title.png",
+          "url": "https://webstatic.mihoyo.com/bh3/event/e20220818twisted/images/index_title.8b77263b..png",
+          "sizeBytes": 86882
+        }
+      ]
+    },
+    {
+      "id": "kaiwen",
+      "name": "kaiwen",
+      "version": "4.0.33",
+      "animations": [
+        "动作_待机",
+        "动作_说话"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20220818twisted/vendors_7336d005d7842cda49b2.js",
+        "format": "embedded-json",
+        "sizeBytes": 55783,
+        "key": "@byte:1752936",
+        "sourceSha256": "4ca5985a387f4dab8d4dfbeba5ccd3999d4129b538a5738e793c4d71ce0ad6c0"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20220818twisted/vendors_7336d005d7842cda49b2.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 827,
+        "key": "@byte:1752011",
+        "sourceSha256": "4ca5985a387f4dab8d4dfbeba5ccd3999d4129b538a5738e793c4d71ce0ad6c0"
+      },
+      "textures": [
+        {
+          "page": "kaiwen.png",
+          "url": "https://webstatic.mihoyo.com/bh3/event/e20220818twisted/images/kaiwen.7f097f65..png",
+          "sizeBytes": 99773
+        }
+      ]
+    },
+    {
+      "id": "ndj_boom",
+      "name": "ndj_boom",
+      "version": "4.0.33",
+      "animations": [
+        "daiji",
+        "动作_扭蛋"
+      ],
+      "skins": [
+        "default",
+        "普通",
+        "稀有"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20220818twisted/vendors_7336d005d7842cda49b2.js",
+        "format": "embedded-json",
+        "sizeBytes": 20106,
+        "key": "@byte:1810718",
+        "sourceSha256": "4ca5985a387f4dab8d4dfbeba5ccd3999d4129b538a5738e793c4d71ce0ad6c0"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20220818twisted/vendors_7336d005d7842cda49b2.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1796,
+        "key": "@byte:1808784",
+        "sourceSha256": "4ca5985a387f4dab8d4dfbeba5ccd3999d4129b538a5738e793c4d71ce0ad6c0"
+      },
+      "textures": [
+        {
+          "page": "ndj_boom.png",
+          "url": "https://webstatic.mihoyo.com/bh3/event/e20220818twisted/images/ndj_boom.2c4377f4..png",
+          "sizeBytes": 740053
+        }
+      ]
+    },
+    {
+      "id": "ndj_jiqi",
+      "name": "ndj_jiqi",
+      "version": "4.0.33",
+      "animations": [
+        "daiji",
+        "动作_扭蛋"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20220818twisted/vendors_7336d005d7842cda49b2.js",
+        "format": "embedded-json",
+        "sizeBytes": 56244,
+        "key": "@byte:1831968",
+        "sourceSha256": "4ca5985a387f4dab8d4dfbeba5ccd3999d4129b538a5738e793c4d71ce0ad6c0"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20220818twisted/vendors_7336d005d7842cda49b2.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1011,
+        "key": "@byte:1830853",
+        "sourceSha256": "4ca5985a387f4dab8d4dfbeba5ccd3999d4129b538a5738e793c4d71ce0ad6c0"
+      },
+      "textures": [
+        {
+          "page": "ndj_jiqi.png",
+          "url": "https://webstatic.mihoyo.com/bh3/event/e20220818twisted/images/ndj_jiqi.6f2a65c9..png",
+          "sizeBytes": 476597
+        }
+      ]
+    },
+    {
+      "id": "qianjie",
+      "name": "qianjie",
+      "version": "4.0.33",
+      "animations": [
+        "动作_待机",
+        "动作_说话"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20220818twisted/vendors_7336d005d7842cda49b2.js",
+        "format": "embedded-json",
+        "sizeBytes": 51498,
+        "key": "@byte:1888971",
+        "sourceSha256": "4ca5985a387f4dab8d4dfbeba5ccd3999d4129b538a5738e793c4d71ce0ad6c0"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20220818twisted/vendors_7336d005d7842cda49b2.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 643,
+        "key": "@byte:1888243",
+        "sourceSha256": "4ca5985a387f4dab8d4dfbeba5ccd3999d4129b538a5738e793c4d71ce0ad6c0"
+      },
+      "textures": [
+        {
+          "page": "qianjie.png",
+          "url": "https://webstatic.mihoyo.com/bh3/event/e20220818twisted/images/qianjie.5395ecfb..png",
+          "sizeBytes": 120519
+        }
+      ]
+    },
+    {
+      "id": "shop",
+      "name": "shop",
+      "version": "4.0.33",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20220818twisted/vendors_7336d005d7842cda49b2.js",
+        "format": "embedded-json",
+        "sizeBytes": 19123,
+        "key": "@byte:1940893",
+        "sourceSha256": "4ca5985a387f4dab8d4dfbeba5ccd3999d4129b538a5738e793c4d71ce0ad6c0"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20220818twisted/vendors_7336d005d7842cda49b2.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 294,
+        "key": "@byte:1940542",
+        "sourceSha256": "4ca5985a387f4dab8d4dfbeba5ccd3999d4129b538a5738e793c4d71ce0ad6c0"
+      },
+      "textures": [
+        {
+          "page": "shop.png",
+          "url": "https://webstatic.mihoyo.com/bh3/event/e20220818twisted/images/shop.64b92656..png",
+          "sizeBytes": 130218
+        }
+      ]
+    },
+    {
+      "id": "tree",
+      "name": "tree",
+      "version": "4.0.33",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20220818twisted/vendors_7336d005d7842cda49b2.js",
+        "format": "embedded-json",
+        "sizeBytes": 33978,
+        "key": "@byte:1960385",
+        "sourceSha256": "4ca5985a387f4dab8d4dfbeba5ccd3999d4129b538a5738e793c4d71ce0ad6c0"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20220818twisted/vendors_7336d005d7842cda49b2.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 261,
+        "key": "@byte:1960069",
+        "sourceSha256": "4ca5985a387f4dab8d4dfbeba5ccd3999d4129b538a5738e793c4d71ce0ad6c0"
+      },
+      "textures": [
+        {
+          "page": "tree.png",
+          "url": "https://webstatic.mihoyo.com/bh3/event/e20220818twisted/images/tree.9ee28d0e..png",
+          "sizeBytes": 480174
+        }
+      ]
+    },
+    {
+      "id": "weierwei",
+      "name": "weierwei",
+      "version": "4.0.33",
+      "animations": [
+        "动作_待机",
+        "动作_说话"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20220818twisted/vendors_7336d005d7842cda49b2.js",
+        "format": "embedded-json",
+        "sizeBytes": 82488,
+        "key": "@byte:1996169",
+        "sourceSha256": "4ca5985a387f4dab8d4dfbeba5ccd3999d4129b538a5738e793c4d71ce0ad6c0"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20220818twisted/vendors_7336d005d7842cda49b2.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1612,
+        "key": "@byte:1994408",
+        "sourceSha256": "4ca5985a387f4dab8d4dfbeba5ccd3999d4129b538a5738e793c4d71ce0ad6c0"
+      },
+      "textures": [
+        {
+          "page": "weierwei.png",
+          "url": "https://webstatic.mihoyo.com/bh3/event/e20220818twisted/images/weierwei.ab73511e..png",
+          "sizeBytes": 208804
+        }
+      ]
+    },
+    {
+      "id": "yidin",
+      "name": "yidin",
+      "version": "4.0.33",
+      "animations": [
+        "动作_叉腰",
+        "动作_待机",
+        "动作_抓裙",
+        "动作_挠头",
+        "动作_摆手",
+        "动作_昏睡",
+        "动作_走路",
+        "动作_跑步",
+        "动作_跳跃",
+        "表情_wink",
+        "表情_卖萌",
+        "表情_卖萌_说话",
+        "表情_呆滞",
+        "表情_唱歌",
+        "表情_微笑",
+        "表情_微笑_说话",
+        "表情_正常",
+        "表情_正常_说话",
+        "表情_闭眼",
+        "表情_鼓气",
+        "表情_鼓气_说话"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20220818twisted/vendors_7336d005d7842cda49b2.js",
+        "format": "embedded-json",
+        "sizeBytes": 126847,
+        "key": "@byte:2081019",
+        "sourceSha256": "4ca5985a387f4dab8d4dfbeba5ccd3999d4129b538a5738e793c4d71ce0ad6c0"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20220818twisted/vendors_7336d005d7842cda49b2.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2146,
+        "key": "@byte:2078712",
+        "sourceSha256": "4ca5985a387f4dab8d4dfbeba5ccd3999d4129b538a5738e793c4d71ce0ad6c0"
+      },
+      "textures": [
+        {
+          "page": "yidin.png",
+          "url": "https://webstatic.mihoyo.com/bh3/event/e20220818twisted/images/yidin.250abe39..png",
+          "sizeBytes": 153463
+        }
+      ]
+    },
+    {
+      "id": "yizi_down",
+      "name": "yizi_down",
+      "version": "4.0.33",
+      "animations": [
+        "动作_待机",
+        "动作_说话"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20220818twisted/vendors_7336d005d7842cda49b2.js",
+        "format": "embedded-json",
+        "sizeBytes": 719,
+        "key": "@byte:2208169",
+        "sourceSha256": "4ca5985a387f4dab8d4dfbeba5ccd3999d4129b538a5738e793c4d71ce0ad6c0"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20220818twisted/vendors_7336d005d7842cda49b2.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 168,
+        "key": "@byte:2207953",
+        "sourceSha256": "4ca5985a387f4dab8d4dfbeba5ccd3999d4129b538a5738e793c4d71ce0ad6c0"
+      },
+      "textures": [
+        {
+          "page": "yizi_down.png",
+          "url": "https://webstatic.mihoyo.com/bh3/event/e20220818twisted/images/yizi_down.fe9e329f..png",
+          "sizeBytes": 158458
+        }
+      ]
+    },
+    {
+      "id": "yizi_up",
+      "name": "yizi_up",
+      "version": "4.0.33",
+      "animations": [
+        "动作_待机",
+        "动作_说话"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20220818twisted/vendors_7336d005d7842cda49b2.js",
+        "format": "embedded-json",
+        "sizeBytes": 2229,
+        "key": "@byte:2209191",
+        "sourceSha256": "4ca5985a387f4dab8d4dfbeba5ccd3999d4129b538a5738e793c4d71ce0ad6c0"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20220818twisted/vendors_7336d005d7842cda49b2.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 223,
+        "key": "@byte:2208917",
+        "sourceSha256": "4ca5985a387f4dab8d4dfbeba5ccd3999d4129b538a5738e793c4d71ce0ad6c0"
+      },
+      "textures": [
+        {
+          "page": "yizi_up.png",
+          "url": "https://webstatic.mihoyo.com/bh3/event/e20220818twisted/images/yizi_up.0bd96c01..png",
+          "sizeBytes": 139704
+        }
+      ]
+    }
+  ]
+}

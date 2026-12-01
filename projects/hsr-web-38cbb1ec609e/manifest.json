@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-web-38cbb1ec609e",
+  "title": "测试招募常见问题解答",
+  "subtitle": "崩坏：星穹铁道 · 国服",
+  "game": "崩坏：星穹铁道",
+  "kind": "官方网页",
+  "eventDate": "2022-04-28",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://sr.mihoyo.com/ad/",
+  "cover": {
+    "url": "https://webstatic.mihoyo.com/upload/op-public/2022/04/22/461c9f63313fd21293aa3a45827da45f_4709573437479105396.png",
+    "alt": "测试招募常见问题解答",
+    "sourceUrl": "https://sr.mihoyo.com/news/101958",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 11,
+  "textureCount": 26,
+  "tags": [
+    "崩坏：星穹铁道",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://sr.mihoyo.com/news/101958",
+    "title": "测试招募常见问题解答",
+    "publishedAt": "2022-04-28",
+    "source": "https://sr.mihoyo.com/news/101958"
+  },
+  "activityPeriod": "公告发布于 2022-04-28",
+  "activitySummary": "测试招募常见问题解答",
+  "importAudit": {
+    "files": 44,
+    "skeletons": 11,
+    "atlases": 10
+  }
+}

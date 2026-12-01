@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-54eb77e60b79",
+  "title": "「巡林小队，出发！」—《原神》新角色：提纳里分享H5正式上线",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "网页活动",
+  "eventDate": "2022-08-19",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/ys/event/e20220819tighnari-wmke/index.html?game_biz=hk4e_cn&bbs_presentation_style=fullscreen&bbs_auth_required=true&bbs_landscape=true&plat=mys",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2022/08/18/75276539/a50047fa45c5bd23049538a3e3b2b514_1606450015628482087.png",
+    "alt": "「巡林小队，出发！」—《原神》新角色：提纳里分享H5正式上线",
+    "sourceUrl": "https://www.miyoushe.com/ys/article/27569064",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 7,
+  "textureCount": 10,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/ys/article/27569064",
+    "title": "「巡林小队，出发！」—《原神》新角色：提纳里分享H5正式上线",
+    "publishedAt": "2022-08-19",
+    "source": "https://www.miyoushe.com/ys/article/27569064"
+  },
+  "activityPeriod": "公告发布于 2022-08-19",
+  "activitySummary": "「巡林小队，出发！」—《原神》新角色：提纳里分享H5正式上线",
+  "importAudit": {
+    "files": 13,
+    "skeletons": 7,
+    "atlases": 7
+  }
+}

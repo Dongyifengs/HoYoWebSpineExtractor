@@ -666,6 +666,226 @@
       "versionBasis": "未标明"
     },
     {
+      "id": "genshin-web-9d26418ef720",
+      "title": "「再小的约定，都是勇敢的开始」 - 招商银行联动H5上线",
+      "game": "原神",
+      "eventDate": "2022-12-12",
+      "manifest": "projects/genshin-web-9d26418ef720/manifest.json",
+      "gameVersion": "3.3",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/32491551"
+    },
+    {
+      "id": "genshin-web-21d5b6e037cc",
+      "title": "「飘然踏绿茵」——《原神》新角色：流浪者分享H5正式上线",
+      "game": "原神",
+      "eventDate": "2022-12-05",
+      "manifest": "projects/genshin-web-21d5b6e037cc/manifest.json",
+      "gameVersion": "3.2",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/30977118"
+    },
+    {
+      "id": "genshin-web-d83aa7a84620",
+      "title": "3.3新版本「六入尽明，诸相皆无」先行展示页现已开启！",
+      "game": "原神",
+      "eventDate": "2022-11-26",
+      "manifest": "projects/genshin-web-d83aa7a84620/manifest.json",
+      "gameVersion": "3.2",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/30977118"
+    },
+    {
+      "id": "genshin-web-9c7bf90ee994",
+      "title": "「愿慧梦成真」——《原神》新角色：纳西妲分享H5正式上线",
+      "game": "原神",
+      "eventDate": "2022-10-28",
+      "manifest": "projects/genshin-web-9c7bf90ee994/manifest.json",
+      "gameVersion": "3.1",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/29470078"
+    },
+    {
+      "id": "genshin-web-deda39ec806e",
+      "title": "「愿慧梦成真」——《原神》新角色：纳西妲分享H5正式上线",
+      "game": "原神",
+      "eventDate": "2022-10-28",
+      "manifest": "projects/genshin-web-deda39ec806e/manifest.json",
+      "gameVersion": "3.1",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/29470078"
+    },
+    {
+      "id": "genshin-web-97b1ecba2d17",
+      "title": "3.2新版本「虚空鼓动，劫火高扬」先行展示页现已开启！",
+      "game": "原神",
+      "eventDate": "2022-10-24",
+      "manifest": "projects/genshin-web-97b1ecba2d17/manifest.json",
+      "gameVersion": "3.1",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/29470078"
+    },
+    {
+      "id": "genshin-web-307037bf0e2d",
+      "title": "「回应心意之舞」——《原神》新角色：妮露分享H5正式上线",
+      "game": "原神",
+      "eventDate": "2022-10-08",
+      "manifest": "projects/genshin-web-307037bf0e2d/manifest.json",
+      "gameVersion": "3.1",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/29470078"
+    },
+    {
+      "id": "genshin-web-9dec1f9f4cbf",
+      "title": "「回应心意之舞」——《原神》新角色：妮露分享H5正式上线",
+      "game": "原神",
+      "eventDate": "2022-10-08",
+      "manifest": "projects/genshin-web-9dec1f9f4cbf/manifest.json",
+      "gameVersion": "3.1",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/29470078"
+    },
+    {
+      "id": "genshin-web-85693d8bb652",
+      "title": "【已开奖】「林间寻游」网页活动现已开启！参与得原石等奖励~",
+      "game": "原神",
+      "eventDate": "2022-09-29",
+      "manifest": "projects/genshin-web-85693d8bb652/manifest.json",
+      "gameVersion": "3.1",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/29470078"
+    },
+    {
+      "id": "genshin-web-6def2e344192",
+      "title": "「炽沙的考验」——《原神》新角色：赛诺分享H5正式上线",
+      "game": "原神",
+      "eventDate": "2022-09-23",
+      "manifest": "projects/genshin-web-6def2e344192/manifest.json",
+      "gameVersion": "3.0",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/27827691"
+    },
+    {
+      "id": "genshin-web-691f85d374d5",
+      "title": "「炽沙的考验」——《原神》新角色：赛诺分享H5正式上线",
+      "game": "原神",
+      "eventDate": "2022-09-23",
+      "manifest": "projects/genshin-web-691f85d374d5/manifest.json",
+      "gameVersion": "3.0",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/27827691"
+    },
+    {
+      "id": "genshin-web-7fc1891c991a",
+      "title": "3.1新版本「赤土之王与三朝圣者」先行展示页现已开启！",
+      "game": "原神",
+      "eventDate": "2022-09-17",
+      "manifest": "projects/genshin-web-7fc1891c991a/manifest.json",
+      "gameVersion": "3.0",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/27827691"
+    },
+    {
+      "id": "genshin-web-54eb77e60b79",
+      "title": "「巡林小队，出发！」—《原神》新角色：提纳里分享H5正式上线",
+      "game": "原神",
+      "eventDate": "2022-08-19",
+      "manifest": "projects/genshin-web-54eb77e60b79/manifest.json",
+      "gameVersion": "2.8",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/25443489"
+    },
+    {
+      "id": "genshin-web-3976f8946f0c",
+      "title": "3.0新版本「千朵玫瑰带来的黎明」先行展示页现已开启！",
+      "game": "原神",
+      "eventDate": "2022-08-14",
+      "manifest": "projects/genshin-web-3976f8946f0c/manifest.json",
+      "gameVersion": "2.8",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/25443489"
+    },
+    {
+      "id": "genshin-web-3a3a543a3648",
+      "title": "2.8新版本「仲夏！幻夜？奇想曲！」先行展示页现已开启！",
+      "game": "原神",
+      "eventDate": "2022-07-03",
+      "manifest": "projects/genshin-web-3a3a543a3648/manifest.json",
+      "gameVersion": "2.7",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/23340384"
+    },
+    {
+      "id": "genshin-web-776bd14350dc",
+      "title": "「引君入彀」——《原神》新角色：夜兰分享H5正式上线。",
+      "game": "原神",
+      "eventDate": "2022-05-26",
+      "manifest": "projects/genshin-web-776bd14350dc/manifest.json",
+      "gameVersion": "2.6",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/19691956"
+    },
+    {
+      "id": "genshin-web-9a57187e2131",
+      "title": "2.7新版本「荒梦藏虞渊」先行展示页现已开启！",
+      "game": "原神",
+      "eventDate": "2022-05-21",
+      "manifest": "projects/genshin-web-9a57187e2131/manifest.json",
+      "gameVersion": "2.6",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/19691956"
+    },
+    {
+      "id": "genshin-web-11d5e7bd1576",
+      "title": "【已开奖】「假日冒险？出发！」网页活动现已开启！参与得原石等",
+      "game": "原神",
+      "eventDate": "2022-04-29",
+      "manifest": "projects/genshin-web-11d5e7bd1576/manifest.json",
+      "gameVersion": "2.6",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/19691956"
+    },
+    {
+      "id": "genshin-web-69a1b10cc909",
+      "title": "「花开有时」——《原神》新角色：神里绫人分享H5正式上线。",
+      "game": "原神",
+      "eventDate": "2022-03-25",
+      "manifest": "projects/genshin-web-69a1b10cc909/manifest.json",
+      "gameVersion": "2.5",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/17699231"
+    },
+    {
+      "id": "genshin-web-02ca02585d03",
+      "title": "2.6新版本「流风眷堇庭」先行展示页现已开启！",
+      "game": "原神",
+      "eventDate": "2022-03-19",
+      "manifest": "projects/genshin-web-02ca02585d03/manifest.json",
+      "gameVersion": "2.5",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/17699231"
+    },
+    {
+      "id": "genshin-web-5600499c3d35",
+      "title": "「狐行花坂 漫步世间」——《原神》八重神子分享H5正式上线。",
+      "game": "原神",
+      "eventDate": "2022-02-11",
+      "manifest": "projects/genshin-web-5600499c3d35/manifest.json",
+      "gameVersion": "2.4",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/14130060"
+    },
+    {
+      "id": "genshin-web-2c45100bac3c",
+      "title": "2.5新版本「薄樱初绽时」先行展示页现已开启！",
+      "game": "原神",
+      "eventDate": "2022-02-07",
+      "manifest": "projects/genshin-web-2c45100bac3c/manifest.json",
+      "gameVersion": "2.4",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/14130060"
+    },
+    {
       "id": "genshin-117921",
       "manifest": "projects/genshin-117921/manifest.json",
       "title": "《原神》百鬼戏话网页活动上线",
@@ -1145,6 +1365,116 @@
       "versionSource": "https://www.miyoushe.com/bh3/article/46769321"
     },
     {
+      "id": "bh3-web-1fd4c474dffa",
+      "title": "【活动】米游币抽抽乐-崩坏3专场现已开启！",
+      "game": "崩坏3",
+      "eventDate": "2022-12-23",
+      "manifest": "projects/bh3-web-1fd4c474dffa/manifest.json",
+      "gameVersion": "6.3",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://bh3.mihoyo.com/news/693/120211"
+    },
+    {
+      "id": "bh3-web-0761975ebcbb",
+      "title": "【活动】米游币抽抽乐-崩坏3专场现已开启！",
+      "game": "崩坏3",
+      "eventDate": "2022-11-25",
+      "manifest": "projects/bh3-web-0761975ebcbb/manifest.json",
+      "gameVersion": "6.2",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://bh3.mihoyo.com/news/693/120194"
+    },
+    {
+      "id": "bh3-web-a6617234f715",
+      "title": "【活动】米游币抽抽乐-崩坏3专场现已开启！",
+      "game": "崩坏3",
+      "eventDate": "2022-10-21",
+      "manifest": "projects/bh3-web-a6617234f715/manifest.json",
+      "gameVersion": "6.1",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://bh3.mihoyo.com/news/693/120170"
+    },
+    {
+      "id": "bh3-web-52fc1767c564",
+      "title": "【活动】米游币抽抽乐-崩坏3专场现已开启！",
+      "game": "崩坏3",
+      "eventDate": "2022-09-15",
+      "manifest": "projects/bh3-web-52fc1767c564/manifest.json",
+      "gameVersion": "6.0",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://bh3.mihoyo.com/news/693/120158"
+    },
+    {
+      "id": "bh3-web-8094783ff41c",
+      "title": "【公告】纯真梦歌 | 音乐会主题活动开放！",
+      "game": "崩坏3",
+      "eventDate": "2022-08-20",
+      "manifest": "projects/bh3-web-8094783ff41c/manifest.json",
+      "gameVersion": "6.0",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://bh3.mihoyo.com/news/693/120158"
+    },
+    {
+      "id": "bh3-web-7eee26450da1",
+      "title": "【资讯】★ 英桀扭蛋乐园现已上线 ★",
+      "game": "崩坏3",
+      "eventDate": "2022-08-18",
+      "manifest": "projects/bh3-web-7eee26450da1/manifest.json",
+      "gameVersion": "6.0",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://bh3.mihoyo.com/news/693/120158"
+    },
+    {
+      "id": "bh3-web-209404667e77",
+      "title": "【活动】米游币抽抽乐-崩坏3专场现已开启！",
+      "game": "崩坏3",
+      "eventDate": "2022-08-05",
+      "manifest": "projects/bh3-web-209404667e77/manifest.json",
+      "gameVersion": "5.9",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://bh3.mihoyo.com/news/693/120147"
+    },
+    {
+      "id": "bh3-web-9986ba2d8689",
+      "title": "【活动】米游币抽抽乐-崩坏3专场开启！",
+      "game": "崩坏3",
+      "eventDate": "2022-06-17",
+      "manifest": "projects/bh3-web-9986ba2d8689/manifest.json",
+      "gameVersion": "5.8",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://bh3.mihoyo.com/news/693/120142"
+    },
+    {
+      "id": "bh3-web-9fbb4de4fe4c",
+      "title": "【活动】米游币抽抽乐-崩坏3专场开启！",
+      "game": "崩坏3",
+      "eventDate": "2022-05-06",
+      "manifest": "projects/bh3-web-9fbb4de4fe4c/manifest.json",
+      "gameVersion": "5.7",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://bh3.mihoyo.com/news/693/120141"
+    },
+    {
+      "id": "bh3-web-3579dfd5b0bc",
+      "title": "【公告】网页活动 |「英桀出行计划」开启，要一起出去走走吗？",
+      "game": "崩坏3",
+      "eventDate": "2022-04-27",
+      "manifest": "projects/bh3-web-3579dfd5b0bc/manifest.json",
+      "gameVersion": "5.7",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://bh3.mihoyo.com/news/693/120141"
+    },
+    {
+      "id": "bh3-web-8884dba13105",
+      "title": "米游币抽抽乐-崩坏3专场开启！",
+      "game": "崩坏3",
+      "eventDate": "2022-03-18",
+      "manifest": "projects/bh3-web-8884dba13105/manifest.json",
+      "gameVersion": "5.6",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://bh3.mihoyo.com/news/693/120894"
+    },
+    {
       "id": "bh3-web-cfc9650c97dc",
       "title": "【活动】米游币抽抽乐-崩坏3专场开启！",
       "game": "崩坏3",
@@ -1170,6 +1500,15 @@
       "game": "崩坏学园2",
       "eventDate": "2024-03-29",
       "manifest": "projects/bh2-web-591a7fb2eebf/manifest.json",
+      "gameVersion": "",
+      "versionBasis": "未标明"
+    },
+    {
+      "id": "bh2-web-481b6be74d35",
+      "title": "米游币抽抽乐-崩坏学园2专场开启！",
+      "game": "崩坏学园2",
+      "eventDate": "2022-03-11",
+      "manifest": "projects/bh2-web-481b6be74d35/manifest.json",
       "gameVersion": "",
       "versionBasis": "未标明"
     },
@@ -1634,6 +1973,42 @@
       "versionBasis": "未标明"
     },
     {
+      "id": "hsr-web-28ff2a35a534",
+      "title": "AR拍照H5征集活动即将结束",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2022-05-15",
+      "manifest": "projects/hsr-web-28ff2a35a534/manifest.json",
+      "gameVersion": "",
+      "versionBasis": "未标明"
+    },
+    {
+      "id": "hsr-web-a261297872d1",
+      "title": "「帕姆的妙用百宝箱」活动开启，参与赢取周边、漫游测试资格",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2022-04-28",
+      "manifest": "projects/hsr-web-a261297872d1/manifest.json",
+      "gameVersion": "",
+      "versionBasis": "未标明"
+    },
+    {
+      "id": "hsr-web-92a71f56cf1a",
+      "title": "【已发奖】「开拓！ 新地点的冒险」：AR拍照H5活动开启",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2022-04-28",
+      "manifest": "projects/hsr-web-92a71f56cf1a/manifest.json",
+      "gameVersion": "",
+      "versionBasis": "未标明"
+    },
+    {
+      "id": "hsr-web-38cbb1ec609e",
+      "title": "测试招募常见问题解答",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2022-04-28",
+      "manifest": "projects/hsr-web-38cbb1ec609e/manifest.json",
+      "gameVersion": "",
+      "versionBasis": "未标明"
+    },
+    {
       "id": "snapshot-4802014095-1-0a7ec3227593",
       "manifest": "projects/snapshot-4802014095-1-0a7ec3227593/manifest.json",
       "game": "星布谷地",
@@ -1712,6 +2087,52 @@
       "title": "「往岁情衷」三周年网页活动",
       "game": "未定事件簿",
       "eventDate": "2023-07-18",
+      "gameVersion": "",
+      "versionBasis": "未标明"
+    },
+    {
+      "id": "tot-web-8da65e17c4bd",
+      "title": "【米游币抽抽乐】夏彦生日专场开启！",
+      "game": "未定事件簿",
+      "eventDate": "2022-12-09",
+      "manifest": "projects/tot-web-8da65e17c4bd/manifest.json",
+      "gameVersion": "2.7",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/wd/article/29484892"
+    },
+    {
+      "id": "tot-web-7fe267c12caf",
+      "title": "【米游币抽抽乐】莫弈生日专场开启！",
+      "game": "未定事件簿",
+      "eventDate": "2022-09-25",
+      "manifest": "projects/tot-web-7fe267c12caf/manifest.json",
+      "gameVersion": "",
+      "versionBasis": "未标明"
+    },
+    {
+      "id": "tot-web-b8ccac741b45",
+      "title": "【米游币抽抽乐】未定事件簿周年庆专场开启！",
+      "game": "未定事件簿",
+      "eventDate": "2022-07-29",
+      "manifest": "projects/tot-web-b8ccac741b45/manifest.json",
+      "gameVersion": "",
+      "versionBasis": "未标明"
+    },
+    {
+      "id": "tot-web-c1dbed1141af",
+      "title": "【社区指南】6月社区活动一览",
+      "game": "未定事件簿",
+      "eventDate": "2022-06-01",
+      "manifest": "projects/tot-web-c1dbed1141af/manifest.json",
+      "gameVersion": "",
+      "versionBasis": "未标明"
+    },
+    {
+      "id": "tot-web-ef127a1ef0b3",
+      "title": "【米游币抽抽乐】左然生日专场开启！",
+      "game": "未定事件簿",
+      "eventDate": "2022-04-26",
+      "manifest": "projects/tot-web-ef127a1ef0b3/manifest.json",
       "gameVersion": "",
       "versionBasis": "未标明"
     },
@@ -1848,6 +2269,24 @@
       "title": "网页活动 |「 三明治香气的梦想」开启，赢取测试资格！",
       "game": "绝区零",
       "eventDate": "2023-11-04",
+      "gameVersion": "",
+      "versionBasis": "未标明"
+    },
+    {
+      "id": "zzz-web-b65228b8c6e9",
+      "title": "「调律测试」招募活动注意事项及常见问题解答",
+      "game": "绝区零",
+      "eventDate": "2022-05-13",
+      "manifest": "projects/zzz-web-b65228b8c6e9/manifest.json",
+      "gameVersion": "",
+      "versionBasis": "未标明"
+    },
+    {
+      "id": "zzz-web-baa36d74e0ef",
+      "title": "转发：紧急新闻速报",
+      "game": "绝区零",
+      "eventDate": "2022-05-08",
+      "manifest": "projects/zzz-web-baa36d74e0ef/manifest.json",
       "gameVersion": "",
       "versionBasis": "未标明"
     }

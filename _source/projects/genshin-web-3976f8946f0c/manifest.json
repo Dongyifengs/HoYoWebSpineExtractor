@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-3976f8946f0c",
+  "title": "3.0新版本「千朵玫瑰带来的黎明」先行展示页现已开启！",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "官方网页",
+  "eventDate": "2022-08-14",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/ys/event/e20220814prev/index.html?game_biz=hk4e_cn&bbs_presentation_style=fullscreen&bbs_landscape=true&mhy_hide_status_bar=true&utm_source=bbs&utm_medium=mys&utm_campaign=arti",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2022/08/12/75276539/fb52316819cecfa0dac2babeea1bd7a7_4894204054966214594.jpg",
+    "alt": "3.0新版本「千朵玫瑰带来的黎明」先行展示页现已开启！",
+    "sourceUrl": "https://www.miyoushe.com/ys/article/27295738",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 18,
+  "textureCount": 25,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/ys/article/27295738",
+    "title": "3.0新版本「千朵玫瑰带来的黎明」先行展示页现已开启！",
+    "publishedAt": "2022-08-14",
+    "source": "https://www.miyoushe.com/ys/article/27295738"
+  },
+  "activityPeriod": "公告发布于 2022-08-14",
+  "activitySummary": "3.0新版本「千朵玫瑰带来的黎明」先行展示页现已开启！",
+  "importAudit": {
+    "files": 11,
+    "skeletons": 18,
+    "atlases": 18
+  }
+}

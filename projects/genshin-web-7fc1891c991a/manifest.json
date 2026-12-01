@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-7fc1891c991a",
+  "title": "3.1新版本「赤土之王与三朝圣者」先行展示页现已开启！",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "官方网页",
+  "eventDate": "2022-09-17",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/ys/event/e20220917prev/index.html?game_biz=hk4e_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true&utm_source=bbs&utm_medium=mys&utm_campaign=arti",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2022/09/16/75276539/3eb170483f3def3f8edd3946bc007bd3_8901769350783898233.png",
+    "alt": "3.1新版本「赤土之王与三朝圣者」先行展示页现已开启！",
+    "sourceUrl": "https://www.miyoushe.com/ys/article/29052508",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 22,
+  "textureCount": 34,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/ys/article/29052508",
+    "title": "3.1新版本「赤土之王与三朝圣者」先行展示页现已开启！",
+    "publishedAt": "2022-09-17",
+    "source": "https://www.miyoushe.com/ys/article/29052508"
+  },
+  "activityPeriod": "公告发布于 2022-09-17",
+  "activitySummary": "3.1新版本「赤土之王与三朝圣者」先行展示页现已开启！",
+  "importAudit": {
+    "files": 11,
+    "skeletons": 22,
+    "atlases": 22
+  }
+}

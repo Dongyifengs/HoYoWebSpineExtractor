@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-web-92a71f56cf1a",
+  "title": "【已发奖】「开拓！ 新地点的冒险」：AR拍照H5活动开启",
+  "subtitle": "崩坏：星穹铁道 · 国服",
+  "game": "崩坏：星穹铁道",
+  "kind": "网页活动",
+  "eventDate": "2022-04-28",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/sr/event/march7thARinvitation/index.html?game_biz=hkrpg_cn&lang=zh-cn&utm_source=omdu7",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2022/04/27/288909600/cfbc2f3c17e2cccc463a7033ddbb2d09_5389134617862269356.png",
+    "alt": "【已发奖】「开拓！ 新地点的冒险」：AR拍照H5活动开启",
+    "sourceUrl": "https://www.miyoushe.com/sr/article/21155998",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 1,
+  "textureCount": 1,
+  "tags": [
+    "崩坏：星穹铁道",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/sr/article/21155998",
+    "title": "【已发奖】「开拓！ 新地点的冒险」：AR拍照H5活动开启",
+    "publishedAt": "2022-04-28",
+    "source": "https://www.miyoushe.com/sr/article/21155998"
+  },
+  "activityPeriod": "公告发布于 2022-04-28",
+  "activitySummary": "【已发奖】「开拓！ 新地点的冒险」：AR拍照H5活动开启",
+  "importAudit": {
+    "files": 29,
+    "skeletons": 1,
+    "atlases": 1
+  }
+}

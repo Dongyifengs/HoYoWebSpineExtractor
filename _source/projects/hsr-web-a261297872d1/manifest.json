@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-web-a261297872d1",
+  "title": "「帕姆的妙用百宝箱」活动开启，参与赢取周边、漫游测试资格",
+  "subtitle": "崩坏：星穹铁道 · 国服",
+  "game": "崩坏：星穹铁道",
+  "kind": "官方网页",
+  "eventDate": "2022-04-28",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/sr/event/e20220421pamubox-yr5c/index.html?bbs_auth_required=true&bbs_presentation_style=fullscreen&utm_source=29clx",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2022/04/27/288909601/e7813682a19b868dc7b153e01f654541_1512183402387359637.png",
+    "alt": "「帕姆的妙用百宝箱」活动开启，参与赢取周边、漫游测试资格",
+    "sourceUrl": "https://www.miyoushe.com/sr/article/21170372",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 3,
+  "textureCount": 3,
+  "tags": [
+    "崩坏：星穹铁道",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/sr/article/21170372",
+    "title": "「帕姆的妙用百宝箱」活动开启，参与赢取周边、漫游测试资格",
+    "publishedAt": "2022-04-28",
+    "source": "https://www.miyoushe.com/sr/article/21170372"
+  },
+  "activityPeriod": "公告发布于 2022-04-28",
+  "activitySummary": "「帕姆的妙用百宝箱」活动开启，参与赢取周边、漫游测试资格",
+  "importAudit": {
+    "files": 11,
+    "skeletons": 3,
+    "atlases": 3
+  }
+}

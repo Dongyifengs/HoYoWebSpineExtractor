@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "bh3-web-7eee26450da1",
+  "title": "【资讯】★ 英桀扭蛋乐园现已上线 ★",
+  "subtitle": "崩坏3 · 国服",
+  "game": "崩坏3",
+  "kind": "官方网页",
+  "eventDate": "2022-08-18",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/bh3/event/e20220818twisted/index.html?game_biz=bh3_cn&utm_source=bh3gf5&bbs_presentation_style=fullscreen&bbs_auth_required=true&bbs_landscape=true&mhy_hide_status_bar=true",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2022/08/18/73565430/7662608e6c38598c16e15a7c74f98c07_5855883370679703134.png",
+    "alt": "【资讯】★ 英桀扭蛋乐园现已上线 ★",
+    "sourceUrl": "https://www.miyoushe.com/bh3/article/27499392",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 18,
+  "textureCount": 19,
+  "tags": [
+    "崩坏3",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/bh3/article/27499392",
+    "title": "【资讯】★ 英桀扭蛋乐园现已上线 ★",
+    "publishedAt": "2022-08-18",
+    "source": "https://www.miyoushe.com/bh3/article/27499392"
+  },
+  "activityPeriod": "公告发布于 2022-08-18",
+  "activitySummary": "【资讯】★ 英桀扭蛋乐园现已上线 ★",
+  "importAudit": {
+    "files": 13,
+    "skeletons": 18,
+    "atlases": 18
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-85693d8bb652",
+  "title": "【已开奖】「林间寻游」网页活动现已开启！参与得原石等奖励~",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "网页活动",
+  "eventDate": "2022-09-29",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/ys/event/e20220929-chess/index.html?game_biz=hk4e_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true&plat=mys&utm_source=bbs&utm_medium=mys&utm_campaign=arti",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2022/09/28/76387920/ac069ce21a30e34992ec5bb09e05ba8d_647789199286479254.png",
+    "alt": "【已开奖】「林间寻游」网页活动现已开启！参与得原石等奖励~",
+    "sourceUrl": "https://www.miyoushe.com/ys/article/29563734",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 26,
+  "textureCount": 26,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/ys/article/29563734",
+    "title": "【已开奖】「林间寻游」网页活动现已开启！参与得原石等奖励~",
+    "publishedAt": "2022-09-29",
+    "source": "https://www.miyoushe.com/ys/article/29563734"
+  },
+  "activityPeriod": "公告发布于 2022-09-29",
+  "activitySummary": "【已开奖】「林间寻游」网页活动现已开启！参与得原石等奖励~",
+  "importAudit": {
+    "files": 13,
+    "skeletons": 26,
+    "atlases": 26
+  }
+}

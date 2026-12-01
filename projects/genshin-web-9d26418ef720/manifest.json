@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-9d26418ef720",
+  "title": "「再小的约定，都是勇敢的开始」 - 招商银行联动H5上线",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "联动 / 联名",
+  "eventDate": "2022-12-12",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/ys/event/e20220601cmb-v4mb/index.html?game_biz=hk4e_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2022/12/09/75276539/66e1e0fd28fdec1a37a6aa60e47ce898_3691792365938037868.png",
+    "alt": "「再小的约定，都是勇敢的开始」 - 招商银行联动H5上线",
+    "sourceUrl": "https://www.miyoushe.com/ys/article/32731056",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 3,
+  "textureCount": 4,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/ys/article/32731056",
+    "title": "「再小的约定，都是勇敢的开始」 - 招商银行联动H5上线",
+    "publishedAt": "2022-12-12",
+    "source": "https://www.miyoushe.com/ys/article/32731056"
+  },
+  "activityPeriod": "公告发布于 2022-12-12",
+  "activitySummary": "「再小的约定，都是勇敢的开始」 - 招商银行联动H5上线",
+  "importAudit": {
+    "files": 13,
+    "skeletons": 3,
+    "atlases": 3
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-deda39ec806e",
+  "title": "「愿慧梦成真」——《原神》新角色：纳西妲分享H5正式上线",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "网页活动",
+  "eventDate": "2022-10-28",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/ys/event/e20221028nahida/index.html?game_biz=hk4e_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true&plat=common",
+  "cover": {
+    "url": "https://webstatic.mihoyo.com/upload/contentweb/2022/10/28/d4dfd7ad87d6f922634d896ec26c2c01_5625793171087407148.png",
+    "alt": "「愿慧梦成真」——《原神》新角色：纳西妲分享H5正式上线",
+    "sourceUrl": "https://ys.mihoyo.com/main/news/detail/117798",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 16,
+  "textureCount": 18,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://ys.mihoyo.com/main/news/detail/117798",
+    "title": "「愿慧梦成真」——《原神》新角色：纳西妲分享H5正式上线",
+    "publishedAt": "2022-10-28",
+    "source": "https://ys.mihoyo.com/main/news/detail/117798"
+  },
+  "activityPeriod": "公告发布于 2022-10-28",
+  "activitySummary": "「愿慧梦成真」——《原神》新角色：纳西妲分享H5正式上线",
+  "importAudit": {
+    "files": 13,
+    "skeletons": 16,
+    "atlases": 16
+  }
+}

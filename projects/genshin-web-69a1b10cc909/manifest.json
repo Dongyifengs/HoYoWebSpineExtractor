@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-69a1b10cc909",
+  "title": "「花开有时」——《原神》新角色：神里绫人分享H5正式上线。",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "网页活动",
+  "eventDate": "2022-03-25",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/ys/event/e20220325-ayato-c0xp/index.html?game_biz=hk4e_cn&bbs_presentation_style=fullscreen&bbs_auth_required=true&bbs_landscape=true&plat=mys",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2022/03/24/75276539/7759e4362ab1b70ba5ec8beeb6c07c6d_7488890610778163697.png",
+    "alt": "「花开有时」——《原神》新角色：神里绫人分享H5正式上线。",
+    "sourceUrl": "https://www.miyoushe.com/ys/article/19474587",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 17,
+  "textureCount": 18,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/ys/article/19474587",
+    "title": "「花开有时」——《原神》新角色：神里绫人分享H5正式上线。",
+    "publishedAt": "2022-03-25",
+    "source": "https://www.miyoushe.com/ys/article/19474587"
+  },
+  "activityPeriod": "公告发布于 2022-03-25",
+  "activitySummary": "「花开有时」——《原神》新角色：神里绫人分享H5正式上线。",
+  "importAudit": {
+    "files": 12,
+    "skeletons": 17,
+    "atlases": 17
+  }
+}

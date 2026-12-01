@@ -1,0 +1,191 @@
+{
+  "schemaVersion": 1,
+  "projectId": "genshin-web-9a57187e2131",
+  "items": [
+    {
+      "id": "97",
+      "name": "97",
+      "version": "4.0.33",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20220430-previ-xozn/vendors.0293a9ee45.js",
+        "format": "embedded-json",
+        "sizeBytes": 199054,
+        "key": "@byte:1198997",
+        "sourceSha256": "753eb4df4928be192ed5b3b177655a93798a1569773b3b31c1a525e1eb52fc48"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20220430-previ-xozn/vendors.0293a9ee45.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 4969,
+        "key": "@byte:1193673",
+        "sourceSha256": "753eb4df4928be192ed5b3b177655a93798a1569773b3b31c1a525e1eb52fc48"
+      },
+      "textures": [
+        {
+          "page": "97.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20220430-previ-xozn/images/97.2a723a28.png",
+          "sizeBytes": 1671079
+        }
+      ]
+    },
+    {
+      "id": "shouye2",
+      "name": "shouye2",
+      "version": "4.0.33",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20220430-previ-xozn/vendors.0293a9ee45.js",
+        "format": "embedded-json",
+        "sizeBytes": 571513,
+        "key": "@byte:1402996",
+        "sourceSha256": "753eb4df4928be192ed5b3b177655a93798a1569773b3b31c1a525e1eb52fc48"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20220430-previ-xozn/vendors.0293a9ee45.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 4520,
+        "key": "@byte:1398142",
+        "sourceSha256": "753eb4df4928be192ed5b3b177655a93798a1569773b3b31c1a525e1eb52fc48"
+      },
+      "textures": [
+        {
+          "page": "Shouye2.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20220430-previ-xozn/images/Shouye2.f569351d.png",
+          "sizeBytes": 240482
+        },
+        {
+          "page": "Shouye2_2.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20220430-previ-xozn/images/Shouye2_2.3342cec6.png",
+          "sizeBytes": 1609860
+        },
+        {
+          "page": "Shouye2_3.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20220430-previ-xozn/images/Shouye2_3.f6629f00.png",
+          "sizeBytes": 302430
+        },
+        {
+          "page": "Shouye2_4.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20220430-previ-xozn/images/Shouye2_4.4fa9d244.png",
+          "sizeBytes": 180187
+        }
+      ]
+    },
+    {
+      "id": "xiao",
+      "name": "xiao",
+      "version": "4.0.33",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20220430-previ-xozn/vendors.0293a9ee45.js",
+        "format": "embedded-json",
+        "sizeBytes": 218575,
+        "key": "@byte:1978184",
+        "sourceSha256": "753eb4df4928be192ed5b3b177655a93798a1569773b3b31c1a525e1eb52fc48"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20220430-previ-xozn/vendors.0293a9ee45.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2724,
+        "key": "@byte:1975268",
+        "sourceSha256": "753eb4df4928be192ed5b3b177655a93798a1569773b3b31c1a525e1eb52fc48"
+      },
+      "textures": [
+        {
+          "page": "xiao.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20220430-previ-xozn/images/xiao.2c9838db.png",
+          "sizeBytes": 1357752
+        }
+      ]
+    },
+    {
+      "id": "yelan",
+      "name": "yelan",
+      "version": "4.0.33",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20220430-previ-xozn/vendors.0293a9ee45.js",
+        "format": "embedded-json",
+        "sizeBytes": 347257,
+        "key": "@byte:2201849",
+        "sourceSha256": "753eb4df4928be192ed5b3b177655a93798a1569773b3b31c1a525e1eb52fc48"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20220430-previ-xozn/vendors.0293a9ee45.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 4627,
+        "key": "@byte:2196886",
+        "sourceSha256": "753eb4df4928be192ed5b3b177655a93798a1569773b3b31c1a525e1eb52fc48"
+      },
+      "textures": [
+        {
+          "page": "yelan.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20220430-previ-xozn/images/yelan.fb8f000a.png",
+          "sizeBytes": 2309720
+        }
+      ]
+    },
+    {
+      "id": "yidou",
+      "name": "yidou",
+      "version": "4.0.33",
+      "animations": [
+        "daiji"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20220430-previ-xozn/vendors.0293a9ee45.js",
+        "format": "embedded-json",
+        "sizeBytes": 214572,
+        "key": "@byte:2553212",
+        "sourceSha256": "753eb4df4928be192ed5b3b177655a93798a1569773b3b31c1a525e1eb52fc48"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20220430-previ-xozn/vendors.0293a9ee45.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3340,
+        "key": "@byte:2549631",
+        "sourceSha256": "753eb4df4928be192ed5b3b177655a93798a1569773b3b31c1a525e1eb52fc48"
+      },
+      "textures": [
+        {
+          "page": "yidou.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20220430-previ-xozn/images/yidou.54ff3bf2.png",
+          "sizeBytes": 598903
+        }
+      ]
+    }
+  ]
+}

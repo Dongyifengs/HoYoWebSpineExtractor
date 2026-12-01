@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-2c45100bac3c",
+  "title": "2.5新版本「薄樱初绽时」先行展示页现已开启！",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "官方网页",
+  "eventDate": "2022-02-07",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/ys/event/e20220207-previ/index.html?game_biz=hk4e_cn&bbs_presentation_style=fullscreen&bbs_landscape=true&utm_source=bbs&utm_medium=mys&utm_campaign=arti",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2022/02/07/75276539/785221746abd807a9a577e7fcb7cd46e_3514896076198327294.jpg",
+    "alt": "2.5新版本「薄樱初绽时」先行展示页现已开启！",
+    "sourceUrl": "https://www.miyoushe.com/ys/article/17220020",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 10,
+  "textureCount": 18,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/ys/article/17220020",
+    "title": "2.5新版本「薄樱初绽时」先行展示页现已开启！",
+    "publishedAt": "2022-02-07",
+    "source": "https://www.miyoushe.com/ys/article/17220020"
+  },
+  "activityPeriod": "公告发布于 2022-02-07",
+  "activitySummary": "2.5新版本「薄樱初绽时」先行展示页现已开启！",
+  "importAudit": {
+    "files": 9,
+    "skeletons": 10,
+    "atlases": 10
+  }
+}

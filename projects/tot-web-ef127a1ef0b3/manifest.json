@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "tot-web-ef127a1ef0b3",
+  "title": "【米游币抽抽乐】左然生日专场开启！",
+  "subtitle": "未定事件簿 · 国服",
+  "game": "未定事件簿",
+  "kind": "官方网页",
+  "eventDate": "2022-04-26",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/bbs/event/bbs-supplybox/index.html?bbs_presentation_style=fullscreen&bbs_auth_required=true&act_id=e202204242254391&utm_source=mys&utm_medium=article&utm_campaign=4",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2022/04/25/76089446/8d235dc98c9d8dfbed8883cb55c9aa9c_1042918689589270929.png",
+    "alt": "【米游币抽抽乐】左然生日专场开启！",
+    "sourceUrl": "https://www.miyoushe.com/wd/article/21069935",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 1,
+  "textureCount": 1,
+  "tags": [
+    "未定事件簿",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/wd/article/21069935",
+    "title": "【米游币抽抽乐】左然生日专场开启！",
+    "publishedAt": "2022-04-26",
+    "source": "https://www.miyoushe.com/wd/article/21069935"
+  },
+  "activityPeriod": "公告发布于 2022-04-26",
+  "activitySummary": "【米游币抽抽乐】左然生日专场开启！",
+  "importAudit": {
+    "files": 8,
+    "skeletons": 1,
+    "atlases": 1
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-3a3a543a3648",
+  "title": "2.8新版本「仲夏！幻夜？奇想曲！」先行展示页现已开启！",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "官方网页",
+  "eventDate": "2022-07-03",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/ys/event/e20220703prev-wiz6/index.html?game_biz=hk4e_cn&bbs_presentation_style=fullscreen&bbs_landscape=true&mhy_hide_status_bar=true&utm_source=bbs&utm_medium=mys&utm_campaign=arti",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2022/07/01/75276539/af95d1cabd8230c09515d3d8fa1b9b0a_4902754494814563845.jpg",
+    "alt": "2.8新版本「仲夏！幻夜？奇想曲！」先行展示页现已开启！",
+    "sourceUrl": "https://www.miyoushe.com/ys/article/24980229",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 16,
+  "textureCount": 24,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/ys/article/24980229",
+    "title": "2.8新版本「仲夏！幻夜？奇想曲！」先行展示页现已开启！",
+    "publishedAt": "2022-07-03",
+    "source": "https://www.miyoushe.com/ys/article/24980229"
+  },
+  "activityPeriod": "公告发布于 2022-07-03",
+  "activitySummary": "2.8新版本「仲夏！幻夜？奇想曲！」先行展示页现已开启！",
+  "importAudit": {
+    "files": 9,
+    "skeletons": 16,
+    "atlases": 16
+  }
+}

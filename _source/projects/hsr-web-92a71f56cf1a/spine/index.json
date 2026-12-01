@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "projectId": "hsr-web-92a71f56cf1a",
+  "items": [
+    {
+      "id": "sanyue7",
+      "name": "sanyue7",
+      "version": "4.0.33",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/sr/event/march7thARinvitation/index.ca902b9151.js",
+        "format": "embedded-json",
+        "sizeBytes": 211995,
+        "key": "@byte:5788672",
+        "sourceSha256": "9e3eb512d5f3ea1c9e4c72cbdcf76576090b1395cc3ed5deb6bf9566e45ca39f"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/sr/event/march7thARinvitation/vendors.0b871bb516.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 6089,
+        "key": "@byte:2461748",
+        "sourceSha256": "a7519ac7d5924e69cf660e52e4579a03281989586809934c52bdab9fa8923f3b"
+      },
+      "textures": [
+        {
+          "page": "sanyue7.png",
+          "url": "https://webstatic.mihoyo.com/sr/event/march7thARinvitation/images/sanyue7.8fef1d58.png",
+          "sizeBytes": 2150192
+        }
+      ]
+    }
+  ]
+}

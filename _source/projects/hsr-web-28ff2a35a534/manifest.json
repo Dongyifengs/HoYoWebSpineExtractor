@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-web-28ff2a35a534",
+  "title": "AR拍照H5征集活动即将结束",
+  "subtitle": "崩坏：星穹铁道 · 国服",
+  "game": "崩坏：星穹铁道",
+  "kind": "网页活动",
+  "eventDate": "2022-05-15",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://sr.mihoyo.com/ad?bbs_auth_required=true&bbs_landscape=false&utm_source=bbs&utm_medium=mys&utm_campaign=post#/",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2022/05/13/288909601/a46f4781c5891cbdac5f79f25f482092_77399826285103299.png",
+    "alt": "AR拍照H5征集活动即将结束",
+    "sourceUrl": "https://www.miyoushe.com/sr/article/22430639",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 11,
+  "textureCount": 26,
+  "tags": [
+    "崩坏：星穹铁道",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/sr/article/22430639",
+    "title": "AR拍照H5征集活动即将结束",
+    "publishedAt": "2022-05-15",
+    "source": "https://www.miyoushe.com/sr/article/22430639"
+  },
+  "activityPeriod": "公告发布于 2022-05-15",
+  "activitySummary": "AR拍照H5征集活动即将结束",
+  "importAudit": {
+    "files": 44,
+    "skeletons": 11,
+    "atlases": 10
+  }
+}

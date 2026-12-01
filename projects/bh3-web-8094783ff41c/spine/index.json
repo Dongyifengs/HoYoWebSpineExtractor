@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "projectId": "bh3-web-8094783ff41c",
+  "items": [
+    {
+      "id": "loading_ely",
+      "name": "loading_ely",
+      "version": "4.0.33",
+      "animations": [
+        "loading",
+        "player"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20220820concert/index_23a0f9ebc08801763a7a.js",
+        "format": "embedded-json",
+        "sizeBytes": 89261,
+        "key": "@byte:812333",
+        "sourceSha256": "9266126f2ed93e24a349446d03dbbe1baa6067d85d83ae5d9cc721b7d9d24481"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20220820concert/vendors_0db1dc67a54ca108a8ba.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1163,
+        "key": "@byte:1255145",
+        "sourceSha256": "882d658810ec15e6d7543ef0b80005a47a3c0a224b513108986a1101b2dad231"
+      },
+      "textures": [
+        {
+          "page": "loading_ely.png",
+          "url": "https://webstatic.mihoyo.com/bh3/event/e20220820concert/images/loading_ely.8d0e8fb9..png",
+          "sizeBytes": 449401
+        }
+      ]
+    }
+  ]
+}

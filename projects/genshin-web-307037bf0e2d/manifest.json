@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-307037bf0e2d",
+  "title": "「回应心意之舞」——《原神》新角色：妮露分享H5正式上线",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "网页活动",
+  "eventDate": "2022-10-08",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/ys/event/e20221008nilou/index.html?game_biz=hk4e_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true&plat=mys",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2022/10/07/75276539/2c77e8ab8d21233bd4f79945d181de61_5537804475921894857.jpg",
+    "alt": "「回应心意之舞」——《原神》新角色：妮露分享H5正式上线",
+    "sourceUrl": "https://www.miyoushe.com/ys/article/30038799",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 8,
+  "textureCount": 9,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/ys/article/30038799",
+    "title": "「回应心意之舞」——《原神》新角色：妮露分享H5正式上线",
+    "publishedAt": "2022-10-08",
+    "source": "https://www.miyoushe.com/ys/article/30038799"
+  },
+  "activityPeriod": "公告发布于 2022-10-08",
+  "activitySummary": "「回应心意之舞」——《原神》新角色：妮露分享H5正式上线",
+  "importAudit": {
+    "files": 13,
+    "skeletons": 8,
+    "atlases": 8
+  }
+}
