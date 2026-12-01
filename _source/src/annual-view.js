@@ -102,11 +102,13 @@ export function renderAudit(host, report, projectUrl) {
       const row = node('article', 'sync-row');
       const title = node('strong', '', item.title);
       const scan = item.attempts ? `扫描 ${item.attempts} 次` : item.projectId ? '已有索引' : '';
-      const meta = node('p', 'field-note', [item.game, item.date || '常设页面', versionLabel(item), item.activityType, item.partial ? '部分素材可预览' : labels[item.status], scan].filter(Boolean).join(' · '));
+      const snapshot = item.activityType === '常设页快照';
+      const day = snapshot ? `核验于 ${item.date}` : item.date || '常设页面';
+      const meta = node('p', 'field-note', [item.game, day, versionLabel(item), item.activityType, item.partial ? '部分素材可预览' : labels[item.status], scan].filter(Boolean).join(' · '));
       row.append(title, meta);
       const links = [
         ['原网页', item.url !== item.article && item.url, true],
-        ['来源', item.article, true],
+        [snapshot ? '官方原址' : '来源', item.article, true],
         ['关联公告', item.referringArticle, true],
         ['常设页原址', item.snapshotUrl && item.snapshotUrl !== item.url && item.snapshotUrl, true],
         ['预览', item.projectId && projectUrl(item.projectId)],

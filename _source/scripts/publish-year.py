@@ -215,6 +215,21 @@ def correct_snapshot_event(event, aliases, sources, manifests):
 def update_snapshot_report(report, catalog, sources, manifests):
     for event in report["events"]:
         correct_snapshot_event(event, catalog["projectAliases"], sources, manifests)
+    indexed = {e["projectId"]: e for e in report["events"] if e.get("status") == "indexed" and e.get("projectId")}
+    year = str(report["year"])
+    through = report.get("through", year + "-12-31")
+    for ident, manifest in manifests.items():
+        day = manifest["eventDate"]
+        if not manifest.get("snapshot") or day[:4] != year or day > through:
+            continue
+        event = indexed.get(ident)
+        if event is None:
+            event = {"projectId": ident, "status": "indexed", "attempts": 0, "postersRead": 0}
+            report["events"].append(event)
+        event.update(game=manifest["game"], date=day, title=manifest["title"], region="cn",
+                     url=manifest["sourceUrl"], article=manifest["sourceUrl"],
+                     activityType="常设页快照", gameVersion="", versionBasis="未标明")
+        event.pop("versionSource", None)
     report["counts"] = dict(Counter(e["status"] for e in report["events"]))
     projects = Counter(m["game"] for m in manifests.values()
                        if m["eventDate"][:4] == str(report["year"]))
@@ -416,7 +431,7 @@ def publish(through, checked_on=None, supplements=()):
             event["partial"] = True
         if row.get("evidence"):
             event["note"] = row["evidence"][:270]
-        if data.get("message"):
+        elif data.get("message"):
             event["note"] = data["message"][:270]
         if confirmed_snapshot:
             event["url"] = row["url"]

@@ -143,7 +143,7 @@ def page_url(raw):
         p.hostname in SKIP_HOST
         or p.hostname.startswith(("prod-vod", "vod-", "pay."))
         or re.search(
-            r"\.(?:png|jpe?g|gif|webp|svg|avif|zip|apk|mp[34]|pdf|css|exe|ogg)(?:$|/)",
+            r"\.(?:png|jpe?g|gif|webp|svg|avif|ico|zip|apk|mp[34]|pdf|css|exe|ogg)(?:$|/)",
             p.path,
             re.I,
         )

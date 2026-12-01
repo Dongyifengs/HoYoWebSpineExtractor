@@ -15,11 +15,10 @@
     "源初之结"
   ],
   "counts": {
-    "indexed": 105,
+    "indexed": 112,
     "empty": 290,
     "announcement": 157,
     "title": 150,
-    "unmatched": 3,
     "unresolved": 42,
     "appOnly": 22,
     "external": 7,
@@ -454,7 +453,7 @@
         "listed": 3088,
         "unread": 1014,
         "channels": 6,
-        "projects": 43
+        "projects": 44
       },
       {
         "game": "崩坏：星穹铁道",
@@ -462,7 +461,7 @@
         "listed": 2361,
         "unread": 1062,
         "channels": 7,
-        "projects": 21
+        "projects": 22
       },
       {
         "game": "绝区零",
@@ -478,7 +477,7 @@
         "listed": 2241,
         "unread": 968,
         "channels": 8,
-        "projects": 12
+        "projects": 13
       },
       {
         "game": "崩坏学园2",
@@ -1290,33 +1289,31 @@
       "date": "2024-01-17",
       "title": "【米游币祈愿盒】未定事件簿奖品上新！",
       "region": "cn",
-      "url": "https://webstatic.mihoyo.com/bbs/event/mihoyo-coin/index.html?mhy_presentation_style=fullscreen&mhy_auth_required=true&biz=wd&utm_source=bbs&utm_medium=mys&utm_campaign=arti",
+      "url": "https://webstatic.mihoyo.com/bbs/event/mihoyo-coin/detail.html?biz=wd",
       "article": "https://www.miyoushe.com/wd/article/48038342",
-      "status": "unmatched",
-      "attempts": 3,
-      "activityType": "其他公开入口",
+      "status": "indexed",
+      "attempts": 1,
+      "activityType": "米游币祈愿盒",
       "postersRead": 0,
       "gameVersion": "",
       "versionBasis": "未标明",
-      "note": "chouchoule.png：贴图地址尚未唯一确认",
-      "skeletons": 1
+      "projectId": "tot-web-4ff490e02c77"
     },
     {
       "game": "原神",
       "date": "2024-01-17",
       "title": "【米游币祈愿盒】原神周边礼包上新！",
       "region": "cn",
-      "url": "https://webstatic.mihoyo.com/bbs/event/mihoyo-coin/index.html?mhy_presentation_style=fullscreen&mhy_auth_required=true&biz=ys&utm_source=bbs&utm_medium=mys&utm_campaign=arti",
+      "url": "https://webstatic.mihoyo.com/bbs/event/mihoyo-coin/detail.html?biz=ys",
       "article": "https://www.miyoushe.com/ys/article/48038341",
-      "status": "unmatched",
-      "attempts": 2,
-      "activityType": "其他公开入口",
+      "status": "indexed",
+      "attempts": 1,
+      "activityType": "米游币祈愿盒",
       "postersRead": 0,
       "gameVersion": "4.3",
       "versionBasis": "按同期版本公告归类",
       "versionSource": "https://www.miyoushe.com/ys/article/46718586",
-      "note": "chouchoule.png：贴图地址尚未唯一确认",
-      "skeletons": 1
+      "projectId": "genshin-web-8fe6513bf376"
     },
     {
       "game": "原神",
@@ -12780,20 +12777,19 @@
     },
     {
       "game": "崩坏：星穹铁道",
-      "date": "2024-05-15",
+      "date": "2024-01-17",
       "title": "【米游币祈愿盒】崩坏：星穹铁道周边礼包上新！",
       "region": "cn",
-      "url": "https://webstatic.mihoyo.com/bbs/event/mihoyo-coin/index.html?mhy_presentation_style=fullscreen&mhy_auth_required=true&biz=sr&utm_source=bbs&utm_medium=mys&utm_campaign=arti",
-      "article": "https://www.miyoushe.com/sr/article/52881624",
-      "status": "unmatched",
-      "attempts": 2,
-      "activityType": "官方网页",
+      "url": "https://webstatic.mihoyo.com/bbs/event/mihoyo-coin/detail.html?biz=sr",
+      "article": "https://www.miyoushe.com/sr/article/48038343",
+      "status": "indexed",
+      "attempts": 1,
+      "activityType": "米游币祈愿盒",
       "postersRead": 0,
-      "gameVersion": "2.2",
+      "gameVersion": "1.6",
       "versionBasis": "按同期版本公告归类",
-      "versionSource": "https://sr.mihoyo.com/news/123643",
-      "note": "chouchoule.png：贴图地址尚未唯一确认",
-      "skeletons": 1
+      "versionSource": "https://www.miyoushe.com/sr/article/46983119",
+      "projectId": "hsr-web-208d885df20f"
     },
     {
       "game": "崩坏：星穹铁道",
@@ -12825,6 +12821,70 @@
       "gameVersion": "",
       "versionBasis": "未标明",
       "note": "国服官方合作公告海报二维码直达上海交通卡周年卡面。已读取网页、入口、eventLayout 与 template2Index 路由脚本和样式共 10 个，发现 0 处 Spine 格式线索，读取失败 0 个。"
+    },
+    {
+      "game": "崩坏3",
+      "date": "2024-01-17",
+      "title": "【米游币祈愿盒】崩坏3奖品上新！",
+      "region": "cn",
+      "url": "https://webstatic.mihoyo.com/bbs/event/mihoyo-coin/detail.html?biz=bh3",
+      "article": "https://www.miyoushe.com/bh3/article/48038339",
+      "status": "indexed",
+      "attempts": 1,
+      "activityType": "米游币祈愿盒",
+      "postersRead": 0,
+      "gameVersion": "7.2",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/bh3/article/46769321",
+      "projectId": "bh3-web-7d3b82481dc8"
+    },
+    {
+      "game": "崩坏3",
+      "date": "2024-01-17",
+      "title": "【米游币祈愿盒】崩坏3奖品上新！",
+      "region": "cn",
+      "url": "https://webstatic.mihoyo.com/bbs/event/mihoyo-coin/detail.html?biz=bh3",
+      "article": "https://www.miyoushe.com/bh3/article/48038339",
+      "status": "indexed",
+      "attempts": 1,
+      "activityType": "米游币祈愿盒",
+      "postersRead": 0,
+      "gameVersion": "7.2",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/bh3/article/46769321",
+      "projectId": "bh3-web-7d3b82481dc8"
+    },
+    {
+      "game": "原神",
+      "date": "2024-01-17",
+      "title": "【米游币祈愿盒】原神周边礼包上新！",
+      "region": "cn",
+      "url": "https://webstatic.mihoyo.com/bbs/event/mihoyo-coin/detail.html?biz=ys",
+      "article": "https://www.miyoushe.com/ys/article/48038341",
+      "status": "indexed",
+      "attempts": 1,
+      "activityType": "米游币祈愿盒",
+      "postersRead": 0,
+      "gameVersion": "4.3",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/ys/article/46718586",
+      "projectId": "genshin-web-8fe6513bf376"
+    },
+    {
+      "game": "崩坏：星穹铁道",
+      "date": "2024-01-17",
+      "title": "【米游币祈愿盒】崩坏：星穹铁道周边礼包上新！",
+      "region": "cn",
+      "url": "https://webstatic.mihoyo.com/bbs/event/mihoyo-coin/detail.html?biz=sr",
+      "article": "https://www.miyoushe.com/sr/article/48038343",
+      "status": "indexed",
+      "attempts": 1,
+      "activityType": "米游币祈愿盒",
+      "postersRead": 0,
+      "gameVersion": "1.6",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.miyoushe.com/sr/article/46983119",
+      "projectId": "hsr-web-208d885df20f"
     },
     {
       "game": "未定事件簿",

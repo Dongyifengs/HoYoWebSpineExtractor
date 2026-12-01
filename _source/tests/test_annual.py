@@ -1,8 +1,11 @@
 import importlib
+import hashlib
 import json
+import shutil
 import sys
 import unittest
 from pathlib import Path
+from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 import httpx
@@ -14,6 +17,67 @@ publisher = importlib.import_module("publish-year")
 
 
 class AnnualTests(unittest.IsolatedAsyncioTestCase):
+    def test_each_verified_snapshot_is_listed_once_by_verification_date(self):
+        url = "https://yyjl.mihoyo.com/"
+        observed = {"game": "因缘精灵", "snapshot": {"sequence": 1}, "eventDate": "2026-11-30",
+                    "title": "官网快照", "sourceUrl": url}
+        manifests = {"snapshot-1": observed, "snapshot-2": {**observed, "sourceUrl": url + "roles"},
+                     "future": {**observed, "eventDate": "2026-12-15"}, "older": {**observed, "eventDate": "2025-05-05"}}
+        existing = {"projectId": "snapshot-2", "status": "indexed", "date": "",
+                    "url": url + "roles", "article": url + "roles"}
+        announcement = {**existing, "projectId": "snapshot-1", "date": "2026-02-26",
+                        "url": url, "article": "https://www.miyoushe.com/hna/article/73558158"}
+        report = {"year": 2026, "through": "2026-12-01", "events": [announcement, existing]}
+        for _ in range(2):
+            publisher.update_snapshot_report(report, {"projectAliases": {}}, {}, manifests)
+            self.assertEqual(report["counts"], {"snapshotOnly": 1, "indexed": 2})
+            indexed = [r for r in report["events"] if r["status"] == "indexed"]
+            self.assertCountEqual([r["projectId"] for r in indexed], ["snapshot-1", "snapshot-2"])
+            for row in indexed:
+                self.assertEqual((row["article"], row["url"], row["date"], row["activityType"]),
+                                 (manifests[row["projectId"]]["sourceUrl"], row["article"], "2026-11-30", "常设页快照"))
+            self.assertEqual(announcement["snapshotId"], "snapshot-1")
+            self.assertTrue(announcement["article"].endswith("73558158"))
+
+    def test_specific_activity_metadata_wins_when_republishing_existing_assets(self):
+        ident = "zzz-web-52983cce3e99"
+        src = publisher.ROOT
+        seed = next(r for r in inventory.read_json(src / "scripts/importer/confirmed-entries.json")
+                    if r.get("display") and "箱庭之内" in r["title"])
+        with TemporaryDirectory() as temp, patch.object(publisher, "ROOT", Path(temp)):
+            root = Path(temp)
+            folder = root / "projects" / ident
+            shutil.copytree(src / "projects" / ident, folder)
+            manifest = inventory.read_json(folder / "manifest.json")
+            manifest.update(title="测试招募", kind="官方网页")
+            inventory.write_json(folder / "manifest.json", manifest)
+            cover = manifest["cover"]
+            index = folder / "spine/index.json"
+            before = index.read_bytes()
+            inventory.write_json(root / "catalog.json", {"projects": [{"id": ident, "manifest": f"projects/{ident}/manifest.json"}]})
+            inventory.write_json(root / "scripts/importer/snapshot-attributions.json", [])
+            inventory.write_json(root / "scripts/importer/confirmed-entries.json", [seed])
+            cache = root / ".cache/annual-2024"
+            inventory.write_json(cache / "versions.json", {})
+            row = {**seed, "title": "测试招募", "key": "8|活动", "cover": "", "region": "cn",
+                   "article": "https://www.miyoushe.com/zzz/article/50400991"}
+            inventory.write_json(cache / "entries.json", [row])
+            path = scanner.result_path(cache, row)
+            items = json.loads(before)["items"]
+            inventory.write_json(path, {"status": "detected", "url": seed["url"], "items": items})
+            inventory.write_json(cache / "verified" / path.name,
+                                 {"signature": hashlib.sha256(path.read_bytes()).hexdigest(), "accepted": len(items)})
+            for _ in range(2):
+                publisher.publish("2024-12-31", "2026-12-01")
+                current = inventory.read_json(folder / "manifest.json")
+                self.assertEqual((current["title"], current["kind"]), (seed["title"], seed["activityType"]))
+                self.assertEqual(current["officialArticle"]["url"], seed["article"])
+                self.assertEqual((current["cover"]["url"], current["cover"]["sourceUrl"]), (cover["url"], cover["sourceUrl"]))
+                self.assertEqual(index.read_bytes(), before)
+                event, = inventory.read_json(root / "public/history/2024.json")["events"]
+                self.assertEqual((event["projectId"], event["title"], event["activityType"]), (ident, seed["title"], seed["activityType"]))
+                self.assertEqual(event["referringArticle"], row["article"])
+
     def test_legacy_alias_is_excluded_from_catalog_and_report(self):
         url = "https://sr.mihoyo.com/ad"
         article = "https://www.miyoushe.com/sr/article/42"
@@ -99,8 +163,6 @@ class AnnualTests(unittest.IsolatedAsyncioTestCase):
         self.assertNotEqual(key(base + "first"), key(base + "second"))
 
     def test_confirmed_entry_uses_its_own_anniversary(self):
-        from tempfile import TemporaryDirectory
-
         url = "https://act.mihoyo.com/bbs/event/coin/detail.html?biz=wd"
         key = "4|" + inventory.identity(url)
         entries = [
