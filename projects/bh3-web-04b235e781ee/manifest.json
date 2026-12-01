@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "bh3-web-04b235e781ee",
+  "title": "【资讯】V5.2无限命途｜新版本内容前瞻",
+  "subtitle": "崩坏3 · 国服",
+  "game": "崩坏3",
+  "kind": "官方网页",
+  "eventDate": "2021-09-20",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/bh3/event/e20210920new/index.html?game_biz=bh3_cn&lang=zh-cn&bbs_presentation_style=fullscreen&mhy_landscape=true#/",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2021/09/19/73565430/2895c2fc9eb2f8b69bf3fab4824e1e8c_1427112875116435666.jpg",
+    "alt": "【资讯】V5.2无限命途｜新版本内容前瞻",
+    "sourceUrl": "https://www.miyoushe.com/bh3/article/9729226",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 2,
+  "textureCount": 3,
+  "tags": [
+    "崩坏3",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/bh3/article/9729226",
+    "title": "【资讯】V5.2无限命途｜新版本内容前瞻",
+    "publishedAt": "2021-09-20",
+    "source": "https://www.miyoushe.com/bh3/article/9729226"
+  },
+  "activityPeriod": "公告发布于 2021-09-20",
+  "activitySummary": "【资讯】V5.2无限命途｜新版本内容前瞻",
+  "importAudit": {
+    "files": 8,
+    "skeletons": 2,
+    "atlases": 2
+  }
+}

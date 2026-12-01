@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "tot-web-6fce7d32719d",
+  "title": "【抽抽乐】未定事件簿专场抽抽乐开启",
+  "subtitle": "未定事件簿 · 国服",
+  "game": "未定事件簿",
+  "kind": "官方网页",
+  "eventDate": "2021-08-13",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/bbs/event/bbs-supplybox/index.html?bbs_presentation_style=fullscreen&bbs_auth_required=true&act_id=e202108091708121&utm_source=mys&utm_medium=article&utm_campaign=4",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2021/08/13/76089446/6d02b930510792cb3febebdc4394e9a8_3822403422976633243.jpeg",
+    "alt": "【抽抽乐】未定事件簿专场抽抽乐开启",
+    "sourceUrl": "https://www.miyoushe.com/wd/article/8446672",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 1,
+  "textureCount": 1,
+  "tags": [
+    "未定事件簿",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/wd/article/8446672",
+    "title": "【抽抽乐】未定事件簿专场抽抽乐开启",
+    "publishedAt": "2021-08-13",
+    "source": "https://www.miyoushe.com/wd/article/8446672"
+  },
+  "activityPeriod": "公告发布于 2021-08-13",
+  "activitySummary": "【抽抽乐】未定事件簿专场抽抽乐开启",
+  "importAudit": {
+    "files": 8,
+    "skeletons": 1,
+    "atlases": 1
+  }
+}

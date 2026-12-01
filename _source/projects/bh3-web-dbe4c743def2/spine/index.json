@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "projectId": "bh3-web-dbe4c743def2",
+  "items": [
+    {
+      "id": "paopao",
+      "name": "paopao",
+      "version": "3.8.99",
+      "animations": [
+        "in",
+        "loop",
+        "out"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20210129preview/vendors_bee81580d69f07bdb5c2.js",
+        "format": "embedded-json",
+        "sizeBytes": 2648,
+        "key": "@byte:1073254",
+        "sourceSha256": "20d352f3ac7053e355569c7381b2ed1cde4adfcfaa0301dc3d1397f6b4d92c52"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20210129preview/vendors_bee81580d69f07bdb5c2.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 437,
+        "key": "@byte:1072746",
+        "sourceSha256": "20d352f3ac7053e355569c7381b2ed1cde4adfcfaa0301dc3d1397f6b4d92c52"
+      },
+      "textures": [
+        {
+          "page": "pop.png",
+          "url": "https://webstatic.mihoyo.com/bh3/event/e20210129preview/bundle_322f2943eaa698fae4e5.js",
+          "format": "embedded-image",
+          "sizeBytes": 650,
+          "key": "@byte:55260",
+          "sourceSha256": "2726c28045f21e1667d30dce9a6f0995eecc0546aa9238343f2d5cf56868aa61"
+        }
+      ]
+    }
+  ]
+}

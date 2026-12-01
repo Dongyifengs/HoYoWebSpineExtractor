@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-55517ccf94ea",
+  "title": "2.2新版本「雾海悬谜境」先行展示页现已开启！",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "官方网页",
+  "eventDate": "2021-10-04",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/ys/event/e20211004-preview/index.html?game_biz=hk4e_cn&bbs_presentation_style=fullscreen&bbs_landscape=true&utm_source=bbs&utm_medium=mys&utm_campaign=arti",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2021/09/30/75276539/b978124263aff0ac2ccc8e5b5d743729_2046413121683476453.jpg",
+    "alt": "2.2新版本「雾海悬谜境」先行展示页现已开启！",
+    "sourceUrl": "https://www.miyoushe.com/ys/article/10288185",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 6,
+  "textureCount": 17,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/ys/article/10288185",
+    "title": "2.2新版本「雾海悬谜境」先行展示页现已开启！",
+    "publishedAt": "2021-10-04",
+    "source": "https://www.miyoushe.com/ys/article/10288185"
+  },
+  "activityPeriod": "公告发布于 2021-10-04",
+  "activitySummary": "2.2新版本「雾海悬谜境」先行展示页现已开启！",
+  "importAudit": {
+    "files": 8,
+    "skeletons": 6,
+    "atlases": 6
+  }
+}

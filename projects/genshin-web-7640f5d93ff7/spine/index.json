@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "projectId": "genshin-web-7640f5d93ff7",
+  "items": [
+    {
+      "id": "slime_loading",
+      "name": "slime_loading",
+      "version": "3.8.99",
+      "animations": [
+        "daiji",
+        "feizou"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20210122-slime/vendors.6cdc281cde.js",
+        "format": "embedded-json",
+        "sizeBytes": 103951,
+        "key": "@byte:400601",
+        "sourceSha256": "902ee2cfffebc6939fc1fa2a211cc96c2c817344531aad8b844eef38b0cf6bd8"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20210122-slime/vendors.6cdc281cde.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2939,
+        "key": "@byte:397430",
+        "sourceSha256": "902ee2cfffebc6939fc1fa2a211cc96c2c817344531aad8b844eef38b0cf6bd8"
+      },
+      "textures": [
+        {
+          "page": "feng.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20210122-slime/images/feng.d23adfbf.png",
+          "sizeBytes": 459611
+        }
+      ]
+    }
+  ]
+}

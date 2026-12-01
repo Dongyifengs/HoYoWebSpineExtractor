@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-ad3893d2c9a1",
+  "title": "2.3新版本「皑尘与雪影」先行展示页现已开启！",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "官方网页",
+  "eventDate": "2021-11-13",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/ys/event/e20211113pre/index.html?game_biz=hk4e_cn&bbs_presentation_style=fullscreen&bbs_landscape=true&utm_source=bbs&utm_medium=mys&utm_campaign=arti",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2021/11/13/75276539/cdea9f9b1eb766694530f57659c87789_3407334569585293209.jpg",
+    "alt": "2.3新版本「皑尘与雪影」先行展示页现已开启！",
+    "sourceUrl": "https://www.miyoushe.com/ys/article/11913061",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 24,
+  "textureCount": 31,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/ys/article/11913061",
+    "title": "2.3新版本「皑尘与雪影」先行展示页现已开启！",
+    "publishedAt": "2021-11-13",
+    "source": "https://www.miyoushe.com/ys/article/11913061"
+  },
+  "activityPeriod": "公告发布于 2021-11-13",
+  "activitySummary": "2.3新版本「皑尘与雪影」先行展示页现已开启！",
+  "importAudit": {
+    "files": 10,
+    "skeletons": 26,
+    "atlases": 26,
+    "issues": [
+      "ice1.png：贴图地址尚未唯一确认",
+      "ice3.png：贴图地址尚未唯一确认"
+    ]
+  }
+}

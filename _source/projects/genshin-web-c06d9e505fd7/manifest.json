@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-c06d9e505fd7",
+  "title": "「云中鹤影」——《原神》新角色：申鹤分享H5正式上线。",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "网页活动",
+  "eventDate": "2021-12-31",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/ys/event/e20211231shenh/index.html?game_biz=hk4e_cn&bbs_presentation_style=fullscreen&bbs_auth_required=true&bbs_landscape=true&plat=mys",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2021/12/30/75276539/ca8e91c36f5229203f30cf89ffb1f034_3237114309223299241.jpg",
+    "alt": "「云中鹤影」——《原神》新角色：申鹤分享H5正式上线。",
+    "sourceUrl": "https://www.miyoushe.com/ys/article/13891706",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 31,
+  "textureCount": 31,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/ys/article/13891706",
+    "title": "「云中鹤影」——《原神》新角色：申鹤分享H5正式上线。",
+    "publishedAt": "2021-12-31",
+    "source": "https://www.miyoushe.com/ys/article/13891706"
+  },
+  "activityPeriod": "公告发布于 2021-12-31",
+  "activitySummary": "「云中鹤影」——《原神》新角色：申鹤分享H5正式上线。",
+  "importAudit": {
+    "files": 13,
+    "skeletons": 31,
+    "atlases": 31
+  }
+}

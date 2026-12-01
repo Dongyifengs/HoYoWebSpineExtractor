@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "bh3-web-dbe4c743def2",
+  "title": "【资讯】「唯我独尊」新版本内容前瞻",
+  "subtitle": "崩坏3 · 国服",
+  "game": "崩坏3",
+  "kind": "官方网页",
+  "eventDate": "2021-01-29",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/bh3/event/e20210129preview/index.html?lang=zh-cn&game_biz=bh3_cn",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2021/01/29/73565430/703c8a9deff967626b419cd05a98f425_5407544207099496384.png",
+    "alt": "【资讯】「唯我独尊」新版本内容前瞻",
+    "sourceUrl": "https://www.miyoushe.com/bh3/article/3967403",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 1,
+  "textureCount": 1,
+  "tags": [
+    "崩坏3",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/bh3/article/3967403",
+    "title": "【资讯】「唯我独尊」新版本内容前瞻",
+    "publishedAt": "2021-01-29",
+    "source": "https://www.miyoushe.com/bh3/article/3967403"
+  },
+  "activityPeriod": "公告发布于 2021-01-29",
+  "activitySummary": "【资讯】「唯我独尊」新版本内容前瞻",
+  "importAudit": {
+    "files": 9,
+    "skeletons": 1,
+    "atlases": 1
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-00efa8c212ba",
+  "title": "1.4新版本「风花的邀约」先行展示页现已开启！",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "官方网页",
+  "eventDate": "2021-03-12",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/ys/event/e20210309prediction/index.html?bbs_landscape=true&bbs_presentation_style=fullscreen",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2021/03/12/75276550/ddc538db2a4464f37c2f57f8441dc7e5_8611100761508771542.jpg",
+    "alt": "1.4新版本「风花的邀约」先行展示页现已开启！",
+    "sourceUrl": "https://www.miyoushe.com/ys/article/4906232",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 9,
+  "textureCount": 13,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/ys/article/4906232",
+    "title": "1.4新版本「风花的邀约」先行展示页现已开启！",
+    "publishedAt": "2021-03-12",
+    "source": "https://www.miyoushe.com/ys/article/4906232"
+  },
+  "activityPeriod": "公告发布于 2021-03-12",
+  "activitySummary": "1.4新版本「风花的邀约」先行展示页现已开启！",
+  "importAudit": {
+    "files": 10,
+    "skeletons": 9,
+    "atlases": 9
+  }
+}

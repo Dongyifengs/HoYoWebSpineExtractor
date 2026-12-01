@@ -1,0 +1,917 @@
+{
+  "schemaVersion": 1,
+  "projectId": "genshin-web-cd93d248316a",
+  "items": [
+    {
+      "id": "game1_sky",
+      "name": "game1_sky",
+      "version": "4.0.33",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/vendors.98ccd90255.js",
+        "format": "embedded-json",
+        "sizeBytes": 26400,
+        "key": "@byte:1415013",
+        "sourceSha256": "d284a2514f1cf76db89d79c1f1a62e3bedcf1d17ab101f211b1b4e740c3fbb1c"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/vendors.98ccd90255.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 355,
+        "key": "@byte:1414597",
+        "sourceSha256": "d284a2514f1cf76db89d79c1f1a62e3bedcf1d17ab101f211b1b4e740c3fbb1c"
+      },
+      "textures": [
+        {
+          "page": "game1_sky.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/images/game1_sky.663ffa12.png",
+          "sizeBytes": 356329
+        }
+      ]
+    },
+    {
+      "id": "game2_sky",
+      "name": "game2_sky",
+      "version": "4.0.33",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/vendors.98ccd90255.js",
+        "format": "embedded-json",
+        "sizeBytes": 20410,
+        "key": "@byte:1441976",
+        "sourceSha256": "d284a2514f1cf76db89d79c1f1a62e3bedcf1d17ab101f211b1b4e740c3fbb1c"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/vendors.98ccd90255.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 412,
+        "key": "@byte:1441500",
+        "sourceSha256": "d284a2514f1cf76db89d79c1f1a62e3bedcf1d17ab101f211b1b4e740c3fbb1c"
+      },
+      "textures": [
+        {
+          "page": "game2_sky.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/images/game2_sky.7876d3ca.png",
+          "sizeBytes": 225423
+        }
+      ]
+    },
+    {
+      "id": "game2_zhangpeng",
+      "name": "game2_zhangpeng",
+      "version": "4.0.33",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/vendors.98ccd90255.js",
+        "format": "embedded-json",
+        "sizeBytes": 13465,
+        "key": "@byte:1462811",
+        "sourceSha256": "d284a2514f1cf76db89d79c1f1a62e3bedcf1d17ab101f211b1b4e740c3fbb1c"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/vendors.98ccd90255.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 333,
+        "key": "@byte:1462423",
+        "sourceSha256": "d284a2514f1cf76db89d79c1f1a62e3bedcf1d17ab101f211b1b4e740c3fbb1c"
+      },
+      "textures": [
+        {
+          "page": "game2_zhangpeng.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/images/game2_zhangpeng.5aa5d69a.png",
+          "sizeBytes": 30491
+        }
+      ]
+    },
+    {
+      "id": "game3_sky",
+      "name": "game3_sky",
+      "version": "4.0.33",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/vendors.98ccd90255.js",
+        "format": "embedded-json",
+        "sizeBytes": 21422,
+        "key": "@byte:1476737",
+        "sourceSha256": "d284a2514f1cf76db89d79c1f1a62e3bedcf1d17ab101f211b1b4e740c3fbb1c"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/vendors.98ccd90255.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 357,
+        "key": "@byte:1476319",
+        "sourceSha256": "d284a2514f1cf76db89d79c1f1a62e3bedcf1d17ab101f211b1b4e740c3fbb1c"
+      },
+      "textures": [
+        {
+          "page": "game3_sky.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/images/game3_sky.7248b4ed.png",
+          "sizeBytes": 317642
+        }
+      ]
+    },
+    {
+      "id": "game3_zhangpen",
+      "name": "game3_zhangpen",
+      "version": "4.0.33",
+      "animations": [
+        "灯亮",
+        "灯关"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/vendors.98ccd90255.js",
+        "format": "embedded-json",
+        "sizeBytes": 61899,
+        "key": "@byte:1499032",
+        "sourceSha256": "d284a2514f1cf76db89d79c1f1a62e3bedcf1d17ab101f211b1b4e740c3fbb1c"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/vendors.98ccd90255.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 740,
+        "key": "@byte:1498208",
+        "sourceSha256": "d284a2514f1cf76db89d79c1f1a62e3bedcf1d17ab101f211b1b4e740c3fbb1c"
+      },
+      "textures": [
+        {
+          "page": "game3_zhangpen.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/images/game3_zhangpen.767b143d.png",
+          "sizeBytes": 60186
+        }
+      ]
+    },
+    {
+      "id": "game_ui_qqer",
+      "name": "game_ui_qqer",
+      "version": "4.0.33",
+      "animations": [
+        "loop"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/vendors.98ccd90255.js",
+        "format": "embedded-json",
+        "sizeBytes": 26217,
+        "key": "@byte:1561416",
+        "sourceSha256": "d284a2514f1cf76db89d79c1f1a62e3bedcf1d17ab101f211b1b4e740c3fbb1c"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/vendors.98ccd90255.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 358,
+        "key": "@byte:1561002",
+        "sourceSha256": "d284a2514f1cf76db89d79c1f1a62e3bedcf1d17ab101f211b1b4e740c3fbb1c"
+      },
+      "textures": [
+        {
+          "page": "game_UI_qqer.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/images/game_UI_qqer.b99a1917.png",
+          "sizeBytes": 12730
+        }
+      ]
+    },
+    {
+      "id": "game_ui_user",
+      "name": "game_ui_user",
+      "version": "4.0.33",
+      "animations": [
+        "loop"
+      ],
+      "skins": [
+        "default",
+        "空",
+        "荧"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/vendors.98ccd90255.js",
+        "format": "embedded-json",
+        "sizeBytes": 64592,
+        "key": "@byte:1589242",
+        "sourceSha256": "d284a2514f1cf76db89d79c1f1a62e3bedcf1d17ab101f211b1b4e740c3fbb1c"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/vendors.98ccd90255.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1444,
+        "key": "@byte:1587672",
+        "sourceSha256": "d284a2514f1cf76db89d79c1f1a62e3bedcf1d17ab101f211b1b4e740c3fbb1c"
+      },
+      "textures": [
+        {
+          "page": "game_UI_user.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/images/game_UI_user.46955b6f.png",
+          "sizeBytes": 27924
+        }
+      ]
+    },
+    {
+      "id": "game_dianhuotai",
+      "name": "game_dianhuotai",
+      "version": "4.0.33",
+      "animations": [
+        "game1",
+        "game2",
+        "game3"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/vendors.98ccd90255.js",
+        "format": "embedded-json",
+        "sizeBytes": 11226,
+        "key": "@byte:1654831",
+        "sourceSha256": "d284a2514f1cf76db89d79c1f1a62e3bedcf1d17ab101f211b1b4e740c3fbb1c"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/vendors.98ccd90255.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 814,
+        "key": "@byte:1653931",
+        "sourceSha256": "d284a2514f1cf76db89d79c1f1a62e3bedcf1d17ab101f211b1b4e740c3fbb1c"
+      },
+      "textures": [
+        {
+          "page": "game_dianhuotai.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/images/game_dianhuotai.8fce555b.png",
+          "sizeBytes": 71166
+        }
+      ]
+    },
+    {
+      "id": "game_qipang_baoxiang",
+      "name": "game_qipang_baoxiang",
+      "version": "4.0.33",
+      "animations": [
+        "loop",
+        "open",
+        "open_loop",
+        "open_out"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/vendors.98ccd90255.js",
+        "format": "embedded-json",
+        "sizeBytes": 7527,
+        "key": "@byte:1666821",
+        "sourceSha256": "d284a2514f1cf76db89d79c1f1a62e3bedcf1d17ab101f211b1b4e740c3fbb1c"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/vendors.98ccd90255.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 658,
+        "key": "@byte:1666086",
+        "sourceSha256": "d284a2514f1cf76db89d79c1f1a62e3bedcf1d17ab101f211b1b4e740c3fbb1c"
+      },
+      "textures": [
+        {
+          "page": "game_qipang_baoxiang.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/images/game_qipang_baoxiang.46d95137.png",
+          "sizeBytes": 23824
+        }
+      ]
+    },
+    {
+      "id": "game_qipang_qqer",
+      "name": "game_qipang_qqer",
+      "version": "4.0.33",
+      "animations": [
+        "待机_右前",
+        "待机_左后",
+        "走_右前",
+        "走_左后",
+        "跑_右",
+        "跑_左"
+      ],
+      "skins": [
+        "侧",
+        "正",
+        "背"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/vendors.98ccd90255.js",
+        "format": "embedded-json",
+        "sizeBytes": 233446,
+        "key": "@byte:1675987",
+        "sourceSha256": "d284a2514f1cf76db89d79c1f1a62e3bedcf1d17ab101f211b1b4e740c3fbb1c"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/vendors.98ccd90255.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1470,
+        "key": "@byte:1674381",
+        "sourceSha256": "d284a2514f1cf76db89d79c1f1a62e3bedcf1d17ab101f211b1b4e740c3fbb1c"
+      },
+      "textures": [
+        {
+          "page": "game_qipang_qqer.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/images/game_qipang_qqer.9393a6fc.png",
+          "sizeBytes": 43715
+        }
+      ]
+    },
+    {
+      "id": "game_qipang_qqer_pop",
+      "name": "game_qipang_qqer_pop",
+      "version": "4.0.33",
+      "animations": [
+        "in",
+        "in2",
+        "loop",
+        "loop2",
+        "out",
+        "out2"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/vendors.98ccd90255.js",
+        "format": "embedded-json",
+        "sizeBytes": 18423,
+        "key": "@byte:1909948",
+        "sourceSha256": "d284a2514f1cf76db89d79c1f1a62e3bedcf1d17ab101f211b1b4e740c3fbb1c"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/vendors.98ccd90255.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 295,
+        "key": "@byte:1909596",
+        "sourceSha256": "d284a2514f1cf76db89d79c1f1a62e3bedcf1d17ab101f211b1b4e740c3fbb1c"
+      },
+      "textures": [
+        {
+          "page": "game_qipang_qqer_pop.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/images/game_qipang_qqer_pop.5a0dea56.png",
+          "sizeBytes": 26047
+        }
+      ]
+    },
+    {
+      "id": "game_qipang_tips",
+      "name": "game_qipang_tips",
+      "version": "4.0.33",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/vendors.98ccd90255.js",
+        "format": "embedded-json",
+        "sizeBytes": 7318,
+        "key": "@byte:1928717",
+        "sourceSha256": "d284a2514f1cf76db89d79c1f1a62e3bedcf1d17ab101f211b1b4e740c3fbb1c"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/vendors.98ccd90255.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 238,
+        "key": "@byte:1928426",
+        "sourceSha256": "d284a2514f1cf76db89d79c1f1a62e3bedcf1d17ab101f211b1b4e740c3fbb1c"
+      },
+      "textures": [
+        {
+          "page": "game_qipang_tips.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/index.988a16d108.js",
+          "format": "embedded-image",
+          "sizeBytes": 3833,
+          "key": "@byte:56763",
+          "sourceSha256": "99e769858253be8337e4f06b224fa7ff97c60df7834bd0e6bdd15cd13dc66337"
+        }
+      ]
+    },
+    {
+      "id": "game_qipang_user_kong",
+      "name": "game_qipang_user_kong",
+      "version": "4.0.33",
+      "animations": [
+        "待机_右前",
+        "待机_左后",
+        "走_右前",
+        "走_左后"
+      ],
+      "skins": [
+        "default",
+        "侧",
+        "正",
+        "背"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/vendors.98ccd90255.js",
+        "format": "embedded-json",
+        "sizeBytes": 181468,
+        "key": "@byte:1938370",
+        "sourceSha256": "d284a2514f1cf76db89d79c1f1a62e3bedcf1d17ab101f211b1b4e740c3fbb1c"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/vendors.98ccd90255.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2146,
+        "key": "@byte:1936064",
+        "sourceSha256": "d284a2514f1cf76db89d79c1f1a62e3bedcf1d17ab101f211b1b4e740c3fbb1c"
+      },
+      "textures": [
+        {
+          "page": "game_qipang_user_kong.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/images/game_qipang_user_kong.a02e8ba4.png",
+          "sizeBytes": 197528
+        }
+      ]
+    },
+    {
+      "id": "game_qipang_user_yan",
+      "name": "game_qipang_user_yan",
+      "version": "4.0.33",
+      "animations": [
+        "待机_右前",
+        "待机_左后",
+        "走_右前",
+        "走_左后"
+      ],
+      "skins": [
+        "default",
+        "侧",
+        "正",
+        "背"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/vendors.98ccd90255.js",
+        "format": "embedded-json",
+        "sizeBytes": 199642,
+        "key": "@byte:2123190",
+        "sourceSha256": "d284a2514f1cf76db89d79c1f1a62e3bedcf1d17ab101f211b1b4e740c3fbb1c"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/vendors.98ccd90255.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3006,
+        "key": "@byte:2119971",
+        "sourceSha256": "d284a2514f1cf76db89d79c1f1a62e3bedcf1d17ab101f211b1b4e740c3fbb1c"
+      },
+      "textures": [
+        {
+          "page": "game_qipang_user_yan.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/images/game_qipang_user_yan.b6eb1799.png",
+          "sizeBytes": 57647
+        }
+      ]
+    },
+    {
+      "id": "index_huanbang_bg",
+      "name": "index_huanbang_bg",
+      "version": "4.0.33",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/vendors.98ccd90255.js",
+        "format": "embedded-json",
+        "sizeBytes": 3183,
+        "key": "@byte:2323278",
+        "sourceSha256": "d284a2514f1cf76db89d79c1f1a62e3bedcf1d17ab101f211b1b4e740c3fbb1c"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/vendors.98ccd90255.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 233,
+        "key": "@byte:2322993",
+        "sourceSha256": "d284a2514f1cf76db89d79c1f1a62e3bedcf1d17ab101f211b1b4e740c3fbb1c"
+      },
+      "textures": [
+        {
+          "page": "index_huanbang_bg.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/images/index_huanbang_bg.dc252a45.png",
+          "sizeBytes": 21657
+        }
+      ]
+    },
+    {
+      "id": "index_sky",
+      "name": "index_sky",
+      "version": "4.0.33",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/vendors.98ccd90255.js",
+        "format": "embedded-json",
+        "sizeBytes": 15989,
+        "key": "@byte:2326699",
+        "sourceSha256": "d284a2514f1cf76db89d79c1f1a62e3bedcf1d17ab101f211b1b4e740c3fbb1c"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/vendors.98ccd90255.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 162,
+        "key": "@byte:2326490",
+        "sourceSha256": "d284a2514f1cf76db89d79c1f1a62e3bedcf1d17ab101f211b1b4e740c3fbb1c"
+      },
+      "textures": [
+        {
+          "page": "index_sky.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/images/index_sky.115f52d7.png",
+          "sizeBytes": 394107
+        }
+      ]
+    },
+    {
+      "id": "index_xiangzi",
+      "name": "index_xiangzi",
+      "version": "4.0.33",
+      "animations": [
+        "loop",
+        "open",
+        "open_loop",
+        "open_out"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/vendors.98ccd90255.js",
+        "format": "embedded-json",
+        "sizeBytes": 6166,
+        "key": "@byte:2343607",
+        "sourceSha256": "d284a2514f1cf76db89d79c1f1a62e3bedcf1d17ab101f211b1b4e740c3fbb1c"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/vendors.98ccd90255.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 777,
+        "key": "@byte:2342749",
+        "sourceSha256": "d284a2514f1cf76db89d79c1f1a62e3bedcf1d17ab101f211b1b4e740c3fbb1c"
+      },
+      "textures": [
+        {
+          "page": "index_xiangzi.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/images/index_xiangzi.b7038bd1.png",
+          "sizeBytes": 43141
+        }
+      ]
+    },
+    {
+      "id": "index_zhangpeng_qqer",
+      "name": "index_zhangpeng_qqer",
+      "version": "4.0.33",
+      "animations": [
+        "丘丘人in",
+        "丘丘人loop",
+        "丘丘人loop_1",
+        "丘丘人out",
+        "完成loop",
+        "锁定in",
+        "锁定loop"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/vendors.98ccd90255.js",
+        "format": "embedded-json",
+        "sizeBytes": 185210,
+        "key": "@byte:2351250",
+        "sourceSha256": "d284a2514f1cf76db89d79c1f1a62e3bedcf1d17ab101f211b1b4e740c3fbb1c"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/vendors.98ccd90255.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1317,
+        "key": "@byte:2349806",
+        "sourceSha256": "d284a2514f1cf76db89d79c1f1a62e3bedcf1d17ab101f211b1b4e740c3fbb1c"
+      },
+      "textures": [
+        {
+          "page": "index_zhangpeng_qqer.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/images/index_zhangpeng_qqer.2f466285.png",
+          "sizeBytes": 202756
+        }
+      ]
+    },
+    {
+      "id": "loading_blizzard",
+      "name": "loading_blizzard",
+      "version": "4.0.33",
+      "animations": [
+        "animation",
+        "in",
+        "out"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/vendors.98ccd90255.js",
+        "format": "embedded-json",
+        "sizeBytes": 4863,
+        "key": "@byte:2536785",
+        "sourceSha256": "d284a2514f1cf76db89d79c1f1a62e3bedcf1d17ab101f211b1b4e740c3fbb1c"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/vendors.98ccd90255.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 142,
+        "key": "@byte:2536597",
+        "sourceSha256": "d284a2514f1cf76db89d79c1f1a62e3bedcf1d17ab101f211b1b4e740c3fbb1c"
+      },
+      "textures": [
+        {
+          "page": "loading_blizzard.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/images/loading_blizzard.58e12a7b.png",
+          "sizeBytes": 39164
+        }
+      ]
+    },
+    {
+      "id": "loading_qqer_l",
+      "name": "loading_qqer_l",
+      "version": "4.0.33",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/vendors.98ccd90255.js",
+        "format": "embedded-json",
+        "sizeBytes": 39013,
+        "key": "@byte:2542266",
+        "sourceSha256": "d284a2514f1cf76db89d79c1f1a62e3bedcf1d17ab101f211b1b4e740c3fbb1c"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/vendors.98ccd90255.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 515,
+        "key": "@byte:2541677",
+        "sourceSha256": "d284a2514f1cf76db89d79c1f1a62e3bedcf1d17ab101f211b1b4e740c3fbb1c"
+      },
+      "textures": [
+        {
+          "page": "loading_qqer_l.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/images/loading_qqer_l.a924106b.png",
+          "sizeBytes": 20557
+        }
+      ]
+    },
+    {
+      "id": "loading_qqer_r",
+      "name": "loading_qqer_r",
+      "version": "4.0.33",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/vendors.98ccd90255.js",
+        "format": "embedded-json",
+        "sizeBytes": 46217,
+        "key": "@byte:2582031",
+        "sourceSha256": "d284a2514f1cf76db89d79c1f1a62e3bedcf1d17ab101f211b1b4e740c3fbb1c"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/vendors.98ccd90255.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 605,
+        "key": "@byte:2581346",
+        "sourceSha256": "d284a2514f1cf76db89d79c1f1a62e3bedcf1d17ab101f211b1b4e740c3fbb1c"
+      },
+      "textures": [
+        {
+          "page": "loading_qqer_r.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/images/loading_qqer_r.7ca7fc42.png",
+          "sizeBytes": 25138
+        }
+      ]
+    },
+    {
+      "id": "loading_xuner",
+      "name": "loading_xuner",
+      "version": "4.0.33",
+      "animations": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/vendors.98ccd90255.js",
+        "format": "embedded-json",
+        "sizeBytes": 9363,
+        "key": "@byte:2629019",
+        "sourceSha256": "d284a2514f1cf76db89d79c1f1a62e3bedcf1d17ab101f211b1b4e740c3fbb1c"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/vendors.98ccd90255.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 621,
+        "key": "@byte:2628327",
+        "sourceSha256": "d284a2514f1cf76db89d79c1f1a62e3bedcf1d17ab101f211b1b4e740c3fbb1c"
+      },
+      "textures": [
+        {
+          "page": "loading_xuner.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/images/loading_xuner.a970b217.png",
+          "sizeBytes": 51410
+        }
+      ]
+    },
+    {
+      "id": "shitou_l",
+      "name": "shitou_l",
+      "version": "4.0.33",
+      "animations": [
+        "game1_shitou_l",
+        "game2_shitou_l",
+        "game3_shitou_l",
+        "index_shitou_l"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/vendors.98ccd90255.js",
+        "format": "embedded-json",
+        "sizeBytes": 30182,
+        "key": "@byte:2639125",
+        "sourceSha256": "d284a2514f1cf76db89d79c1f1a62e3bedcf1d17ab101f211b1b4e740c3fbb1c"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/vendors.98ccd90255.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 646,
+        "key": "@byte:2638411",
+        "sourceSha256": "d284a2514f1cf76db89d79c1f1a62e3bedcf1d17ab101f211b1b4e740c3fbb1c"
+      },
+      "textures": [
+        {
+          "page": "shitou_l.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/images/shitou_l.8db33bc2.png",
+          "sizeBytes": 465424
+        }
+      ]
+    },
+    {
+      "id": "shitou_r",
+      "name": "shitou_r",
+      "version": "4.0.33",
+      "animations": [
+        "game1_shitou_r",
+        "game2_shitou_r",
+        "game3_shitou_r",
+        "index_shitou_r"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/vendors.98ccd90255.js",
+        "format": "embedded-json",
+        "sizeBytes": 30483,
+        "key": "@byte:2669988",
+        "sourceSha256": "d284a2514f1cf76db89d79c1f1a62e3bedcf1d17ab101f211b1b4e740c3fbb1c"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/vendors.98ccd90255.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 568,
+        "key": "@byte:2669348",
+        "sourceSha256": "d284a2514f1cf76db89d79c1f1a62e3bedcf1d17ab101f211b1b4e740c3fbb1c"
+      },
+      "textures": [
+        {
+          "page": "shitou_r.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/images/shitou_r.128bde92.png",
+          "sizeBytes": 881114
+        }
+      ]
+    },
+    {
+      "id": "vs",
+      "name": "vs",
+      "version": "4.0.33",
+      "animations": [
+        "in",
+        "loop",
+        "out"
+      ],
+      "skins": [
+        "default",
+        "空",
+        "荧"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/vendors.98ccd90255.js",
+        "format": "embedded-json",
+        "sizeBytes": 105103,
+        "key": "@byte:2702826",
+        "sourceSha256": "d284a2514f1cf76db89d79c1f1a62e3bedcf1d17ab101f211b1b4e740c3fbb1c"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/vendors.98ccd90255.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2132,
+        "key": "@byte:2700530",
+        "sourceSha256": "d284a2514f1cf76db89d79c1f1a62e3bedcf1d17ab101f211b1b4e740c3fbb1c"
+      },
+      "textures": [
+        {
+          "page": "vs.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20211203-album/images/vs.350458fd.png",
+          "sizeBytes": 499804
+        }
+      ]
+    }
+  ]
+}

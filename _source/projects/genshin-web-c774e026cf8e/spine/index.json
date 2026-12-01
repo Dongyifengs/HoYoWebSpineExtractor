@@ -1,0 +1,191 @@
+{
+  "schemaVersion": 1,
+  "projectId": "genshin-web-c774e026cf8e",
+  "items": [
+    {
+      "id": "zhongli",
+      "name": "zhongli",
+      "version": "3.8.99",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20210422newver/vendors.1ec24a40c1.js",
+        "format": "embedded-json",
+        "sizeBytes": 237784,
+        "key": "@byte:1529879",
+        "sourceSha256": "fbf53b9753b4037262682e9bc0d160db5c31a70b9a9007f6bd11b58acb2ddfdf"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20210422newver/vendors.1ec24a40c1.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 4584,
+        "key": "@byte:1524931",
+        "sourceSha256": "fbf53b9753b4037262682e9bc0d160db5c31a70b9a9007f6bd11b58acb2ddfdf"
+      },
+      "textures": [
+        {
+          "page": "zhongli.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20210422newver/images/zhongli.903bafc9.png",
+          "sizeBytes": 1642590
+        },
+        {
+          "page": "zhongli2.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20210422newver/images/zhongli2.8b0fbf9b.png",
+          "sizeBytes": 641337
+        }
+      ]
+    },
+    {
+      "id": "youla",
+      "name": "youla",
+      "version": "3.8.99",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20210422newver/vendors.1ec24a40c1.js",
+        "format": "embedded-json",
+        "sizeBytes": 314436,
+        "key": "@byte:1773331",
+        "sourceSha256": "fbf53b9753b4037262682e9bc0d160db5c31a70b9a9007f6bd11b58acb2ddfdf"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20210422newver/vendors.1ec24a40c1.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 5159,
+        "key": "@byte:1767774",
+        "sourceSha256": "fbf53b9753b4037262682e9bc0d160db5c31a70b9a9007f6bd11b58acb2ddfdf"
+      },
+      "textures": [
+        {
+          "page": "youla.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20210422newver/images/youla.f70adaa5.png",
+          "sizeBytes": 1130367
+        },
+        {
+          "page": "youla2.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20210422newver/images/youla2.f24d0243.png",
+          "sizeBytes": 186996
+        },
+        {
+          "page": "youla3.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20210422newver/images/youla3.f0fc31f7.png",
+          "sizeBytes": 1474408
+        }
+      ]
+    },
+    {
+      "id": "yanfei",
+      "name": "yanfei",
+      "version": "3.8.99",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20210422newver/vendors.1ec24a40c1.js",
+        "format": "embedded-json",
+        "sizeBytes": 313228,
+        "key": "@byte:2094714",
+        "sourceSha256": "fbf53b9753b4037262682e9bc0d160db5c31a70b9a9007f6bd11b58acb2ddfdf"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20210422newver/vendors.1ec24a40c1.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 5950,
+        "key": "@byte:2088308",
+        "sourceSha256": "fbf53b9753b4037262682e9bc0d160db5c31a70b9a9007f6bd11b58acb2ddfdf"
+      },
+      "textures": [
+        {
+          "page": "yanfei.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20210422newver/images/yanfei.b5ecc345.png",
+          "sizeBytes": 1361754
+        }
+      ]
+    },
+    {
+      "id": "yezi_spine",
+      "name": "yezi_spine",
+      "version": "3.8.99",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20210422newver/vendors.1ec24a40c1.js",
+        "format": "embedded-json",
+        "sizeBytes": 68289,
+        "key": "@byte:2415078",
+        "sourceSha256": "fbf53b9753b4037262682e9bc0d160db5c31a70b9a9007f6bd11b58acb2ddfdf"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20210422newver/vendors.1ec24a40c1.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 6446,
+        "key": "@byte:2408169",
+        "sourceSha256": "fbf53b9753b4037262682e9bc0d160db5c31a70b9a9007f6bd11b58acb2ddfdf"
+      },
+      "textures": [
+        {
+          "page": "shouping.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20210422newver/images/shouping.f464bcff.png",
+          "sizeBytes": 666418
+        }
+      ]
+    },
+    {
+      "id": "jian_spine",
+      "name": "jian_spine",
+      "version": "3.8.99",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20210422newver/vendors.1ec24a40c1.js",
+        "format": "embedded-json",
+        "sizeBytes": 851,
+        "key": "@byte:2483653",
+        "sourceSha256": "fbf53b9753b4037262682e9bc0d160db5c31a70b9a9007f6bd11b58acb2ddfdf"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/ys/event/e20210422newver/vendors.1ec24a40c1.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 207,
+        "key": "@byte:2483396",
+        "sourceSha256": "fbf53b9753b4037262682e9bc0d160db5c31a70b9a9007f6bd11b58acb2ddfdf"
+      },
+      "textures": [
+        {
+          "page": "jian.png",
+          "url": "https://webstatic.mihoyo.com/ys/event/e20210422newver/images/jian.ead1f34b.png",
+          "sizeBytes": 291490
+        }
+      ]
+    }
+  ]
+}

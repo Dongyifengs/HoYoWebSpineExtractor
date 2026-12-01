@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "tot-web-ec7c8174c5f5",
+  "title": "米游社陆景和生日专场活动开启！",
+  "subtitle": "未定事件簿 · 国服",
+  "game": "未定事件簿",
+  "kind": "官方网页",
+  "eventDate": "2021-06-21",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/bbs/event/bbs-supplybox/index.html?bbs_presentation_style=fullscreen&bbs_auth_required=true&act_id=e202106171651441&utm_source=mys&utm_medium=article&utm_campaign=12",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2021/06/18/76089446/e0d92eeef35dee188274d6e93d2bc9a7_1064976702895888968.png",
+    "alt": "米游社陆景和生日专场活动开启！",
+    "sourceUrl": "https://www.miyoushe.com/wd/article/6946196",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 1,
+  "textureCount": 1,
+  "tags": [
+    "未定事件簿",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/wd/article/6946196",
+    "title": "米游社陆景和生日专场活动开启！",
+    "publishedAt": "2021-06-21",
+    "source": "https://www.miyoushe.com/wd/article/6946196"
+  },
+  "activityPeriod": "公告发布于 2021-06-21",
+  "activitySummary": "米游社陆景和生日专场活动开启！",
+  "importAudit": {
+    "files": 8,
+    "skeletons": 1,
+    "atlases": 1
+  }
+}

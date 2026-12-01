@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "projectId": "bh3-web-7a644b69164c",
+  "items": [
+    {
+      "id": "dingguan",
+      "name": "dingguan",
+      "version": "4.0.33",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20211223hom/vendors_a8e4073565a643ffc5bb.js",
+        "format": "embedded-json",
+        "sizeBytes": 6463,
+        "key": "@byte:1307683",
+        "sourceSha256": "6d90e53184fe5a98522e390c8d92384fbde38846b437c54424aa215145d3d374"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20211223hom/vendors_a8e4073565a643ffc5bb.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 240,
+        "key": "@byte:1307391",
+        "sourceSha256": "6d90e53184fe5a98522e390c8d92384fbde38846b437c54424aa215145d3d374"
+      },
+      "textures": [
+        {
+          "page": "dingguan.png",
+          "url": "https://webstatic.mihoyo.com/bh3/event/e20211223hom/images/dingguan.7d85fb99.png",
+          "sizeBytes": 716091
+        }
+      ]
+    },
+    {
+      "id": "shedeng",
+      "name": "shedeng",
+      "version": "4.0.33",
+      "animations": [
+        "a",
+        "a2",
+        "b",
+        "b2"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20211223hom/vendors_a8e4073565a643ffc5bb.js",
+        "format": "embedded-json",
+        "sizeBytes": 7748,
+        "key": "@byte:1314368",
+        "sourceSha256": "6d90e53184fe5a98522e390c8d92384fbde38846b437c54424aa215145d3d374"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20211223hom/vendors_a8e4073565a643ffc5bb.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 147,
+        "key": "@byte:1314175",
+        "sourceSha256": "6d90e53184fe5a98522e390c8d92384fbde38846b437c54424aa215145d3d374"
+      },
+      "textures": [
+        {
+          "page": "shedeng.png",
+          "url": "https://webstatic.mihoyo.com/bh3/event/e20211223hom/bundle_9df46f904733eb29ac94.js",
+          "format": "embedded-image",
+          "sizeBytes": 159501,
+          "key": "@byte:561986",
+          "sourceSha256": "0091ae643fc4b5ce6c5f14e8d8412aae8e0c0f0c7f9aa12edcddb1e1994e45a7"
+        }
+      ]
+    },
+    {
+      "id": "taideng",
+      "name": "taideng",
+      "version": "4.0.33",
+      "animations": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20211223hom/vendors_a8e4073565a643ffc5bb.js",
+        "format": "embedded-json",
+        "sizeBytes": 4058,
+        "key": "@byte:1323385",
+        "sourceSha256": "6d90e53184fe5a98522e390c8d92384fbde38846b437c54424aa215145d3d374"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20211223hom/vendors_a8e4073565a643ffc5bb.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1136,
+        "key": "@byte:1322145",
+        "sourceSha256": "6d90e53184fe5a98522e390c8d92384fbde38846b437c54424aa215145d3d374"
+      },
+      "textures": [
+        {
+          "page": "taideng.png",
+          "url": "https://webstatic.mihoyo.com/bh3/event/e20211223hom/images/taideng.92884046.png",
+          "sizeBytes": 456676
+        }
+      ]
+    }
+  ]
+}

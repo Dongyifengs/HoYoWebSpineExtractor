@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-a89eb0e892b5",
+  "title": "2.1新版本「韶光抚月，天下人间」先行展示页现已开启！",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "官方网页",
+  "eventDate": "2021-08-21",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/ys/event/e20210820-preview/index.html?bbs_presentation_style=fullscreen&bbs_landscape=true&game_biz=hk4e_cn&utm_source=bbs&utm_medium=mys&utm_campaign=arti",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2021/08/21/75276539/52e625bed624266e53312c2dfd882b8a_3389507565350812792.jpg",
+    "alt": "2.1新版本「韶光抚月，天下人间」先行展示页现已开启！",
+    "sourceUrl": "https://www.miyoushe.com/ys/article/8733375",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 12,
+  "textureCount": 15,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/ys/article/8733375",
+    "title": "2.1新版本「韶光抚月，天下人间」先行展示页现已开启！",
+    "publishedAt": "2021-08-21",
+    "source": "https://www.miyoushe.com/ys/article/8733375"
+  },
+  "activityPeriod": "公告发布于 2021-08-21",
+  "activitySummary": "2.1新版本「韶光抚月，天下人间」先行展示页现已开启！",
+  "importAudit": {
+    "files": 8,
+    "skeletons": 12,
+    "atlases": 12
+  }
+}

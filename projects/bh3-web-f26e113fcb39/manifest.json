@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "bh3-web-f26e113fcb39",
+  "title": "5.4版本「彼岸银翼」即将开启，全新S级角色「次生银翼」登场",
+  "subtitle": "崩坏3 · 国服",
+  "game": "崩坏3",
+  "kind": "官方网页",
+  "eventDate": "2021-12-11",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/bh3/event/e20211211new/index.html?game_biz=bh3_cn&lang=zh-cn&bbs_presentation_style=fullscreen&bbs_landscape=true&mhy_hide_status_bar=true",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2021/12/11/73565430/e0e0aaede13434a2dea845effa87acb8_8436242411107985416.png",
+    "alt": "5.4版本「彼岸银翼」即将开启，全新S级角色「次生银翼」登场",
+    "sourceUrl": "https://www.miyoushe.com/bh3/article/12942235",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 1,
+  "textureCount": 2,
+  "tags": [
+    "崩坏3",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/bh3/article/12942235",
+    "title": "5.4版本「彼岸银翼」即将开启，全新S级角色「次生银翼」登场",
+    "publishedAt": "2021-12-11",
+    "source": "https://www.miyoushe.com/bh3/article/12942235"
+  },
+  "activityPeriod": "公告发布于 2021-12-11",
+  "activitySummary": "5.4版本「彼岸银翼」即将开启，全新S级角色「次生银翼」登场",
+  "importAudit": {
+    "files": 9,
+    "skeletons": 1,
+    "atlases": 1
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-485126d7d33c",
+  "title": "2.4新版本「飞彩镌流年」先行展示页现已开启！",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "官方网页",
+  "eventDate": "2021-12-27",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/ys/event/e20211227-pre/index.html?game_biz=hk4e_cn&bbs_presentation_style=fullscreen&bbs_landscape=true&utm_source=bbs&utm_medium=mys&utm_campaign=arti",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2021/12/27/75276539/95a44ab90f2843feede318286da86302_5041450606506985765.jpg",
+    "alt": "2.4新版本「飞彩镌流年」先行展示页现已开启！",
+    "sourceUrl": "https://www.miyoushe.com/ys/article/13556370",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 20,
+  "textureCount": 25,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/ys/article/13556370",
+    "title": "2.4新版本「飞彩镌流年」先行展示页现已开启！",
+    "publishedAt": "2021-12-27",
+    "source": "https://www.miyoushe.com/ys/article/13556370"
+  },
+  "activityPeriod": "公告发布于 2021-12-27",
+  "activitySummary": "2.4新版本「飞彩镌流年」先行展示页现已开启！",
+  "importAudit": {
+    "files": 10,
+    "skeletons": 20,
+    "atlases": 20
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "projectId": "bh3-web-f26e113fcb39",
+  "items": [
+    {
+      "id": "banya",
+      "name": "banya",
+      "version": "4.0.33",
+      "animations": [
+        "dazhao_open_close",
+        "loop"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20211211new/bundle_38cab8cb81cf078b221e.js",
+        "format": "embedded-json",
+        "sizeBytes": 1351507,
+        "key": "@byte:99642",
+        "sourceSha256": "94114dbb4a3401d60df6344429122dd0df58e587ca5852b90e79141b35ea027e"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20211211new/bundle_38cab8cb81cf078b221e.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 4129,
+        "key": "@byte:95207",
+        "sourceSha256": "94114dbb4a3401d60df6344429122dd0df58e587ca5852b90e79141b35ea027e"
+      },
+      "textures": [
+        {
+          "page": "banya.png",
+          "url": "https://webstatic.mihoyo.com/bh3/event/e20211211new/images/banya.2f05bac0.png",
+          "sizeBytes": 1148252
+        },
+        {
+          "page": "banya_2.png",
+          "url": "https://webstatic.mihoyo.com/bh3/event/e20211211new/images/banya_2.a7aaeaee.png",
+          "sizeBytes": 731889
+        }
+      ]
+    }
+  ]
+}

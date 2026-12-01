@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "projectId": "bh3-web-04b235e781ee",
+  "items": [
+    {
+      "id": "duya",
+      "name": "duya",
+      "version": "4.0.19",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20210920new/vendors_8558774b152d0884db1a.js",
+        "format": "embedded-json",
+        "sizeBytes": 286647,
+        "key": "@byte:1273062",
+        "sourceSha256": "893c3e9337102f59b56fa237faff41e29803d713fe361dcd427e476e77e7854d"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20210920new/vendors_8558774b152d0884db1a.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3396,
+        "key": "@byte:1269401",
+        "sourceSha256": "893c3e9337102f59b56fa237faff41e29803d713fe361dcd427e476e77e7854d"
+      },
+      "textures": [
+        {
+          "page": "duya.png",
+          "url": "https://webstatic.mihoyo.com/bh3/event/e20210920new/images/duya.082e4989.png",
+          "sizeBytes": 982148
+        },
+        {
+          "page": "duya_2.png",
+          "url": "https://webstatic.mihoyo.com/bh3/event/e20210920new/images/duya_2.4eda2cef.png",
+          "sizeBytes": 495553
+        }
+      ]
+    },
+    {
+      "id": "meibiwusi",
+      "name": "meibiwusi",
+      "version": "4.0.19",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20210920new/vendors_8558774b152d0884db1a.js",
+        "format": "embedded-json",
+        "sizeBytes": 161602,
+        "key": "@byte:1562500",
+        "sourceSha256": "893c3e9337102f59b56fa237faff41e29803d713fe361dcd427e476e77e7854d"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20210920new/vendors_8558774b152d0884db1a.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2413,
+        "key": "@byte:1559892",
+        "sourceSha256": "893c3e9337102f59b56fa237faff41e29803d713fe361dcd427e476e77e7854d"
+      },
+      "textures": [
+        {
+          "page": "meibiwusi.png",
+          "url": "https://webstatic.mihoyo.com/bh3/event/e20210920new/images/meibiwusi.9bbd6b87.png",
+          "sizeBytes": 1729187
+        }
+      ]
+    }
+  ]
+}

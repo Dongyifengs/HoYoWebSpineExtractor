@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "bh3-web-5c667ee26702",
+  "title": "「崩坏3 x 原神」联动抽抽乐开启",
+  "subtitle": "崩坏3 · 国服",
+  "game": "崩坏3",
+  "kind": "联动 / 联名",
+  "eventDate": "2021-06-10",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/bbs/event/bbs-supplybox/index.html?bbs_presentation_style=fullscreen&bbs_auth_required=true&act_id=e202106091856101&utm_source=mys&utm_medium=article&utm_campaign=4",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2021/06/10/73565533/0aa5f8e8dd71dcf46259000d2dc24289_8593262533507662452.jpeg",
+    "alt": "「崩坏3 x 原神」联动抽抽乐开启",
+    "sourceUrl": "https://www.miyoushe.com/bh3/article/6708534",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 1,
+  "textureCount": 1,
+  "tags": [
+    "崩坏3",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/bh3/article/6708534",
+    "title": "「崩坏3 x 原神」联动抽抽乐开启",
+    "publishedAt": "2021-06-10",
+    "source": "https://www.miyoushe.com/bh3/article/6708534"
+  },
+  "activityPeriod": "公告发布于 2021-06-10",
+  "activitySummary": "「崩坏3 x 原神」联动抽抽乐开启",
+  "importAudit": {
+    "files": 8,
+    "skeletons": 1,
+    "atlases": 1
+  }
+}

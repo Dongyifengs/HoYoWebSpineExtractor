@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-55f25146f616",
+  "title": "2.0新版本「不动鸣神，泡影断灭」先行展示页现已开启！",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "官方网页",
+  "eventDate": "2021-07-15",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/ys/event/e20210715-prepage/index.html?bbs_presentation_style=fullscreen&bbs_landscape=true&game_biz=hk4e_cn&utm_source=bbs&utm_medium=mys&utm_campaign=arti",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2021/07/14/75276539/7dfe555c89b921a989c1c1aee9d88384_8752560979903422802.jpg",
+    "alt": "2.0新版本「不动鸣神，泡影断灭」先行展示页现已开启！",
+    "sourceUrl": "https://www.miyoushe.com/ys/article/7477306",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 8,
+  "textureCount": 8,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/ys/article/7477306",
+    "title": "2.0新版本「不动鸣神，泡影断灭」先行展示页现已开启！",
+    "publishedAt": "2021-07-15",
+    "source": "https://www.miyoushe.com/ys/article/7477306"
+  },
+  "activityPeriod": "公告发布于 2021-07-15",
+  "activitySummary": "2.0新版本「不动鸣神，泡影断灭」先行展示页现已开启！",
+  "importAudit": {
+    "files": 8,
+    "skeletons": 11,
+    "atlases": 11,
+    "issues": [
+      "4wuqi.png：贴图地址尚未唯一确认",
+      "5wuqi1.png：贴图地址尚未唯一确认",
+      "5wuqi2.png：贴图地址尚未唯一确认"
+    ]
+  }
+}

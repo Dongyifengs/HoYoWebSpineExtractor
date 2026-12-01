@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "projectId": "bh3-web-fda8374df7a0",
+  "items": [
+    {
+      "id": "kaluoer",
+      "name": "kaluoer",
+      "version": "4.0.33",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20211030new/bundle_a8e85b2aca2ddab89465.js",
+        "format": "embedded-json",
+        "sizeBytes": 344534,
+        "key": "@byte:141619",
+        "sourceSha256": "5f370c1782348e07abcef50c90490553d83752c3170ad3725a154009b8f27d67"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20211030new/bundle_a8e85b2aca2ddab89465.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 6637,
+        "key": "@byte:134416",
+        "sourceSha256": "5f370c1782348e07abcef50c90490553d83752c3170ad3725a154009b8f27d67"
+      },
+      "textures": [
+        {
+          "page": "kaluoer.png",
+          "url": "https://webstatic.mihoyo.com/bh3/event/e20211030new/images/kaluoer.2ec6870a.png",
+          "sizeBytes": 1768281
+        }
+      ]
+    }
+  ]
+}

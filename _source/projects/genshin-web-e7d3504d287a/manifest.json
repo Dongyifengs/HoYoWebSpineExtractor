@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-e7d3504d287a",
+  "title": "1.3新版本「明霄升海平」先行展示页现已开启！",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "官方网页",
+  "eventDate": "2021-01-28",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/ys/event/e20210128warmup/index.html?bbs_landscape=true&bbs_presentation_style=fullscreen",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2021/01/27/75276545/04a5153b26668f47e40e8feb797271b3_2125074487773701736.jpg",
+    "alt": "1.3新版本「明霄升海平」先行展示页现已开启！",
+    "sourceUrl": "https://www.miyoushe.com/ys/article/3946071",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 5,
+  "textureCount": 5,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/ys/article/3946071",
+    "title": "1.3新版本「明霄升海平」先行展示页现已开启！",
+    "publishedAt": "2021-01-28",
+    "source": "https://www.miyoushe.com/ys/article/3946071"
+  },
+  "activityPeriod": "公告发布于 2021-01-28",
+  "activitySummary": "1.3新版本「明霄升海平」先行展示页现已开启！",
+  "importAudit": {
+    "files": 9,
+    "skeletons": 8,
+    "atlases": 8,
+    "issues": [
+      "loading.png：贴图地址尚未唯一确认",
+      "xiao.png：贴图地址尚未唯一确认",
+      "xiao_bg.png：贴图地址尚未唯一确认"
+    ]
+  }
+}

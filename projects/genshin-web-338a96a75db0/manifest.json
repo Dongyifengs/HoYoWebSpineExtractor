@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-338a96a75db0",
+  "title": "【已开奖】感谢旅行者们支持与喜爱，一周年快乐！",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "官方网页",
+  "eventDate": "2021-09-28",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/ys/event/e20210928review/index.html?bbs_auth_required=true&bbs_presentation_style=fullscreen&bbs_landscape=true&utm_source=bbs&utm_medium=mys&utm_campaign=arti",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2021/09/27/75276545/0c2e18b2c2d47ef8e06ac50562a88e18_7298517745799962632.jpg",
+    "alt": "【已开奖】感谢旅行者们支持与喜爱，一周年快乐！",
+    "sourceUrl": "https://www.miyoushe.com/ys/article/9987142",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 114,
+  "textureCount": 114,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/ys/article/9987142",
+    "title": "【已开奖】感谢旅行者们支持与喜爱，一周年快乐！",
+    "publishedAt": "2021-09-28",
+    "source": "https://www.miyoushe.com/ys/article/9987142"
+  },
+  "activityPeriod": "公告发布于 2021-09-28",
+  "activitySummary": "【已开奖】感谢旅行者们支持与喜爱，一周年快乐！",
+  "importAudit": {
+    "files": 126,
+    "skeletons": 114,
+    "atlases": 114
+  }
+}

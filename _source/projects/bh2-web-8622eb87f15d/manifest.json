@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "bh2-web-8622eb87f15d",
+  "title": "【抽抽乐】崩坏学园2 七周年专场开启~",
+  "subtitle": "崩坏学园2 · 国服",
+  "game": "崩坏学园2",
+  "kind": "官方网页",
+  "eventDate": "2021-03-19",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/bbs/event/bbs-supplybox/index.html?bbs_presentation_style=fullscreen&bbs_auth_required=true&act_id=e202103181915081&utm_source=mys&utm_medium=article&utm_campaign=4",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2021/03/19/75638713/808c104ca2ed65439d0920d19cdd91a8_1558792398742354480.png",
+    "alt": "【抽抽乐】崩坏学园2 七周年专场开启~",
+    "sourceUrl": "https://www.miyoushe.com/bh2/article/5042153",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 1,
+  "textureCount": 1,
+  "tags": [
+    "崩坏学园2",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/bh2/article/5042153",
+    "title": "【抽抽乐】崩坏学园2 七周年专场开启~",
+    "publishedAt": "2021-03-19",
+    "source": "https://www.miyoushe.com/bh2/article/5042153"
+  },
+  "activityPeriod": "公告发布于 2021-03-19",
+  "activitySummary": "【抽抽乐】崩坏学园2 七周年专场开启~",
+  "importAudit": {
+    "files": 8,
+    "skeletons": 1,
+    "atlases": 1
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-4a623d9a04d0",
+  "title": "「夏祭留影」——《原神》新角色：宵宫分享H5正式上线",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "网页活动",
+  "eventDate": "2021-08-05",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/ys/event/e20210805-yoimiya/index.html?bbs_auth_required=true&bbs_presentation_style=fullscreen&game_biz=hk4e_cn&task_source=3",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2021/08/05/75276539/2410481425b1bd8422ff0681bf97941f_6472568492995073756.png",
+    "alt": "「夏祭留影」——《原神》新角色：宵宫分享H5正式上线",
+    "sourceUrl": "https://www.miyoushe.com/ys/article/8179749",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 18,
+  "textureCount": 18,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/ys/article/8179749",
+    "title": "「夏祭留影」——《原神》新角色：宵宫分享H5正式上线",
+    "publishedAt": "2021-08-05",
+    "source": "https://www.miyoushe.com/ys/article/8179749"
+  },
+  "activityPeriod": "公告发布于 2021-08-05",
+  "activitySummary": "「夏祭留影」——《原神》新角色：宵宫分享H5正式上线",
+  "importAudit": {
+    "files": 11,
+    "skeletons": 18,
+    "atlases": 18
+  }
+}

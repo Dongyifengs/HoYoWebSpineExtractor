@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-cd93d248316a",
+  "title": "「旅行绘本」网页活动：完成绘制得原石奖励！",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "网页活动",
+  "eventDate": "2021-12-03",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/ys/event/e20211203-album/index.html?game_biz=hk4e_cn&bbs_presentation_style=fullscreen&bbs_auth_required=true&bbs_landscape=true",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2021/12/03/75276539/8370b24a2e43a609cfd2783d3b30dd5a_7207484174396512402.png",
+    "alt": "「旅行绘本」网页活动：完成绘制得原石奖励！",
+    "sourceUrl": "https://www.miyoushe.com/ys/article/12654697",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 25,
+  "textureCount": 25,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/ys/article/12654697",
+    "title": "「旅行绘本」网页活动：完成绘制得原石奖励！",
+    "publishedAt": "2021-12-03",
+    "source": "https://www.miyoushe.com/ys/article/12654697"
+  },
+  "activityPeriod": "公告发布于 2021-12-03",
+  "activitySummary": "「旅行绘本」网页活动：完成绘制得原石奖励！",
+  "importAudit": {
+    "files": 13,
+    "skeletons": 25,
+    "atlases": 25
+  }
+}

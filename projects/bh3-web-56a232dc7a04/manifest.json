@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "bh3-web-56a232dc7a04",
+  "title": "【抽抽乐】「崩坏3 」专场抽抽乐开启",
+  "subtitle": "崩坏3 · 国服",
+  "game": "崩坏3",
+  "kind": "官方网页",
+  "eventDate": "2021-08-27",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/bbs/event/bbs-supplybox/index.html?bbs_presentation_style=fullscreen&bbs_auth_required=true&act_id=e202108252012231&utm_source=mys&utm_medium=article&utm_campaign=4#/pc",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2021/08/26/73565533/30e85e0a403887245fd57a09f20615fd_4226119801640121625.png",
+    "alt": "【抽抽乐】「崩坏3 」专场抽抽乐开启",
+    "sourceUrl": "https://www.miyoushe.com/bh3/article/8916259",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 1,
+  "textureCount": 1,
+  "tags": [
+    "崩坏3",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/bh3/article/8916259",
+    "title": "【抽抽乐】「崩坏3 」专场抽抽乐开启",
+    "publishedAt": "2021-08-27",
+    "source": "https://www.miyoushe.com/bh3/article/8916259"
+  },
+  "activityPeriod": "公告发布于 2021-08-27",
+  "activitySummary": "【抽抽乐】「崩坏3 」专场抽抽乐开启",
+  "importAudit": {
+    "files": 8,
+    "skeletons": 1,
+    "atlases": 1
+  }
+}
