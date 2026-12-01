@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "bh3-web-e746b234fa87",
+  "title": "【有奖活动】开启「尘封的日记」，讨论赢水晶奖励！",
+  "subtitle": "崩坏3 · 国服",
+  "game": "崩坏3",
+  "kind": "官方网页",
+  "eventDate": "2022-01-23",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/bh3/event/e20220123duradal/index.html?game_biz=bh3&lang=zh-cn&bbs_presentation_style=fullscreen&bbs_landscape=true&&bbs_game_role_required=bh3_cn&bbs_auth_required=true&mhy_hide_status_bar=true",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2022/01/19/73565533/abc58868d958316fc9f55a9a41ac1ece_4450186891558256795.png",
+    "alt": "【有奖活动】开启「尘封的日记」，讨论赢水晶奖励！",
+    "sourceUrl": "https://www.miyoushe.com/bh3/article/14934148",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 7,
+  "textureCount": 8,
+  "tags": [
+    "崩坏3",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/bh3/article/14934148",
+    "title": "【有奖活动】开启「尘封的日记」，讨论赢水晶奖励！",
+    "publishedAt": "2022-01-23",
+    "source": "https://www.miyoushe.com/bh3/article/14934148"
+  },
+  "activityPeriod": "公告发布于 2022-01-23",
+  "activitySummary": "【有奖活动】开启「尘封的日记」，讨论赢水晶奖励！",
+  "importAudit": {
+    "files": 13,
+    "skeletons": 8,
+    "atlases": 8,
+    "issues": [
+      "tips_book.png：贴图地址尚未唯一确认"
+    ]
+  }
+}

@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 1,
+  "projectId": "bh3-web-e746b234fa87",
+  "items": [
+    {
+      "id": "eqishi",
+      "name": "eqishi",
+      "version": "4.0.33",
+      "animations": [
+        "daiji",
+        "zoulu"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20220123duradal/vendors.336f6ca450.js",
+        "format": "embedded-json",
+        "sizeBytes": 148488,
+        "key": "@byte:1641419",
+        "sourceSha256": "008140d43558b9eb9d26c9a067f7359b0c99dbd48bcc11d596bbe3d65aa22226"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20220123duradal/vendors.336f6ca450.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1483,
+        "key": "@byte:1639795",
+        "sourceSha256": "008140d43558b9eb9d26c9a067f7359b0c99dbd48bcc11d596bbe3d65aa22226"
+      },
+      "textures": [
+        {
+          "page": "eqishi.png",
+          "url": "https://webstatic.mihoyo.com/bh3/event/e20220123duradal/images/eqishi.2f57355e.png",
+          "sizeBytes": 405652
+        }
+      ]
+    },
+    {
+      "id": "p1_room",
+      "name": "p1_room",
+      "version": "4.0.33",
+      "animations": [
+        "animation",
+        "p2_room"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20220123duradal/vendors.336f6ca450.js",
+        "format": "embedded-json",
+        "sizeBytes": 1535,
+        "key": "@byte:1790480",
+        "sourceSha256": "008140d43558b9eb9d26c9a067f7359b0c99dbd48bcc11d596bbe3d65aa22226"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20220123duradal/vendors.336f6ca450.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 393,
+        "key": "@byte:1790030",
+        "sourceSha256": "008140d43558b9eb9d26c9a067f7359b0c99dbd48bcc11d596bbe3d65aa22226"
+      },
+      "textures": [
+        {
+          "page": "p1_room.png",
+          "url": "https://webstatic.mihoyo.com/bh3/event/e20220123duradal/images/p1_room.7b8357b5.png",
+          "sizeBytes": 1007676
+        },
+        {
+          "page": "p1_room_2.png",
+          "url": "https://webstatic.mihoyo.com/bh3/event/e20220123duradal/images/p1_room_2.b01e51d4.png",
+          "sizeBytes": 1003447
+        }
+      ]
+    },
+    {
+      "id": "tip3",
+      "name": "tip3",
+      "version": "4.0.33",
+      "animations": [
+        "in",
+        "loop",
+        "out",
+        "over"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20220123duradal/vendors.336f6ca450.js",
+        "format": "embedded-json",
+        "sizeBytes": 3099,
+        "key": "@byte:1792842",
+        "sourceSha256": "008140d43558b9eb9d26c9a067f7359b0c99dbd48bcc11d596bbe3d65aa22226"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20220123duradal/vendors.336f6ca450.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 718,
+        "key": "@byte:1792044",
+        "sourceSha256": "008140d43558b9eb9d26c9a067f7359b0c99dbd48bcc11d596bbe3d65aa22226"
+      },
+      "textures": [
+        {
+          "page": "tip3.png",
+          "url": "https://webstatic.mihoyo.com/bh3/event/e20220123duradal/index.0be16bd089.js",
+          "format": "embedded-image",
+          "sizeBytes": 56330,
+          "key": "@byte:1013420",
+          "sourceSha256": "70245d4d7d52fbbd93685e9863684773ba9d60361f1e31fda4d0b66a28bf9d11"
+        }
+      ]
+    },
+    {
+      "id": "tip4",
+      "name": "tip4",
+      "version": "4.0.33",
+      "animations": [
+        "in",
+        "loop",
+        "out",
+        "over"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20220123duradal/vendors.336f6ca450.js",
+        "format": "embedded-json",
+        "sizeBytes": 3738,
+        "key": "@byte:1796921",
+        "sourceSha256": "008140d43558b9eb9d26c9a067f7359b0c99dbd48bcc11d596bbe3d65aa22226"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20220123duradal/vendors.336f6ca450.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 869,
+        "key": "@byte:1795970",
+        "sourceSha256": "008140d43558b9eb9d26c9a067f7359b0c99dbd48bcc11d596bbe3d65aa22226"
+      },
+      "textures": [
+        {
+          "page": "tip4.png",
+          "url": "https://webstatic.mihoyo.com/bh3/event/e20220123duradal/index.0be16bd089.js",
+          "format": "embedded-image",
+          "sizeBytes": 56504,
+          "key": "@byte:141650",
+          "sourceSha256": "70245d4d7d52fbbd93685e9863684773ba9d60361f1e31fda4d0b66a28bf9d11"
+        }
+      ]
+    },
+    {
+      "id": "tips1",
+      "name": "tips1",
+      "version": "4.0.33",
+      "animations": [
+        "in",
+        "loop",
+        "out",
+        "over"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20220123duradal/vendors.336f6ca450.js",
+        "format": "embedded-json",
+        "sizeBytes": 3577,
+        "key": "@byte:1801744",
+        "sourceSha256": "008140d43558b9eb9d26c9a067f7359b0c99dbd48bcc11d596bbe3d65aa22226"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20220123duradal/vendors.336f6ca450.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 967,
+        "key": "@byte:1800688",
+        "sourceSha256": "008140d43558b9eb9d26c9a067f7359b0c99dbd48bcc11d596bbe3d65aa22226"
+      },
+      "textures": [
+        {
+          "page": "tips1.png",
+          "url": "https://webstatic.mihoyo.com/bh3/event/e20220123duradal/index.0be16bd089.js",
+          "format": "embedded-image",
+          "sizeBytes": 87477,
+          "key": "@byte:333746",
+          "sourceSha256": "70245d4d7d52fbbd93685e9863684773ba9d60361f1e31fda4d0b66a28bf9d11"
+        }
+      ]
+    },
+    {
+      "id": "tips2",
+      "name": "tips2",
+      "version": "4.0.33",
+      "animations": [
+        "in",
+        "loop1",
+        "loop2",
+        "out",
+        "over"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20220123duradal/vendors.336f6ca450.js",
+        "format": "embedded-json",
+        "sizeBytes": 4396,
+        "key": "@byte:1806205",
+        "sourceSha256": "008140d43558b9eb9d26c9a067f7359b0c99dbd48bcc11d596bbe3d65aa22226"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20220123duradal/vendors.336f6ca450.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 780,
+        "key": "@byte:1805350",
+        "sourceSha256": "008140d43558b9eb9d26c9a067f7359b0c99dbd48bcc11d596bbe3d65aa22226"
+      },
+      "textures": [
+        {
+          "page": "tips2.png",
+          "url": "https://webstatic.mihoyo.com/bh3/event/e20220123duradal/index.0be16bd089.js",
+          "format": "embedded-image",
+          "sizeBytes": 66256,
+          "key": "@byte:154",
+          "sourceSha256": "70245d4d7d52fbbd93685e9863684773ba9d60361f1e31fda4d0b66a28bf9d11"
+        }
+      ]
+    },
+    {
+      "id": "xiaoe",
+      "name": "xiaoe",
+      "version": "4.0.33",
+      "animations": [
+        "daiji",
+        "zoulu"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20220123duradal/vendors.336f6ca450.js",
+        "format": "embedded-json",
+        "sizeBytes": 64519,
+        "key": "@byte:1814883",
+        "sourceSha256": "008140d43558b9eb9d26c9a067f7359b0c99dbd48bcc11d596bbe3d65aa22226"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20220123duradal/vendors.336f6ca450.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1061,
+        "key": "@byte:1813716",
+        "sourceSha256": "008140d43558b9eb9d26c9a067f7359b0c99dbd48bcc11d596bbe3d65aa22226"
+      },
+      "textures": [
+        {
+          "page": "xiaoe.png",
+          "url": "https://webstatic.mihoyo.com/bh3/event/e20220123duradal/index.0be16bd089.js",
+          "format": "embedded-image",
+          "sizeBytes": 61088,
+          "key": "@byte:474169",
+          "sourceSha256": "70245d4d7d52fbbd93685e9863684773ba9d60361f1e31fda4d0b66a28bf9d11"
+        }
+      ]
+    }
+  ]
+}
