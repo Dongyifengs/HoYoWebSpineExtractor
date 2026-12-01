@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-ed75c7a8912c",
+  "title": "【米游币抽抽乐】原神专场开启！",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "抽奖互动",
+  "eventDate": "2021-11-26",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/bbs/event/bbs-supplybox/index.html?bbs_presentation_style=fullscreen&bbs_auth_required=true&act_id=e202111221623341&utm_source=mys&utm_medium=article&utm_campaign=4",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2021/11/26/75276550/d4cf89730f0f364401bdd42349d93f90_3673442568296734583.jpg",
+    "alt": "【米游币抽抽乐】原神专场开启！",
+    "sourceUrl": "https://www.miyoushe.com/ys/article/12377816",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 1,
+  "textureCount": 1,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/ys/article/12377816",
+    "title": "【米游币抽抽乐】原神专场开启！",
+    "publishedAt": "2021-11-26",
+    "source": "https://www.miyoushe.com/ys/article/12377816"
+  },
+  "activityPeriod": "公告发布于 2021-11-26",
+  "activitySummary": "【米游币抽抽乐】原神专场开启！",
+  "importAudit": {
+    "files": 8,
+    "skeletons": 1,
+    "atlases": 1
+  }
+}

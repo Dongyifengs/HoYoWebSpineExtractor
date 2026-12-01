@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-3dd9f23e3ebc",
+  "title": "【抽抽乐】原神专场抽抽乐，万份奖品等你拿",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "抽奖互动",
+  "eventDate": "2021-02-26",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/bbs/event/bbs-supplybox/index.html?bbs_presentation_style=fullscreen&bbs_auth_required=true&act_id=e202102252001571&utm_source=mys&utm_medium=article&utm_campaign=4",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2021/02/26/75276550/f11c5ce8c7f1dd1c1304884a4b1e6b4f_4348599595811985687.png",
+    "alt": "【抽抽乐】原神专场抽抽乐，万份奖品等你拿",
+    "sourceUrl": "https://www.miyoushe.com/ys/article/4656966",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 1,
+  "textureCount": 1,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/ys/article/4656966",
+    "title": "【抽抽乐】原神专场抽抽乐，万份奖品等你拿",
+    "publishedAt": "2021-02-26",
+    "source": "https://www.miyoushe.com/ys/article/4656966"
+  },
+  "activityPeriod": "公告发布于 2021-02-26",
+  "activitySummary": "【抽抽乐】原神专场抽抽乐，万份奖品等你拿",
+  "importAudit": {
+    "files": 8,
+    "skeletons": 1,
+    "atlases": 1
+  }
+}

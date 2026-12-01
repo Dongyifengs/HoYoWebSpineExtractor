@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-web-234811a3b2ac",
+  "title": "【已开奖】一起来分享你的版区年度回忆吧！",
+  "subtitle": "崩坏：星穹铁道 · 国服",
+  "game": "崩坏：星穹铁道",
+  "kind": "官方网页",
+  "eventDate": "2021-12-24",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/bbs/event/2021year/index.html?bbs_presentation_style=fullscreen&bbs_auth_required=true&utm_source=bbs&utm_medium=mys&utm_campaign=article#/",
+  "cover": {
+    "url": "https://webstatic.mihoyo.com/bbs/event/2021year/images/10-1.d4508fc2.png",
+    "alt": "【已开奖】一起来分享你的版区年度回忆吧！",
+    "sourceUrl": "https://www.miyoushe.com/sr/article/13372827",
+    "kind": "preview"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 16,
+  "textureCount": 16,
+  "tags": [
+    "崩坏：星穹铁道",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/sr/article/13372827",
+    "title": "【已开奖】一起来分享你的版区年度回忆吧！",
+    "publishedAt": "2021-12-24",
+    "source": "https://www.miyoushe.com/sr/article/13372827"
+  },
+  "activityPeriod": "公告发布于 2021-12-24",
+  "activitySummary": "【已开奖】一起来分享你的版区年度回忆吧！",
+  "importAudit": {
+    "files": 9,
+    "skeletons": 16,
+    "atlases": 16
+  }
+}

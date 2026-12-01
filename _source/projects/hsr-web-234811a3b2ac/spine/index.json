@@ -1,0 +1,552 @@
+{
+  "schemaVersion": 1,
+  "projectId": "hsr-web-234811a3b2ac",
+  "items": [
+    {
+      "id": "10-1",
+      "name": "10-1",
+      "version": "4.0.33",
+      "animations": [
+        "A",
+        "B"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bbs/event/2021year/vendors.ef93554fa8.js",
+        "format": "embedded-json",
+        "sizeBytes": 71278,
+        "key": "@byte:2522976",
+        "sourceSha256": "724f68ad4a66127b94d61ad2ee27d7d90d569fc8759a45b1269ac6a055c3d088"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bbs/event/2021year/vendors.ef93554fa8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1756,
+        "key": "@byte:2521070",
+        "sourceSha256": "724f68ad4a66127b94d61ad2ee27d7d90d569fc8759a45b1269ac6a055c3d088"
+      },
+      "textures": [
+        {
+          "page": "10-1.png",
+          "url": "https://webstatic.mihoyo.com/bbs/event/2021year/images/10-1.d4508fc2.png",
+          "sizeBytes": 322644
+        }
+      ]
+    },
+    {
+      "id": "11-1",
+      "name": "11-1",
+      "version": "4.0.33",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bbs/event/2021year/vendors.ef93554fa8.js",
+        "format": "embedded-json",
+        "sizeBytes": 369,
+        "key": "@byte:2594435",
+        "sourceSha256": "724f68ad4a66127b94d61ad2ee27d7d90d569fc8759a45b1269ac6a055c3d088"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bbs/event/2021year/vendors.ef93554fa8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 89,
+        "key": "@byte:2594303",
+        "sourceSha256": "724f68ad4a66127b94d61ad2ee27d7d90d569fc8759a45b1269ac6a055c3d088"
+      },
+      "textures": [
+        {
+          "page": "11-1.png",
+          "url": "https://webstatic.mihoyo.com/bbs/event/2021year/images/11-1.aef44d44.png",
+          "sizeBytes": 210922
+        }
+      ]
+    },
+    {
+      "id": "2-1",
+      "name": "2-1",
+      "version": "4.0.33",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bbs/event/2021year/vendors.ef93554fa8.js",
+        "format": "embedded-json",
+        "sizeBytes": 76129,
+        "key": "@byte:2596466",
+        "sourceSha256": "724f68ad4a66127b94d61ad2ee27d7d90d569fc8759a45b1269ac6a055c3d088"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bbs/event/2021year/vendors.ef93554fa8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1497,
+        "key": "@byte:2594833",
+        "sourceSha256": "724f68ad4a66127b94d61ad2ee27d7d90d569fc8759a45b1269ac6a055c3d088"
+      },
+      "textures": [
+        {
+          "page": "2-1.png",
+          "url": "https://webstatic.mihoyo.com/bbs/event/2021year/images/2-1.cb389b46.png",
+          "sizeBytes": 212790
+        }
+      ]
+    },
+    {
+      "id": "3-1",
+      "name": "3-1",
+      "version": "4.0.33",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bbs/event/2021year/vendors.ef93554fa8.js",
+        "format": "embedded-json",
+        "sizeBytes": 49280,
+        "key": "@byte:2673032",
+        "sourceSha256": "724f68ad4a66127b94d61ad2ee27d7d90d569fc8759a45b1269ac6a055c3d088"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bbs/event/2021year/vendors.ef93554fa8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 284,
+        "key": "@byte:2672692",
+        "sourceSha256": "724f68ad4a66127b94d61ad2ee27d7d90d569fc8759a45b1269ac6a055c3d088"
+      },
+      "textures": [
+        {
+          "page": "3-1.png",
+          "url": "https://webstatic.mihoyo.com/bbs/event/2021year/images/3-1.d365d2cd.png",
+          "sizeBytes": 370971
+        }
+      ]
+    },
+    {
+      "id": "4-1",
+      "name": "4-1",
+      "version": "4.0.33",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bbs/event/2021year/vendors.ef93554fa8.js",
+        "format": "embedded-json",
+        "sizeBytes": 44359,
+        "key": "@byte:2723051",
+        "sourceSha256": "724f68ad4a66127b94d61ad2ee27d7d90d569fc8759a45b1269ac6a055c3d088"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bbs/event/2021year/vendors.ef93554fa8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 600,
+        "key": "@byte:2722369",
+        "sourceSha256": "724f68ad4a66127b94d61ad2ee27d7d90d569fc8759a45b1269ac6a055c3d088"
+      },
+      "textures": [
+        {
+          "page": "4-1.png",
+          "url": "https://webstatic.mihoyo.com/bbs/event/2021year/images/4-1.efb56a1a.png",
+          "sizeBytes": 430036
+        }
+      ]
+    },
+    {
+      "id": "5-1",
+      "name": "5-1",
+      "version": "4.0.33",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bbs/event/2021year/vendors.ef93554fa8.js",
+        "format": "embedded-json",
+        "sizeBytes": 42029,
+        "key": "@byte:2767960",
+        "sourceSha256": "724f68ad4a66127b94d61ad2ee27d7d90d569fc8759a45b1269ac6a055c3d088"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bbs/event/2021year/vendors.ef93554fa8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 407,
+        "key": "@byte:2767487",
+        "sourceSha256": "724f68ad4a66127b94d61ad2ee27d7d90d569fc8759a45b1269ac6a055c3d088"
+      },
+      "textures": [
+        {
+          "page": "5-1.png",
+          "url": "https://webstatic.mihoyo.com/bbs/event/2021year/images/5-1.59492c44.png",
+          "sizeBytes": 220101
+        }
+      ]
+    },
+    {
+      "id": "6-1",
+      "name": "6-1",
+      "version": "4.0.33",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bbs/event/2021year/vendors.ef93554fa8.js",
+        "format": "embedded-json",
+        "sizeBytes": 56312,
+        "key": "@byte:2811616",
+        "sourceSha256": "724f68ad4a66127b94d61ad2ee27d7d90d569fc8759a45b1269ac6a055c3d088"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bbs/event/2021year/vendors.ef93554fa8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1418,
+        "key": "@byte:2810066",
+        "sourceSha256": "724f68ad4a66127b94d61ad2ee27d7d90d569fc8759a45b1269ac6a055c3d088"
+      },
+      "textures": [
+        {
+          "page": "6-1.png",
+          "url": "https://webstatic.mihoyo.com/bbs/event/2021year/images/6-1.12fcf747.png",
+          "sizeBytes": 329444
+        }
+      ]
+    },
+    {
+      "id": "6-2",
+      "name": "6-2",
+      "version": "4.0.33",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bbs/event/2021year/vendors.ef93554fa8.js",
+        "format": "embedded-json",
+        "sizeBytes": 43240,
+        "key": "@byte:2869347",
+        "sourceSha256": "724f68ad4a66127b94d61ad2ee27d7d90d569fc8759a45b1269ac6a055c3d088"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bbs/event/2021year/vendors.ef93554fa8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1221,
+        "key": "@byte:2868007",
+        "sourceSha256": "724f68ad4a66127b94d61ad2ee27d7d90d569fc8759a45b1269ac6a055c3d088"
+      },
+      "textures": [
+        {
+          "page": "6-2.png",
+          "url": "https://webstatic.mihoyo.com/bbs/event/2021year/images/6-2.daef78d8.png",
+          "sizeBytes": 311120
+        }
+      ]
+    },
+    {
+      "id": "6-3",
+      "name": "6-3",
+      "version": "4.0.33",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bbs/event/2021year/vendors.ef93554fa8.js",
+        "format": "embedded-json",
+        "sizeBytes": 58522,
+        "key": "@byte:2914558",
+        "sourceSha256": "724f68ad4a66127b94d61ad2ee27d7d90d569fc8759a45b1269ac6a055c3d088"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bbs/event/2021year/vendors.ef93554fa8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1760,
+        "key": "@byte:2912644",
+        "sourceSha256": "724f68ad4a66127b94d61ad2ee27d7d90d569fc8759a45b1269ac6a055c3d088"
+      },
+      "textures": [
+        {
+          "page": "6-3.png",
+          "url": "https://webstatic.mihoyo.com/bbs/event/2021year/images/6-3.cc5ae8b2.png",
+          "sizeBytes": 382970
+        }
+      ]
+    },
+    {
+      "id": "6-4",
+      "name": "6-4",
+      "version": "4.0.33",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bbs/event/2021year/vendors.ef93554fa8.js",
+        "format": "embedded-json",
+        "sizeBytes": 37985,
+        "key": "@byte:2973897",
+        "sourceSha256": "724f68ad4a66127b94d61ad2ee27d7d90d569fc8759a45b1269ac6a055c3d088"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bbs/event/2021year/vendors.ef93554fa8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 627,
+        "key": "@byte:2973191",
+        "sourceSha256": "724f68ad4a66127b94d61ad2ee27d7d90d569fc8759a45b1269ac6a055c3d088"
+      },
+      "textures": [
+        {
+          "page": "6-4.png",
+          "url": "https://webstatic.mihoyo.com/bbs/event/2021year/images/6-4.965b4ae6.png",
+          "sizeBytes": 300909
+        }
+      ]
+    },
+    {
+      "id": "6-5",
+      "name": "6-5",
+      "version": "4.0.33",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bbs/event/2021year/vendors.ef93554fa8.js",
+        "format": "embedded-json",
+        "sizeBytes": 14078,
+        "key": "@byte:3012424",
+        "sourceSha256": "724f68ad4a66127b94d61ad2ee27d7d90d569fc8759a45b1269ac6a055c3d088"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bbs/event/2021year/vendors.ef93554fa8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 397,
+        "key": "@byte:3011965",
+        "sourceSha256": "724f68ad4a66127b94d61ad2ee27d7d90d569fc8759a45b1269ac6a055c3d088"
+      },
+      "textures": [
+        {
+          "page": "6-5.png",
+          "url": "https://webstatic.mihoyo.com/bbs/event/2021year/images/6-5.6dbb5f59.png",
+          "sizeBytes": 412688
+        }
+      ]
+    },
+    {
+      "id": "7-1",
+      "name": "7-1",
+      "version": "4.0.33",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bbs/event/2021year/vendors.ef93554fa8.js",
+        "format": "embedded-json",
+        "sizeBytes": 46286,
+        "key": "@byte:3027130",
+        "sourceSha256": "724f68ad4a66127b94d61ad2ee27d7d90d569fc8759a45b1269ac6a055c3d088"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bbs/event/2021year/vendors.ef93554fa8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 513,
+        "key": "@byte:3026545",
+        "sourceSha256": "724f68ad4a66127b94d61ad2ee27d7d90d569fc8759a45b1269ac6a055c3d088"
+      },
+      "textures": [
+        {
+          "page": "7-1.png",
+          "url": "https://webstatic.mihoyo.com/bbs/event/2021year/images/7-1.36eb1286.png",
+          "sizeBytes": 203000
+        }
+      ]
+    },
+    {
+      "id": "8-1",
+      "name": "8-1",
+      "version": "4.0.33",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bbs/event/2021year/vendors.ef93554fa8.js",
+        "format": "embedded-json",
+        "sizeBytes": 63377,
+        "key": "@byte:3074216",
+        "sourceSha256": "724f68ad4a66127b94d61ad2ee27d7d90d569fc8759a45b1269ac6a055c3d088"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bbs/event/2021year/vendors.ef93554fa8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 633,
+        "key": "@byte:3073503",
+        "sourceSha256": "724f68ad4a66127b94d61ad2ee27d7d90d569fc8759a45b1269ac6a055c3d088"
+      },
+      "textures": [
+        {
+          "page": "8-1.png",
+          "url": "https://webstatic.mihoyo.com/bbs/event/2021year/images/8-1.0d3439a4.png",
+          "sizeBytes": 395122
+        }
+      ]
+    },
+    {
+      "id": "9-1",
+      "name": "9-1",
+      "version": "4.0.33",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bbs/event/2021year/vendors.ef93554fa8.js",
+        "format": "embedded-json",
+        "sizeBytes": 4482,
+        "key": "@byte:3138214",
+        "sourceSha256": "724f68ad4a66127b94d61ad2ee27d7d90d569fc8759a45b1269ac6a055c3d088"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bbs/event/2021year/vendors.ef93554fa8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 468,
+        "key": "@byte:3137678",
+        "sourceSha256": "724f68ad4a66127b94d61ad2ee27d7d90d569fc8759a45b1269ac6a055c3d088"
+      },
+      "textures": [
+        {
+          "page": "9-1.png",
+          "url": "https://webstatic.mihoyo.com/bbs/event/2021year/images/9-1.bff4a5a8.png",
+          "sizeBytes": 599110
+        }
+      ]
+    },
+    {
+      "id": "aji",
+      "name": "aji",
+      "version": "4.0.33",
+      "animations": [
+        "walk_loop",
+        "walk_loop2"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bbs/event/2021year/vendors.ef93554fa8.js",
+        "format": "embedded-json",
+        "sizeBytes": 134656,
+        "key": "@byte:3145920",
+        "sourceSha256": "724f68ad4a66127b94d61ad2ee27d7d90d569fc8759a45b1269ac6a055c3d088"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bbs/event/2021year/vendors.ef93554fa8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2966,
+        "key": "@byte:3142725",
+        "sourceSha256": "724f68ad4a66127b94d61ad2ee27d7d90d569fc8759a45b1269ac6a055c3d088"
+      },
+      "textures": [
+        {
+          "page": "aji.png",
+          "url": "https://webstatic.mihoyo.com/bbs/event/2021year/images/aji.39ddffe4.png",
+          "sizeBytes": 340204
+        }
+      ]
+    },
+    {
+      "id": "tuzi",
+      "name": "tuzi",
+      "version": "4.0.33",
+      "animations": [
+        "tuzi"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bbs/event/2021year/vendors.ef93554fa8.js",
+        "format": "embedded-json",
+        "sizeBytes": 39248,
+        "key": "@byte:3282028",
+        "sourceSha256": "724f68ad4a66127b94d61ad2ee27d7d90d569fc8759a45b1269ac6a055c3d088"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bbs/event/2021year/vendors.ef93554fa8.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1211,
+        "key": "@byte:3280705",
+        "sourceSha256": "724f68ad4a66127b94d61ad2ee27d7d90d569fc8759a45b1269ac6a055c3d088"
+      },
+      "textures": [
+        {
+          "page": "tuzi.png",
+          "url": "https://webstatic.mihoyo.com/bbs/event/2021year/images/tuzi.43a5aa5e.png",
+          "sizeBytes": 493951
+        }
+      ]
+    }
+  ]
+}

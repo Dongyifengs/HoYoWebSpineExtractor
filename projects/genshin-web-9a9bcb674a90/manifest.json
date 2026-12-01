@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-9a9bcb674a90",
+  "title": "【抽抽乐】原神专场抽抽乐开启~",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "抽奖互动",
+  "eventDate": "2021-05-20",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/bbs/event/bbs-supplybox/index.html?bbs_presentation_style=fullscreen&bbs_auth_required=true&act_id=e202105181824411&utm_source=mys&utm_medium=article&utm_campaign=4",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2021/05/19/75276550/b060b55de7e4e561a9658b3ca069342d_1736677990482250693.png",
+    "alt": "【抽抽乐】原神专场抽抽乐开启~",
+    "sourceUrl": "https://www.miyoushe.com/ys/article/6270598",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 1,
+  "textureCount": 1,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/ys/article/6270598",
+    "title": "【抽抽乐】原神专场抽抽乐开启~",
+    "publishedAt": "2021-05-20",
+    "source": "https://www.miyoushe.com/ys/article/6270598"
+  },
+  "activityPeriod": "公告发布于 2021-05-20",
+  "activitySummary": "【抽抽乐】原神专场抽抽乐开启~",
+  "importAudit": {
+    "files": 8,
+    "skeletons": 1,
+    "atlases": 1
+  }
+}

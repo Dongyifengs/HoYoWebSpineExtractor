@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-0565d4d24e30",
+  "title": "【抽抽乐】原神专场抽抽乐，超十万份奖品已就绪~",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "抽奖互动",
+  "eventDate": "2021-04-15",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/bbs/event/bbs-supplybox/index.html?bbs_presentation_style=fullscreen&bbs_auth_required=true&act_id=e202104141758441&utm_source=mys&utm_medium=article&utm_campaign=4",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2021/04/15/75276550/76731a455694327525c8ec678e854c4d_5248945182130135695.jpg",
+    "alt": "【抽抽乐】原神专场抽抽乐，超十万份奖品已就绪~",
+    "sourceUrl": "https://www.miyoushe.com/ys/article/5526219",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 1,
+  "textureCount": 1,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/ys/article/5526219",
+    "title": "【抽抽乐】原神专场抽抽乐，超十万份奖品已就绪~",
+    "publishedAt": "2021-04-15",
+    "source": "https://www.miyoushe.com/ys/article/5526219"
+  },
+  "activityPeriod": "公告发布于 2021-04-15",
+  "activitySummary": "【抽抽乐】原神专场抽抽乐，超十万份奖品已就绪~",
+  "importAudit": {
+    "files": 8,
+    "skeletons": 1,
+    "atlases": 1
+  }
+}

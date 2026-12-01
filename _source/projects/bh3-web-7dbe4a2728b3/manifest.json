@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "bh3-web-7dbe4a2728b3",
+  "title": "【活动】异世探宝 | Web活动正式开启！",
+  "subtitle": "崩坏3 · 国服",
+  "game": "崩坏3",
+  "kind": "网页活动",
+  "eventDate": "2021-06-17",
+  "indexedAt": "2026-12-01",
+  "sizeMeasuredOn": "2026-12-01",
+  "sourceUrl": "https://webstatic.mihoyo.com/bh3/event/e20210617people/home.html?bbs_auth_required=true&now=1623901966150",
+  "cover": {
+    "url": "https://webstatic.mihoyo.com/bh3/event/e20210617people/images/kuangc.6a77366c.png",
+    "alt": "【活动】异世探宝 | Web活动正式开启！",
+    "sourceUrl": "https://www.miyoushe.com/bh3/article/6869051",
+    "kind": "preview"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 7,
+  "textureCount": 7,
+  "tags": [
+    "崩坏3",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/bh3/article/6869051",
+    "title": "【活动】异世探宝 | Web活动正式开启！",
+    "publishedAt": "2021-06-17",
+    "source": "https://www.miyoushe.com/bh3/article/6869051"
+  },
+  "activityPeriod": "公告发布于 2021-06-17",
+  "activitySummary": "【活动】异世探宝 | Web活动正式开启！",
+  "importAudit": {
+    "files": 12,
+    "skeletons": 7,
+    "atlases": 7,
+    "linkedPages": [
+      "https://webstatic.mihoyo.com/bh3/event/e20210617people/game.html"
+    ]
+  }
+}

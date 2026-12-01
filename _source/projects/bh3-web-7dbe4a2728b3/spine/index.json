@@ -1,0 +1,263 @@
+{
+  "schemaVersion": 1,
+  "projectId": "bh3-web-7dbe4a2728b3",
+  "items": [
+    {
+      "id": "kuangc",
+      "name": "kuangc",
+      "version": "3.8.99",
+      "animations": [
+        "run",
+        "stop"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20210617people/js/vendors_8edc927f530c393cd6b6.js?b757979e0e7e3d770275",
+        "format": "embedded-json",
+        "sizeBytes": 70251,
+        "key": "@byte:1445730",
+        "sourceSha256": "e91674814e261c7937be373e728addaeea0cd019d0949d2bb2db5618effc947b"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20210617people/js/vendors_8edc927f530c393cd6b6.js?b757979e0e7e3d770275",
+        "format": "embedded-atlas",
+        "sizeBytes": 3472,
+        "key": "@byte:1441963",
+        "sourceSha256": "e91674814e261c7937be373e728addaeea0cd019d0949d2bb2db5618effc947b"
+      },
+      "textures": [
+        {
+          "page": "kuangc.png",
+          "url": "https://webstatic.mihoyo.com/bh3/event/e20210617people/images/kuangc.6a77366c.png",
+          "sizeBytes": 42280
+        }
+      ]
+    },
+    {
+      "id": "gouziq",
+      "name": "gouziq",
+      "version": "3.8.99",
+      "animations": [
+        "daiji",
+        "kai",
+        "shou",
+        "zhua"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20210617people/js/vendors_8edc927f530c393cd6b6.js?b757979e0e7e3d770275",
+        "format": "embedded-json",
+        "sizeBytes": 1980,
+        "key": "@byte:1516657",
+        "sourceSha256": "e91674814e261c7937be373e728addaeea0cd019d0949d2bb2db5618effc947b"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20210617people/js/vendors_8edc927f530c393cd6b6.js?b757979e0e7e3d770275",
+        "format": "embedded-atlas",
+        "sizeBytes": 549,
+        "key": "@byte:1516030",
+        "sourceSha256": "e91674814e261c7937be373e728addaeea0cd019d0949d2bb2db5618effc947b"
+      },
+      "textures": [
+        {
+          "page": "gouziq.png",
+          "url": "https://webstatic.mihoyo.com/bh3/event/e20210617people/js/game_fe9bcbe33b894bf9130a.js?b757979e0e7e3d770275",
+          "format": "embedded-image",
+          "sizeBytes": 3465,
+          "key": "@byte:168716",
+          "sourceSha256": "5eeb696a5284a8122373654dee7ce315870aa87d842c45818d742c22b2a99c79"
+        }
+      ]
+    },
+    {
+      "id": "gouzih",
+      "name": "gouzih",
+      "version": "3.8.99",
+      "animations": [
+        "daiji",
+        "kai",
+        "shou",
+        "zhua"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20210617people/js/vendors_8edc927f530c393cd6b6.js?b757979e0e7e3d770275",
+        "format": "embedded-json",
+        "sizeBytes": 1957,
+        "key": "@byte:1519293",
+        "sourceSha256": "e91674814e261c7937be373e728addaeea0cd019d0949d2bb2db5618effc947b"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20210617people/js/vendors_8edc927f530c393cd6b6.js?b757979e0e7e3d770275",
+        "format": "embedded-atlas",
+        "sizeBytes": 549,
+        "key": "@byte:1518666",
+        "sourceSha256": "e91674814e261c7937be373e728addaeea0cd019d0949d2bb2db5618effc947b"
+      },
+      "textures": [
+        {
+          "page": "gouzih.png",
+          "url": "https://webstatic.mihoyo.com/bh3/event/e20210617people/js/game_fe9bcbe33b894bf9130a.js?b757979e0e7e3d770275",
+          "format": "embedded-image",
+          "sizeBytes": 3465,
+          "key": "@byte:168716",
+          "sourceSha256": "5eeb696a5284a8122373654dee7ce315870aa87d842c45818d742c22b2a99c79"
+        }
+      ]
+    },
+    {
+      "id": "luzi",
+      "name": "luzi",
+      "version": "3.8.99",
+      "animations": [
+        "daiji",
+        "huang"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20210617people/js/vendors_8edc927f530c393cd6b6.js?b757979e0e7e3d770275",
+        "format": "embedded-json",
+        "sizeBytes": 27724,
+        "key": "@byte:1528600",
+        "sourceSha256": "e91674814e261c7937be373e728addaeea0cd019d0949d2bb2db5618effc947b"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20210617people/js/vendors_8edc927f530c393cd6b6.js?b757979e0e7e3d770275",
+        "format": "embedded-atlas",
+        "sizeBytes": 6830,
+        "key": "@byte:1521279",
+        "sourceSha256": "e91674814e261c7937be373e728addaeea0cd019d0949d2bb2db5618effc947b"
+      },
+      "textures": [
+        {
+          "page": "luziq.png",
+          "url": "https://webstatic.mihoyo.com/bh3/event/e20210617people/images/luziq.7eb12318.png",
+          "sizeBytes": 208393
+        }
+      ]
+    },
+    {
+      "id": "luzih",
+      "name": "luzih",
+      "version": "3.8.99",
+      "animations": [
+        "daiji",
+        "huang"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20210617people/js/vendors_8edc927f530c393cd6b6.js?b757979e0e7e3d770275",
+        "format": "embedded-json",
+        "sizeBytes": 22310,
+        "key": "@byte:1563674",
+        "sourceSha256": "e91674814e261c7937be373e728addaeea0cd019d0949d2bb2db5618effc947b"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20210617people/js/vendors_8edc927f530c393cd6b6.js?b757979e0e7e3d770275",
+        "format": "embedded-atlas",
+        "sizeBytes": 6830,
+        "key": "@byte:1556353",
+        "sourceSha256": "e91674814e261c7937be373e728addaeea0cd019d0949d2bb2db5618effc947b"
+      },
+      "textures": [
+        {
+          "page": "luzih.png",
+          "url": "https://webstatic.mihoyo.com/bh3/event/e20210617people/images/luzih.7eb12318.png",
+          "sizeBytes": 208393
+        }
+      ]
+    },
+    {
+      "id": "aijiang",
+      "name": "aijiang",
+      "version": "3.8.99",
+      "animations": [
+        "daiji",
+        "laganj",
+        "laganl",
+        "laganzb"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20210617people/js/vendors_8edc927f530c393cd6b6.js?b757979e0e7e3d770275",
+        "format": "embedded-json",
+        "sizeBytes": 109584,
+        "key": "@byte:1591494",
+        "sourceSha256": "e91674814e261c7937be373e728addaeea0cd019d0949d2bb2db5618effc947b"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20210617people/js/vendors_8edc927f530c393cd6b6.js?b757979e0e7e3d770275",
+        "format": "embedded-atlas",
+        "sizeBytes": 5074,
+        "key": "@byte:1586013",
+        "sourceSha256": "e91674814e261c7937be373e728addaeea0cd019d0949d2bb2db5618effc947b"
+      },
+      "textures": [
+        {
+          "page": "aijiang.png",
+          "url": "https://webstatic.mihoyo.com/bh3/event/e20210617people/images/aijiang.6e057068.png",
+          "sizeBytes": 90159
+        }
+      ]
+    },
+    {
+      "id": "miyouji",
+      "name": "miyouji",
+      "version": "3.8.99",
+      "animations": [
+        "dacall",
+        "daiji"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20210617people/js/vendors_8edc927f530c393cd6b6.js?b757979e0e7e3d770275",
+        "format": "embedded-json",
+        "sizeBytes": 321512,
+        "key": "@byte:1707458",
+        "sourceSha256": "e91674814e261c7937be373e728addaeea0cd019d0949d2bb2db5618effc947b"
+      },
+      "atlas": {
+        "url": "https://webstatic.mihoyo.com/bh3/event/e20210617people/js/vendors_8edc927f530c393cd6b6.js?b757979e0e7e3d770275",
+        "format": "embedded-atlas",
+        "sizeBytes": 5861,
+        "key": "@byte:1701141",
+        "sourceSha256": "e91674814e261c7937be373e728addaeea0cd019d0949d2bb2db5618effc947b"
+      },
+      "textures": [
+        {
+          "page": "miyouji.png",
+          "url": "https://webstatic.mihoyo.com/bh3/event/e20210617people/images/miyouji.ad1fbb55.png",
+          "sizeBytes": 141862
+        }
+      ]
+    }
+  ]
+}
