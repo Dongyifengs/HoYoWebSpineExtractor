@@ -1,6 +1,6 @@
 # Third-party components
 
-Original application code is MIT licensed. Official activity assets remain the property of their respective owners. This demo stores source URLs and metadata only.
+Original application code is licensed under the PolyForm Noncommercial License 1.0.0. Official activity assets remain the property of their respective owners. The project references official resource URLs and metadata; it does not download or host those activity assets in this repository.
 
 ## Spine Runtimes
 
