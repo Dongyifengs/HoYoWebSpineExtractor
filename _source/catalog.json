@@ -3,6 +3,16 @@
   "featuredProject": "nicoles-tea-party",
   "projects": [
     {
+      "id": "genshin-web-679c585960f7",
+      "manifest": "projects/genshin-web-679c585960f7/manifest.json",
+      "title": "原神·提瓦特纪念站「果壳里的提瓦特」",
+      "game": "原神",
+      "eventDate": "2026-12-04",
+      "gameVersion": "7.2",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.bilibili.com/opus/1266621941950709817"
+    },
+    {
       "id": "genshin-web-6fc6ee85640e",
       "manifest": "projects/genshin-web-6fc6ee85640e/manifest.json",
       "title": "米游币抽抽乐-原神专场现已开启！",
@@ -4688,7 +4698,7 @@
       "versionBasis": "未标明"
     }
   ],
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-05",
   "auditYears": [
     2026,
     2025,

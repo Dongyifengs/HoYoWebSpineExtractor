@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-679c585960f7",
+  "title": "原神·提瓦特纪念站「果壳里的提瓦特」",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "官方专题",
+  "eventDate": "2026-12-04",
+  "indexedAt": "2026-12-05",
+  "sizeMeasuredOn": "2026-12-05",
+  "sourceUrl": "https://act.mihoyo.com/ys/event/e20261204album/index.html",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2026/12/04/75276539/f8063e3b3cff77ecd64495b76336c112_4340741699013157102.png",
+    "alt": "原神·提瓦特纪念站「果壳里的提瓦特」",
+    "sourceUrl": "https://www.miyoushe.com/ys/article/80025849",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 13,
+  "textureCount": 13,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/ys/article/80025849",
+    "title": "原神·提瓦特纪念站「果壳里的提瓦特」",
+    "publishedAt": "2026-12-04",
+    "source": "https://www.miyoushe.com/ys/article/80025849"
+  },
+  "activityPeriod": "公告发布于 2026-12-04",
+  "activitySummary": "原神·提瓦特纪念站「果壳里的提瓦特」",
+  "importAudit": {
+    "files": 13,
+    "skeletons": 13,
+    "atlases": 13
+  }
+}

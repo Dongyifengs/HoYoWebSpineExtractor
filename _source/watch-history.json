@@ -47,6 +47,14 @@
         "count": 1,
         "projectId": "snapshot-e6213008a2-1-20644f995024"
       }
+    ],
+    "https://act.mihoyo.com/ys/event/e20261204album/index.html": [
+      {
+        "date": "2026-12-05",
+        "signature": "c9fcf9ec6013390624ddc0799f26aa69ba9e23a12aa6771ea8881985010bea6b",
+        "count": 13,
+        "projectId": "genshin-web-679c585960f7"
+      }
     ]
   }
 }

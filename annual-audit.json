@@ -16,7 +16,7 @@
   ],
   "counts": {
     "empty": 281,
-    "indexed": 69,
+    "indexed": 70,
     "snapshotOnly": 3,
     "announcement": 118,
     "title": 95,
@@ -453,7 +453,7 @@
         "listed": 2491,
         "unread": 9,
         "channels": 6,
-        "projects": 15
+        "projects": 16
       },
       {
         "game": "崩坏：星穹铁道",
@@ -10309,6 +10309,21 @@
       "activityType": "常设页快照",
       "gameVersion": "",
       "versionBasis": "未标明"
+    },
+    {
+      "game": "原神",
+      "title": "原神·提瓦特纪念站「果壳里的提瓦特」",
+      "date": "2026-12-04",
+      "region": "cn",
+      "url": "https://act.mihoyo.com/ys/event/e20261204album/index.html",
+      "article": "https://www.miyoushe.com/ys/article/80025849",
+      "activityType": "官方专题",
+      "status": "indexed",
+      "projectId": "genshin-web-679c585960f7",
+      "gameVersion": "7.2",
+      "versionBasis": "按同期版本公告归类",
+      "versionSource": "https://www.bilibili.com/opus/1266621941950709817",
+      "note": "2026-12-05 单独核验，13 组 Spine 通过在线解析。"
     }
   ]
 }
