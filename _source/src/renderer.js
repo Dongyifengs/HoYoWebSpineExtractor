@@ -40,12 +40,12 @@ export const debugOptions = [
   ['drawClipping', '裁剪'], ['drawPoints', '点附件'],
 ];
 
-class Surface {
+export class Surface {
   constructor(pool, group, canvas, state, callbacks) {
     Object.assign(this, {pool, group, canvas, state, callbacks});
     this.context = canvas.getContext('2d');
     this.view = {zoom: 1, x: 0, y: 0};
-    this.debug = {}; this.elapsed = 0; this.dirty = true;
+    this.debug = {}; this.elapsed = 0; this.dirty = true; this.physicsActive = false;
     this.ready = false; this.disposed = false;
     this.abort = new AbortController();
   }
@@ -136,14 +136,15 @@ class Surface {
     else this.skeleton.updateWorldTransform();
   }
   update(delta) {
-    if (!this.ready || (!this.state.playing && !this.dirty)) return;
+    if (!this.ready || (!this.state.playing && !this.dirty && !this.physicsActive)) return;
     const dt = this.state.playing ? delta * this.state.speed : 0;
     this.extra?.restore();
     this.animationState.update(dt);
     this.animationState.apply(this.skeleton);
     this.elapsed += dt;
     this.extra?.apply(dt, this.elapsed);
-    this.skeleton.update?.(dt);
+    const physicsDelta = this.state.playing ? dt : this.physicsActive ? delta : 0;
+    this.skeleton.update?.(physicsDelta);
     this.updateWorld(); this.dirty = false;
   }
   fit() { this.view = {zoom: 1, x: 0, y: 0}; this.callbacks.view?.(this.view); }
@@ -163,6 +164,11 @@ class Surface {
     if (!this.ready) return;
     const scale = this.worldPerPixel();
     this.view.x -= dx * scale; this.view.y += dy * scale;
+    const constraints = this.skeleton.physicsConstraints || this.skeleton.physics;
+    if ((dx || dy) && constraints?.length && this.skeleton.physicsTranslate) {
+      this.skeleton.physicsTranslate(dx * scale, -dy * scale);
+      this.physicsActive = true;
+    }
     this.callbacks.view?.(this.view);
   }
   dispose() {
