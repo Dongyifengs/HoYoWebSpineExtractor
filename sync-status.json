@@ -1,29 +1,37 @@
 {
-  "startedAt": "2026-11-30T12:31:58.433210+00:00",
+  "startedAt": "2026-12-06T14:17:47.265956+00:00",
   "running": false,
-  "total": 3,
-  "done": 3,
+  "total": 118,
+  "done": 118,
   "items": [
     {
       "key": "genshin.mys-79798779",
       "title": "「奇域拾光季」——《原神》网页活动上线！",
       "articleUrl": "https://www.miyoushe.com/ys/article/79798779",
-      "status": "empty",
+      "status": "unavailable",
       "stage": "读取新闻，失败时回退官方文章",
-      "sourceType": "miyoushe",
-      "projectIds": [],
-      "message": "已扫描 13 个文件，未发现可收录的 Spine 素材"
+      "message": "米游社官方正文读取失败，可打开原文核对：https://www.miyoushe.com/ys/article/79798779",
+      "failure": {
+        "key": "genshin.mys-79798779",
+        "title": "「奇域拾光季」——《原神》网页活动上线！",
+        "categories": [
+          "network"
+        ],
+        "message": "米游社官方正文读取失败，可打开原文核对：https://www.miyoushe.com/ys/article/79798779",
+        "links": [],
+        "issues": [
+          "米游社官方正文读取失败，可打开原文核对：https://www.miyoushe.com/ys/article/79798779"
+        ],
+        "evidence": {}
+      }
     },
     {
       "key": "genshin.mys-79059925",
       "title": "前往「绮星盛会」网页活动，解锁奇域回顾报告！",
       "articleUrl": "https://www.miyoushe.com/ys/article/79059925",
-      "status": "complete",
+      "status": "unchanged",
       "stage": "读取新闻，失败时回退官方文章",
       "sourceType": "miyoushe",
-      "links": [
-        "https://act.mihoyo.com/ys/event/e20261001ugc-ali0ea/index.html?game_biz=hk4e_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true&utm_source=bbs&utm_medium=mys&utm_campaign=arti"
-      ],
       "projectIds": [
         "genshin-mys-78607067"
       ]
@@ -32,19 +40,1949 @@
       "key": "genshin.mys-78607067",
       "title": "「绮星盛会」——《原神》千星奇域网页活动上线！",
       "articleUrl": "https://www.miyoushe.com/ys/article/78607067",
-      "status": "complete",
+      "status": "unchanged",
       "stage": "读取新闻，失败时回退官方文章",
       "sourceType": "miyoushe",
-      "links": [
-        "https://act.mihoyo.com/ys/event/e20261001ugc-ali0ea/index.html?game_biz=hk4e_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true&utm_source=bbs&utm_medium=mys&utm_campaign=arti"
-      ],
       "projectIds": [
         "genshin-mys-78607067"
       ]
+    },
+    {
+      "key": "genshin.web_cn-166508",
+      "title": "【网页活动上线】周年拾光册——与派蒙一起回顾提瓦特之旅吧！",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/166508",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-166508"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-165696",
+      "title": "【网页活动上线】「至冬漫游手册」网页活动限时开启",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/165696",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "snezhnaya-travel-guide"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-165452",
+      "title": "【网页活动上线】「至冬将至」网页活动限时开启",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/165452",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "snezhnaya-is-coming"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-164277",
+      "title": "【网页活动上线】魔女尼可的茶会——参与活动必得原石及抽奖好礼！",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/164277",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "nicoles-tea-party"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-163482",
+      "title": "【网页活动上线】履迹寻路——参与可得原石等奖励！  ",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/163482",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-163482"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-161806",
+      "title": "「月之拾忆」网页活动上线",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/161806",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-161806"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-159931",
+      "title": "【网页活动上线】追迹寻心——参与可得原石等奖励！",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/159931",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-159931"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-159371",
+      "title": "「启程邀约」——「始于挪德卡莱」网页活动二阶段限时开启。",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/159371",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-159371"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-159099",
+      "title": "「始于挪德卡莱」网页活动开启，参与必得原石奖励！",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/159099",
+      "status": "no-link",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [],
+      "message": "正文没有可识别的活动链接，可打开原文查看。"
+    },
+    {
+      "key": "genshin.web_cn-158874",
+      "title": "「芳信聆音时」——《原神》语音电话特别活动预约H5正式上线。",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/158874",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-158874"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-157821",
+      "title": "「空月之歌」- 挪德卡莱概念站上线",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/157821",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-157821"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-157212",
+      "title": "「无限抛掷推演」——《原神》新角色：丝柯克分享H5正式上线。",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/157212",
+      "status": "needs-adapter",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "links": [
+        "https://mhyurl.cn/55QcnoDu4&utm_source=sns&utm_medium=official"
+      ],
+      "message": "官方短链接尚未解析到活动入口：https://mhyurl.cn/55QcnoDu4&utm_source=sns&utm_medium=official",
+      "failure": {
+        "key": "genshin.web_cn-157212",
+        "title": "「无限抛掷推演」——《原神》新角色：丝柯克分享H5正式上线。",
+        "categories": [
+          "entry"
+        ],
+        "message": "官方短链接尚未解析到活动入口：https://mhyurl.cn/55QcnoDu4&utm_source=sns&utm_medium=official",
+        "links": [
+          "https://mhyurl.cn/55QcnoDu4&utm_source=sns&utm_medium=official"
+        ],
+        "issues": [
+          "官方短链接尚未解析到活动入口：https://mhyurl.cn/55QcnoDu4&utm_source=sns&utm_medium=official"
+        ],
+        "evidence": {}
+      }
+    },
+    {
+      "key": "genshin.web_cn-157091",
+      "title": "「彼时今日」网页活动上线",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/157091",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-157091"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-155204",
+      "title": "「宁静」的一日网页活动上线",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/155204",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-155204"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-129699",
+      "title": "【网页活动上线】藤编八奇——欢度海灯节，参与得原石！",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/129699",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-129699"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-127815",
+      "title": "《原神》5.3版本「炽烈的还魂诗」微博专属网页活动现已开启",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/127815",
+      "status": "no-link",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [],
+      "message": "正文没有可识别的活动链接，可打开原文查看。"
+    },
+    {
+      "key": "genshin.web_cn-127652",
+      "title": "《玛薇卡：训练之日》——《原神》新角色：玛薇卡分享H5正式上线。",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/127652",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-127652"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-127610",
+      "title": "「迷烟散尽时」——《原神》新角色：茜特菈莉分享H5正式上线",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/127610",
+      "status": "empty",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [],
+      "message": "已扫描 13 个文件，未发现可收录的 Spine 素材"
+    },
+    {
+      "key": "genshin.web_cn-127543",
+      "title": "「与玛薇卡同行」网页活动现已开启，参与得原石等奖励",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/127543",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-127543"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-126958",
+      "title": "「飞翔的意义」——《原神》新角色：恰斯卡分享H5正式上线",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/126958",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-126958"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-126924",
+      "title": "「循音觅奇」——《原神》×抖音 网页活动现已开启",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/126924",
+      "status": "no-link",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [],
+      "message": "正文没有可识别的活动链接，可打开原文查看。"
+    },
+    {
+      "key": "genshin.web_cn-126264",
+      "title": "「和声的回响」——原神纳塔篇OST&四周年分享H5正式上线。",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/126264",
+      "status": "needs-adapter",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "links": [
+        "https://mhyurl.cn/3gekFBAL"
+      ],
+      "message": "官方短链接尚未解析到活动入口：https://mhyurl.cn/3gekFBAL",
+      "failure": {
+        "key": "genshin.web_cn-126264",
+        "title": "「和声的回响」——原神纳塔篇OST&四周年分享H5正式上线。",
+        "categories": [
+          "entry"
+        ],
+        "message": "官方短链接尚未解析到活动入口：https://mhyurl.cn/3gekFBAL",
+        "links": [
+          "https://mhyurl.cn/3gekFBAL"
+        ],
+        "issues": [
+          "官方短链接尚未解析到活动入口：https://mhyurl.cn/3gekFBAL"
+        ],
+        "evidence": {}
+      }
+    },
+    {
+      "key": "genshin.web_cn-126258",
+      "title": "《原神》「星路拾忆」网页活动头像合集",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/126258",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-126258"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-126256",
+      "title": "「加急订单」——《原神》新角色：希诺宁分享H5正式上线。",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/126256",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-126256"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-126191",
+      "title": "【网页活动上线】星路拾忆——参与可得原石等奖励！",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/126191",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-126258"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-126154",
+      "title": "《原神》四周年「提瓦特心意速递」网页活动已开启，参与得原石奖励！",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/126154",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-126154"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-125829",
+      "title": "「龙蛋历险记」——《原神》新角色：基尼奇分享H5正式上线。",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/125829",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-125829"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-125573",
+      "title": "「龙与冲浪板」——《原神》5.0版本微博专属网页活动现已开启",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/125573",
+      "status": "no-link",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [],
+      "message": "正文没有可识别的活动链接，可打开原文查看。"
+    },
+    {
+      "key": "genshin.web_cn-125449",
+      "title": "「伴游奇景」——《原神》新角色：玛拉妮分享H5正式上线。",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/125449",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-125449"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-125431",
+      "title": "【网页活动上线】出发！火之国——参与可得新武器、原石等奖励",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/125431",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-125431"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-125088",
+      "title": "「选香入门」——《原神》新角色：艾梅莉埃分享H5正式上线",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/125088",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-125088"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-124712",
+      "title": "【网页活动上线】馥郁幻想——参与可得原石等奖励",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/124712",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-124712"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-124193",
+      "title": "「心意涂鸦」——《原神》新角色：希格雯分享H5正式上线",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/124193",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-124193"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-123915",
+      "title": "「不平静假期」——《原神》新角色：克洛琳德分享H5正式上线",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/123915",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-123915"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-123890",
+      "title": "【网页活动上线】海底寻宝——参与有机会获得原石及优惠券等奖励！",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/123890",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-123890"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-123593",
+      "title": "【网页活动上线】虹色巡回交流平台——展示奇思妙想，交流谱曲心得！",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/123593",
+      "status": "no-link",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [],
+      "message": "正文没有可识别的活动链接，可打开原文查看。"
+    },
+    {
+      "key": "genshin.web_cn-123535",
+      "title": "【网页活动上线】微风饮游——参与可得原石等奖励",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/123535",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-123535"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-123320",
+      "title": "午夜魅影——《原神》新角色：阿蕾奇诺分享H5正式上线。",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/123320",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-123320"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-122781",
+      "title": "「奇思妙裁」——《原神》新角色：千织分享H5正式上线。",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/122781",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-122781"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-122471",
+      "title": "【网页活动上线】狮舞鸢飞——参与可得原石等游戏内奖励。",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/122471",
+      "status": "needs-adapter",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "links": [
+        "https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/index.html?game_biz=hk4e_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true&utm_source=mkt&utm_medium=web&utm_campaign=arti"
+      ],
+      "message": "g_kv_Dyun_b.png：贴图地址尚未唯一确认; g_kv_Eyun_e.png：贴图地址尚未唯一确认; g_kv_machine.png：贴图地址尚未唯一确认; loading_A_cloud_b.png：贴图地址尚未唯一确认; loading_A_cloud_c.png：贴图地址尚未唯一确认; loading_B_cloud_d.png：贴图地址尚未唯一确认; loading_B_cloud_e.png：贴图地址尚未唯一确认; loading_DL_b.png：贴图地址尚未唯一确认; loading_DL_f.png：贴图地址尚未唯一确认; loading_light_a.png：贴图地址尚未唯一确认",
+      "failure": {
+        "key": "genshin.web_cn-122471",
+        "title": "【网页活动上线】狮舞鸢飞——参与可得原石等游戏内奖励。",
+        "categories": [
+          "texture"
+        ],
+        "message": "g_kv_Dyun_b.png：贴图地址尚未唯一确认; g_kv_Eyun_e.png：贴图地址尚未唯一确认; g_kv_machine.png：贴图地址尚未唯一确认; loading_A_cloud_b.png：贴图地址尚未唯一确认; loading_A_cloud_c.png：贴图地址尚未唯一确认; loading_B_cloud_d.png：贴图地址尚未唯一确认; loading_B_cloud_e.png：贴图地址尚未唯一确认; loading_DL_b.png：贴图地址尚未唯一确认; loading_DL_f.png：贴图地址尚未唯一确认; loading_light_a.png：贴图地址尚未唯一确认",
+        "links": [
+          "https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/index.html?game_biz=hk4e_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true&utm_source=mkt&utm_medium=web&utm_campaign=arti"
+        ],
+        "issues": [
+          "g_kv_Dyun_b.png：贴图地址尚未唯一确认",
+          "g_kv_Eyun_e.png：贴图地址尚未唯一确认",
+          "g_kv_machine.png：贴图地址尚未唯一确认",
+          "loading_A_cloud_b.png：贴图地址尚未唯一确认",
+          "loading_A_cloud_c.png：贴图地址尚未唯一确认",
+          "loading_B_cloud_d.png：贴图地址尚未唯一确认",
+          "loading_B_cloud_e.png：贴图地址尚未唯一确认",
+          "loading_DL_b.png：贴图地址尚未唯一确认",
+          "loading_DL_f.png：贴图地址尚未唯一确认",
+          "loading_light_a.png：贴图地址尚未唯一确认"
+        ],
+        "evidence": {
+          "eventUrl": "https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/index.html?game_biz=hk4e_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true&utm_source=mkt&utm_medium=web&utm_campaign=arti",
+          "scannedFiles": 13,
+          "skeletonCount": 141,
+          "atlasCount": 143,
+          "failedRequests": {
+            "https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/Node.js": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/Node.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/.fontConfig.json": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/.fontConfig.json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/NW.js": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/NW.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/.mihoyo.com/dora/biz/mihoyo-analysis/v2/main.js": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/.mihoyo.com/dora/biz/mihoyo-analysis/v2/main.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/.mihoyo.com/dora/biz/mihoyo-h5log/v1.0/main.js": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/.mihoyo.com/dora/biz/mihoyo-h5log/v1.0/main.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/.mihoyo.com/dora/biz/mihoyo-analysis/v2/main.js": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/.mihoyo.com/dora/biz/mihoyo-analysis/v2/main.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/plat_cn/m10201340231541/m10201340231541-zh-cn.json": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/plat_cn/m10201340231541/m10201340231541-zh-cn.json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/.mihoyo.com/dora/biz/mihoyo-h5log/v1.0/main.js": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/.mihoyo.com/dora/biz/mihoyo-h5log/v1.0/main.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/.fontConfig.json": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/.fontConfig.json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/NW.js": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/NW.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/dora/biz/mihoyo-account-sdk/.mihoyo.com/dora/biz/mihoyo-h5log/v1.0/main.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/dora/biz/mihoyo-account-sdk/.mihoyo.com/dora/biz/mihoyo-h5log/v1.0/main.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/dora/biz/mihoyo-account-sdk/NW.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/dora/biz/mihoyo-account-sdk/NW.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/dora/biz/mihoyo-account-sdk/.mihoyo.com/dora/biz/mihoyo-analysis/v2/main.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/dora/biz/mihoyo-account-sdk/.mihoyo.com/dora/biz/mihoyo-analysis/v2/main.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/Node.js": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/Node.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/plat_cn/m10201340231541/m10201340231541-zh-cn.json": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/plat_cn/m10201340231541/m10201340231541-zh-cn.json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/dora/biz/mihoyo-account-sdk/Node.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/dora/biz/mihoyo-account-sdk/Node.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/static/js/geetest.0.0.0.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/static/js/geetest.0.0.0.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/static/js/fullpage.0.0.0.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/static/js/fullpage.0.0.0.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/v4/bypass.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/v4/bypass.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/g_kv_Ayun_e.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/g_kv_Ayun_e.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/g_kv_Ayun_e.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/g_kv_Ayun_e.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/g_kv_Ayun_f.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/g_kv_Ayun_f.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/g_kv_Ayun_f.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/g_kv_Ayun_f.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/g_kv_Ayun_g.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/g_kv_Ayun_g.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/g_kv_Ayun_g.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/g_kv_Ayun_g.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/g_kv_Byun_b.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/g_kv_Byun_b.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/g_kv_Byun_b.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/g_kv_Byun_b.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/g_kv_Cyun_a.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/g_kv_Cyun_a.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/g_kv_Cyun_a.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/g_kv_Cyun_a.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/g_kv_Cyun_e.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/g_kv_Cyun_e.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/g_kv_Cyun_e.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/g_kv_Cyun_e.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/g_kv_Dyun_a.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/g_kv_Dyun_a.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/g_kv_Dyun_a.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/g_kv_Dyun_a.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/g_kv_Dyun_b.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/g_kv_Dyun_b.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/g_kv_Dyun_b.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/g_kv_Dyun_b.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/g_kv_Dyun_c.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/g_kv_Dyun_c.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/g_kv_Dyun_c.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/g_kv_Dyun_c.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/g_kv_Dyun_e.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/g_kv_Dyun_e.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/g_kv_Dyun_e.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/g_kv_Dyun_e.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/g_kv_Eyun_a.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/g_kv_Eyun_a.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/g_kv_Eyun_a.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/g_kv_Eyun_a.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/g_kv_Eyun_b.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/g_kv_Eyun_b.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/g_kv_Eyun_b.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/g_kv_Eyun_b.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/g_kv_Eyun_c.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/g_kv_Eyun_c.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/g_kv_Eyun_c.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/g_kv_Eyun_c.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/g_kv_Eyun_d.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/g_kv_Eyun_d.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/g_kv_Eyun_d.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/g_kv_Eyun_d.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/images/g_kv_Eyun_e.1fc41348..png": "",
+            "https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/images/g_kv_Eyun_e.1fc41348..png": "",
+            "https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/g_kv_fish_a.png": "",
+            "https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/g_kv_fish_a.png": "",
+            "https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/g_kv_machine.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/g_kv_machine.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/g_kv_machine.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/g_kv_machine.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/g_kv_yanzi.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/g_kv_yanzi.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/g_kv_yanzi.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/g_kv_yanzi.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/game_5_option_C2.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/game_5_option_C2.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/game_5_option_C2.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/game_5_option_C2.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/game_jz_3.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/game_jz_3.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/game_jz_3.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/game_jz_3.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/game_jz_4.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/game_jz_4.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/game_jz_4.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/game_jz_4.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/game_jz_7.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/game_jz_7.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/game_jz_7.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/game_jz_7.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/game_jz_8.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/game_jz_8.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/game_jz_8.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/game_jz_8.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/loading_A_cloud_a.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/loading_A_cloud_a.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/loading_A_cloud_a.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/loading_A_cloud_a.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/loading_A_cloud_c.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/loading_A_cloud_c.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/loading_A_cloud_c.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/loading_A_cloud_c.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/loading_A_cloud_d.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/loading_A_cloud_d.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/loading_A_cloud_d.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/loading_A_cloud_d.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/loading_B_cloud_a.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/loading_B_cloud_a.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/loading_B_cloud_a.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/loading_B_cloud_a.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/loading_B_cloud_d.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/loading_B_cloud_d.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/loading_B_cloud_d.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/loading_B_cloud_d.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/loading_B_cloud_e.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/loading_B_cloud_e.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/loading_B_cloud_e.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/loading_B_cloud_e.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/loading_D_cloud_B.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/loading_D_cloud_B.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/loading_D_cloud_B.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/loading_D_cloud_B.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/loading_DL_a.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/loading_DL_a.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/loading_DL_a.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/loading_DL_a.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/loading_DL_b.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/loading_DL_b.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/loading_DL_b.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/loading_DL_b.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/loading_DL_c.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/loading_DL_c.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/loading_DL_c.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/loading_DL_c.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/loading_DL_d.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/loading_DL_d.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/loading_DL_d.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/loading_DL_d.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/loading_DL_f.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/loading_DL_f.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/loading_DL_f.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/loading_DL_f.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/loading_light_a.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/loading_light_a.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/loading_light_a.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/loading_light_a.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/loading_light_b.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/loading_light_b.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/loading_light_b.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/loading_light_b.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/loading_light_c.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/loading_light_c.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/loading_light_c.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/loading_light_c.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/loading_light_d.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/loading_light_d.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/loading_light_d.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/loading_light_d.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/loading_light_e.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/loading_light_e.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/loading_light_e.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/loading_light_e.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/loading_light_f.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20240208lantern-vc7vnh/loading_light_f.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/loading_light_f.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/loading_light_f.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+          }
+        }
+      }
+    },
+    {
+      "key": "genshin.web_cn-122067",
+      "title": "「仙人筑机巧」——《原神》新角色：闲云分享H5正式上线。",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/122067",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-122067"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-119466",
+      "title": "「清洁！大作战」网页活动现已开启——参与可得原石等奖励，一起来枫丹解压冲洗吧！",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/119466",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-119466"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-119464",
+      "title": "「星光来信」——《原神》第四张角色主题OST宣传H5正式上线。",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/119464",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-119464"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-118725",
+      "title": "「小小幕后」网页活动上线，参与可得原石等游戏内奖励",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/118725",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-118725"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-118724",
+      "title": "「美露莘的调查问卷」网页活动上线",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/118724",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-118724"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-118719",
+      "title": "原神×三星堆博物馆联动H5「开山览物」已上线",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/118719",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-118719"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-118677",
+      "title": "「马卡龙作战」——《原神》新角色：娜维娅分享H5正式上线。",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/118677",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-118677"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-118592",
+      "title": "特邀「名侦探」——《原神》新角色：芙宁娜分享H5正式上线",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/118592",
+      "status": "needs-adapter",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "links": [
+        "https://act.mihoyo.com/ys/event/e20231103furina/index.html?game_biz=hk4e_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true"
+      ],
+      "message": "活动入口读取失败：",
+      "failure": {
+        "key": "genshin.web_cn-118592",
+        "title": "特邀「名侦探」——《原神》新角色：芙宁娜分享H5正式上线",
+        "categories": [
+          "entry",
+          "network"
+        ],
+        "message": "活动入口读取失败：",
+        "links": [
+          "https://act.mihoyo.com/ys/event/e20231103furina/index.html?game_biz=hk4e_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true"
+        ],
+        "issues": [
+          "活动入口读取失败："
+        ],
+        "evidence": {}
+      }
+    },
+    {
+      "key": "genshin.web_cn-118548",
+      "title": "「机关轰鸣中」——《原神》新角色：莱欧斯利分享H5正式上线。",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/118548",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-118548"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-118536",
+      "title": "「远寄佳音」——《原神》枫丹篇OST宣传H5正式上线",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/118536",
+      "status": "empty",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [],
+      "message": "已扫描 14 个文件，未发现可收录的 Spine 素材"
+    },
+    {
+      "key": "genshin.web_cn-118525",
+      "title": "【网页活动上线】尘星旅梦——参与可得原石等游戏内奖励。",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/118525",
+      "status": "needs-adapter",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "links": [
+        "https://act.mihoyo.com/ys/event/e20230928review/index.html?game_biz=hk4e_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true&utm_source=mkt&utm_medium=web&utm_campaign=arti"
+      ],
+      "message": "活动入口读取失败：",
+      "failure": {
+        "key": "genshin.web_cn-118525",
+        "title": "【网页活动上线】尘星旅梦——参与可得原石等游戏内奖励。",
+        "categories": [
+          "entry",
+          "network"
+        ],
+        "message": "活动入口读取失败：",
+        "links": [
+          "https://act.mihoyo.com/ys/event/e20230928review/index.html?game_biz=hk4e_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true&utm_source=mkt&utm_medium=web&utm_campaign=arti"
+        ],
+        "issues": [
+          "活动入口读取失败："
+        ],
+        "evidence": {}
+      }
+    },
+    {
+      "key": "genshin.web_cn-118484",
+      "title": "「倏忽雨止」——《原神》新角色：那维莱特分享H5正式上线",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/118484",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-118484"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-118481",
+      "title": "「原神音乐听歌报告」——《原神》音乐三周年宣传H5正式上线",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/118481",
+      "status": "no-link",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [],
+      "message": "正文没有可识别的活动链接，可打开原文查看。"
+    },
+    {
+      "key": "genshin.web_cn-118462",
+      "title": "「寻音序曲」——《原神》交响音乐会宣传H5正式上线。",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/118462",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-118462"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-118424",
+      "title": "「枫丹冒险家召集令」网页活动上线，邀请你的好友回归提瓦特大陆吧！",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/118424",
+      "status": "empty",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [],
+      "message": "已扫描 13 个文件，未发现可收录的 Spine 素材"
+    },
+    {
+      "key": "genshin.web_cn-118375",
+      "title": "「幕后奇遇」——《原神》新角色：林尼分享H5正式上线",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/118375",
+      "status": "needs-adapter",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "links": [
+        "https://act.mihoyo.com/ys/event/e20230811lyney/index.html?game_biz=hk4e_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&plat=common&mhy_hide_status_bar=true"
+      ],
+      "message": "wutai_dj_maoqiu.png：贴图地址尚未唯一确认",
+      "failure": {
+        "key": "genshin.web_cn-118375",
+        "title": "「幕后奇遇」——《原神》新角色：林尼分享H5正式上线",
+        "categories": [
+          "texture"
+        ],
+        "message": "wutai_dj_maoqiu.png：贴图地址尚未唯一确认",
+        "links": [
+          "https://act.mihoyo.com/ys/event/e20230811lyney/index.html?game_biz=hk4e_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&plat=common&mhy_hide_status_bar=true"
+        ],
+        "issues": [
+          "wutai_dj_maoqiu.png：贴图地址尚未唯一确认"
+        ],
+        "evidence": {
+          "eventUrl": "https://act.mihoyo.com/ys/event/e20230811lyney/index.html?game_biz=hk4e_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&plat=common&mhy_hide_status_bar=true",
+          "scannedFiles": 12,
+          "skeletonCount": 42,
+          "atlasCount": 42,
+          "failedRequests": {
+            "https://act.mihoyo.com/act/ys/event/e20230811lyney/plat_cn/m10201340231541/m10201340231541-zh-cn.json": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20230811lyney/plat_cn/m10201340231541/m10201340231541-zh-cn.json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20230811lyney/NW.js": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20230811lyney/NW.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20230811lyney/Node.js": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20230811lyney/Node.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20230811lyney/.mihoyo.com/dora/biz/mihoyo-h5log/v1.0/main.js": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20230811lyney/.mihoyo.com/dora/biz/mihoyo-h5log/v1.0/main.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20230811lyney/.mihoyo.com/dora/biz/mihoyo-analysis/v2/main.js": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20230811lyney/.mihoyo.com/dora/biz/mihoyo-analysis/v2/main.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20230811lyney/.mihoyo.com/dora/biz/mihoyo-h5log/v1.0/main.js": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20230811lyney/.mihoyo.com/dora/biz/mihoyo-h5log/v1.0/main.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20230811lyney/plat_cn/m10201340231541/m10201340231541-zh-cn.json": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20230811lyney/plat_cn/m10201340231541/m10201340231541-zh-cn.json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20230811lyney/NW.js": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20230811lyney/NW.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20230811lyney/.mihoyo.com/dora/biz/mihoyo-analysis/v2/main.js": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20230811lyney/.mihoyo.com/dora/biz/mihoyo-analysis/v2/main.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20230811lyney/Node.js": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20230811lyney/Node.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/dora/biz/mihoyo-account-sdk/.mihoyo.com/dora/biz/mihoyo-h5log/v1.0/main.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/dora/biz/mihoyo-account-sdk/.mihoyo.com/dora/biz/mihoyo-h5log/v1.0/main.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/dora/biz/mihoyo-account-sdk/.mihoyo.com/dora/biz/mihoyo-analysis/v2/main.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/dora/biz/mihoyo-account-sdk/.mihoyo.com/dora/biz/mihoyo-analysis/v2/main.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/dora/biz/mihoyo-account-sdk/NW.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/dora/biz/mihoyo-account-sdk/NW.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/dora/biz/mihoyo-account-sdk/Node.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/dora/biz/mihoyo-account-sdk/Node.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/static/js/fullpage.0.0.0.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/static/js/fullpage.0.0.0.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/v4/bypass.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/v4/bypass.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/static/js/geetest.0.0.0.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/static/js/geetest.0.0.0.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20230811lyney/mail_xx.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20230811lyney/mail_xx.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20230811lyney/mail_xx.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20230811lyney/mail_xx.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20230811lyney/maozi_xx.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20230811lyney/maozi_xx.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20230811lyney/maozi_xx.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20230811lyney/maozi_xx.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20230811lyney/wutai_dj_gu.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20230811lyney/wutai_dj_gu.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20230811lyney/wutai_dj_gu.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20230811lyney/wutai_dj_gu.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20230811lyney/wutai_dj_maoqiu.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20230811lyney/wutai_dj_maoqiu.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20230811lyney/wutai_dj_maoqiu.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20230811lyney/wutai_dj_maoqiu.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20230811lyney/wutai_dj_yizi_maowei.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20230811lyney/wutai_dj_yizi_maowei.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20230811lyney/wutai_dj_yizi_maowei.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20230811lyney/wutai_dj_yizi_maowei.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+          }
+        }
+      }
+    },
+    {
+      "key": "genshin.web_cn-118365",
+      "title": "「移光拾影」网页活动现已开启——参与可得原石等奖励",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/118365",
+      "status": "needs-adapter",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "links": [
+        "https://act.mihoyo.com/ys/event/e20230809-photo/index.html?game_biz=hk4e_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true&utm_source=mkt&utm_medium=web&utm_campaign=arti"
+      ],
+      "message": "loading_chilun_1.png：贴图地址尚未唯一确认; loading_chilun_4.png：贴图地址尚未唯一确认; p1_grass_c.png：贴图地址尚未唯一确认; p5_flower_b.png：贴图地址尚未唯一确认; p5_shuihua.png：贴图地址尚未唯一确认",
+      "failure": {
+        "key": "genshin.web_cn-118365",
+        "title": "「移光拾影」网页活动现已开启——参与可得原石等奖励",
+        "categories": [
+          "texture"
+        ],
+        "message": "loading_chilun_1.png：贴图地址尚未唯一确认; loading_chilun_4.png：贴图地址尚未唯一确认; p1_grass_c.png：贴图地址尚未唯一确认; p5_flower_b.png：贴图地址尚未唯一确认; p5_shuihua.png：贴图地址尚未唯一确认",
+        "links": [
+          "https://act.mihoyo.com/ys/event/e20230809-photo/index.html?game_biz=hk4e_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true&utm_source=mkt&utm_medium=web&utm_campaign=arti"
+        ],
+        "issues": [
+          "loading_chilun_1.png：贴图地址尚未唯一确认",
+          "loading_chilun_4.png：贴图地址尚未唯一确认",
+          "p1_grass_c.png：贴图地址尚未唯一确认",
+          "p5_flower_b.png：贴图地址尚未唯一确认",
+          "p5_shuihua.png：贴图地址尚未唯一确认"
+        ],
+        "evidence": {
+          "eventUrl": "https://act.mihoyo.com/ys/event/e20230809-photo/index.html?game_biz=hk4e_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true&utm_source=mkt&utm_medium=web&utm_campaign=arti",
+          "scannedFiles": 12,
+          "skeletonCount": 76,
+          "atlasCount": 76,
+          "failedRequests": {
+            "https://act.mihoyo.com/act/ys/event/e20230809-photo/.mihoyo.com/dora/biz/mihoyo-analysis/v2/main.js": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20230809-photo/.mihoyo.com/dora/biz/mihoyo-analysis/v2/main.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20230809-photo/Node.js": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20230809-photo/Node.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20230809-photo/plat_cn/m10201340231541/m10201340231541-zh-cn.json": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20230809-photo/plat_cn/m10201340231541/m10201340231541-zh-cn.json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20230809-photo/.mihoyo.com/dora/biz/mihoyo-h5log/v1.0/main.js": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20230809-photo/.mihoyo.com/dora/biz/mihoyo-h5log/v1.0/main.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20230809-photo/NW.js": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20230809-photo/NW.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20230809-photo/NW.js": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20230809-photo/NW.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20230809-photo/plat_cn/m10201340231541/m10201340231541-zh-cn.json": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20230809-photo/plat_cn/m10201340231541/m10201340231541-zh-cn.json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20230809-photo/.mihoyo.com/dora/biz/mihoyo-analysis/v2/main.js": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20230809-photo/.mihoyo.com/dora/biz/mihoyo-analysis/v2/main.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20230809-photo/.mihoyo.com/dora/biz/mihoyo-h5log/v1.0/main.js": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20230809-photo/.mihoyo.com/dora/biz/mihoyo-h5log/v1.0/main.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20230809-photo/Node.js": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20230809-photo/Node.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/dora/biz/mihoyo-account-sdk/.mihoyo.com/dora/biz/mihoyo-h5log/v1.0/main.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/dora/biz/mihoyo-account-sdk/.mihoyo.com/dora/biz/mihoyo-h5log/v1.0/main.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/dora/biz/mihoyo-account-sdk/Node.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/dora/biz/mihoyo-account-sdk/Node.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/dora/biz/mihoyo-account-sdk/NW.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/dora/biz/mihoyo-account-sdk/NW.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/dora/biz/mihoyo-account-sdk/.mihoyo.com/dora/biz/mihoyo-analysis/v2/main.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/dora/biz/mihoyo-account-sdk/.mihoyo.com/dora/biz/mihoyo-analysis/v2/main.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/static/js/fullpage.0.0.0.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/static/js/fullpage.0.0.0.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/v4/bypass.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/v4/bypass.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/static/js/geetest.0.0.0.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/static/js/geetest.0.0.0.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20230809-photo/bg_gear_b.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20230809-photo/bg_gear_b.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20230809-photo/bg_gear_b.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20230809-photo/bg_gear_b.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20230809-photo/loading_chilun_1.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20230809-photo/loading_chilun_1.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20230809-photo/loading_chilun_1.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20230809-photo/loading_chilun_1.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20230809-photo/loading_chilun_4.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20230809-photo/loading_chilun_4.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20230809-photo/loading_chilun_4.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20230809-photo/loading_chilun_4.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20230809-photo/loading_zhengpiandiedi.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20230809-photo/loading_zhengpiandiedi.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20230809-photo/loading_zhengpiandiedi.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20230809-photo/loading_zhengpiandiedi.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20230809-photo/open_door_light_2.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20230809-photo/open_door_light_2.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20230809-photo/open_door_light_2.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20230809-photo/open_door_light_2.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20230809-photo/p1_grass_c.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20230809-photo/p1_grass_c.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20230809-photo/p1_grass_c.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20230809-photo/p1_grass_c.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20230809-photo/p1_wine.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20230809-photo/p1_wine.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20230809-photo/p1_wine.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20230809-photo/p1_wine.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20230809-photo/p3_cat.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20230809-photo/p3_cat.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20230809-photo/p3_cat.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20230809-photo/p3_cat.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20230809-photo/p5_b_shuicao_1.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20230809-photo/p5_b_shuicao_1.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20230809-photo/p5_b_shuicao_1.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20230809-photo/p5_b_shuicao_1.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20230809-photo/p5_fish.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20230809-photo/p5_fish.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20230809-photo/p5_fish.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20230809-photo/p5_fish.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20230809-photo/p5_flower_b.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20230809-photo/p5_flower_b.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20230809-photo/p5_flower_b.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20230809-photo/p5_flower_b.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20230809-photo/p5_red_grass_a.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20230809-photo/p5_red_grass_a.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20230809-photo/p5_red_grass_a.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20230809-photo/p5_red_grass_a.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20230809-photo/p5_red_grass_b.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20230809-photo/p5_red_grass_b.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20230809-photo/p5_red_grass_b.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20230809-photo/p5_red_grass_b.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/act/ys/event/e20230809-photo/p5_shuihua.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/act/ys/event/e20230809-photo/p5_shuihua.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://act.mihoyo.com/ys/event/e20230809-photo/p5_shuihua.png": "Client error '404 Not Found' for url 'https://act.mihoyo.com/ys/event/e20230809-photo/p5_shuihua.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+          }
+        }
+      }
+    },
+    {
+      "key": "genshin.web_cn-118345",
+      "title": "「螺音忆梦」——《原神》3.0回顾主题OST宣传H5正式上线",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/118345",
+      "status": "no-link",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [],
+      "message": "正文没有可识别的活动链接，可打开原文查看。"
+    },
+    {
+      "key": "genshin.web_cn-118300",
+      "title": "「森林奇旅 寓梦筑林」——原神×晨光奇只好玩×支付宝 网页活动已开启！",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/118300",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-118300"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-118177",
+      "title": "【网页活动上线】熠金妙剂——参与可得原石等游戏内奖励",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/118177",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-118177"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-118156",
+      "title": "「百草入药」——《原神》新角色：白术分享H5正式上线",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/118156",
+      "status": "needs-adapter",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "links": [
+        "https://webstatic.mihoyo.com/ys/event/e20230427baizhu-eyecio/index.html?game_biz=hk4e_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true&plat=common"
+      ],
+      "message": "cloudA_1.png：贴图地址尚未唯一确认; cloudA_2.png：贴图地址尚未唯一确认; cloudB_1.png：贴图地址尚未唯一确认; cloudC_1.png：贴图地址尚未唯一确认; cloudC_2.png：贴图地址尚未唯一确认; cloudC_3.png：贴图地址尚未唯一确认; cloudD_2.png：贴图地址尚未唯一确认",
+      "failure": {
+        "key": "genshin.web_cn-118156",
+        "title": "「百草入药」——《原神》新角色：白术分享H5正式上线",
+        "categories": [
+          "texture"
+        ],
+        "message": "cloudA_1.png：贴图地址尚未唯一确认; cloudA_2.png：贴图地址尚未唯一确认; cloudB_1.png：贴图地址尚未唯一确认; cloudC_1.png：贴图地址尚未唯一确认; cloudC_2.png：贴图地址尚未唯一确认; cloudC_3.png：贴图地址尚未唯一确认; cloudD_2.png：贴图地址尚未唯一确认",
+        "links": [
+          "https://webstatic.mihoyo.com/ys/event/e20230427baizhu-eyecio/index.html?game_biz=hk4e_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true&plat=common"
+        ],
+        "issues": [
+          "cloudA_1.png：贴图地址尚未唯一确认",
+          "cloudA_2.png：贴图地址尚未唯一确认",
+          "cloudB_1.png：贴图地址尚未唯一确认",
+          "cloudC_1.png：贴图地址尚未唯一确认",
+          "cloudC_2.png：贴图地址尚未唯一确认",
+          "cloudC_3.png：贴图地址尚未唯一确认",
+          "cloudD_2.png：贴图地址尚未唯一确认"
+        ],
+        "evidence": {
+          "eventUrl": "https://webstatic.mihoyo.com/ys/event/e20230427baizhu-eyecio/index.html?game_biz=hk4e_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true&plat=common",
+          "scannedFiles": 12,
+          "skeletonCount": 28,
+          "atlasCount": 28,
+          "failedRequests": {
+            "https://webstatic.mihoyo.com/v4/bypass.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/v4/bypass.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/static/js/fullpage.0.0.0.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/static/js/fullpage.0.0.0.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/static/js/geetest.0.0.0.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/static/js/geetest.0.0.0.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20230427baizhu-eyecio/hk4e_global/m06161535261381/m06161535261381-en-us.json": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20230427baizhu-eyecio/hk4e_global/m06161535261381/m06161535261381-en-us.json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20230427baizhu-eyecio/plat_cn/m10201340231541/m10201340231541-zh-cn.json": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20230427baizhu-eyecio/plat_cn/m10201340231541/m10201340231541-zh-cn.json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20230427baizhu-eyecio/cloudA_1.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20230427baizhu-eyecio/cloudA_1.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20230427baizhu-eyecio/cloudA_2.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20230427baizhu-eyecio/cloudA_2.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20230427baizhu-eyecio/cloudB_1.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20230427baizhu-eyecio/cloudB_1.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20230427baizhu-eyecio/cloudC_1.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20230427baizhu-eyecio/cloudC_1.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20230427baizhu-eyecio/cloudC_2.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20230427baizhu-eyecio/cloudC_2.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20230427baizhu-eyecio/cloudC_3.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20230427baizhu-eyecio/cloudC_3.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20230427baizhu-eyecio/cloudD_2.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20230427baizhu-eyecio/cloudD_2.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20230427baizhu-eyecio/little_cloudA.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20230427baizhu-eyecio/little_cloudA.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20230427baizhu-eyecio/little_cloudB.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20230427baizhu-eyecio/little_cloudB.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20230427baizhu-eyecio/vase_1_MS.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20230427baizhu-eyecio/vase_1_MS.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20230427baizhu-eyecio/zhuangshi_MS.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20230427baizhu-eyecio/zhuangshi_MS.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+          }
+        }
+      }
+    },
+    {
+      "key": "genshin.web_cn-118149",
+      "title": "「林风的和弦」——《原神》第二张须弥篇OST宣传H5正式上线",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/118149",
+      "status": "no-link",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [],
+      "message": "正文没有可识别的活动链接，可打开原文查看。"
+    },
+    {
+      "key": "genshin.web_cn-118083",
+      "title": "【网页活动上线】「风物之歌」交流平台限时开启，与其他旅行者一起交流和分享美妙音乐吧！",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/118083",
+      "status": "no-link",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [],
+      "message": "正文没有可识别的活动链接，可打开原文查看。"
+    },
+    {
+      "key": "genshin.web_cn-118051",
+      "title": "「赤沙游记」——《原神》新角色：迪希雅分享H5正式上线",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/118051",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-118051"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-118021",
+      "title": "「星彩漫天」——《原神》烟花卡片集换H5正式上线",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/118021",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-118021"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-118020",
+      "title": "【网页活动上线】剪彩映虹——参与可得原石等游戏内奖励",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/118020",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-118020"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-117961",
+      "title": "「智慧的六面」——《原神》新角色：艾尔海森分享H5正式上线",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/117961",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-117961"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-117957",
+      "title": "「派蒙的星光考察」——《原神》角色主题OST宣传H5正式上线",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/117957",
+      "status": "no-link",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [],
+      "message": "正文没有可识别的活动链接，可打开原文查看。"
+    },
+    {
+      "key": "genshin.web_cn-117921",
+      "title": "《原神》百鬼戏话网页活动上线——参与可得原石等游戏内奖励",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/117921",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-117921"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-117919",
+      "title": "「来自提瓦特的祝福」网页活动现已开启",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/117919",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-117919"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-117893",
+      "title": "「飘然踏绿茵」——《原神》新角色：流浪者分享H5正式上线",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/117893",
+      "status": "needs-adapter",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "links": [
+        "https://webstatic.mihoyo.com/ys/event/e20221202wanderer-dwvz/index.html?game_biz=hk4e_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true&plat=common"
+      ],
+      "message": "front_5.png：贴图地址尚未唯一确认; front_6.png：贴图地址尚未唯一确认",
+      "failure": {
+        "key": "genshin.web_cn-117893",
+        "title": "「飘然踏绿茵」——《原神》新角色：流浪者分享H5正式上线",
+        "categories": [
+          "texture"
+        ],
+        "message": "front_5.png：贴图地址尚未唯一确认; front_6.png：贴图地址尚未唯一确认",
+        "links": [
+          "https://webstatic.mihoyo.com/ys/event/e20221202wanderer-dwvz/index.html?game_biz=hk4e_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true&plat=common"
+        ],
+        "issues": [
+          "front_5.png：贴图地址尚未唯一确认",
+          "front_6.png：贴图地址尚未唯一确认"
+        ],
+        "evidence": {
+          "eventUrl": "https://webstatic.mihoyo.com/ys/event/e20221202wanderer-dwvz/index.html?game_biz=hk4e_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true&plat=common",
+          "scannedFiles": 13,
+          "skeletonCount": 19,
+          "atlasCount": 19,
+          "failedRequests": {
+            "https://webstatic.mihoyo.com/static/js/fullpage.0.0.0.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/static/js/fullpage.0.0.0.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/static/js/geetest.0.0.0.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/static/js/geetest.0.0.0.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/v4/bypass.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/v4/bypass.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20221202wanderer-dwvz/plat_cn/m10201340231541/m10201340231541-zh-cn.json": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20221202wanderer-dwvz/plat_cn/m10201340231541/m10201340231541-zh-cn.json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20221202wanderer-dwvz/hk4e_global/m06161535261381/m06161535261381-en-us.json": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20221202wanderer-dwvz/hk4e_global/m06161535261381/m06161535261381-en-us.json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20221202wanderer-dwvz/R_flowerA.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20221202wanderer-dwvz/R_flowerA.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20221202wanderer-dwvz/R_flowerB.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20221202wanderer-dwvz/R_flowerB.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20221202wanderer-dwvz/front_4.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20221202wanderer-dwvz/front_4.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20221202wanderer-dwvz/front_5.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20221202wanderer-dwvz/front_5.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20221202wanderer-dwvz/front_6.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20221202wanderer-dwvz/front_6.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20221202wanderer-dwvz/front_9.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20221202wanderer-dwvz/front_9.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20221202wanderer-dwvz/jingdie.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20221202wanderer-dwvz/jingdie.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+          }
+        }
+      }
+    },
+    {
+      "key": "genshin.web_cn-117857",
+      "title": "《原神》无忧梦乡网页活动现已上线",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/117857",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-117857"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-117798",
+      "title": "「愿慧梦成真」——《原神》新角色：纳西妲分享H5正式上线",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/117798",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-117798"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-117783",
+      "title": "「郁林寻音」——《原神》须弥篇OST宣传H5正式上线",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/117783",
+      "status": "no-link",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [],
+      "message": "正文没有可识别的活动链接，可打开原文查看。"
+    },
+    {
+      "key": "genshin.web_cn-117756",
+      "title": "「回应心意之舞」——《原神》新角色：妮露分享H5正式上线",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/117756",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-117756"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-117747",
+      "title": "《原神》「林间寻游」网页活动现已开启",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/117747",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-117747"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-117740",
+      "title": "《原神》绘忆星辰网页活动现已上线",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/117740",
+      "status": "needs-adapter",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "links": [
+        "https://webstatic.mihoyo.com/ys/event/e20220928review_data/index.html?game_biz=hk4e_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true&utm_source=mkt&utm_medium=web&utm_campaign=arti"
+      ],
+      "message": "daiqi_p04_laoer.png：贴图地址尚未唯一确认; daiqi_p04_linhua.png：贴图地址尚未唯一确认; daiqi_p04_shiwu.png：贴图地址尚未唯一确认; daoqi_p01_wangye.png：贴图地址尚未唯一确认; daoqi_p02_laisheng.png：贴图地址尚未唯一确认; daoqi_p03_tuoma.png：贴图地址尚未唯一确认; daoqi_p03_zhaoyou.png：贴图地址尚未唯一确认; daoqi_p05_huo.png：贴图地址尚未唯一确认; daoqi_p05_yu.png：贴图地址尚未唯一确认; daoqi_p06_pao_a.png：贴图地址尚未唯一确认",
+      "failure": {
+        "key": "genshin.web_cn-117740",
+        "title": "《原神》绘忆星辰网页活动现已上线",
+        "categories": [
+          "texture"
+        ],
+        "message": "daiqi_p04_laoer.png：贴图地址尚未唯一确认; daiqi_p04_linhua.png：贴图地址尚未唯一确认; daiqi_p04_shiwu.png：贴图地址尚未唯一确认; daoqi_p01_wangye.png：贴图地址尚未唯一确认; daoqi_p02_laisheng.png：贴图地址尚未唯一确认; daoqi_p03_tuoma.png：贴图地址尚未唯一确认; daoqi_p03_zhaoyou.png：贴图地址尚未唯一确认; daoqi_p05_huo.png：贴图地址尚未唯一确认; daoqi_p05_yu.png：贴图地址尚未唯一确认; daoqi_p06_pao_a.png：贴图地址尚未唯一确认",
+        "links": [
+          "https://webstatic.mihoyo.com/ys/event/e20220928review_data/index.html?game_biz=hk4e_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true&utm_source=mkt&utm_medium=web&utm_campaign=arti"
+        ],
+        "issues": [
+          "daiqi_p04_laoer.png：贴图地址尚未唯一确认",
+          "daiqi_p04_linhua.png：贴图地址尚未唯一确认",
+          "daiqi_p04_shiwu.png：贴图地址尚未唯一确认",
+          "daoqi_p01_wangye.png：贴图地址尚未唯一确认",
+          "daoqi_p02_laisheng.png：贴图地址尚未唯一确认",
+          "daoqi_p03_tuoma.png：贴图地址尚未唯一确认",
+          "daoqi_p03_zhaoyou.png：贴图地址尚未唯一确认",
+          "daoqi_p05_huo.png：贴图地址尚未唯一确认",
+          "daoqi_p05_yu.png：贴图地址尚未唯一确认",
+          "daoqi_p06_pao_a.png：贴图地址尚未唯一确认",
+          "daoqi_p06_pao_b.png：贴图地址尚未唯一确认",
+          "daoqi_p06_pao_c.png：贴图地址尚未唯一确认",
+          "daoqi_p06_pao_d.png：贴图地址尚未唯一确认",
+          "daoqi_p06_pao_e.png：贴图地址尚未唯一确认",
+          "daoqi_p06_xinhai.png：贴图地址尚未唯一确认",
+          "daoqi_p07_jiutiao.png：贴图地址尚未唯一确认",
+          "daoqi_p07_limao.png：贴图地址尚未唯一确认",
+          "daoqi_p07_pingzhang.png：贴图地址尚未唯一确认",
+          "daoqi_p08_boy.png：贴图地址尚未唯一确认",
+          "daoqi_p08_girl.png：贴图地址尚未唯一确认",
+          "daoqi_p08_xiaogong.png：贴图地址尚未唯一确认",
+          "daoqi_p09_bang.png：贴图地址尚未唯一确认",
+          "daoqi_p09_photo.png：贴图地址尚未唯一确认",
+          "daoqi_p10_shnegzi.png：贴图地址尚未唯一确认",
+          "daoqi_p12_liner.png：贴图地址尚未唯一确认",
+          "index_daoqi_b.png：贴图地址尚未唯一确认",
+          "index_daoqi_c.png：贴图地址尚未唯一确认",
+          "index_daoqi_d.png：贴图地址尚未唯一确认",
+          "index_daoqi_upimg.png：贴图地址尚未唯一确认",
+          "index_liyue_d.png：贴图地址尚未唯一确认",
+          "index_liyue_e.png：贴图地址尚未唯一确认",
+          "index_liyue_upimg.png：贴图地址尚未唯一确认",
+          "index_mengde_topimg.png：贴图地址尚未唯一确认",
+          "index_mengde_yun.png：贴图地址尚未唯一确认",
+          "index_user_topicon.png：贴图地址尚未唯一确认",
+          "index_user_xingyun.png：贴图地址尚未唯一确认",
+          "index_xumi_topicon.png：贴图地址尚未唯一确认",
+          "index_xumi_upimg.png：贴图地址尚未唯一确认",
+          "index_yy_paimen.png：贴图地址尚未唯一确认",
+          "index_yy_user.png：贴图地址尚未唯一确认",
+          "intro_yun.png：贴图地址尚未唯一确认",
+          "liyue_p11_keqing.png：贴图地址尚未唯一确认",
+          "liyue_p12_beidou.png：贴图地址尚未唯一确认",
+          "liyue_p12_ningguang.png：贴图地址尚未唯一确认",
+          "liyue_p13_brid.png：贴图地址尚未唯一确认",
+          "liyue_p13_cat.png：贴图地址尚未唯一确认",
+          "liyue_p13_dog.png：贴图地址尚未唯一确认",
+          "liyue_p13_ganyu.png：贴图地址尚未唯一确认",
+          "liyue_p14_qiqi.png：贴图地址尚未唯一确认",
+          "liyue_p15_weibin_a.png：贴图地址尚未唯一确认",
+          "liyue_p15_weibin_b.png：贴图地址尚未唯一确认",
+          "liyue_p15_xiao.png：贴图地址尚未唯一确认",
+          "liyue_p15_yelan_b.png：贴图地址尚未唯一确认",
+          "liyue_p15_yelana.png：贴图地址尚未唯一确认",
+          "liyue_p16_baoxiang_guang.png：贴图地址尚未唯一确认",
+          "liyue_p1_guoba.png：贴图地址尚未唯一确认",
+          "liyue_p1_zhongli.png：贴图地址尚未唯一确认",
+          "liyue_p3_hutao.png：贴图地址尚未唯一确认",
+          "liyue_p3_xiangling.png：贴图地址尚未唯一确认",
+          "liyue_p3_yan.png：贴图地址尚未唯一确认",
+          "liyue_p5_chongyun.png：贴图地址尚未唯一确认",
+          "liyue_p5_xingqiu.png：贴图地址尚未唯一确认",
+          "liyue_p6_pingll.png：贴图地址尚未唯一确认",
+          "liyue_p6_yanfei.png：贴图地址尚未唯一确认",
+          "liyue_p8_xinyan_a.png：贴图地址尚未唯一确认",
+          "liyue_p8_xinyan_b.png：贴图地址尚未唯一确认",
+          "liyue_p8_xinyan_huo.png：贴图地址尚未唯一确认",
+          "liyue_p8_yunjin_a.png：贴图地址尚未唯一确认",
+          "liyue_p8_yunjin_b.png：贴图地址尚未唯一确认",
+          "liyue_p9_shenhe.png：贴图地址尚未唯一确认",
+          "mengde_p10_fiexieer.png：贴图地址尚未唯一确认",
+          "mengde_p10_mona.png：贴图地址尚未唯一确认",
+          "mengde_p11_luosaliya_a.png：贴图地址尚未唯一确认",
+          "mengde_p11_luosaliya_b.png：贴图地址尚未唯一确认",
+          "mengde_p11_qqer_a.png：贴图地址尚未唯一确认",
+          "mengde_p11_qqer_boom.png：贴图地址尚未唯一确认",
+          "mengde_p13_abeiduo.png：贴图地址尚未唯一确认",
+          "mengde_p13_hua.png：贴图地址尚未唯一确认",
+          "mengde_p13_keli.png：贴图地址尚未唯一确认",
+          "mengde_p13_shatang.png：贴图地址尚未唯一确认",
+          "mengde_p14_diluke.png：贴图地址尚未唯一确认",
+          "mengde_p14_pass.png：贴图地址尚未唯一确认",
+          "mengde_p2_anbo.png：贴图地址尚未唯一确认",
+          "mengde_p2_nvpu.png：贴图地址尚未唯一确认",
+          "mengde_p2_slime.png：贴图地址尚未唯一确认",
+          "mengde_p2_youla.png：贴图地址尚未唯一确认",
+          "mengde_p4_flash.png：贴图地址尚未唯一确认",
+          "mengde_p4_kaiya.png：贴图地址尚未唯一确认",
+          "mengde_p4_lisa.png：贴图地址尚未唯一确认",
+          "mengde_p4_qqer.png：贴图地址尚未唯一确认",
+          "mengde_p6_babala.png：贴图地址尚未唯一确认",
+          "mengde_p6_qing.png：贴图地址尚未唯一确认",
+          "mengde_p8_diaona.png：贴图地址尚未唯一确认",
+          "mengde_p9_aozi.png：贴图地址尚未唯一确认",
+          "mengde_p9_er.png：贴图地址尚未唯一确认",
+          "mengde_p9_fanguang.png：贴图地址尚未唯一确认",
+          "user_p01_kong.png：贴图地址尚未唯一确认",
+          "user_p01_yan.png：贴图地址尚未唯一确认",
+          "user_p02_brid.png：贴图地址尚未唯一确认",
+          "user_p02_moladai.png：贴图地址尚未唯一确认",
+          "user_p02_ye.png：贴图地址尚未唯一确认",
+          "user_p03_hua.png：贴图地址尚未唯一确认",
+          "user_p04_kong.png：贴图地址尚未唯一确认",
+          "user_p04_paimen.png：贴图地址尚未唯一确认",
+          "user_p04_yan.png：贴图地址尚未唯一确认",
+          "user_p07_gongzi.png：贴图地址尚未唯一确认",
+          "user_p07_kong.png：贴图地址尚未唯一确认",
+          "user_p07_yan.png：贴图地址尚未唯一确认",
+          "user_p08_yugan.png：贴图地址尚未唯一确认",
+          "user_p09_xing.png：贴图地址尚未唯一确认",
+          "user_p10_xx.png：贴图地址尚未唯一确认",
+          "xumi_p2_tinali.png：贴图地址尚未唯一确认",
+          "xumi_p3_kelai.png：贴图地址尚未唯一确认",
+          "xumi_p3_llz.png：贴图地址尚未唯一确认",
+          "xumi_p3_yinfu.png：贴图地址尚未唯一确认",
+          "xumi_p4_dengshen.png：贴图地址尚未唯一确认",
+          "xumi_p4_duoli.png：贴图地址尚未唯一确认",
+          "xumi_p4_lblj.png：贴图地址尚未唯一确认",
+          "xumi_p4_llm.png：贴图地址尚未唯一确认"
+        ],
+        "evidence": {
+          "eventUrl": "https://webstatic.mihoyo.com/ys/event/e20220928review_data/index.html?game_biz=hk4e_cn&mhy_presentation_style=fullscreen&mhy_auth_required=true&mhy_landscape=true&mhy_hide_status_bar=true&utm_source=mkt&utm_medium=web&utm_campaign=arti",
+          "scannedFiles": 162,
+          "skeletonCount": 147,
+          "atlasCount": 148,
+          "failedRequests": {
+            "https://webstatic.mihoyo.com/dora/biz/mihoyo-account-sdk/Node.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/dora/biz/mihoyo-account-sdk/Node.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/dora/biz/mihoyo-account-sdk/.mihoyo.com/dora/biz/mihoyo-analysis/v2/main.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/dora/biz/mihoyo-account-sdk/.mihoyo.com/dora/biz/mihoyo-analysis/v2/main.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/dora/biz/mihoyo-account-sdk/NW.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/dora/biz/mihoyo-account-sdk/NW.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/dora/biz/mihoyo-account-sdk/.mihoyo.com/dora/biz/mihoyo-h5log/v1.0/main.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/dora/biz/mihoyo-account-sdk/.mihoyo.com/dora/biz/mihoyo-h5log/v1.0/main.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/static/js/fullpage.0.0.0.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/static/js/fullpage.0.0.0.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20220928review_data/.mihoyo.com/dora/biz/mihoyo-h5log/v1.0/main.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20220928review_data/.mihoyo.com/dora/biz/mihoyo-h5log/v1.0/main.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/v4/bypass.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/v4/bypass.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20220928review_data/.mihoyo.com/dora/biz/mihoyo-analysis/v2/main.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20220928review_data/.mihoyo.com/dora/biz/mihoyo-analysis/v2/main.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/static/js/geetest.0.0.0.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/static/js/geetest.0.0.0.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20220928review_data/Node.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20220928review_data/Node.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20220928review_data/NW.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20220928review_data/NW.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20220928review_data/plat_cn/m10201340231541/m10201340231541-zh-cn.json": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20220928review_data/plat_cn/m10201340231541/m10201340231541-zh-cn.json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20220928review_data/daiqi_p04_shiwu.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20220928review_data/daiqi_p04_shiwu.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20220928review_data/daoqi_p05_yu.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20220928review_data/daoqi_p05_yu.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20220928review_data/daoqi_p06_pao_a.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20220928review_data/daoqi_p06_pao_a.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20220928review_data/daoqi_p06_pao_b.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20220928review_data/daoqi_p06_pao_b.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20220928review_data/daoqi_p06_pao_c.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20220928review_data/daoqi_p06_pao_c.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20220928review_data/daoqi_p06_pao_d.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20220928review_data/daoqi_p06_pao_d.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20220928review_data/daoqi_p06_pao_e.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20220928review_data/daoqi_p06_pao_e.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20220928review_data/index_daoqi_b.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20220928review_data/index_daoqi_b.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20220928review_data/index_daoqi_d.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20220928review_data/index_daoqi_d.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20220928review_data/index_daoqi_upimg.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20220928review_data/index_daoqi_upimg.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20220928review_data/index_liyue_e.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20220928review_data/index_liyue_e.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20220928review_data/index_liyue_topion.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20220928review_data/index_liyue_topion.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20220928review_data/index_liyue_upimg.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20220928review_data/index_liyue_upimg.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20220928review_data/index_mengde_topimg.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20220928review_data/index_mengde_topimg.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20220928review_data/index_user_topicon.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20220928review_data/index_user_topicon.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20220928review_data/index_xumi_topicon.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20220928review_data/index_xumi_topicon.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20220928review_data/index_xumi_upimg.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20220928review_data/index_xumi_upimg.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20220928review_data/index_yy_paimen.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20220928review_data/index_yy_paimen.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20220928review_data/index_yy_user.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20220928review_data/index_yy_user.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20220928review_data/liyue_p15_weibin_a.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20220928review_data/liyue_p15_weibin_a.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20220928review_data/liyue_p15_weibin_b.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20220928review_data/liyue_p15_weibin_b.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20220928review_data/liyue_p15_yelan_b.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20220928review_data/liyue_p15_yelan_b.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20220928review_data/liyue_p15_yelanc.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20220928review_data/liyue_p15_yelanc.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20220928review_data/liyue_p3_yan.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20220928review_data/liyue_p3_yan.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20220928review_data/mengde_p11_qqer_boom.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20220928review_data/mengde_p11_qqer_boom.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20220928review_data/user_p02_moladai.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20220928review_data/user_p02_moladai.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20220928review_data/user_p02_ye.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20220928review_data/user_p02_ye.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20220928review_data/user_p09_xing.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20220928review_data/user_p09_xing.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20220928review_data/user_p10_xx.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20220928review_data/user_p10_xx.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+          }
+        }
+      }
+    },
+    {
+      "key": "genshin.web_cn-117708",
+      "title": "《原神》线上音乐会2022网页活动现已开启",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/117708",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-117708"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-117704",
+      "title": "「炽沙的考验」——《原神》新角色：赛诺分享H5正式上线",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/117704",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-117704"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-117699",
+      "title": "「游港聚珍」——原神×支付宝 网页活动已开启",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/117699",
+      "status": "no-link",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [],
+      "message": "正文没有可识别的活动链接，可打开原文查看。"
+    },
+    {
+      "key": "genshin.web_cn-117696",
+      "title": "「游音旅梦」——《原神》音乐二周年回顾H5正式上线",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/117696",
+      "status": "no-link",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [],
+      "message": "正文没有可识别的活动链接，可打开原文查看。"
+    },
+    {
+      "key": "genshin.web_cn-117604",
+      "title": "「巡林小队，出发！」——《原神》新角色：提纳里分享H5正式上线",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/117604",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-117604"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-117596",
+      "title": "【网页活动上线】纸间奇旅——参与可得原石等奖励",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/117596",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-117596"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-117594",
+      "title": "「歌行世间」——《原神》2.0回顾主题OST宣传H5正式上线",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/117594",
+      "status": "no-link",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [],
+      "message": "正文没有可识别的活动链接，可打开原文查看。"
+    },
+    {
+      "key": "genshin.web_cn-117575",
+      "title": "「最好的伙伴」—— 原神x知乎 好友问答网页活动现已开启！",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/117575",
+      "status": "no-link",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [],
+      "message": "正文没有可识别的活动链接，可打开原文查看。"
+    },
+    {
+      "key": "genshin.web_cn-117550",
+      "title": "《原神》「海上绮梦录」网页活动限时开启",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/117550",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-117550"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-117499",
+      "title": "《原神》「蹦蹦史莱姆」网页活动限时开启",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/117499",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-117499"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-117482",
+      "title": "「岩渊回响」——《原神》层岩巨渊主题OST宣传H5正式上线",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/117482",
+      "status": "no-link",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [],
+      "message": "正文没有可识别的活动链接，可打开原文查看。"
+    },
+    {
+      "key": "genshin.web_cn-117422",
+      "title": "「引君入彀」——《原神》新角色：夜兰分享H5正式上线",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/117422",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-117422"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-117386",
+      "title": "《原神》「假日冒险？出发！」网页活动现已开启",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/117386",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-117386"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-117381",
+      "title": "《原神》「轻风雅游」网页活动现已开启",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/117381",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-117381"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-117369",
+      "title": "「落樱有声」——《原神》稻妻篇第二张OST宣传H5正式上线",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/117369",
+      "status": "no-link",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [],
+      "message": "正文没有可识别的活动链接，可打开原文查看。"
+    },
+    {
+      "key": "genshin.web_cn-117330",
+      "title": "「花开有时」——《原神》新角色：神里绫人分享H5正式上线",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/117330",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-117330"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-117251",
+      "title": "「狐行花坂 漫步世间」——《原神》新角色：八重神子分享H5正式上线",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/117251",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-117251"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-117235",
+      "title": "「流彩贺佳节」网页活动现已开启",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/117235",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-117235"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-117223",
+      "title": "《原神》尘歌宴仙归网页活动现已上线",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/117223",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-117223"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-117219",
+      "title": "「星光留声机」——《原神》第二张角色OST宣传H5正式上线",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/117219",
+      "status": "no-link",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [],
+      "message": "正文没有可识别的活动链接，可打开原文查看。"
+    },
+    {
+      "key": "genshin.web_cn-117148",
+      "title": "「云中鹤影」——《原神》新角色：申鹤分享H5正式上线",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/117148",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-117148"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-117144",
+      "title": "「雪峰胜景 星耀奇旅」网页活动现已上线",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/117144",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-117144"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-117104",
+      "title": "「开幕！荒泷派剧场！」——《原神》新角色：荒泷一斗分享H5正式上线",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/117104",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-117104"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-117097",
+      "title": "《原神》「旅行绘本」网页活动现已开启",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/117097",
+      "status": "no-link",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [],
+      "message": "正文没有可识别的活动链接，可打开原文查看。"
+    },
+    {
+      "key": "genshin.web_cn-117039",
+      "title": "《原神》「极鲜！炙脍之夜」网页活动现已开启",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/117039",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-117039"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-117010",
+      "title": "【埃洛伊探索日记】有奖网页活动已开启",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/117010",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-117010"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-116976",
+      "title": "「提瓦特冒险试炼」 ——原神x虎扑 旅途回忆分享H5现已上线",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/116976",
+      "status": "no-link",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [],
+      "message": "正文没有可识别的活动链接，可打开原文查看。"
+    },
+    {
+      "key": "genshin.web_cn-116975",
+      "title": "「时光寄语」网页活动现已开启，数万份「空月祝福」相赠！",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/116975",
+      "status": "empty",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [],
+      "message": "已扫描 10 个文件，未发现可收录的 Spine 素材"
+    },
+    {
+      "key": "genshin.web_cn-116961",
+      "title": "「雷影循声」 ——《原神》稻妻篇OST宣传H5正式上线",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/116961",
+      "status": "no-link",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [],
+      "message": "正文没有可识别的活动链接，可打开原文查看。"
+    },
+    {
+      "key": "genshin.web_cn-116837",
+      "title": "「夏祭留影」——《原神》新角色：宵宫分享H5正式上线",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/116837",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-116837"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-116825",
+      "title": "「白鹭之约」——《原神》新角色：神里绫华H5网页活动正式上线",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/116825",
+      "status": "empty",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [],
+      "message": "已扫描 10 个文件，未发现可收录的 Spine 素材"
+    },
+    {
+      "key": "genshin.web_cn-116777",
+      "title": "《原神》「神秘的远航」网页活动现已开启",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/116777",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-116777"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-116739",
+      "title": "「将启的远行」——《原神》新角色：枫原万叶H5活动正式上线",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/116739",
+      "status": "needs-adapter",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "links": [
+        "https://webstatic.mihoyo.com/ys/event/e20210624-boat/index.html?bbs_auth_required=true&bbs_presentation_style=fullscreen&bbs_landscape=true"
+      ],
+      "message": "index_qiudizi.png：贴图地址尚未唯一确认",
+      "failure": {
+        "key": "genshin.web_cn-116739",
+        "title": "「将启的远行」——《原神》新角色：枫原万叶H5活动正式上线",
+        "categories": [
+          "texture"
+        ],
+        "message": "index_qiudizi.png：贴图地址尚未唯一确认",
+        "links": [
+          "https://webstatic.mihoyo.com/ys/event/e20210624-boat/index.html?bbs_auth_required=true&bbs_presentation_style=fullscreen&bbs_landscape=true"
+        ],
+        "issues": [
+          "index_qiudizi.png：贴图地址尚未唯一确认"
+        ],
+        "evidence": {
+          "eventUrl": "https://webstatic.mihoyo.com/ys/event/e20210624-boat/index.html?bbs_auth_required=true&bbs_presentation_style=fullscreen&bbs_landscape=true",
+          "scannedFiles": 11,
+          "skeletonCount": 32,
+          "atlasCount": 32,
+          "failedRequests": {
+            "https://webstatic.mihoyo.com/dora/lib/vconsole/3.2.0/dist/vconsole.min.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/dora/lib/vconsole/3.2.0/dist/vconsole.min.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/v4/bypass.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/v4/bypass.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/static/js/geetest.0.0.0.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/static/js/geetest.0.0.0.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/static/js/fullpage.0.0.0.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/static/js/fullpage.0.0.0.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20210624-boat/dist/vconsole.min.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20210624-boat/dist/vconsole.min.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20210624-boat/plat_cn/m10201340231541/m10201340231541-zh-cn.json": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20210624-boat/plat_cn/m10201340231541/m10201340231541-zh-cn.json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20210624-boat/index_qiudizi.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20210624-boat/index_qiudizi.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+          }
+        }
+      }
+    },
+    {
+      "key": "genshin.web_cn-116625",
+      "title": "《原神》网页活动｜「再揽星辰」现已开启",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/116625",
+      "status": "empty",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [],
+      "message": "已扫描 9 个文件，未发现可收录的 Spine 素材"
+    },
+    {
+      "key": "genshin.web_cn-116606",
+      "title": "《原神》网页活动｜「丘丘梦工坊」限时开张，制作摆设得奖励！",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/116606",
+      "status": "needs-adapter",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "links": [
+        "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/index.html?bbs_auth_required=true&bbs_presentation_style=fullscreen&bbs_landscape=true&utm_source=mkt&utm_medium=web&utm_campaign=arti"
+      ],
+      "message": "intro.png：贴图地址尚未唯一确认; intro_btn.png：贴图地址尚未唯一确认",
+      "failure": {
+        "key": "genshin.web_cn-116606",
+        "title": "《原神》网页活动｜「丘丘梦工坊」限时开张，制作摆设得奖励！",
+        "categories": [
+          "texture"
+        ],
+        "message": "intro.png：贴图地址尚未唯一确认; intro_btn.png：贴图地址尚未唯一确认",
+        "links": [
+          "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/index.html?bbs_auth_required=true&bbs_presentation_style=fullscreen&bbs_landscape=true&utm_source=mkt&utm_medium=web&utm_campaign=arti"
+        ],
+        "issues": [
+          "intro.png：贴图地址尚未唯一确认",
+          "intro_btn.png：贴图地址尚未唯一确认"
+        ],
+        "evidence": {
+          "eventUrl": "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/index.html?bbs_auth_required=true&bbs_presentation_style=fullscreen&bbs_landscape=true&utm_source=mkt&utm_medium=web&utm_campaign=arti",
+          "scannedFiles": 11,
+          "skeletonCount": 17,
+          "atlasCount": 17,
+          "failedRequests": {
+            "https://webstatic.mihoyo.com/dora/biz/mihoyo-account-sdk/Node.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/dora/biz/mihoyo-account-sdk/Node.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/dora/biz/mihoyo-account-sdk/.mihoyo.com/dora/biz/mihoyo-h5log/v1.0/main.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/dora/biz/mihoyo-account-sdk/.mihoyo.com/dora/biz/mihoyo-h5log/v1.0/main.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/dora/lib/vconsole/3.2.0/dist/vconsole.min.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/dora/lib/vconsole/3.2.0/dist/vconsole.min.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/dora/biz/mihoyo-account-sdk/.mihoyo.com/dora/biz/mihoyo-analysis/v2/main.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/dora/biz/mihoyo-account-sdk/.mihoyo.com/dora/biz/mihoyo-analysis/v2/main.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/dora/biz/mihoyo-account-sdk/NW.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/dora/biz/mihoyo-account-sdk/NW.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/static/js/geetest.0.0.0.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/static/js/geetest.0.0.0.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/static/js/fullpage.0.0.0.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/static/js/fullpage.0.0.0.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/.mihoyo.com/dora/biz/mihoyo-analysis/v2/main.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20210421-homeland/.mihoyo.com/dora/biz/mihoyo-analysis/v2/main.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/v4/bypass.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/v4/bypass.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/.mihoyo.com/dora/biz/mihoyo-h5log/v1.0/main.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20210421-homeland/.mihoyo.com/dora/biz/mihoyo-h5log/v1.0/main.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/dist/vconsole.min.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20210421-homeland/dist/vconsole.min.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/Node.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20210421-homeland/Node.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/NW.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20210421-homeland/NW.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/plat_cn/m10201340231541/m10201340231541-zh-cn.json": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20210421-homeland/plat_cn/m10201340231541/m10201340231541-zh-cn.json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/dora/biz/mihoyo-account-sdk/assets/images/loading.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/dora/biz/mihoyo-account-sdk/assets/images/loading.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/intro.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20210421-homeland/intro.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20210421-homeland/intro_btn.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20210421-homeland/intro_btn.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+          }
+        }
+      }
+    },
+    {
+      "key": "genshin.web_cn-116518",
+      "title": "《原神》「客至万民堂」H5活动正式上线",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/116518",
+      "status": "needs-adapter",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "links": [
+        "https://webstatic.mihoyo.com/ys/event/e20200225cooking/index.html"
+      ],
+      "message": "guoba.png：贴图地址尚未唯一确认; boss.png：贴图地址尚未唯一确认; cooking_guo.png：贴图地址尚未唯一确认; cooking_ending.png：贴图地址尚未唯一确认; xiangling.png：贴图地址尚未唯一确认; nanzu.png：贴图地址尚未唯一确认; talk_xiangling.png：贴图地址尚未唯一确认; talk_nazhu.png：贴图地址尚未唯一确认",
+      "failure": {
+        "key": "genshin.web_cn-116518",
+        "title": "《原神》「客至万民堂」H5活动正式上线",
+        "categories": [
+          "texture"
+        ],
+        "message": "guoba.png：贴图地址尚未唯一确认; boss.png：贴图地址尚未唯一确认; cooking_guo.png：贴图地址尚未唯一确认; cooking_ending.png：贴图地址尚未唯一确认; xiangling.png：贴图地址尚未唯一确认; nanzu.png：贴图地址尚未唯一确认; talk_xiangling.png：贴图地址尚未唯一确认; talk_nazhu.png：贴图地址尚未唯一确认",
+        "links": [
+          "https://webstatic.mihoyo.com/ys/event/e20200225cooking/index.html"
+        ],
+        "issues": [
+          "guoba.png：贴图地址尚未唯一确认",
+          "boss.png：贴图地址尚未唯一确认",
+          "cooking_guo.png：贴图地址尚未唯一确认",
+          "cooking_ending.png：贴图地址尚未唯一确认",
+          "xiangling.png：贴图地址尚未唯一确认",
+          "nanzu.png：贴图地址尚未唯一确认",
+          "talk_xiangling.png：贴图地址尚未唯一确认",
+          "talk_nazhu.png：贴图地址尚未唯一确认"
+        ],
+        "evidence": {
+          "eventUrl": "https://webstatic.mihoyo.com/ys/event/e20200225cooking/index.html",
+          "scannedFiles": 9,
+          "skeletonCount": 8,
+          "atlasCount": 8,
+          "failedRequests": {
+            "https://webstatic.mihoyo.com/dora/lib/vconsole/3.2.0/dist/vconsole.min.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/dora/lib/vconsole/3.2.0/dist/vconsole.min.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20200225cooking/dist/vconsole.min.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20200225cooking/dist/vconsole.min.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/static/js/fullpage.0.0.0.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/static/js/fullpage.0.0.0.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/static/js/geetest.0.0.0.js": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/static/js/geetest.0.0.0.js'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20200225cooking/guoba.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20200225cooking/guoba.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20200225cooking/boss.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20200225cooking/boss.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20200225cooking/cooking_guo.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20200225cooking/cooking_guo.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20200225cooking/cooking_ending.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20200225cooking/cooking_ending.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20200225cooking/xiangling.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20200225cooking/xiangling.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20200225cooking/nanzu.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20200225cooking/nanzu.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20200225cooking/talk_xiangling.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20200225cooking/talk_xiangling.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+            "https://webstatic.mihoyo.com/ys/event/e20200225cooking/talk_nazhu.png": "Client error '404 Not Found' for url 'https://webstatic.mihoyo.com/ys/event/e20200225cooking/talk_nazhu.png'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+          }
+        }
+      }
+    },
+    {
+      "key": "genshin.web_cn-116496",
+      "title": "点亮五种霄灯 分享原石大奖！H5活动「愿寄明霄灯」正式开启",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/116496",
+      "status": "unchanged",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [
+        "genshin-116496"
+      ]
+    },
+    {
+      "key": "genshin.web_cn-119344",
+      "title": "「岩港奇珍行记」网页活动说明",
+      "articleUrl": "https://ys.mihoyo.com/main/news/detail/119344",
+      "status": "no-link",
+      "stage": "读取新闻，失败时回退官方文章",
+      "sourceType": "news-api",
+      "projectIds": [],
+      "message": "正文没有可识别的活动链接，可打开原文查看。"
     }
   ],
-  "since": "2026-10-01",
-  "notice": "本次检查北京时间 2026-10-01 起发布的网页活动。",
+  "notice": "米游社官方账号的帖子列表未完整读取，本次可能遗漏网页活动。",
   "discoveredTotal": 118,
-  "finishedAt": "2026-11-30T12:32:21.977300+00:00"
+  "finishedAt": "2026-12-06T14:32:07.679552+00:00"
 }
