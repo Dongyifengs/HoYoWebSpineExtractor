@@ -1,10 +1,50 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { decodeBundle, atlasPages } from '../src/source-decoder.js';
-import { remoteUrl, loadImage } from '../src/resources.js';
+import { remoteUrl, loadImage, copySourceText, downloadSourceBlob } from '../src/resources.js';
 import { validateItems, validateCatalog, validateComposition } from '../scripts/validate-catalog.mjs';
 import { summarizeResources, formatBytes, formatMeasured } from '../src/project-info.js';
 import { missingResources, matchesResourceFilter } from '../src/filters.js';
+
+test('copies and downloads actual embedded data and retains direct URLs', async () => {
+  const originalFetch = globalThis.fetch;
+  const script = 'globalThis.bundleExecuted=true;const data={"hero.json":{bones:[]},"hero.atlas":"hero.png\\nsize:1,1\\n","hero.png":"data:image/png;base64,iVBORw0KGgo="};';
+  const url = 'https://example.com/copy-source-test.js';
+  const json = { url, key: 'hero.json', format: 'embedded-json' };
+  const atlas = { url, key: 'hero.atlas', format: 'embedded-atlas' };
+  const image = { url, key: 'hero.png', format: 'embedded-image' };
+  const items = [{ skeleton: json, atlas, textures: [image] }];
+  globalThis.bundleExecuted = false;
+  globalThis.fetch = (target, options) => target === url
+    ? Promise.resolve(new Response(script)) : originalFetch(target, options);
+  try {
+    assert.deepEqual(JSON.parse(await copySourceText(json, items)), { bones: [] });
+    assert.equal(await copySourceText(atlas, items), 'hero.png\nsize:1,1\n');
+    assert.equal(await copySourceText(image, items), 'data:image/png;base64,iVBORw0KGgo=');
+    assert.deepEqual(JSON.parse(await (await downloadSourceBlob(json, items)).text()), { bones: [] });
+    assert.equal(await (await downloadSourceBlob(atlas, items)).text(), 'hero.png\nsize:1,1\n');
+    assert.deepEqual([...new Uint8Array(await (await downloadSourceBlob(image, items)).arrayBuffer())], [137, 80, 78, 71, 13, 10, 26, 10]);
+    assert.equal(await copySourceText({ url: 'https://example.com/a.skel', format: 'skel' }, items), 'https://example.com/a.skel');
+    assert.equal(globalThis.bundleExecuted, false);
+  } finally { globalThis.fetch = originalFetch; delete globalThis.bundleExecuted; }
+});
+
+test('reloads an embedded bundle when a different project needs another key', async () => {
+  const originalFetch = globalThis.fetch;
+  const url = 'https://example.com/shared-copy-test.js';
+  const first = { url, format: 'embedded-json', key: 'first' };
+  const second = { url, format: 'embedded-atlas', key: 'second' };
+  let requests = 0;
+  globalThis.fetch = async () => {
+    requests++;
+    return new Response('const data={first:{bones:[]},second:"page.png\\n"};');
+  };
+  try {
+    await copySourceText(first, [{ skeleton: first }]);
+    assert.equal(await copySourceText(second, [{ atlas: second }]), 'page.png\n');
+    assert.equal(requests, 2);
+  } finally { globalThis.fetch = originalFetch; }
+});
 
 test('extracts embedded data without executing bundle code', () => {
   globalThis.bundleExecuted = false;

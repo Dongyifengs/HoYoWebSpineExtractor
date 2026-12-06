@@ -2,6 +2,7 @@ import {node, toast} from './ui.js';
 import {RenderHub, debugOptions, preferredAnimation} from './renderer.js';
 import {FrameMonitor} from './performance.js';
 import {matchesResourceFilter} from './filters.js';
+import {copySourceText, downloadSourceBlob} from './resources.js';
 
 const initialAnimation = group => preferredAnimation(group.animations);
 const button = (label, action, className = '') => {
@@ -236,14 +237,34 @@ export class Gallery {
     const files = node('details', 'detail-files'); files.append(node('summary', '', '在线资源'));
     const item = group.sourceItem;
     const sources = [[item.skeleton?.format === 'skel' ? 'SKEL' : 'JSON', item.skeleton], ['atlas', item.atlas], ...(item.textures || []).map(t => ['PNG · ' + t.page, t])];
+    const sourceItems = this.activity.groups.map(entry => entry.sourceItem);
     for (const [type, ref] of sources.filter(([, ref]) => ref?.url)) {
-      const embedded = !!ref.key;
       const copy = button('复制 ' + type, async () => {
-        try { await navigator.clipboard.writeText(ref.url + (embedded ? '\n' + ref.key : '')); toast(embedded ? '已复制官方脚本地址及资源定位键' : '已复制官方资源地址'); }
-        catch { toast('复制失败，请检查浏览器剪贴板权限'); }
+        let content;
+        try { content = await copySourceText(ref, sourceItems); }
+        catch (error) { toast('读取资源失败：' + error.message); return; }
+        try {
+          await navigator.clipboard.writeText(content);
+          toast(ref.key ? '已复制资源内容' : '已复制官方资源地址');
+        } catch { toast('复制失败，请检查浏览器剪贴板权限'); }
       });
-      if (embedded) copy.title = '资源内嵌在官方脚本中，复制脚本地址及定位键';
-      files.append(copy);
+      copy.title = ref.key ? '复制解码后的资源内容' : '复制官方资源地址';
+      const download = button('下载 ' + type, async () => {
+        download.disabled = true;
+        try {
+          const blob = await downloadSourceBlob(ref, sourceItems);
+          const objectUrl = URL.createObjectURL(blob);
+          const anchor = node('a');
+          const name = group.name.replace(/[\\/:*?"<>|]/g, '_');
+          anchor.href = objectUrl;
+          anchor.download = type.startsWith('PNG · ') ? type.slice(6) : `${name}.${type.toLowerCase()}`;
+          anchor.click();
+          setTimeout(() => URL.revokeObjectURL(objectUrl), 1000);
+          toast('已开始下载资源');
+        } catch (error) { toast('下载失败：' + error.message); }
+        finally { download.disabled = false; }
+      });
+      files.append(copy, download);
     }
     side.append(files);
     body.append(viewer, side); dialog.append(top, body); document.body.append(dialog);
