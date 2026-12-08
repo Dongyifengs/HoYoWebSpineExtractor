@@ -16,7 +16,7 @@
   ],
   "counts": {
     "empty": 281,
-    "indexed": 70,
+    "indexed": 71,
     "snapshotOnly": 3,
     "announcement": 118,
     "title": 95,
@@ -453,7 +453,7 @@
         "listed": 2491,
         "unread": 9,
         "channels": 6,
-        "projects": 16
+        "projects": 17
       },
       {
         "game": "崩坏：星穹铁道",
@@ -10324,6 +10324,21 @@
       "versionBasis": "按同期版本公告归类",
       "versionSource": "https://www.bilibili.com/opus/1266621941950709817",
       "note": "2026-12-05 单独核验，13 组 Spine 通过在线解析。"
+    },
+    {
+      "game": "原神",
+      "title": "原神 7.3 版本「她所眷爱的世界」前瞻专题",
+      "date": "2026-12-04",
+      "region": "cn",
+      "url": "https://act.mihoyo.com/ys/event/ys73preview7dlgjw/index.html",
+      "article": "https://ys.mihoyo.com/main/m/news/detail/167571",
+      "activityType": "官方专题",
+      "status": "indexed",
+      "projectId": "genshin-web-9d6315ba22f0",
+      "gameVersion": "7.3",
+      "versionBasis": "公告标注",
+      "versionSource": "https://ys.mihoyo.com/main/m/news/detail/167571",
+      "note": "2026-12-08 单独核验，22 组 Spine 通过在线解析。"
     }
   ]
 }

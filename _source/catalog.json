@@ -3,6 +3,16 @@
   "featuredProject": "nicoles-tea-party",
   "projects": [
     {
+      "id": "genshin-web-9d6315ba22f0",
+      "manifest": "projects/genshin-web-9d6315ba22f0/manifest.json",
+      "title": "原神 7.3 版本「她所眷爱的世界」前瞻专题",
+      "game": "原神",
+      "eventDate": "2026-12-04",
+      "gameVersion": "7.3",
+      "versionBasis": "公告标注",
+      "versionSource": "https://ys.mihoyo.com/main/m/news/detail/167571"
+    },
+    {
       "id": "genshin-web-679c585960f7",
       "manifest": "projects/genshin-web-679c585960f7/manifest.json",
       "title": "原神·提瓦特纪念站「果壳里的提瓦特」",
@@ -4698,7 +4708,7 @@
       "versionBasis": "未标明"
     }
   ],
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-08",
   "auditYears": [
     2026,
     2025,

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "genshin-web-9d6315ba22f0",
+  "title": "原神 7.3 版本「她所眷爱的世界」前瞻专题",
+  "subtitle": "原神 · 国服",
+  "game": "原神",
+  "kind": "官方专题",
+  "eventDate": "2026-12-04",
+  "indexedAt": "2026-12-08",
+  "sizeMeasuredOn": "2026-12-08",
+  "sourceUrl": "https://act.mihoyo.com/ys/event/ys73preview7dlgjw/index.html",
+  "cover": {
+    "url": "https://act.mihoyo.com/ys/event/ys73preview7dlgjw/images/DEFAULT_SPINE.46368d5a..png",
+    "alt": "原神 7.3 版本「她所眷爱的世界」前瞻专题",
+    "sourceUrl": "https://ys.mihoyo.com/main/m/news/detail/167571",
+    "kind": "preview"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 22,
+  "textureCount": 23,
+  "tags": [
+    "原神",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://ys.mihoyo.com/main/m/news/detail/167571",
+    "title": "原神 7.3 版本「她所眷爱的世界」前瞻专题",
+    "publishedAt": "2026-12-04",
+    "source": "https://ys.mihoyo.com/main/m/news/detail/167571"
+  },
+  "activityPeriod": "公告发布于 2026-12-04",
+  "activitySummary": "原神 7.3 版本「她所眷爱的世界」前瞻专题",
+  "importAudit": {
+    "files": 14,
+    "skeletons": 22,
+    "atlases": 22
+  }
+}
