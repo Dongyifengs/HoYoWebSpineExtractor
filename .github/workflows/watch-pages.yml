@@ -2,29 +2,14 @@ name: 国服常设页面 Spine 快照
 on:
   workflow_dispatch:
   schedule:
-    - cron: '17 2 * * *'
+    # 每周四北京时间 10:17
+    - cron: '17 2 * * 4'
 
 permissions:
   contents: read
 
 jobs:
-  due:
-    runs-on: ubuntu-latest
-    outputs:
-      due: ${{ steps.calendar.outputs.due }}
-    steps:
-      - id: calendar
-        name: 按连续十五天计算检查日期
-        env:
-          EVENT: ${{ github.event_name }}
-        run: |
-          elapsed=$(( ($(date -u +%s) / 86400) - ($(date -ud 2026-11-30 +%s) / 86400) ))
-          if [[ "$EVENT" == "workflow_dispatch" || $(( elapsed % 15 )) == 0 ]]; then
-            echo 'due=true' >> "$GITHUB_OUTPUT"
-          fi
   snapshot:
-    needs: due
-    if: needs.due.outputs.due == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 90
     concurrency:

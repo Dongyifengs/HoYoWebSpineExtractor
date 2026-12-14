@@ -8,9 +8,8 @@ on:
         type: boolean
         default: false
   schedule:
-    # UTC -> 北京时间 12:30、14:30、13:00、18:00、次日 00:00
-    - cron: '30 4,6 * * *'
-    - cron: '0 5,10,16 * * *'
+    # 每周一北京时间 12:30
+    - cron: '30 4 * * 1'
 permissions:
   contents: write
   pages: write
