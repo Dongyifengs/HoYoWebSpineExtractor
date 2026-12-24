@@ -6,6 +6,12 @@
         "signature": "de9e359cac12ebf090ebadf201d0bd57ada3fa807fc08acaf52f2cb14b721a7b",
         "count": 11,
         "projectId": "snapshot-b7bbf9be57-1-de9e359cac12"
+      },
+      {
+        "date": "2026-12-24",
+        "signature": "d01f07cbb01c7bb7c0bdaf816ebb1bffb92badfb94a313071a6cc0ac0af581c0",
+        "count": 12,
+        "projectId": "snapshot-b7bbf9be57-2-d01f07cbb01c"
       }
     ],
     "https://zzz.mihoyo.com/": [

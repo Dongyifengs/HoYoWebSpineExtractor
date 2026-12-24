@@ -3417,6 +3417,15 @@
       "versionSource": "https://www.miyoushe.com/sr/article/73002287"
     },
     {
+      "id": "snapshot-b7bbf9be57-2-d01f07cbb01c",
+      "manifest": "projects/snapshot-b7bbf9be57-2-d01f07cbb01c/manifest.json",
+      "game": "崩坏：星穹铁道",
+      "title": "崩坏：星穹铁道官网 · 2026-12-24 快照",
+      "eventDate": "2026-12-24",
+      "gameVersion": "",
+      "versionBasis": "未标明"
+    },
+    {
       "id": "snapshot-b7bbf9be57-1-de9e359cac12",
       "manifest": "projects/snapshot-b7bbf9be57-1-de9e359cac12/manifest.json",
       "game": "崩坏：星穹铁道",
@@ -4708,7 +4717,7 @@
       "versionBasis": "未标明"
     }
   ],
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-24",
   "auditYears": [
     2026,
     2025,
