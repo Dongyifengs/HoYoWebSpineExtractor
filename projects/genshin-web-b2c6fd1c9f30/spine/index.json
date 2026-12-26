@@ -4659,6 +4659,74 @@
           "sizeBytes": 41374
         }
       ]
+    },
+    {
+      "id": "game_5_option_1_emoji_boy",
+      "name": "game_5_option_1_emoji_boy",
+      "version": "4.1.24",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/vendors_7247377fa97ea8b214e1.js",
+        "format": "embedded-json",
+        "sizeBytes": 59387,
+        "key": "@byte:3650230",
+        "sourceSha256": "ba361bbf7f2cbf07f49e02c2c14b0c9a89a5d89156530d74a2c21cd0c55b1fe8"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/vendors_7247377fa97ea8b214e1.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1142,
+        "key": "@byte:3648973",
+        "sourceSha256": "ba361bbf7f2cbf07f49e02c2c14b0c9a89a5d89156530d74a2c21cd0c55b1fe8"
+      },
+      "textures": [
+        {
+          "page": "game_5_option_1_emoji_boy.png",
+          "url": "https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/images/game_5_option_1_emoji_boy.e15dfac4..png",
+          "sizeBytes": 136947
+        }
+      ]
+    },
+    {
+      "id": "game_5_option_1_emoji_girl",
+      "name": "game_5_option_1_emoji_girl",
+      "version": "4.1.24",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/vendors_7247377fa97ea8b214e1.js",
+        "format": "embedded-json",
+        "sizeBytes": 69196,
+        "key": "@byte:3710938",
+        "sourceSha256": "ba361bbf7f2cbf07f49e02c2c14b0c9a89a5d89156530d74a2c21cd0c55b1fe8"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/vendors_7247377fa97ea8b214e1.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1145,
+        "key": "@byte:3709678",
+        "sourceSha256": "ba361bbf7f2cbf07f49e02c2c14b0c9a89a5d89156530d74a2c21cd0c55b1fe8"
+      },
+      "textures": [
+        {
+          "page": "game_5_option_1_emoji_girl.png",
+          "url": "https://act.mihoyo.com/act/ys/event/e20240208lantern-vc7vnh/images/game_5_option_1_emoji_girl.fed8ee72..png",
+          "sizeBytes": 168325
+        }
+      ]
     }
   ]
 }
