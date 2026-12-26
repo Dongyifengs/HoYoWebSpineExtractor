@@ -20,6 +20,12 @@
         "signature": "2f91affa299c7da3e053a0eaf4ab09b8f11a4b511e670b9060045bc905606400",
         "count": 3,
         "projectId": "snapshot-9a4c5b3e01-1-2f91affa299c"
+      },
+      {
+        "date": "2026-12-27",
+        "signature": "b7462eefa63694a316ecc4f54247a9bf478452a8a29a332c5ae55ad436276b00",
+        "count": 9,
+        "projectId": "snapshot-9a4c5b3e01-2-b7462eefa636"
       }
     ],
     "https://yyjl.mihoyo.com/": [

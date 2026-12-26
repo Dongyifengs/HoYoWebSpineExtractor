@@ -21,6 +21,24 @@ from importer.javascript import scan_javascript
 from importer.jobs import failed_jobs, select_jobs, failure_record, summarize
 
 
+class RegisteredManifestVariantsTest(unittest.TestCase):
+    def test_identical_assets_registered_with_distinct_textures_stay_separate(self):
+        from importer.discovery import Scanner
+
+        scanner = Scanner('https://zzz.mihoyo.com/')
+        scanner.pairs = {
+            'https://example/a.json': {'https://example/a.atlas'},
+            'https://example/b.json': {'https://example/b.atlas'},
+        }
+        value = {'bones': [{'name': 'root'}], 'skeleton': {'spine': '4.2'}}
+        for source in scanner.pairs:
+            scanner.add('json', b'{}', source, source, value)
+        for source in ('https://example/a.atlas', 'https://example/b.atlas'):
+            scanner.add('atlas', b'page.png\nsize: 16,16', source, source)
+        self.assertEqual(len(scanner.skeletons), 2)
+        self.assertEqual(len(scanner.atlases), 2)
+        self.assertTrue(all(len(asset.sources) == 1 for asset in scanner.skeletons + scanner.atlases))
+
 class ImporterTests(unittest.TestCase):
     def test_relative_webpack_public_path_uses_document_directory(self):
         page = 'https://webstatic.mihoyo.com/bh3/event/example/home.html'

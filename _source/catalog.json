@@ -4462,6 +4462,15 @@
       "versionSource": "https://www.miyoushe.com/zzz/article/71887051"
     },
     {
+      "id": "snapshot-9a4c5b3e01-2-b7462eefa636",
+      "manifest": "projects/snapshot-9a4c5b3e01-2-b7462eefa636/manifest.json",
+      "game": "绝区零",
+      "title": "绝区零官网 · 2026-12-27 快照",
+      "eventDate": "2026-12-27",
+      "gameVersion": "",
+      "versionBasis": "未标明"
+    },
+    {
       "id": "snapshot-9a4c5b3e01-1-2f91affa299c",
       "manifest": "projects/snapshot-9a4c5b3e01-1-2f91affa299c/manifest.json",
       "game": "绝区零",
@@ -4717,7 +4726,7 @@
       "versionBasis": "未标明"
     }
   ],
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-27",
   "auditYears": [
     2026,
     2025,

@@ -54,7 +54,7 @@ class Scanner:
     def __init__(self, page_url: str):
         self.page_url = page_url
         self.title = ""
-        self.assets: dict[tuple[str, str], Asset] = {}
+        self.assets: dict[tuple[str, ...], Asset] = {}
         self.refs: set[str] = set()
         self.activity_pages: set[str] = set()
         self.entry_scripts: set[str] = set()
@@ -69,7 +69,10 @@ class Scanner:
     def add(self, kind: str, data: bytes, source: str, name: str = "", value=None):
         # Bundled literals and standalone JSON often differ only in whitespace/key order.
         content = json.dumps(value, sort_keys=True, ensure_ascii=False, separators=(',', ':')).encode('utf8') if kind == 'json' and value else data
-        key = (kind, digest(content, 64))
+        # Distinct explicit manifests may reuse identical skeleton/atlas bytes with
+        # different textures. Preserve each registered source for correct pairing.
+        registered = source in self.pairs or any(source in refs for refs in self.pairs.values())
+        key = (kind, digest(content, 64), source) if registered else (kind, digest(content, 64))
         if key not in self.assets:
             self.assets[key] = Asset(kind, data, source, basename(name), value, [source])
         elif source not in self.assets[key].sources:

@@ -1,0 +1,453 @@
+{
+  "schemaVersion": 1,
+  "projectId": "snapshot-9a4c5b3e01-2-b7462eefa636",
+  "items": [
+    {
+      "id": "UISpine_Robin",
+      "name": "UISpine_Robin",
+      "version": "4.1-from-4.2-from-4.3.26",
+      "animations": [
+        "Loop"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_lflj2pdgML/resource/puzzle/2026/11/04/17fd171105bd62323d821b4cf1863b6f_711663425416219636.json",
+        "format": "json",
+        "sizeBytes": 1057614,
+        "contentSha256": "eb4db5d2e4882cfdd7823534998b2e70f8bfa3d20dc1d1c0b2e1230720bf4cf7",
+        "integrity": "sha256-QoVNSm3Vg6GH7+GsXuj7RDscGHTeznwM6/s4oOQ6guY="
+      },
+      "atlas": {
+        "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_lflj2pdgML/resource/puzzle/2026/11/04/29eff5dcabbd48e12ea53a568f6288de_1863778411257489896.atlas",
+        "format": "atlas",
+        "sizeBytes": 10473,
+        "contentSha256": "a282f39f8d97af74f943e2464ba20f706adb8048d0e9b150637a1d66060ffa44",
+        "integrity": "sha256-ooLzn42Xr3T5Q+JGS6IPcGrbgEjQ6bFQY3odZgYP+kQ="
+      },
+      "textures": [
+        {
+          "page": "UISpine_Robin.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_lflj2pdgML/resource/puzzle/2026/11/04/9508ff529bfeaa8b5ff0ff523372cb2f_1526589991829168170.png",
+          "sizeBytes": 1575937,
+          "contentSha256": "7a7353bf3687c1857ca32e7d50dae38bbd335e42725d4b0f724e725ded55a68a",
+          "integrity": "sha256-V/1zCw5xKMQTbtBo1vNzgdGxkVdEiwJk2t0biN06dKM="
+        },
+        {
+          "page": "UISpine_Robin_2.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_lflj2pdgML/resource/puzzle/2026/11/04/a945f7865c8de2d98309b3ee0b2d3bb7_1256287877755081610.png",
+          "sizeBytes": 1221661,
+          "contentSha256": "4f094bb1a4207b2ccf85eab97119fc2f6a8e24dd77074c8c5b74a06f00c8616d",
+          "integrity": "sha256-OCTTa51nwar10fptJMJKqrRcqvgwevnRACKHpptfrXw="
+        }
+      ]
+    },
+    {
+      "id": "UISpine_Lindverne",
+      "name": "UISpine_Lindverne",
+      "version": "4.1-from-4.2-from-4.3.26",
+      "animations": [
+        "idle"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_lflj2pdgML/resource/puzzle/2026/11/04/34185d156debe011d75895b0426e240c_4644572632995033196.json",
+        "format": "json",
+        "sizeBytes": 1373386,
+        "contentSha256": "99c7192b11935619e59d0d1e9fccf74cb6512377306cc454936f227c1ae33e19",
+        "integrity": "sha256-2I5DfY5fY3d+En3ql8cKiW2avL6k84AgMJY8nugQce8="
+      },
+      "atlas": {
+        "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_lflj2pdgML/resource/puzzle/2026/11/04/42bab0ef9c0ed803601704c8c57db3e4_5554179115710773937.atlas",
+        "format": "atlas",
+        "sizeBytes": 7735,
+        "contentSha256": "bd03c8d3c69960edabc9eb2dbf0b9505f25e53dd0b36bd5639a7404cd4b93f1c",
+        "integrity": "sha256-vQPI08aZYO2ryestvwuVBfJeU90LNr1WOadATNS5Pxw="
+      },
+      "textures": [
+        {
+          "page": "UISpine_Lindverne_body.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_lflj2pdgML/resource/puzzle/2026/11/04/58c513fbf9f857a2946adf7178c1e343_8227955874589172102.png",
+          "sizeBytes": 776101,
+          "contentSha256": "0a0f052be59bed649fc51a0caaf6caaa9f947079add06801a6abf420b75e08ea",
+          "integrity": "sha256-sslqcjTspGOB+vSmFRzrYMTEI0WOlkk41z2NAnH/OCs="
+        },
+        {
+          "page": "UISpine_Lindverne_body_2.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_lflj2pdgML/resource/puzzle/2026/11/04/fd5763da98473a849605c888aac60713_6253263945107717169.png",
+          "sizeBytes": 1285953,
+          "contentSha256": "2f361bfb71cc3e84ef479d4952254c9ac196974661d1964ebcf9270a279896b0",
+          "integrity": "sha256-EdD1IzvlGvB0bC5PgE4mOOBww8bugdEGAI+QvR+Rs0s="
+        },
+        {
+          "page": "UISpine_Lindverne_body_3.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_lflj2pdgML/resource/puzzle/2026/11/04/7b314169ec922a76b36e914e8fe178e5_6921151558040260155.png",
+          "sizeBytes": 766432,
+          "contentSha256": "90edee864844942f3848a4afba973c9b4a4bf9e5ee8723012d1c4e9987b1f4bc",
+          "integrity": "sha256-IVXHKVossKcpbx628y884LE7ab29e3IheSBI6LJEBLs="
+        }
+      ]
+    },
+    {
+      "id": "UISpineKafka",
+      "name": "UISpineKafka",
+      "version": "4.1-from-4.2-from-4.3.26",
+      "animations": [
+        "loop",
+        "loop_texiao",
+        "loop_wutexiao"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_lflj2pdgML/resource/puzzle/2026/11/04/5f5181c9d9fbdbd08815fc55efb726f8_7740474007734639494.json",
+        "format": "json",
+        "sizeBytes": 1600210,
+        "contentSha256": "cb51e321d6e4a0f0bf9a66d25e16f6629e6482ce68ff72cf807aa37bc3a9df57",
+        "integrity": "sha256-OidFqROju3ToxBha6ZmPslpAQFptGGgbSofU3JP/+58="
+      },
+      "atlas": {
+        "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_lflj2pdgML/resource/puzzle/2026/11/04/9d0234f107483b37cbab634b0e74edc2_6832254112440513694.atlas",
+        "format": "atlas",
+        "sizeBytes": 7802,
+        "contentSha256": "298cb35dd765ae535aa26b97a7a8255967957f1c9a0e79237e5d0f6d28546c4d",
+        "integrity": "sha256-KYyzXddlrlNaomuXp6glWWeVfxyaDnkjfl0PbShUbE0="
+      },
+      "textures": [
+        {
+          "page": "UISpineKafka.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_lflj2pdgML/resource/puzzle/2026/11/04/8a00aee4236119b5d3c7be5d070c166e_8394991168465569147.png",
+          "sizeBytes": 1062347,
+          "contentSha256": "43dc11aaa4ce08f5ac784d378b6bcb646b70ffbc2d666e8cb9243cc4e23f953e",
+          "integrity": "sha256-S/8ycweTEm81jZRdzAhzr64EWP0vObznikYC4bGlrWA="
+        },
+        {
+          "page": "UISpineKafka_2.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_lflj2pdgML/resource/puzzle/2026/11/04/91bb96d907a81e9ef6aca61e5a79d484_6776481788053526859.png",
+          "sizeBytes": 829354,
+          "contentSha256": "9a366f6e1d6f8c564e0ce33607b60b99a1f970366e2d7bf2f3d5a68ee32faa1e",
+          "integrity": "sha256-O1/3LfCZHuj6MSTjR1rdHUo1zPGs4IY0EUjzxCi0IiI="
+        },
+        {
+          "page": "UISpineKafka_3.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_lflj2pdgML/resource/puzzle/2026/11/04/76c5cdabbc13c6bf154e9f6dffd53c7f_1830272166576632198.png",
+          "sizeBytes": 106184,
+          "contentSha256": "7f0d04f7ae5629ee3981b4960a309a4bfd8da454567841e3681ddd34278e02a5",
+          "integrity": "sha256-yjvoqkGlWA1wyFORpQXRuppwy5Xx+0u6251FNIqbejI="
+        },
+        {
+          "page": "UISpineKafka_4.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_lflj2pdgML/resource/puzzle/2026/11/04/72bf97fd4b97d6096f141de40cb01bcc_3170340837964446565.png",
+          "sizeBytes": 60417,
+          "contentSha256": "9d488c5efe0c7ff4e5513bcdda95f96ced48650ca025106586f9c8b60a3cc51b",
+          "integrity": "sha256-ZLjSVvIbtCZStpXiSOkbdghxkElholI/ZM1j12UXHVI="
+        }
+      ]
+    },
+    {
+      "id": "UISpineKafka-3a2745a9",
+      "name": "UISpineKafka",
+      "version": "4.1-from-4.2-from-4.3.26",
+      "animations": [
+        "loop",
+        "loop_texiao",
+        "loop_wutexiao"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_lflj2pdgML/resource/puzzle/2026/11/04/5f5181c9d9fbdbd08815fc55efb726f8_8090569565736287316.json",
+        "format": "json",
+        "sizeBytes": 1600210,
+        "contentSha256": "cb51e321d6e4a0f0bf9a66d25e16f6629e6482ce68ff72cf807aa37bc3a9df57",
+        "integrity": "sha256-OidFqROju3ToxBha6ZmPslpAQFptGGgbSofU3JP/+58="
+      },
+      "atlas": {
+        "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_lflj2pdgML/resource/puzzle/2026/11/04/9d0234f107483b37cbab634b0e74edc2_1245843987044717190.atlas",
+        "format": "atlas",
+        "sizeBytes": 7802,
+        "contentSha256": "298cb35dd765ae535aa26b97a7a8255967957f1c9a0e79237e5d0f6d28546c4d",
+        "integrity": "sha256-KYyzXddlrlNaomuXp6glWWeVfxyaDnkjfl0PbShUbE0="
+      },
+      "textures": [
+        {
+          "page": "UISpineKafka.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_lflj2pdgML/resource/puzzle/2026/11/04/bb8a037c189dd879255ddb4e9cf57503_3278960738253930205.png",
+          "sizeBytes": 1232007,
+          "contentSha256": "8160965e5b244946f436c59035a6b30aa71e8cdd54eec93dca90058be98474e1",
+          "integrity": "sha256-shn6ULAfViAa2xuRxomNdgM+2E12rZPOH78hgHPk59Q="
+        },
+        {
+          "page": "UISpineKafka_2.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_lflj2pdgML/resource/puzzle/2026/11/04/91bb96d907a81e9ef6aca61e5a79d484_964450967224329122.png",
+          "sizeBytes": 829354,
+          "contentSha256": "9a366f6e1d6f8c564e0ce33607b60b99a1f970366e2d7bf2f3d5a68ee32faa1e",
+          "integrity": "sha256-O1/3LfCZHuj6MSTjR1rdHUo1zPGs4IY0EUjzxCi0IiI="
+        },
+        {
+          "page": "UISpineKafka_3.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_lflj2pdgML/resource/puzzle/2026/11/04/76c5cdabbc13c6bf154e9f6dffd53c7f_2620044893019382654.png",
+          "sizeBytes": 106184,
+          "contentSha256": "7f0d04f7ae5629ee3981b4960a309a4bfd8da454567841e3681ddd34278e02a5",
+          "integrity": "sha256-yjvoqkGlWA1wyFORpQXRuppwy5Xx+0u6251FNIqbejI="
+        },
+        {
+          "page": "UISpineKafka_4.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_lflj2pdgML/resource/puzzle/2026/11/04/72bf97fd4b97d6096f141de40cb01bcc_2776497804566603937.png",
+          "sizeBytes": 60417,
+          "contentSha256": "9d488c5efe0c7ff4e5513bcdda95f96ced48650ca025106586f9c8b60a3cc51b",
+          "integrity": "sha256-ZLjSVvIbtCZStpXiSOkbdghxkElholI/ZM1j12UXHVI="
+        }
+      ]
+    },
+    {
+      "id": "UISpine_Lindverne-5f44c460",
+      "name": "UISpine_Lindverne",
+      "version": "4.1-from-4.2-from-4.3.26",
+      "animations": [
+        "idle"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_lflj2pdgML/resource/puzzle/2026/11/04/7a26700d8ca0ee3bd70b33115a4d6516_5955394330072518862.json",
+        "format": "json",
+        "sizeBytes": 1341185,
+        "contentSha256": "d01aad0dbcb510c308e416d381e987cf55de396a00cd3159bf5c684335e9d6cf",
+        "integrity": "sha256-X0TEYPjSU4Jnu8cgjk5AH/B8HBWI1hoB0wodV4aTgPY="
+      },
+      "atlas": {
+        "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_lflj2pdgML/resource/puzzle/2026/11/04/c75d769e0f32c6649b50338f3b456b92_1942905005041308093.atlas",
+        "format": "atlas",
+        "sizeBytes": 7413,
+        "contentSha256": "57ce21465090e9145e7ec2f3f55c0faab1d7bc57ea2677c3b29c3bcdfe9d5943",
+        "integrity": "sha256-V84hRlCQ6RRefsLz9VwPqrHXvFfqJnfDspw7zf6dWUM="
+      },
+      "textures": [
+        {
+          "page": "UISpine_Lindverne_body.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_lflj2pdgML/resource/puzzle/2026/11/04/58c513fbf9f857a2946adf7178c1e343_2316228459251578886.png",
+          "sizeBytes": 776101,
+          "contentSha256": "0a0f052be59bed649fc51a0caaf6caaa9f947079add06801a6abf420b75e08ea",
+          "integrity": "sha256-sslqcjTspGOB+vSmFRzrYMTEI0WOlkk41z2NAnH/OCs="
+        },
+        {
+          "page": "UISpine_Lindverne_body_2.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_lflj2pdgML/resource/puzzle/2026/11/04/30d427da2ff2f29e4426cd34285bac35_7822360828455787855.png",
+          "sizeBytes": 1626567,
+          "contentSha256": "3d63e27647b325c5ab031a0c4401e0c047c098a45f02612a4fce3dec48952328",
+          "integrity": "sha256-EtrttJNvzCMrtamSwM7K+5Y02JhiwDtxExJwufmq+Is="
+        },
+        {
+          "page": "UISpine_Lindverne_body_3.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_lflj2pdgML/resource/puzzle/2026/11/04/45f1bfa9a8ec652ad0787dcdeb3e20ae_1283855503645662878.png",
+          "sizeBytes": 100307,
+          "contentSha256": "a7d08985aa9162242d5ef88fa4e42fb68eb4496ba023c698f3d0969ed8c722ed",
+          "integrity": "sha256-/MQzTJIbKuHaYl5ivjYEypf5v5znalewIQLOLq1/p2g="
+        }
+      ]
+    },
+    {
+      "id": "UISpineCampusLead",
+      "name": "UISpineCampusLead",
+      "version": "4.1-from-4.2-from-4.3.26",
+      "animations": [
+        "loop"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_lflj2pdgML/resource/puzzle/2026/11/04/8f10bd180845e1c46ccecdebbe57cd6d_1070265484709166048.json",
+        "format": "json",
+        "sizeBytes": 841182,
+        "contentSha256": "1b9a2f488b6b626239ee7f2b3eebd945dcc39c122305dd38289453ee2eb20f68",
+        "integrity": "sha256-SQco2XHiO8b7sOO/ZkUMBkT9OsQ2cqm8GIHlEk3Rr18="
+      },
+      "atlas": {
+        "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_lflj2pdgML/resource/puzzle/2026/11/04/c78c470b91a1be8301a4986373412b97_4471480015247037719.atlas",
+        "format": "atlas",
+        "sizeBytes": 6014,
+        "contentSha256": "7aa1d8d98c33ad8d30ab3a1f4228efeb01ce314f9f0f97d40ee4756b19582bfd",
+        "integrity": "sha256-eqHY2YwzrY0wqzofQijv6wHOMU+fD5fUDuR1axlYK/0="
+      },
+      "textures": [
+        {
+          "page": "UISpineCampusLead.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_lflj2pdgML/resource/puzzle/2026/11/04/3a2793fb6acfb9719bb1a1a24918605a_5188620954960020694.png",
+          "sizeBytes": 2705715,
+          "contentSha256": "688558778d84d7485dceb8dd155aa586c0dc5fdb0a956eba448c2b46e0113334",
+          "integrity": "sha256-wJtQHsZH4IKKOKGVfEvXluyYxl8nFxc4PIT1UqqTShU="
+        },
+        {
+          "page": "UISpineCampusLead_2.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_lflj2pdgML/resource/puzzle/2026/11/04/06fe1a20fd740c681eb8f21a183b2792_4691185247239573228.png",
+          "sizeBytes": 4399,
+          "contentSha256": "8309c83469e84c1636f4a4504ed15be38e5a28464f6fb6b2a916d1fa7aa1f563",
+          "integrity": "sha256-RgQUZenYV530a7vpP06AVOtRqUMtQ2cnow+v806+36o="
+        }
+      ]
+    },
+    {
+      "id": "UISpineCampusLead-490728d9",
+      "name": "UISpineCampusLead",
+      "version": "4.1-from-4.2-from-4.3.26",
+      "animations": [
+        "loop"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_lflj2pdgML/resource/puzzle/2026/11/04/8f10bd180845e1c46ccecdebbe57cd6d_4754774537117495324.json",
+        "format": "json",
+        "sizeBytes": 841182,
+        "contentSha256": "1b9a2f488b6b626239ee7f2b3eebd945dcc39c122305dd38289453ee2eb20f68",
+        "integrity": "sha256-SQco2XHiO8b7sOO/ZkUMBkT9OsQ2cqm8GIHlEk3Rr18="
+      },
+      "atlas": {
+        "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_lflj2pdgML/resource/puzzle/2026/11/04/c78c470b91a1be8301a4986373412b97_7513266026179290872.atlas",
+        "format": "atlas",
+        "sizeBytes": 6014,
+        "contentSha256": "7aa1d8d98c33ad8d30ab3a1f4228efeb01ce314f9f0f97d40ee4756b19582bfd",
+        "integrity": "sha256-eqHY2YwzrY0wqzofQijv6wHOMU+fD5fUDuR1axlYK/0="
+      },
+      "textures": [
+        {
+          "page": "UISpineCampusLead.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_lflj2pdgML/resource/puzzle/2026/11/04/3a2793fb6acfb9719bb1a1a24918605a_7060175086506142547.png",
+          "sizeBytes": 2705715,
+          "contentSha256": "688558778d84d7485dceb8dd155aa586c0dc5fdb0a956eba448c2b46e0113334",
+          "integrity": "sha256-wJtQHsZH4IKKOKGVfEvXluyYxl8nFxc4PIT1UqqTShU="
+        },
+        {
+          "page": "UISpineCampusLead_2.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_lflj2pdgML/resource/puzzle/2026/11/04/06fe1a20fd740c681eb8f21a183b2792_251698151538152206.png",
+          "sizeBytes": 4399,
+          "contentSha256": "8309c83469e84c1636f4a4504ed15be38e5a28464f6fb6b2a916d1fa7aa1f563",
+          "integrity": "sha256-RgQUZenYV530a7vpP06AVOtRqUMtQ2cnow+v806+36o="
+        }
+      ]
+    },
+    {
+      "id": "UISpine_Sunbringer",
+      "name": "UISpine_Sunbringer",
+      "version": "4.1-from-4.2-from-4.3.26",
+      "animations": [
+        "Loop"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_lflj2pdgML/resource/puzzle/2026/11/04/e378c21885b0cb309dac9703b8fb613f_1673621272665804614.json",
+        "format": "json",
+        "sizeBytes": 998355,
+        "contentSha256": "fdbeeb68383463a6503cfd46d2c0c083f68924b0c9170ec218786d4ef05c824b",
+        "integrity": "sha256-/X6d6qXA1GisTr6dcjw3zy3XUajsrKBq1eo4wspuN4I="
+      },
+      "atlas": {
+        "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_lflj2pdgML/resource/puzzle/2026/11/04/00cf2494f49cf071acd164f0cb60428b_5960489555359947020.atlas",
+        "format": "atlas",
+        "sizeBytes": 7638,
+        "contentSha256": "ce422037babf92539f8cc0b80cecf1321c80106fee99fae2b60c86610887bf8b",
+        "integrity": "sha256-zkIgN7q/klOfjMC4DOzxMhyAEG/umfritgyGYQiHv4s="
+      },
+      "textures": [
+        {
+          "page": "UISpine_Sunbringer_01.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_lflj2pdgML/resource/puzzle/2026/11/04/22b311a9fca1f1c242e91819a8681456_725395436280728954.png",
+          "sizeBytes": 1311984,
+          "contentSha256": "b81fcc629fab87f0bede07ad94439c933f4d439682bc8cfb644eaaabdda260fe",
+          "integrity": "sha256-TeC95Q7I2GBDbNHucDp09oNa2FnSy7M2EDsOgzfN+lo="
+        },
+        {
+          "page": "UISpine_Sunbringer_02.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_lflj2pdgML/resource/puzzle/2026/11/04/d09a84cee8114621abc384d4a93d9b99_3835689531128322768.png",
+          "sizeBytes": 1200719,
+          "contentSha256": "f2b0e426d9e7c092eb70b007c68168e54ef0efb5c7e5f200c79d4c4b1bf9a727",
+          "integrity": "sha256-e+89QAvHOFl8f6s+w2WCEtMJ9ws6iijnVFHacfPI5is="
+        },
+        {
+          "page": "UISpine_Sunbringer_02_2.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_lflj2pdgML/resource/puzzle/2026/11/04/04ba74cae611c4205590f879bcb07caa_1447586080696923213.png",
+          "sizeBytes": 157218,
+          "contentSha256": "7f3d0ea4207cc45b26cbbc56908782a75f207007c6c3176d31634b4c3898d01a",
+          "integrity": "sha256-92N/nBQ9uIrjYm5R/NF1weyNiTBUZVOaueSi6yYJ/2A="
+        }
+      ]
+    },
+    {
+      "id": "UISpine_Sunbringer-fd7e9dea",
+      "name": "UISpine_Sunbringer",
+      "version": "4.1-from-4.2-from-4.3.26",
+      "animations": [
+        "Loop"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_lflj2pdgML/resource/puzzle/2026/11/04/e378c21885b0cb309dac9703b8fb613f_3892348127883247215.json",
+        "format": "json",
+        "sizeBytes": 998355,
+        "contentSha256": "fdbeeb68383463a6503cfd46d2c0c083f68924b0c9170ec218786d4ef05c824b",
+        "integrity": "sha256-/X6d6qXA1GisTr6dcjw3zy3XUajsrKBq1eo4wspuN4I="
+      },
+      "atlas": {
+        "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_lflj2pdgML/resource/puzzle/2026/11/04/00cf2494f49cf071acd164f0cb60428b_4399199860377401062.atlas",
+        "format": "atlas",
+        "sizeBytes": 7638,
+        "contentSha256": "ce422037babf92539f8cc0b80cecf1321c80106fee99fae2b60c86610887bf8b",
+        "integrity": "sha256-zkIgN7q/klOfjMC4DOzxMhyAEG/umfritgyGYQiHv4s="
+      },
+      "textures": [
+        {
+          "page": "UISpine_Sunbringer_01.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_lflj2pdgML/resource/puzzle/2026/11/04/22b311a9fca1f1c242e91819a8681456_8757843425563290132.png",
+          "sizeBytes": 1311984,
+          "contentSha256": "b81fcc629fab87f0bede07ad94439c933f4d439682bc8cfb644eaaabdda260fe",
+          "integrity": "sha256-TeC95Q7I2GBDbNHucDp09oNa2FnSy7M2EDsOgzfN+lo="
+        },
+        {
+          "page": "UISpine_Sunbringer_02.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_lflj2pdgML/resource/puzzle/2026/11/04/d09a84cee8114621abc384d4a93d9b99_7246846262647887555.png",
+          "sizeBytes": 1200719,
+          "contentSha256": "f2b0e426d9e7c092eb70b007c68168e54ef0efb5c7e5f200c79d4c4b1bf9a727",
+          "integrity": "sha256-e+89QAvHOFl8f6s+w2WCEtMJ9ws6iijnVFHacfPI5is="
+        },
+        {
+          "page": "UISpine_Sunbringer_02_2.png",
+          "url": "https://act-webstatic.mihoyo.com/puzzle/zzz/pz_lflj2pdgML/resource/puzzle/2026/11/04/04ba74cae611c4205590f879bcb07caa_4810608500215573188.png",
+          "sizeBytes": 157218,
+          "contentSha256": "7f3d0ea4207cc45b26cbbc56908782a75f207007c6c3176d31634b4c3898d01a",
+          "integrity": "sha256-92N/nBQ9uIrjYm5R/NF1weyNiTBUZVOaueSi6yYJ/2A="
+        }
+      ]
+    }
+  ]
+}

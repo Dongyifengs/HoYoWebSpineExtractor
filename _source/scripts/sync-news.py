@@ -217,6 +217,8 @@ async def extract(url, *, allow_partial=False, snapshot=False):
             ident = re.sub('[^a-zA-Z0-9_-]', '-', name).strip('-') or 'spine'
             if any(i['id'] == ident for i in items):
                 ident += '-' + digest(skeleton.data)[:8]
+                if any(i['id'] == ident for i in items):
+                    ident += '-' + digest(skeleton.source)[:8]
             skins = value.get('skins', {})
             items.append({'id': ident, 'name': name, 'version': version,
                           'animations': list(value.get('animations', {})),
