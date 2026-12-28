@@ -16,7 +16,7 @@
   ],
   "counts": {
     "empty": 281,
-    "indexed": 71,
+    "indexed": 73,
     "snapshotOnly": 3,
     "announcement": 118,
     "title": 95,
@@ -461,7 +461,7 @@
         "listed": 1726,
         "unread": 630,
         "channels": 7,
-        "projects": 25
+        "projects": 27
       },
       {
         "game": "绝区零",
@@ -10339,6 +10339,35 @@
       "versionBasis": "公告标注",
       "versionSource": "https://ys.mihoyo.com/main/m/news/detail/167571",
       "note": "2026-12-08 单独核验，22 组 Spine 通过在线解析。"
+    },
+    {
+      "game": "崩坏：星穹铁道",
+      "title": "列车贪吃派对（测试版）",
+      "date": "2026-12-21",
+      "region": "cn",
+      "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index.html",
+      "article": "https://www.miyoushe.com/sr/article/80431263",
+      "activityType": "小游戏 / 互动",
+      "status": "indexed",
+      "projectId": "hsr-web-353a0de50404",
+      "gameVersion": "",
+      "versionBasis": "未标明",
+      "note": "2026-12-28 单独核验，70 组 Spine 通过在线解析。"
+    },
+    {
+      "game": "崩坏：星穹铁道",
+      "title": "4.8版本「来自胶卷的旅客」专题展示页",
+      "date": "2026-12-11",
+      "region": "cn",
+      "url": "https://act.mihoyo.com/puzzle/hkrpg/e20261204version_958882571e/index.html",
+      "article": "https://www.miyoushe.com/sr/article/80183204",
+      "activityType": "官方专题",
+      "status": "indexed",
+      "projectId": "hsr-web-572cff0ebf12",
+      "gameVersion": "4.8",
+      "versionBasis": "公告标注",
+      "note": "2026-12-28 单独核验，7 组 Spine 通过在线解析。",
+      "versionSource": "https://www.miyoushe.com/sr/article/80183204"
     }
   ]
 }

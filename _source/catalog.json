@@ -3197,6 +3197,16 @@
       "versionBasis": "未标明"
     },
     {
+      "id": "hsr-web-572cff0ebf12",
+      "manifest": "projects/hsr-web-572cff0ebf12/manifest.json",
+      "title": "4.8版本「来自胶卷的旅客」专题展示页",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2026-12-11",
+      "gameVersion": "4.8",
+      "versionBasis": "公告标注",
+      "versionSource": "https://www.miyoushe.com/sr/article/80183204"
+    },
+    {
       "id": "hsr-web-55febe6773dc",
       "manifest": "projects/hsr-web-55febe6773dc/manifest.json",
       "title": "米游币抽抽乐-星穹铁道专场现已开启！",
@@ -3422,6 +3432,15 @@
       "game": "崩坏：星穹铁道",
       "title": "崩坏：星穹铁道官网 · 2026-12-24 快照",
       "eventDate": "2026-12-24",
+      "gameVersion": "",
+      "versionBasis": "未标明"
+    },
+    {
+      "id": "hsr-web-353a0de50404",
+      "manifest": "projects/hsr-web-353a0de50404/manifest.json",
+      "title": "列车贪吃派对（测试版）",
+      "game": "崩坏：星穹铁道",
+      "eventDate": "2026-12-21",
       "gameVersion": "",
       "versionBasis": "未标明"
     },
@@ -4726,7 +4745,7 @@
       "versionBasis": "未标明"
     }
   ],
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-28",
   "auditYears": [
     2026,
     2025,

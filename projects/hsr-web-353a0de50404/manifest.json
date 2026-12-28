@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-web-353a0de50404",
+  "title": "列车贪吃派对（测试版）",
+  "subtitle": "崩坏：星穹铁道 · 国服",
+  "game": "崩坏：星穹铁道",
+  "kind": "小游戏 / 互动",
+  "eventDate": "2026-12-21",
+  "indexedAt": "2026-12-28",
+  "sizeMeasuredOn": "2026-12-28",
+  "sourceUrl": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index.html",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2026/12/21/288909600/1d5178a93747f89d35d060878cd9d3f8_114553861543601184.jpg",
+    "alt": "列车贪吃派对（测试版）",
+    "sourceUrl": "https://www.miyoushe.com/sr/article/80431263",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 70,
+  "textureCount": 70,
+  "tags": [
+    "崩坏：星穹铁道",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/sr/article/80431263",
+    "title": "列车贪吃派对（测试版）",
+    "publishedAt": "2026-12-21",
+    "source": "https://www.miyoushe.com/sr/article/80431263"
+  },
+  "activityPeriod": "公告发布于 2026-12-21",
+  "activitySummary": "列车贪吃派对（测试版）",
+  "importAudit": {
+    "files": 17,
+    "skeletons": 70,
+    "atlases": 70
+  }
+}

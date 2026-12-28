@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-web-572cff0ebf12",
+  "title": "4.8版本「来自胶卷的旅客」专题展示页",
+  "subtitle": "崩坏：星穹铁道 · 国服",
+  "game": "崩坏：星穹铁道",
+  "kind": "官方专题",
+  "eventDate": "2026-12-11",
+  "indexedAt": "2026-12-28",
+  "sizeMeasuredOn": "2026-12-28",
+  "sourceUrl": "https://act.mihoyo.com/puzzle/hkrpg/e20261204version_958882571e/index.html",
+  "cover": {
+    "url": "https://upload-bbs.miyoushe.com/upload/2026/12/10/288909600/b717454d6cb91c855b02b7af8b81eb11_2003998588626016148.jpg",
+    "alt": "4.8版本「来自胶卷的旅客」专题展示页",
+    "sourceUrl": "https://www.miyoushe.com/sr/article/80183204",
+    "kind": "official-news-cover"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 7,
+  "textureCount": 11,
+  "tags": [
+    "崩坏：星穹铁道",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://www.miyoushe.com/sr/article/80183204",
+    "title": "4.8版本「来自胶卷的旅客」专题展示页",
+    "publishedAt": "2026-12-11",
+    "source": "https://www.miyoushe.com/sr/article/80183204"
+  },
+  "activityPeriod": "公告发布于 2026-12-11",
+  "activitySummary": "4.8版本「来自胶卷的旅客」专题展示页",
+  "importAudit": {
+    "files": 30,
+    "skeletons": 7,
+    "atlases": 7
+  }
+}

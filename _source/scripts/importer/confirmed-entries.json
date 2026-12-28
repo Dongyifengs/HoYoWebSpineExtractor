@@ -513,5 +513,21 @@
     "article": "https://ys.mihoyo.com/main/m/news/detail/167571",
     "url": "https://act.mihoyo.com/ys/event/ys73preview7dlgjw/index.html",
     "activityType": "官方专题"
+  },
+  {
+    "gid": 6,
+    "date": "2026-12-21",
+    "title": "列车贪吃派对（测试版）",
+    "article": "https://www.miyoushe.com/sr/article/80431263",
+    "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index.html",
+    "activityType": "小游戏 / 互动"
+  },
+  {
+    "gid": 6,
+    "date": "2026-12-11",
+    "title": "4.8版本「来自胶卷的旅客」专题展示页",
+    "article": "https://www.miyoushe.com/sr/article/80183204",
+    "url": "https://act.mihoyo.com/puzzle/hkrpg/e20261204version_958882571e/index.html",
+    "activityType": "官方专题"
   }
 ]

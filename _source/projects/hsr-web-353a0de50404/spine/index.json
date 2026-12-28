@@ -1,0 +1,2555 @@
+{
+  "schemaVersion": 1,
+  "projectId": "hsr-web-353a0de50404",
+  "items": [
+    {
+      "id": "balloon-foreground-kv",
+      "name": "balloon-foreground-kv",
+      "version": "4.2.0",
+      "animations": [
+        "transition"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/home-kv-assets_1412ebd495cdc52e84df.js",
+        "format": "embedded-json",
+        "sizeBytes": 325399,
+        "key": "@byte:84165",
+        "sourceSha256": "4054536bb0825ea6192a21433b2586c7665b8cafbb8fb1710514a203f413a794"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/home-kv-assets_1412ebd495cdc52e84df.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2141,
+        "key": "@byte:120",
+        "sourceSha256": "4054536bb0825ea6192a21433b2586c7665b8cafbb8fb1710514a203f413a794"
+      },
+      "textures": [
+        {
+          "page": "balloon-foreground-kv.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/balloon-foreground-kv.09c28eff..png",
+          "sizeBytes": 1169165
+        }
+      ]
+    },
+    {
+      "id": "kv_bg_hua",
+      "name": "kv_bg_hua",
+      "version": "4.2.43",
+      "animations": [
+        "0",
+        "in",
+        "loop"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/home-kv-assets_1412ebd495cdc52e84df.js",
+        "format": "embedded-json",
+        "sizeBytes": 13981,
+        "key": "@byte:409620",
+        "sourceSha256": "4054536bb0825ea6192a21433b2586c7665b8cafbb8fb1710514a203f413a794"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/home-kv-assets_1412ebd495cdc52e84df.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 104,
+        "key": "@byte:2438",
+        "sourceSha256": "4054536bb0825ea6192a21433b2586c7665b8cafbb8fb1710514a203f413a794"
+      },
+      "textures": [
+        {
+          "page": "kv_bg_hua.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/kv_bg_hua.cbb2ebed..png",
+          "sizeBytes": 1337953
+        }
+      ]
+    },
+    {
+      "id": "kv_bing",
+      "name": "kv_bing",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/home-kv-assets_1412ebd495cdc52e84df.js",
+        "format": "embedded-json",
+        "sizeBytes": 45517,
+        "key": "@byte:423673",
+        "sourceSha256": "4054536bb0825ea6192a21433b2586c7665b8cafbb8fb1710514a203f413a794"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/home-kv-assets_1412ebd495cdc52e84df.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1653,
+        "key": "@byte:2580",
+        "sourceSha256": "4054536bb0825ea6192a21433b2586c7665b8cafbb8fb1710514a203f413a794"
+      },
+      "textures": [
+        {
+          "page": "kv_bing.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/kv_bing.b8048613..png",
+          "sizeBytes": 56049
+        }
+      ]
+    },
+    {
+      "id": "kv_caidai",
+      "name": "kv_caidai",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/home-kv-assets_1412ebd495cdc52e84df.js",
+        "format": "embedded-json",
+        "sizeBytes": 19414,
+        "key": "@byte:469270",
+        "sourceSha256": "4054536bb0825ea6192a21433b2586c7665b8cafbb8fb1710514a203f413a794"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/home-kv-assets_1412ebd495cdc52e84df.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 94,
+        "key": "@byte:4379",
+        "sourceSha256": "4054536bb0825ea6192a21433b2586c7665b8cafbb8fb1710514a203f413a794"
+      },
+      "textures": [
+        {
+          "page": "kv_caidai.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/kv_caidai.6bfec114..png",
+          "sizeBytes": 24454
+        }
+      ]
+    },
+    {
+      "id": "kv_caidai_r",
+      "name": "kv_caidai_r",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/home-kv-assets_1412ebd495cdc52e84df.js",
+        "format": "embedded-json",
+        "sizeBytes": 10360,
+        "key": "@byte:488810",
+        "sourceSha256": "4054536bb0825ea6192a21433b2586c7665b8cafbb8fb1710514a203f413a794"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/home-kv-assets_1412ebd495cdc52e84df.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 93,
+        "key": "@byte:4511",
+        "sourceSha256": "4054536bb0825ea6192a21433b2586c7665b8cafbb8fb1710514a203f413a794"
+      },
+      "textures": [
+        {
+          "page": "kv_caidai_r.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/kv_caidai_r.7707d0aa..png",
+          "sizeBytes": 41758
+        }
+      ]
+    },
+    {
+      "id": "kv_caidai_rr",
+      "name": "kv_caidai_rr",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/home-kv-assets_1412ebd495cdc52e84df.js",
+        "format": "embedded-json",
+        "sizeBytes": 15145,
+        "key": "@byte:499238",
+        "sourceSha256": "4054536bb0825ea6192a21433b2586c7665b8cafbb8fb1710514a203f413a794"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/home-kv-assets_1412ebd495cdc52e84df.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 94,
+        "key": "@byte:4642",
+        "sourceSha256": "4054536bb0825ea6192a21433b2586c7665b8cafbb8fb1710514a203f413a794"
+      },
+      "textures": [
+        {
+          "page": "kv_caidai_rr.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/kv_caidai_rr.2ac7caa4..png",
+          "sizeBytes": 41554
+        }
+      ]
+    },
+    {
+      "id": "kv_ma",
+      "name": "kv_ma",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/home-kv-assets_1412ebd495cdc52e84df.js",
+        "format": "embedded-json",
+        "sizeBytes": 33254,
+        "key": "@byte:514465",
+        "sourceSha256": "4054536bb0825ea6192a21433b2586c7665b8cafbb8fb1710514a203f413a794"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/home-kv-assets_1412ebd495cdc52e84df.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 505,
+        "key": "@byte:4774",
+        "sourceSha256": "4054536bb0825ea6192a21433b2586c7665b8cafbb8fb1710514a203f413a794"
+      },
+      "textures": [
+        {
+          "page": "kv_ma.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/kv_ma.eab218bd..png",
+          "sizeBytes": 81013
+        }
+      ]
+    },
+    {
+      "id": "kv_mao",
+      "name": "kv_mao",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/home-kv-assets_1412ebd495cdc52e84df.js",
+        "format": "embedded-json",
+        "sizeBytes": 22337,
+        "key": "@byte:547787",
+        "sourceSha256": "4054536bb0825ea6192a21433b2586c7665b8cafbb8fb1710514a203f413a794"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/home-kv-assets_1412ebd495cdc52e84df.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 702,
+        "key": "@byte:5348",
+        "sourceSha256": "4054536bb0825ea6192a21433b2586c7665b8cafbb8fb1710514a203f413a794"
+      },
+      "textures": [
+        {
+          "page": "kv_mao.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/kv_mao.db79146b..png",
+          "sizeBytes": 65085
+        }
+      ]
+    },
+    {
+      "id": "kv_niao",
+      "name": "kv_niao",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/home-kv-assets_1412ebd495cdc52e84df.js",
+        "format": "embedded-json",
+        "sizeBytes": 35112,
+        "key": "@byte:570186",
+        "sourceSha256": "4054536bb0825ea6192a21433b2586c7665b8cafbb8fb1710514a203f413a794"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/home-kv-assets_1412ebd495cdc52e84df.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 722,
+        "key": "@byte:6129",
+        "sourceSha256": "4054536bb0825ea6192a21433b2586c7665b8cafbb8fb1710514a203f413a794"
+      },
+      "textures": [
+        {
+          "page": "kv_niao.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/kv_niao.16d6e707..png",
+          "sizeBytes": 28905
+        }
+      ]
+    },
+    {
+      "id": "kv_pamu",
+      "name": "kv_pamu",
+      "version": "4.2.43",
+      "animations": [
+        "animation",
+        "bat/eye"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/home-kv-assets_1412ebd495cdc52e84df.js",
+        "format": "embedded-json",
+        "sizeBytes": 97233,
+        "key": "@byte:605356",
+        "sourceSha256": "4054536bb0825ea6192a21433b2586c7665b8cafbb8fb1710514a203f413a794"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/home-kv-assets_1412ebd495cdc52e84df.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1979,
+        "key": "@byte:6932",
+        "sourceSha256": "4054536bb0825ea6192a21433b2586c7665b8cafbb8fb1710514a203f413a794"
+      },
+      "textures": [
+        {
+          "page": "kv_pamu.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/kv_pamu.8708471c..png",
+          "sizeBytes": 338523
+        }
+      ]
+    },
+    {
+      "id": "kv_qiong",
+      "name": "kv_qiong",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/home-kv-assets_1412ebd495cdc52e84df.js",
+        "format": "embedded-json",
+        "sizeBytes": 224126,
+        "key": "@byte:702847",
+        "sourceSha256": "4054536bb0825ea6192a21433b2586c7665b8cafbb8fb1710514a203f413a794"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/home-kv-assets_1412ebd495cdc52e84df.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 4091,
+        "key": "@byte:9069",
+        "sourceSha256": "4054536bb0825ea6192a21433b2586c7665b8cafbb8fb1710514a203f413a794"
+      },
+      "textures": [
+        {
+          "page": "kv_qiong.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/kv_qiong.df89c510..png",
+          "sizeBytes": 733264
+        }
+      ]
+    },
+    {
+      "id": "kv_qiqiu_l",
+      "name": "kv_qiqiu_l",
+      "version": "4.2.43",
+      "animations": [
+        "0",
+        "in",
+        "loop"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/home-kv-assets_1412ebd495cdc52e84df.js",
+        "format": "embedded-json",
+        "sizeBytes": 11547,
+        "key": "@byte:927267",
+        "sourceSha256": "4054536bb0825ea6192a21433b2586c7665b8cafbb8fb1710514a203f413a794"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/home-kv-assets_1412ebd495cdc52e84df.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 133,
+        "key": "@byte:13442",
+        "sourceSha256": "4054536bb0825ea6192a21433b2586c7665b8cafbb8fb1710514a203f413a794"
+      },
+      "textures": [
+        {
+          "page": "kv_qiqiu_l.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/kv_qiqiu_l.e260c51e..png",
+          "sizeBytes": 71233
+        }
+      ]
+    },
+    {
+      "id": "kv_qiqiu_r",
+      "name": "kv_qiqiu_r",
+      "version": "4.2.43",
+      "animations": [
+        "0",
+        "in",
+        "loop"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/home-kv-assets_1412ebd495cdc52e84df.js",
+        "format": "embedded-json",
+        "sizeBytes": 11005,
+        "key": "@byte:938872",
+        "sourceSha256": "4054536bb0825ea6192a21433b2586c7665b8cafbb8fb1710514a203f413a794"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/home-kv-assets_1412ebd495cdc52e84df.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 149,
+        "key": "@byte:13616",
+        "sourceSha256": "4054536bb0825ea6192a21433b2586c7665b8cafbb8fb1710514a203f413a794"
+      },
+      "textures": [
+        {
+          "page": "kv_qiqiu_r.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/kv_qiqiu_r.07662165..png",
+          "sizeBytes": 55112
+        }
+      ]
+    },
+    {
+      "id": "kv_slg",
+      "name": "kv_slg",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/home-kv-assets_1412ebd495cdc52e84df.js",
+        "format": "embedded-json",
+        "sizeBytes": 15006,
+        "key": "@byte:949935",
+        "sourceSha256": "4054536bb0825ea6192a21433b2586c7665b8cafbb8fb1710514a203f413a794"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/home-kv-assets_1412ebd495cdc52e84df.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 605,
+        "key": "@byte:13807",
+        "sourceSha256": "4054536bb0825ea6192a21433b2586c7665b8cafbb8fb1710514a203f413a794"
+      },
+      "textures": [
+        {
+          "page": "kv_slg.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/kv_slg.5151527e..png",
+          "sizeBytes": 256942
+        }
+      ]
+    },
+    {
+      "id": "kv_start",
+      "name": "kv_start",
+      "version": "4.2.43",
+      "animations": [
+        "0",
+        "animation",
+        "in"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/home-kv-assets_1412ebd495cdc52e84df.js",
+        "format": "embedded-json",
+        "sizeBytes": 8733,
+        "key": "@byte:965001",
+        "sourceSha256": "4054536bb0825ea6192a21433b2586c7665b8cafbb8fb1710514a203f413a794"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/home-kv-assets_1412ebd495cdc52e84df.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 348,
+        "key": "@byte:14483",
+        "sourceSha256": "4054536bb0825ea6192a21433b2586c7665b8cafbb8fb1710514a203f413a794"
+      },
+      "textures": [
+        {
+          "page": "kv_start.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/home-kv-assets_1412ebd495cdc52e84df.js",
+          "format": "embedded-image",
+          "sizeBytes": 11552,
+          "key": "@byte:68470",
+          "sourceSha256": "4054536bb0825ea6192a21433b2586c7665b8cafbb8fb1710514a203f413a794"
+        }
+      ]
+    },
+    {
+      "id": "kv_xing",
+      "name": "kv_xing",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/home-kv-assets_1412ebd495cdc52e84df.js",
+        "format": "embedded-json",
+        "sizeBytes": 221813,
+        "key": "@byte:973790",
+        "sourceSha256": "4054536bb0825ea6192a21433b2586c7665b8cafbb8fb1710514a203f413a794"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/home-kv-assets_1412ebd495cdc52e84df.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 4315,
+        "key": "@byte:14888",
+        "sourceSha256": "4054536bb0825ea6192a21433b2586c7665b8cafbb8fb1710514a203f413a794"
+      },
+      "textures": [
+        {
+          "page": "kv_xing.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/kv_xing.6c4af567..png",
+          "sizeBytes": 734506
+        }
+      ]
+    },
+    {
+      "id": "kvbg_l",
+      "name": "kvbg_l",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/home-kv-assets_1412ebd495cdc52e84df.js",
+        "format": "embedded-json",
+        "sizeBytes": 7153,
+        "key": "@byte:1195921",
+        "sourceSha256": "4054536bb0825ea6192a21433b2586c7665b8cafbb8fb1710514a203f413a794"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/home-kv-assets_1412ebd495cdc52e84df.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 571,
+        "key": "@byte:19498",
+        "sourceSha256": "4054536bb0825ea6192a21433b2586c7665b8cafbb8fb1710514a203f413a794"
+      },
+      "textures": [
+        {
+          "page": "kvbg_L.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/kvbg_L.20fa0e76..png",
+          "sizeBytes": 124579
+        }
+      ]
+    },
+    {
+      "id": "kvbg_r",
+      "name": "kvbg_r",
+      "version": "4.2.43",
+      "animations": [
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/home-kv-assets_1412ebd495cdc52e84df.js",
+        "format": "embedded-json",
+        "sizeBytes": 10709,
+        "key": "@byte:1203132",
+        "sourceSha256": "4054536bb0825ea6192a21433b2586c7665b8cafbb8fb1710514a203f413a794"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/home-kv-assets_1412ebd495cdc52e84df.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 765,
+        "key": "@byte:20141",
+        "sourceSha256": "4054536bb0825ea6192a21433b2586c7665b8cafbb8fb1710514a203f413a794"
+      },
+      "textures": [
+        {
+          "page": "kvbg_R.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/kvbg_R.193e1a1a..png",
+          "sizeBytes": 262846
+        }
+      ]
+    },
+    {
+      "id": "default_spine",
+      "name": "default_spine",
+      "version": "4.0.19",
+      "animations": [
+        "animation",
+        "out"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-json",
+        "sizeBytes": 74178,
+        "key": "@byte:2432547",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 913,
+        "key": "@byte:78534",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "textures": [
+        {
+          "page": "DEFAULT_SPINE.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/DEFAULT_SPINE.88f6a05b..png",
+          "sizeBytes": 431016
+        }
+      ]
+    },
+    {
+      "id": "avatar_3yue7",
+      "name": "avatar_3yue7",
+      "version": "4.2-from-4.3.26",
+      "animations": [
+        "出牌",
+        "受击",
+        "开心",
+        "待机"
+      ],
+      "skins": [
+        "default",
+        "坐"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-json",
+        "sizeBytes": 307618,
+        "key": "@byte:2506838",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3792,
+        "key": "@byte:79537",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "textures": [
+        {
+          "page": "avatar_3yue7.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/avatar_3yue7.bfb44ae2..png",
+          "sizeBytes": 169869
+        }
+      ]
+    },
+    {
+      "id": "avatar_changyeyue",
+      "name": "avatar_changyeyue",
+      "version": "4.2.43",
+      "animations": [
+        "出牌",
+        "受击",
+        "开心",
+        "待机"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-json",
+        "sizeBytes": 356167,
+        "key": "@byte:2814589",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 4694,
+        "key": "@byte:83584",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "textures": [
+        {
+          "page": "avatar_changyeyue.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/avatar_changyeyue.96136de3..png",
+          "sizeBytes": 345799
+        }
+      ]
+    },
+    {
+      "id": "avatar_danheng",
+      "name": "avatar_danheng",
+      "version": "4.2.43",
+      "animations": [
+        "出牌",
+        "受击",
+        "开心",
+        "待机"
+      ],
+      "skins": [
+        "default",
+        "坐-反"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": true,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-json",
+        "sizeBytes": 181867,
+        "key": "@byte:3170889",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2104,
+        "key": "@byte:88736",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "textures": [
+        {
+          "page": "avatar_danheng.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/avatar_danheng.6879aade..png",
+          "sizeBytes": 33161
+        }
+      ]
+    },
+    {
+      "id": "avatar_guiji",
+      "name": "avatar_guiji",
+      "version": "4.2.43",
+      "animations": [
+        "0",
+        "出牌",
+        "受击",
+        "开心",
+        "待机",
+        "转"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-json",
+        "sizeBytes": 277186,
+        "key": "@byte:3352877",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 5324,
+        "key": "@byte:91010",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "textures": [
+        {
+          "page": "avatar_guiji.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/avatar_guiji.db1cd581..png",
+          "sizeBytes": 687326
+        }
+      ]
+    },
+    {
+      "id": "avatar_huahuo",
+      "name": "avatar_huahuo",
+      "version": "4.2.43",
+      "animations": [
+        "出牌",
+        "受击",
+        "开心",
+        "待机"
+      ],
+      "skins": [
+        "default",
+        "坐"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-json",
+        "sizeBytes": 349467,
+        "key": "@byte:3630322",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2910,
+        "key": "@byte:96706",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "textures": [
+        {
+          "page": "avatar_huahuo.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/avatar_huahuo.ea959099..png",
+          "sizeBytes": 247572
+        }
+      ]
+    },
+    {
+      "id": "avatar_huohua",
+      "name": "avatar_huohua",
+      "version": "4.2.43",
+      "animations": [
+        "出牌",
+        "受击",
+        "开心",
+        "待机"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-json",
+        "sizeBytes": 357111,
+        "key": "@byte:3979900",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 5134,
+        "key": "@byte:99922",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "textures": [
+        {
+          "page": "avatar_huohua.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/avatar_huohua.b2be3bdd..png",
+          "sizeBytes": 60465
+        }
+      ]
+    },
+    {
+      "id": "avatar_kafuka",
+      "name": "avatar_kafuka",
+      "version": "4.2.43",
+      "animations": [
+        "出牌",
+        "受击",
+        "开心",
+        "待机"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-json",
+        "sizeBytes": 185788,
+        "key": "@byte:4337210",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3258,
+        "key": "@byte:105549",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "textures": [
+        {
+          "page": "avatar_kafuka.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/avatar_kafuka.c22099da..png",
+          "sizeBytes": 177978
+        }
+      ]
+    },
+    {
+      "id": "avatar_liuying",
+      "name": "avatar_liuying",
+      "version": "4.2.43",
+      "animations": [
+        "出牌",
+        "受击",
+        "开心",
+        "待机"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-json",
+        "sizeBytes": 566227,
+        "key": "@byte:4523129",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 4531,
+        "key": "@byte:109124",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "textures": [
+        {
+          "page": "avatar_liuying.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/avatar_liuying.216b667f..png",
+          "sizeBytes": 373001
+        }
+      ]
+    },
+    {
+      "id": "avatar_qiong",
+      "name": "avatar_qiong",
+      "version": "4.2.43",
+      "animations": [
+        "出牌",
+        "受击",
+        "开心",
+        "待机"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-json",
+        "sizeBytes": 202473,
+        "key": "@byte:5089761",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2096,
+        "key": "@byte:113970",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "textures": [
+        {
+          "page": "avatar_qiong.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/avatar_qiong.8e3964c1..png",
+          "sizeBytes": 149526
+        }
+      ]
+    },
+    {
+      "id": "avatar_ren",
+      "name": "avatar_ren",
+      "version": "4.2.43",
+      "animations": [
+        "出牌",
+        "受击",
+        "开心",
+        "待机"
+      ],
+      "skins": [
+        "default",
+        "原皮"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-json",
+        "sizeBytes": 245333,
+        "key": "@byte:5292459",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2271,
+        "key": "@byte:116310",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "textures": [
+        {
+          "page": "avatar_ren.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/avatar_ren.66c6c5d5..png",
+          "sizeBytes": 143501
+        }
+      ]
+    },
+    {
+      "id": "avatar_shajin",
+      "name": "avatar_shajin",
+      "version": "4.2.43",
+      "animations": [
+        "出牌",
+        "受击",
+        "开心",
+        "待机"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-json",
+        "sizeBytes": 435860,
+        "key": "@byte:5537979",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 4051,
+        "key": "@byte:118763",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "textures": [
+        {
+          "page": "avatar_shajin.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/avatar_shajin.f5805472..png",
+          "sizeBytes": 58744
+        }
+      ]
+    },
+    {
+      "id": "avatar_xing",
+      "name": "avatar_xing",
+      "version": "4.2.43",
+      "animations": [
+        "出牌",
+        "受击",
+        "开心",
+        "待机"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-json",
+        "sizeBytes": 248467,
+        "key": "@byte:5974016",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2302,
+        "key": "@byte:123104",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "textures": [
+        {
+          "page": "avatar_xing.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/avatar_xing.92a5e211..png",
+          "sizeBytes": 138687
+        }
+      ]
+    },
+    {
+      "id": "avatar_xingqiri",
+      "name": "avatar_xingqiri",
+      "version": "4.2.43",
+      "animations": [
+        "出牌",
+        "受击",
+        "开心",
+        "待机"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-json",
+        "sizeBytes": 346147,
+        "key": "@byte:6222806",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2735,
+        "key": "@byte:125668",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "textures": [
+        {
+          "page": "avatar_xingqiri.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/avatar_xingqiri.df119e3a..png",
+          "sizeBytes": 385731
+        }
+      ]
+    },
+    {
+      "id": "avatar_yaoguang",
+      "name": "avatar_yaoguang",
+      "version": "4.2.43",
+      "animations": [
+        "出牌",
+        "受击",
+        "开心",
+        "待机"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-json",
+        "sizeBytes": 354331,
+        "key": "@byte:6569208",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2486,
+        "key": "@byte:128616",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "textures": [
+        {
+          "page": "avatar_yaoguang.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/avatar_yaoguang.3c025962..png",
+          "sizeBytes": 228316
+        }
+      ]
+    },
+    {
+      "id": "avatar_yinlang",
+      "name": "avatar_yinlang",
+      "version": "4.2.43",
+      "animations": [
+        "出牌",
+        "受击",
+        "开心",
+        "待机"
+      ],
+      "skins": [
+        "default",
+        "左"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-json",
+        "sizeBytes": 219800,
+        "key": "@byte:6923724",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2385,
+        "key": "@byte:131386",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "textures": [
+        {
+          "page": "avatar_yinlang.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/avatar_yinlang.0f3261f9..png",
+          "sizeBytes": 39357
+        }
+      ]
+    },
+    {
+      "id": "cardskill_bing",
+      "name": "cardskill_bing",
+      "version": "4.2.43",
+      "animations": [
+        "0",
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-json",
+        "sizeBytes": 181120,
+        "key": "@byte:7143879",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 382,
+        "key": "@byte:133956",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "textures": [
+        {
+          "page": "cardskill_bing.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/cardskill_bing.dc0060d4..png",
+          "sizeBytes": 103153
+        }
+      ]
+    },
+    {
+      "id": "cardskill_fengbao",
+      "name": "cardskill_fengbao",
+      "version": "4.2.43",
+      "animations": [
+        "0",
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-json",
+        "sizeBytes": 144350,
+        "key": "@byte:7325056",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1403,
+        "key": "@byte:134396",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "textures": [
+        {
+          "page": "cardskill_fengbao.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/cardskill_fengbao.ef7575c9..png",
+          "sizeBytes": 187946
+        }
+      ]
+    },
+    {
+      "id": "cardskill_fire",
+      "name": "cardskill_fire",
+      "version": "4.3.26",
+      "animations": [
+        "0",
+        "animation",
+        "fire_loop",
+        "light",
+        "light_loop",
+        "bat/火序列",
+        "bat/火序循环"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-json",
+        "sizeBytes": 94158,
+        "key": "@byte:7469463",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2572,
+        "key": "@byte:135924",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "textures": [
+        {
+          "page": "cardskill_fire.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/cardskill_fire.dedcef94..png",
+          "sizeBytes": 1248264
+        }
+      ]
+    },
+    {
+      "id": "cardskill_menghunguoguan",
+      "name": "cardskill_menghunguoguan",
+      "version": "4.2.43",
+      "animations": [
+        "0",
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-json",
+        "sizeBytes": 14254,
+        "key": "@byte:7563681",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 454,
+        "key": "@byte:138675",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "textures": [
+        {
+          "page": "cardskill_menghunguoguan.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+          "format": "embedded-image",
+          "sizeBytes": 11166,
+          "key": "@byte:2330178",
+          "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+        }
+      ]
+    },
+    {
+      "id": "cardskill_vs",
+      "name": "cardskill_vs",
+      "version": "4.2.43",
+      "animations": [
+        "0",
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-json",
+        "sizeBytes": 16233,
+        "key": "@byte:7577992",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 386,
+        "key": "@byte:139192",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "textures": [
+        {
+          "page": "cardskill_vs.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+          "format": "embedded-image",
+          "sizeBytes": 5030,
+          "key": "@byte:2345125",
+          "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+        }
+      ]
+    },
+    {
+      "id": "role_3yue7",
+      "name": "role_3yue7",
+      "version": "4.2.43",
+      "animations": [
+        "animation",
+        "lose",
+        "win"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-json",
+        "sizeBytes": 134795,
+        "key": "@byte:7594282",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2646,
+        "key": "@byte:139640",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "textures": [
+        {
+          "page": "role_3yue7.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/role_3yue7.1be34232..png",
+          "sizeBytes": 451341
+        }
+      ]
+    },
+    {
+      "id": "role_boy",
+      "name": "role_boy",
+      "version": "4.2.43",
+      "animations": [
+        "animation",
+        "lose",
+        "win"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-json",
+        "sizeBytes": 104897,
+        "key": "@byte:7729246",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1596,
+        "key": "@byte:142485",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "textures": [
+        {
+          "page": "role_boy.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/role_boy.e71bc2d2..png",
+          "sizeBytes": 528893
+        }
+      ]
+    },
+    {
+      "id": "role_changyueye",
+      "name": "role_changyueye",
+      "version": "4.2.43",
+      "animations": [
+        "animation",
+        "lose",
+        "win"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-json",
+        "sizeBytes": 178251,
+        "key": "@byte:7834282",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3141,
+        "key": "@byte:144263",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "textures": [
+        {
+          "page": "role_changyueye.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/role_changyueye.eb5e6fdf..png",
+          "sizeBytes": 583254
+        }
+      ]
+    },
+    {
+      "id": "role_danheng",
+      "name": "role_danheng",
+      "version": "4.2.43",
+      "animations": [
+        "animation",
+        "lose",
+        "win",
+        "bat/eye"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-json",
+        "sizeBytes": 104468,
+        "key": "@byte:8012758",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1989,
+        "key": "@byte:147634",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "textures": [
+        {
+          "page": "role_danheng.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/role_danheng.37d2b3e9..png",
+          "sizeBytes": 313451
+        }
+      ]
+    },
+    {
+      "id": "role_gril",
+      "name": "role_gril",
+      "version": "4.2.43",
+      "animations": [
+        "animation",
+        "lose",
+        "win"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-json",
+        "sizeBytes": 124200,
+        "key": "@byte:8117369",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2554,
+        "key": "@byte:149783",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "textures": [
+        {
+          "page": "role_gril.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/role_gril.c7917adc..png",
+          "sizeBytes": 414657
+        }
+      ]
+    },
+    {
+      "id": "role_guiji",
+      "name": "role_guiji",
+      "version": "4.2.43",
+      "animations": [
+        "animation",
+        "lose",
+        "win",
+        "bat/eye"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-json",
+        "sizeBytes": 98731,
+        "key": "@byte:8241688",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1039,
+        "key": "@byte:152531",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "textures": [
+        {
+          "page": "role_guiji.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/role_guiji.797ab29d..png",
+          "sizeBytes": 217566
+        }
+      ]
+    },
+    {
+      "id": "role_huahuo",
+      "name": "role_huahuo",
+      "version": "4.2.43",
+      "animations": [
+        "animation",
+        "lose",
+        "win"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-json",
+        "sizeBytes": 172737,
+        "key": "@byte:8340524",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3310,
+        "key": "@byte:153670",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "textures": [
+        {
+          "page": "role_huahuo.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/role_huahuo.1fc50ca0..png",
+          "sizeBytes": 578677
+        }
+      ]
+    },
+    {
+      "id": "role_huohua",
+      "name": "role_huohua",
+      "version": "4.2.43",
+      "animations": [
+        "animation",
+        "lose",
+        "win"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-json",
+        "sizeBytes": 181762,
+        "key": "@byte:8513430",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 3944,
+        "key": "@byte:157219",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "textures": [
+        {
+          "page": "role_huohua.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/role_huohua.e125b838..png",
+          "sizeBytes": 693538
+        }
+      ]
+    },
+    {
+      "id": "role_kafuka",
+      "name": "role_kafuka",
+      "version": "4.2.43",
+      "animations": [
+        "animation",
+        "lose",
+        "win"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-json",
+        "sizeBytes": 119997,
+        "key": "@byte:8695401",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2599,
+        "key": "@byte:161444",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "textures": [
+        {
+          "page": "role_kafuka.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/role_kafuka.3b13aae7..png",
+          "sizeBytes": 434129
+        }
+      ]
+    },
+    {
+      "id": "role_liuying",
+      "name": "role_liuying",
+      "version": "4.2.43",
+      "animations": [
+        "animation",
+        "lose",
+        "win"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-json",
+        "sizeBytes": 117632,
+        "key": "@byte:8815509",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2417,
+        "key": "@byte:164239",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "textures": [
+        {
+          "page": "role_liuying.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/role_liuying.90458ebb..png",
+          "sizeBytes": 439711
+        }
+      ]
+    },
+    {
+      "id": "role_ren",
+      "name": "role_ren",
+      "version": "4.2.43",
+      "animations": [
+        "animation",
+        "lose",
+        "win"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-json",
+        "sizeBytes": 124577,
+        "key": "@byte:8933256",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1894,
+        "key": "@byte:166848",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "textures": [
+        {
+          "page": "role_ren.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/role_ren.f1a12448..png",
+          "sizeBytes": 484543
+        }
+      ]
+    },
+    {
+      "id": "role_shajin",
+      "name": "role_shajin",
+      "version": "4.2.43",
+      "animations": [
+        "animation",
+        "lose",
+        "win"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-json",
+        "sizeBytes": 127331,
+        "key": "@byte:9057964",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2576,
+        "key": "@byte:168895",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "textures": [
+        {
+          "page": "role_shajin.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/role_shajin.83be11f4..png",
+          "sizeBytes": 502750
+        }
+      ]
+    },
+    {
+      "id": "role_xingqiri",
+      "name": "role_xingqiri",
+      "version": "4.2.43",
+      "animations": [
+        "animation",
+        "lose",
+        "win"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-json",
+        "sizeBytes": 134212,
+        "key": "@byte:9185438",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2588,
+        "key": "@byte:171667",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "textures": [
+        {
+          "page": "role_xingqiri.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/role_xingqiri.b050962f..png",
+          "sizeBytes": 599855
+        }
+      ]
+    },
+    {
+      "id": "role_yaoguang",
+      "name": "role_yaoguang",
+      "version": "4.2.43",
+      "animations": [
+        "animation",
+        "lose",
+        "win"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-json",
+        "sizeBytes": 151844,
+        "key": "@byte:9319815",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2627,
+        "key": "@byte:174453",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "textures": [
+        {
+          "page": "role_yaoguang.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/role_yaoguang.1f0c7701..png",
+          "sizeBytes": 562933
+        }
+      ]
+    },
+    {
+      "id": "role_yinlang",
+      "name": "role_yinlang",
+      "version": "4.2.43",
+      "animations": [
+        "animation",
+        "lose",
+        "win"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-json",
+        "sizeBytes": 116638,
+        "key": "@byte:9471818",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 2166,
+        "key": "@byte:177282",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "textures": [
+        {
+          "page": "role_yinlang.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/role_yinlang.ad758111..png",
+          "sizeBytes": 410120
+        }
+      ]
+    },
+    {
+      "id": "skill_3yue7",
+      "name": "skill_3yue7",
+      "version": "4.2.43",
+      "animations": [
+        "0",
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-json",
+        "sizeBytes": 4001,
+        "key": "@byte:9588591",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 101,
+        "key": "@byte:179619",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "textures": [
+        {
+          "page": "skill_3yue7.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/skill_3yue7.833e050c..png",
+          "sizeBytes": 19898
+        }
+      ]
+    },
+    {
+      "id": "skill_changyeyue",
+      "name": "skill_changyeyue",
+      "version": "4.2.43",
+      "animations": [
+        "0",
+        "skill"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-json",
+        "sizeBytes": 26019,
+        "key": "@byte:9592649",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 410,
+        "key": "@byte:179758",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "textures": [
+        {
+          "page": "skill_changyeyue.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/skill_changyeyue.3708a3a1..png",
+          "sizeBytes": 84800
+        }
+      ]
+    },
+    {
+      "id": "skill_danheng",
+      "name": "skill_danheng",
+      "version": "4.2.43",
+      "animations": [
+        "0",
+        "a",
+        "animation",
+        "b"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-json",
+        "sizeBytes": 151193,
+        "key": "@byte:9618743",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 361,
+        "key": "@byte:180225",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "textures": [
+        {
+          "page": "skill_danheng.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/skill_danheng.74f4f55f..png",
+          "sizeBytes": 21915
+        }
+      ]
+    },
+    {
+      "id": "skill_guiji",
+      "name": "skill_guiji",
+      "version": "4.2.43",
+      "animations": [
+        "0",
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-json",
+        "sizeBytes": 22094,
+        "key": "@byte:9770497",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 102,
+        "key": "@byte:180643",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "textures": [
+        {
+          "page": "skill_guiji.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+          "format": "embedded-image",
+          "sizeBytes": 878,
+          "key": "@byte:2353358",
+          "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+        }
+      ]
+    },
+    {
+      "id": "skill_huahuo",
+      "name": "skill_huahuo",
+      "version": "4.2.43",
+      "animations": [
+        "0",
+        "huahuo",
+        "in",
+        "loop",
+        "out",
+        "other"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-json",
+        "sizeBytes": 99873,
+        "key": "@byte:9792648",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 1390,
+        "key": "@byte:180784",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "textures": [
+        {
+          "page": "skill_huahuo.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/skill_huahuo.ff6dac5d..png",
+          "sizeBytes": 114692
+        }
+      ]
+    },
+    {
+      "id": "skill_huohua_yinwu",
+      "name": "skill_huohua_yinwu",
+      "version": "4.2.43",
+      "animations": [
+        "0",
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-json",
+        "sizeBytes": 9826,
+        "key": "@byte:9892618",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 360,
+        "key": "@byte:182302",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "textures": [
+        {
+          "page": "skill_huohua_yinwu.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/skill_huohua_yinwu.f9b3ee51..png",
+          "sizeBytes": 76818
+        }
+      ]
+    },
+    {
+      "id": "skill_kafuka",
+      "name": "skill_kafuka",
+      "version": "4.2.43",
+      "animations": [
+        "0",
+        "a",
+        "b"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-json",
+        "sizeBytes": 18633,
+        "key": "@byte:9902501",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 132,
+        "key": "@byte:182718",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "textures": [
+        {
+          "page": "skill_kafuka.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+          "format": "embedded-image",
+          "sizeBytes": 4245,
+          "key": "@byte:2354759",
+          "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+        }
+      ]
+    },
+    {
+      "id": "skill_liuying",
+      "name": "skill_liuying",
+      "version": "4.2.43",
+      "animations": [
+        "0",
+        "animation",
+        "loop"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-json",
+        "sizeBytes": 14261,
+        "key": "@byte:9921191",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 149,
+        "key": "@byte:182891",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "textures": [
+        {
+          "page": "skill_liuying.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/skill_liuying.6026422e..png",
+          "sizeBytes": 25023
+        }
+      ]
+    },
+    {
+      "id": "skill_ren",
+      "name": "skill_ren",
+      "version": "4.2.43",
+      "animations": [
+        "0",
+        "animation",
+        "散"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-json",
+        "sizeBytes": 47934,
+        "key": "@byte:9935509",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 505,
+        "key": "@byte:183082",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "textures": [
+        {
+          "page": "skill_ren.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+          "format": "embedded-image",
+          "sizeBytes": 12965,
+          "key": "@byte:2360561",
+          "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+        }
+      ]
+    },
+    {
+      "id": "skill_shajin",
+      "name": "skill_shajin",
+      "version": "4.2.43",
+      "animations": [
+        "0",
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-json",
+        "sizeBytes": 3779,
+        "key": "@byte:9983510",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 135,
+        "key": "@byte:183655",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "textures": [
+        {
+          "page": "skill_shajin.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+          "format": "embedded-image",
+          "sizeBytes": 14142,
+          "key": "@byte:2377908",
+          "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+        }
+      ]
+    },
+    {
+      "id": "skill_xingqiong",
+      "name": "skill_xingqiong",
+      "version": "4.2.43",
+      "animations": [
+        "0",
+        "skill"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-json",
+        "sizeBytes": 7077,
+        "key": "@byte:9987346",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 110,
+        "key": "@byte:183831",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "textures": [
+        {
+          "page": "skill_xingqiong.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+          "format": "embedded-image",
+          "sizeBytes": 4953,
+          "key": "@byte:2396823",
+          "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+        }
+      ]
+    },
+    {
+      "id": "skill_xingqiri",
+      "name": "skill_xingqiri",
+      "version": "4.2.43",
+      "animations": [
+        "0",
+        "skill"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-json",
+        "sizeBytes": 16132,
+        "key": "@byte:9994480",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 406,
+        "key": "@byte:183980",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "textures": [
+        {
+          "page": "skill_xingqiri.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/skill_xingqiri.6e924ab7..png",
+          "sizeBytes": 23911
+        }
+      ]
+    },
+    {
+      "id": "skill_yaoguang",
+      "name": "skill_yaoguang",
+      "version": "4.2.43",
+      "animations": [
+        "0",
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": true,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-json",
+        "sizeBytes": 11397,
+        "key": "@byte:10010671",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 204,
+        "key": "@byte:184997",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "textures": [
+        {
+          "page": "skill_yaoguang.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+          "format": "embedded-image",
+          "sizeBytes": 14483,
+          "key": "@byte:2403570",
+          "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+        }
+      ]
+    },
+    {
+      "id": "skill_yinlang",
+      "name": "skill_yinlang",
+      "version": "4.2.43",
+      "animations": [
+        "0",
+        "animation"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-json",
+        "sizeBytes": 139356,
+        "key": "@byte:10022133",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 140,
+        "key": "@byte:185247",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "textures": [
+        {
+          "page": "skill_yinlang.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+          "format": "embedded-image",
+          "sizeBytes": 7155,
+          "key": "@byte:2422941",
+          "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+        }
+      ]
+    },
+    {
+      "id": "skill_yancong",
+      "name": "skill_yancong",
+      "version": "4.2.43",
+      "animations": [
+        "0",
+        "play_a_l",
+        "play_a_r",
+        "play_b_l",
+        "play_b_r",
+        "play_c_l",
+        "play_c_r"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-json",
+        "sizeBytes": 41057,
+        "key": "@byte:11800592",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 486,
+        "key": "@byte:184446",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "textures": [
+        {
+          "page": "skill_yancong.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/skill_yancong.86269251..png",
+          "sizeBytes": 66602
+        }
+      ]
+    },
+    {
+      "id": "skill_zan",
+      "name": "skill_zan",
+      "version": "4.2.43",
+      "animations": [
+        "0",
+        "play_a_l",
+        "play_a_R",
+        "play_b_l",
+        "play_b_R",
+        "play_c_l",
+        "play_c_R"
+      ],
+      "skins": [
+        "default"
+      ],
+      "hasExtra": false,
+      "premultipliedAlpha": false,
+      "skeleton": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-json",
+        "sizeBytes": 92976,
+        "key": "@byte:11841706",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "atlas": {
+        "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index_09334afba780e73572c7.js",
+        "format": "embedded-atlas",
+        "sizeBytes": 488,
+        "key": "@byte:185429",
+        "sourceSha256": "2cd256d469f8861820628509182c3571dc6dba0389a49fc44d764a0af3dcc997"
+      },
+      "textures": [
+        {
+          "page": "skill_zan.png",
+          "url": "https://act.mihoyo.com/sr/event/aigameplay-xc87kl/images/skill_zan.aa92bb7d..png",
+          "sizeBytes": 144183
+        }
+      ]
+    }
+  ]
+}
