@@ -3427,6 +3427,24 @@
       "versionSource": "https://www.miyoushe.com/sr/article/73002287"
     },
     {
+      "id": "snapshot-b7bbf9be57-3-749f27c6955b",
+      "manifest": "projects/snapshot-b7bbf9be57-3-749f27c6955b/manifest.json",
+      "game": "崩坏：星穹铁道",
+      "title": "崩坏：星穹铁道官网 · 2026-12-31 快照",
+      "eventDate": "2026-12-31",
+      "gameVersion": "",
+      "versionBasis": "未标明"
+    },
+    {
+      "id": "snapshot-e6213008a2-2-6adbcc787a23",
+      "manifest": "projects/snapshot-e6213008a2-2-6adbcc787a23/manifest.json",
+      "game": "崩坏：星穹铁道",
+      "title": "差分宇宙 · 2026-12-31 快照",
+      "eventDate": "2026-12-31",
+      "gameVersion": "",
+      "versionBasis": "未标明"
+    },
+    {
       "id": "snapshot-b7bbf9be57-2-d01f07cbb01c",
       "manifest": "projects/snapshot-b7bbf9be57-2-d01f07cbb01c/manifest.json",
       "game": "崩坏：星穹铁道",
@@ -4745,7 +4763,7 @@
       "versionBasis": "未标明"
     }
   ],
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-31",
   "auditYears": [
     2026,
     2025,

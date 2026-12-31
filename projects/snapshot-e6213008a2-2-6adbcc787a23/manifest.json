@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "snapshot-e6213008a2-2-6adbcc787a23",
+  "title": "差分宇宙 · 2026-12-31 快照",
+  "subtitle": "崩坏：星穹铁道 · 国服",
+  "game": "崩坏：星穹铁道",
+  "kind": "常设网页",
+  "eventDate": "2026-12-31",
+  "indexedAt": "2026-12-31",
+  "sizeMeasuredOn": "2026-12-31",
+  "sourceUrl": "https://act.miyoushe.com/sr/event/gt-aio/divergent-universe/index.html",
+  "cover": {
+    "url": "https://act.miyoushe.com/sr/event/gt-aio/divergent-universe/loading_icon1.de7e59b1.png",
+    "alt": "差分宇宙",
+    "sourceUrl": "https://act.miyoushe.com/sr/event/gt-aio/divergent-universe/index.html",
+    "kind": "preview"
+  },
+  "spineIndex": "spine/index.json",
+  "spineCount": 2,
+  "textureCount": 2,
+  "tags": [
+    "崩坏：星穹铁道",
+    "官方网页"
+  ],
+  "officialArticle": {
+    "url": "https://act.miyoushe.com/sr/event/gt-aio/divergent-universe/index.html",
+    "title": "差分宇宙",
+    "publishedAt": "",
+    "source": "https://act.miyoushe.com/sr/event/gt-aio/divergent-universe/index.html"
+  },
+  "activityPeriod": "常设页面，核验于 2026-12-31",
+  "activitySummary": "差分宇宙",
+  "importAudit": {
+    "files": 141,
+    "skeletons": 2,
+    "atlases": 2
+  },
+  "snapshot": {
+    "sequence": 2,
+    "signature": "6adbcc787a230283cab1ea06942043321f787344b06d2d170176e03551429ddb"
+  }
+}

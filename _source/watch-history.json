@@ -12,6 +12,12 @@
         "signature": "d01f07cbb01c7bb7c0bdaf816ebb1bffb92badfb94a313071a6cc0ac0af581c0",
         "count": 12,
         "projectId": "snapshot-b7bbf9be57-2-d01f07cbb01c"
+      },
+      {
+        "date": "2026-12-31",
+        "signature": "749f27c6955b74a236f4439e133d3286cd4708a0313bf18e9fb60a0f332d32f7",
+        "count": 14,
+        "projectId": "snapshot-b7bbf9be57-3-749f27c6955b"
       }
     ],
     "https://zzz.mihoyo.com/": [
@@ -58,6 +64,12 @@
         "signature": "20644f995024052a2583086342a416f88da8e70478df88922192ca5cb0134e09",
         "count": 1,
         "projectId": "snapshot-e6213008a2-1-20644f995024"
+      },
+      {
+        "date": "2026-12-31",
+        "signature": "6adbcc787a230283cab1ea06942043321f787344b06d2d170176e03551429ddb",
+        "count": 2,
+        "projectId": "snapshot-e6213008a2-2-6adbcc787a23"
       }
     ],
     "https://act.mihoyo.com/ys/event/e20261204album/index.html": [
